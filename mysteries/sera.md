@@ -74,6 +74,7 @@ Theories about this file: [SERA is ARES: the mystery points to Mars](../theories
 - What is on the back of the Dalton helipad sign?
 - What does the back of the Dalton ferry ticket show?
 - Does anything tie the C0-B8 rocket to SERA?
+- Players say the first man shot in [The sniper chain](sniper-chain.md) in Washington Beach is a SERA man in a car (LEAD). What marks him as SERA, and is he the passer-by who drops the Dalton Island ferry ticket?
 
 ## World checks (Leonida Anomalies Archive)
 

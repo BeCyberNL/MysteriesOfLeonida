@@ -39,10 +39,13 @@ THEORY: *The Cowboy's Prayer is to Die Young* fuels debate over whether *Red Dea
 |---|---|---|
 | Trinity Apartments (*Dexter*) and *The Cowboy's Prayer is to Die Young* (*RDR2*) confirmed in-game. | CONFIRMED | IGN / GameSpot / Rock Paper Shotgun / Red Bull |
 | The hotel room from *Scarface*: at a hotel in Ocean Beach, between 12:00 and 13:00 game time, go up to the second floor, try the room door, then run back to the front. A short scene plays and the room opens. Inside are the remains of a scene modelled on the film's chainsaw scene, and a free submachine gun called the Little Friend W-10. Three players show it in their own clips (2026-11-23 to 2026-11-25); the GTA Wiki describes the same timed event. | CONFIRMED | [xGarbett](https://www.youtube.com/watch?v=K5lJgzuGQZ4), [Tarzonny](https://www.youtube.com/watch?v=6Rw2ztsaNPU), [WildBlood Xp](https://www.youtube.com/watch?v=Znh_FRW1q6k); [GTA Wiki](https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI) |
+| The Hollow Earth stand: a roadside stand and a trailer at Emerald Springs, Kelly County, with signs telling passers-by that the Earth is hollow and to "Get Digging!", a large globe marked HOLLOW and a poster. Shown in screenshots and pointed out on 2026-11-29. | CONFIRMED | u/SonOfSam999, in a comment on [r/GTAVIMystery](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/) |
 | A car read as a nod to the first *The Fast and the Furious* film (the green coupe Paul Walker's character drives) is parked in the garage of a villa near the middle of Vespucci Island, in the Rialto Islands. Steps given: open the side door next to the garage, unlock the car, cut the alarm on the garage wall before driving off. Reported 2026-11-19 with the writer's own screenshots. The guide uses the real car's name and does not give the name the game shows. | LEAD | Brent Koepp, [Vice](https://www.vice.com/en/article/gta-6-paul-walker-mitsubishi-eclipse-location/) |
 | A literal Easter egg: a bird's nest full of eggs sits at the top of a very tall radio mast. Take an egg, throw it off the edge, and a short cutscene follows the egg down onto a car's windscreen. The climb takes about seven minutes. X user xGarbett's clip is relayed by IBTimes UK (2026-11-19) without a link or a tower name; the GTA Wiki names the tower as the Bluegrass Radio Mast. | LEAD | xGarbett, via [IBTimes UK](https://www.ibtimes.co.uk/gta-6-player-discovers-literal-easter-egg-leonida-1833342); place from the [GTA Wiki](https://gta.wiki/w/Bluegrass_Radio_Mast) |
 | Passers-by talk about Mount Chiliad: early in the story, when Donnie sends Jason to meet him and Brian at a bar, people near the bar can be heard talking about strange things on Mount Chiliad, with a bunker under the mountain that holds jetpacks and eggs. Posted on r/GTA6 by u/Tr1angleChoke; a second player, u/SprungVenus, says they heard it too. Relayed 2026-11-20; the article's writer did not hear it himself, and the bar is not named. | LEAD | u/Tr1angleChoke, via Richard Breslin, [GAMINGbible](https://www.gamingbible.com/news/gta-6-gta-5-mount-chiliad-mystery-easter-egg-802897-20261120) |
 | A taped-off stilt house by the beach: break open the door behind the police tape, follow a blood trail to a bathtub, and police arrive outside for a chase. Shown in one player's clip (2026-11-19). A later short that reuses the clip places it at a yellow stilt house on Surfside Drive in Key Lento and says there is no chainsaw in the scene. Some players link it to *Scarface*; that link is their reading, and it is a different place from the Ocean Beach hotel. | LEAD | [TheGamingRevolution](https://www.youtube.com/watch?v=0uXvCDFhYtI); place from [Midnight Dial](https://www.youtube.com/shorts/lzCFZ0VERaE) |
+| Lucia reacts to the Hollow Earth stand when she walks up to it. | LEAD | u/SonOfSam999, same comment |
+| The Hollow Earth stand is tied to the clones in the [Four Horsemen](four-horsemen.md) file. | THEORY | u/SonOfSam999, same comment |
 
 ## Tested and rejected
 
@@ -50,6 +53,7 @@ THEORY: *The Cowboy's Prayer is to Die Young* fuels debate over whether *Red Dea
 
 ## Open questions
 
+- The Hollow Earth stand (CONFIRMED as a place): what does Lucia say there, does Jason react too, and does the Hollow Earth Society lead anywhere?
 - The listed homages in the write-up are confirmed in-world. Open: the film car on Vespucci Island (LEAD). What does the game call it, is it always in that garage, and can a second player show it?
 - The egg on the radio mast (LEAD): is it the Bluegrass Radio Mast, and can a second player show the climb and the cutscene?
 - The Mount Chiliad talk (LEAD): which bar, which mission, and does every player hear it? A clip with the subtitles on would settle it.
@@ -63,6 +67,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The book | Cowboy's Prayer exists as an item | CONFIRMED |
+| The Hollow Earth stand | The stand, the trailer and a globe marked HOLLOW stand at Emerald Springs in Kelly County, and the game has many lines for a Hollow Earth Society, among them a support-group speaker who introduces himself as a Hollow Earther. No line found that ties the society to clones | CONFIRMED |
 | The *Scarface* hotel room | The game has a weapon called the Little Friend W-10, and a line in which someone says a man had to give the police a statement after what he saw in a room full of chainsaws | CONFIRMED |
 | The egg on the radio mast | The game's readable text has no line about a nest egg or a thrown egg, and no radio mast by that name; its egg lines belong to a guarded-egg event | NOT CONFIRMED |
 | The Mount Chiliad talk | The only Mount Chiliad line found in the game's readable text is a social post by a survivalist remembering the mountain. No line about a bunker, jetpacks and eggs under it was found; street talk may not be in the text we can read | NOT CONFIRMED |

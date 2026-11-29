@@ -35,7 +35,9 @@ THEORY: Some `r/GTA6unmoderated` hunters suspect *Tenebrae Lux*'s calendar/lunar
 | Report | Grade | From |
 |---|---|---|
 | *Tenebrae Lux* is unlocked via *Feng Shui* on the JoySystem; bunker phone codes are randomized per player. | CONFIRMED | GameSpot / Kotaku / Aftermath / r/GTA6 |
+| An in-game social post by the game's maker, Johannes Zuch, shows a lighthouse picture with a slogan that asks why people keep asking about multiple endings and not about "multiple beginnings", signed Tenebrae Lux. Shared as a screenshot on 2026-11-29; u/ForsakenNumber447 reads it as an advert for the game in the game. The game's text holds the same post. | CONFIRMED | [r/GTAVIMystery](https://www.reddit.com/r/GTAVIMystery/comments/1y7v67f/interesting_snapmatic_ab_endings_and_beginnings/) |
 | Shadow creatures and possible links between *Tenebrae Lux* calendars and Dalton Island/Tallaloko. | THEORY | r/GTA6unmoderated |
+| The post hints at secret openings: the main game's own opening can play out in more than one way, and the slogan points at that. | THEORY | u/emergency-defecation and a second commenter ([profile](https://www.reddit.com/user/PM_ME_YOUR_QUEST_PLZ)), on [r/GTAVIMystery](https://www.reddit.com/r/GTAVIMystery/comments/1y7v67f/interesting_snapmatic_ab_endings_and_beginnings/) |
 
 ## Tested and rejected
 
@@ -45,6 +47,7 @@ THEORY: Some `r/GTA6unmoderated` hunters suspect *Tenebrae Lux*'s calendar/lunar
 
 - Do the shadow creatures or 11 notes unlock an extra ending?
 - Is there any real link between *Tenebrae Lux* and Dalton Island / Tallaloko?
+- The "multiple beginnings" post (CONFIRMED as a post): is it only an advert, or does *Tenebrae Lux* itself start in more than one way? Has anyone seen a second opening?
 
 ## World checks (Leonida Anomalies Archive)
 
@@ -53,6 +56,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The game in the game | Tenebrae Lux exists, with its own title screens and credits, and its own bunker set with clocks and calendars | CONFIRMED |
+| The maker and his post | The game's credits name Johannes Zuch as the maker of Tenebrae Lux, his profile calls him its only developer, and the game's text holds a social post with the "multiple beginnings" slogan signed Tenebrae Lux | CONFIRMED |
 
 ## Confirmations
 
