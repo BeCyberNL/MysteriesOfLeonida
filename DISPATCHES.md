@@ -2,6 +2,12 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: An old face from Liberty City, and a comic about pills ([file](mysteries/pop-culture-and-crossovers.md))
+
+Two entries went into [Crossovers](mysteries/pop-culture-and-crossovers.md). The first is CONFIRMED and sits behind a spoiler fold: a late-story cameo by a lead character from an earlier game, seen by Kotaku's writer in his own playthrough and matched by a line in the game that greets the man by name. Which mission holds each scene is still open.
+
+The second is a LEAD: *RX-MEN* number 13, an X-Men parody from the in-game publisher ED Comics, on the magazine rack of the 24/7 store in Key Lento, with a pill-headed villain called Dr. Placebo. One player posted it; the game's text has the publisher and the villain by name but not the comic's title.
+
 ## 2026-11-29: A knife at the end of a yellow rope, and a yacht with blood on the deck ([file](claims/other.md))
 
 Two finds from players' clips went into [other claims](claims/other.md). The Explorer's Knife (row 49, CONFIRMED) lies in the flooded cave at Selkie Hole, west of Emerald Springs: take the free scuba gear at the entrance and follow the yellow guide rope north. Three players show the route, a weapon page agrees, and the game has an item of that name. One of them counts eight meteorites in the same caves, which stays a LEAD.
