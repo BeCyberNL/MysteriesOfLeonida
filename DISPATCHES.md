@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: Added Trivia reference folder ([trivia](trivia/README.md))
+
+Created the `trivia/` folder with reference pages for [Places](trivia/places.md), [Monuments](trivia/monuments.md), [Characters](trivia/characters.md), and [Messages, Emails & Notes](trivia/messages-and-emails.md).
+
 ## 2026-11-29: Ten new mystery files — solved, partly solved, and open leads
 
 Added ten new case files covering major solved mysteries ([Project Rumba](mysteries/project-rumba.md), [South Point Airfield NHI-01](mysteries/south-point-bunker.md), [The Vice City Portal](mysteries/vice-city-portal.md), [St. Lucia Lighthouse & Ghost Ship](mysteries/ghost-ship.md), [Hyde Island Survival Trap](mysteries/hyde-island.md), [Crossovers](mysteries/pop-culture-and-crossovers.md)), partly solved chains ([Skunk Ape](mysteries/skunk-ape.md), [Port Gellhorn's Missing Tourists](mysteries/port-gellhorn-killings.md), [Frampton Island Bunker](mysteries/frampton-bunker.md)), and the open [Wild Hog Point Mural](mysteries/wild-hog-point.md).
