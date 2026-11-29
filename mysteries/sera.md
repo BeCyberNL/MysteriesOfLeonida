@@ -1,0 +1,71 @@
+# SERA
+
+> **LA-03-S** · Status: **Open** · Opened 2026-11-29 · Updated 2026-11-29 · [Case file on the map](https://theleonidasecrets.com/#file=sera)
+
+Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the god of war. A van in Millport is painted with warnings about it, and a rocket's wreckage lies in the hills. A rumour of a SERA bunker on Dalton Island spread fast. We looked: it is not in anything we can read.
+
+## Places
+
+| Place | Area | Grade | What is there | Map |
+|---|---|---|---|---|
+| Rocket debris | Featherstone Island, Lummox County | CONFIRMED | Pieces of a rocket that exploded after launch. | [map](https://theleonidasecrets.com/#r=place%3Asera-debris-1) |
+| Rocket debris | Featherstone Island, Lummox County | CONFIRMED | More of the same rocket, on the island's west side. | [map](https://theleonidasecrets.com/#r=place%3Asera-debris-2) |
+| Rocket debris | Featherstone Island, Lummox County | CONFIRMED | More of the same rocket, on the island's east side. | [map](https://theleonidasecrets.com/#r=place%3Asera-debris-3) |
+| The rocket's engine | Moreau, Lummox County | CONFIRMED | Charred rocket remains in the hills, a short walk from the old gold mine. | [map](https://theleonidasecrets.com/#r=place%3Asera-engine) |
+| The bronze door | Future Leonida Art Museum, Dalton Island | CONFIRMED | The label panel of the Big Entrance artwork. No prompt, no switch, no bunker. | [map](https://theleonidasecrets.com/#r=place%3Asera-entrance) |
+
+## Write-up
+
+### The van
+
+Outside a green house off Chestnut Drive in southern Millport stands a van painted by someone who does not trust SERA. Its slogans tell you to research SERA, insist that SERA is real, warn that the citizens are watching and that your silence makes you complicit, point to Dalton Island for the truth, and say they are on Mars. Players call it the Truther van.
+
+### What the world says about SERA
+
+Very little. SERA appears in two lines we can read. One is the name of an item, SERA Serum. The other is a man called Cal, warning that once the citizens of SERA start firing missiles at the sun, everyone will end up living underground.
+
+### The rocket
+
+Pieces of a rocket that exploded soon after launch lie in four places: three on Featherstone Island and one in the hills of western Moreau, a short walk from the old gold mine.
+
+Players read the notes on them as the remains of a commercial space flight, C0-B8, lost with everyone on board. As players quote those notes, they do not name SERA.
+
+Places: Rocket debris ([map](https://theleonidasecrets.com/#r=place%3Asera-debris-1)), Rocket debris ([map](https://theleonidasecrets.com/#r=place%3Asera-debris-2)), Rocket debris ([map](https://theleonidasecrets.com/#r=place%3Asera-debris-3)), The rocket's engine ([map](https://theleonidasecrets.com/#r=place%3Asera-engine))
+
+### The bunker that is not there
+
+A post claimed that the game names a SERA bunker on Dalton Island, behind a bronze door.
+
+We searched every name the world uses, every object, building, interior, room, line of text and switch, for a SERA bunker, door, hatch, vault or base. There is none. The post's own author later said they had no access to the files.
+
+The bronze door in the Dalton tunnels is the label panel of the Big Entrance artwork. It has no prompt, and nothing near it can be switched.
+
+The parts of the game we cannot read could still hold something. The world itself does not.
+
+Places: The bronze door ([map](https://theleonidasecrets.com/#r=place%3Asera-entrance))
+
+### The god behind the name
+
+SERA reversed is ARES. The four emblems of the Four Horsemen riddle are the children of Ares: Eros, Deimos, Harmonia and Phobos. Phobos and Deimos are also the moons of Mars, and the van says they are on Mars.
+
+That is our reading. The world says nothing more.
+
+### Loose ends
+
+Two announcements in the game's text have no place yet. One orders an evacuation because an NHI escape protocol has started; the other says the protocol is complete. NHI is the usual short form for non-human intelligence. Where they play, we do not know.
+
+## Community reports
+
+| Report | Grade | From |
+|---|---|---|
+| The game labels the bronze door on Dalton Island as the SERA bunker. Checked: no such label in anything we can read. | NOT CONFIRMED | Community |
+| A van covered in 'Sera is real' propaganda stands outside a green house in Millport. | LEAD | Community |
+| The back of the ferry ticket to and from Dalton Island shows the craft's light patterns. | LEAD | Community |
+
+## Confirmations
+
+Add a row when you check something in this file yourself (see [CONTRIBUTING](../CONTRIBUTING.md)). A LEAD becomes CONFIRMED after two independent confirmations.
+
+| Finding | Result | Who | Date | How (platform, steps, link to your own clip) |
+|---|---|---|---|---|
+| | | | | |

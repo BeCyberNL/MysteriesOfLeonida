@@ -1,0 +1,63 @@
+# Dispatches
+
+What changed, newest first. Mirrors the dispatches on the map.
+
+## 2026-11-29: The seal ([file](mysteries/the-seal.md))
+
+A chain players are following from Facility 1 runs through a psychic in Grayson, an abandoned shop marked with an occult seal, and a Crosstown stairwell that goes dark and writes LIES on its walls. Six digits climb the stairs. A new file follows every step we could confirm, as far as an island stencilled D-207.
+
+## 2026-11-29: The flamingo spill ([file](mysteries/flamingo-spill.md))
+
+The pink lawn flamingos on Featherstone Island came off a wrecked freighter, and a few of them are full of cocaine. The world has a flamingo made for it, a second wreck, a burning container and a warehouse that keeps them.
+
+## 2026-11-29: SERA ([file](mysteries/sera.md))
+
+A van in Millport warns about SERA, and a rocket's wreckage lies in the hills. The rumoured SERA bunker on Dalton Island is not in anything we can read. A new file collects what is there.
+
+## 2026-11-29: The storm at the monument ([file](mysteries/four-horsemen.md))
+
+The lightning that burns the monument's globe has a trigger: the traffic cone on the green horse's head. Knock it off and wait for the storm.
+
+## 2026-11-29: The burnt tower ([file](mysteries/ley-lines.md))
+
+Players who read every watchtower log are sent to a tower that burnt down, where the radio crackles at night. Under it we found a cave with someone's den at the bottom, and nearby an old gold mine with a pile of bones. Added to the ley lines file: close to a line, but not on one.
+
+## 2026-11-29: The ley lines ([file](mysteries/ley-lines.md))
+
+A conspiracy account posted a map of ley lines under Mount Kalaga. We laid it over Leonida: the lines meet at the lake beside Evergreen, one crossing sits on the bell of dread, and the riddle itself is posted in the comments. A new file plots every line and crossing.
+
+## 2026-11-27: Chiliad '62 ([file](mysteries/threads.md))
+
+The Russo assassination trail hands out a photograph: a man in a dark suit shaking hands with an alien before a mountain, and on the back, Chiliad '62. Beside it, a note that ends: I think it's connected. The threads file now has a second wire.
+
+## 2026-11-27: Do the threads connect? ([file](mysteries/threads.md))
+
+A new file sorts every link between the cases: wired together in the world, sharing only a theme, or tested and cut. One line runs end to end, from the monument to the hard drive. The rest are echoes.
+
+## 2026-11-27: The senator in the film ([file](mysteries/four-horsemen.md))
+
+A reader paused the projector film at a pool party and found Giorgio Gallo and Senator Camila Fuentes. The same circle turns up around the story's hard drive, and someone in Leonida jokes about a snuff video with her name on it. Also new: the only horse statue in Leonida, in Gallo's tower.
+
+## 2026-11-27: The sign that only one wall shows ([file](mysteries/four-horsemen.md))
+
+A reader saw that the bold sign in the corner of the museum drawing is missing on Dalton Island. It is: the walls are cut around it. The sign shows in one place only, a cabin wall at Lake Tallaloko. We also found a meal for one laid out in Evergreen, and checked the knife, the restaurant, the water by Shoal and the night sky. Notes in the file.
+
+## 2026-11-27: Archive opened to the public
+
+The first two case files are released in part: the Four Horsemen and the craft over the Grassrivers. Every layer on the map starts dark. Open what you want to see.
+
+## 2026-11-27: Field report: the masked guests named ([file](mysteries/four-horsemen.md))
+
+Community members identify the masked guests in the projector film as Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds, Dante Fresh and Andrew Node. All six are known figures in the world of Leonida. The man on the table is still unidentified.
+
+## 2026-11-27: Thirty places ([file](mysteries/they-were-here.md))
+
+A full sweep for the craft and its traces: a ship that hides above the Grassrivers, lights over the swamp and the sea, a crash west of Mount Kalaga, three landing craters, and clothes left lying where people stood.
+
+## 2026-11-26: The cipher holds ([file](mysteries/four-horsemen.md))
+
+Pedestal readings sent in by the community fit our map of the glyphs. Read with that key, the four places of the riddle spell the code on the cabin door.
+
+## 2026-11-25: The bell of dread ([file](mysteries/four-horsemen.md))
+
+The black line of the riddle has a place: a stone bell tower in the Abandoned Amphitheater, Mount Kalaga Park. The black symbol is carved on its western face.

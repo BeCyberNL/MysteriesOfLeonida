@@ -1,0 +1,63 @@
+# The flamingo spill
+
+> **LA-20-F** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-29 · [Case file on the map](https://theleonidasecrets.com/#file=flamingo-spill)
+
+A freighter ran aground on Featherstone Island and spilled its cargo along the beach: shipping containers and hundreds of pink lawn flamingos. Players found that a few of them stand apart and are full of cocaine. The world agrees, and it has more flamingos like them.
+
+## Places
+
+| Place | Area | Grade | What is there | Map |
+|---|---|---|---|---|
+| The flamingo spill | Featherstone Island, Lummox County | CONFIRMED | A wrecked freighter, 64 containers and 444 pink lawn flamingos on the beach. A few of them hold cocaine. | [map](https://theleonidasecrets.com/#r=place%3Afl-spill) |
+| A second wreck | Leonard County | CONFIRMED | A wreck on the shore with 72 lawn flamingos around it. | [map](https://theleonidasecrets.com/#r=place%3Afl-leonard) |
+| The burning container | Belpoint, Mariana County | CONFIRMED | A container of pink flamingos on fire, and its burnt-out remains. | [map](https://theleonidasecrets.com/#r=place%3Afl-belpoint) |
+| The flamingo warehouse | Salton, Vice City | CONFIRMED | A warehouse that keeps drug flamingos. | [map](https://theleonidasecrets.com/#r=place%3Afl-salton) |
+| Flamingo damage | Milezero Airbase, Mariana County | LEAD | A spot marked for flamingo damage. What happened here is not known. | [map](https://theleonidasecrets.com/#r=place%3Afl-milezero) |
+
+## Write-up
+
+### The wreck
+
+On the shore of Featherstone Island lies a wrecked freighter. Its cargo is strewn along the beach: 64 shipping containers, railings and ropes torn from the ship, life rings, loudspeakers and three lockboxes, with barnacles over everything.
+
+Among them stand 444 pink lawn flamingos. That is more than a quarter of every lawn flamingo in Leonida, on one beach.
+
+Places: The flamingo spill ([map](https://theleonidasecrets.com/#r=place%3Afl-spill))
+
+### What is inside
+
+Most of the flamingos are ordinary garden ornaments. Players found a few that stand upright, lock your aim when you point at them, and hold cocaine.
+
+The world has a flamingo made to hold cocaine. It is not placed on the map: the game puts it down itself, among the ordinary ones.
+
+### Where else they turn up
+
+The flock on Featherstone is not alone.
+
+| Where | What is there | Grade |
+|---|---|---|
+| Leonard County shore | A second wreck on the beach, with 72 lawn flamingos and a lockbox around it | CONFIRMED |
+| Belpoint, Mariana County | A shipping container of pink flamingos on fire, the burnt-out remains, and 200 more flamingos on the island | CONFIRMED |
+| Salton, Vice City | A warehouse that keeps drug flamingos | CONFIRMED |
+| Milezero Airbase | A spot marked for flamingo damage | LEAD |
+
+Places: A second wreck ([map](https://theleonidasecrets.com/#r=place%3Afl-leonard)), The burning container ([map](https://theleonidasecrets.com/#r=place%3Afl-belpoint)), The flamingo warehouse ([map](https://theleonidasecrets.com/#r=place%3Afl-salton)), Flamingo damage ([map](https://theleonidasecrets.com/#r=place%3Afl-milezero))
+
+### Nearby
+
+Two hundred and fifty metres south of the flock lie pieces of a rocket that exploded after launch. They belong to another file.
+
+## Community reports
+
+| Report | Grade | From |
+|---|---|---|
+| A shipwreck caused the pink flamingo lawn. A crate was dumped and there are flamingos everywhere. Some stand up and give a hitmarker. | CONFIRMED | Community |
+| They are cocaine flamingos: there is cocaine inside. | CONFIRMED | Community |
+
+## Confirmations
+
+Add a row when you check something in this file yourself (see [CONTRIBUTING](../CONTRIBUTING.md)). A LEAD becomes CONFIRMED after two independent confirmations.
+
+| Finding | Result | Who | Date | How (platform, steps, link to your own clip) |
+|---|---|---|---|---|
+| | | | | |

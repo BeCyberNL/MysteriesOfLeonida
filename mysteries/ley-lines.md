@@ -1,0 +1,102 @@
+# The ley lines
+
+> **LA-07-L** · Status: **Open** · Opened 2026-11-29 · Updated 2026-11-29 · [Case file on the map](https://theleonidasecrets.com/#file=ley-lines)
+
+An account that posts as #RealLeonida shares a hand-drawn map: ley lines under Mount Kalaga and Lake Tallaloko, where visitors from space are said to charge their ships. We laid the map over Leonida. Its lines meet at the lake beside Evergreen, one crossing sits on the bell of dread, and the riddle itself is posted in the comments.
+
+## Places
+
+| Place | Area | Grade | What is there | Map |
+|---|---|---|---|---|
+| Where the lines meet | Lake Tallaloko, Lummox County | CONFIRMED | Eight of the map's lines start here, on the west shore of the lake. Evergreen stands a short walk to the west. | [map](https://theleonidasecrets.com/#r=place%3Aley-hub) |
+| The bell crossing | Abandoned Amphitheater, Mount Kalaga Park | CONFIRMED | The line west from the lake crosses the long black line here. The bell of dread hangs in its tower seventy metres away: the riddle's black line. | [map](https://theleonidasecrets.com/#r=place%3Aley-bell) |
+| The ghost crossing | Mount Kalaga Park, Lummox County | LEAD | The line west from the lake crosses the red line that runs north to south. Close by, a ghostly haze gathers and pushes visitors away. | [map](https://theleonidasecrets.com/#r=place%3Aley-ghost) |
+| The summit crossing | Summit of Mount Kalaga, Lummox County | LEAD | Two lines cross at the top of the mountain, beside a meditation spot four hundred metres up. A flag stands a little to the north. A meteor shower, telephones in the woods and the remains of a parachutist lie on the slopes around. | [map](https://theleonidasecrets.com/#r=place%3Aley-summit) |
+| Past the edge of the map | Moreau riverside, Lummox County | THEORY | Two of the free lines meet here, just beyond the top of the drawing. A cottage nearby has a garage door that the story opens and shuts. Placed roughly: the point lies off the map, so it may be a hundred metres out. | [map](https://theleonidasecrets.com/#r=place%3Aley-north) |
+| The second knot | Mount Kalaga Park, Lummox County | LEAD | Four lines meet on a cliff above the highway. A billboard nearby holds someone's things on its platform, a hundred and forty metres up. | [map](https://theleonidasecrets.com/#r=place%3Aley-southwest) |
+| The burnt tower | Moreau, Lummox County | CONFIRMED | A firewatch tower that burnt down. A scorched armchair, a radio and its antennas remain. The only tower in the hills without a logbook. At night, players report static on the radio as they climb. About a hundred metres from the nearest ley line: close, but not on it. | [map](https://theleonidasecrets.com/#r=place%3Aburnt-tower) |
+| The cave under the tower | Moreau, Lummox County | CONFIRMED | The entrance is taped off. The cave runs beneath the tower, down to a pool. At the bottom someone has made a den: a camping chair, beer and wine, magazines, tissues, a beach towel. A crushed car lies at the far end. | [map](https://theleonidasecrets.com/#r=place%3Atower-cave) |
+| The old gold mine | Moreau, Lummox County | CONFIRMED | Mine carts, ropes and tarps in an old working, two hundred and fifty metres from the burnt tower. In one corner, a pile of bones. | [map](https://theleonidasecrets.com/#r=place%3Agold-mine) |
+
+## Write-up
+
+### The post
+
+The account posts as #RealLeonida. Its claim: powerful ley lines run beneath Mount Kalaga and Lake Tallaloko, the soil holds an ancient charge, and visitors from space have used it for millennia to charge their ships.
+
+Under the post, between the jokes about the electric bill, sits a comment that is no joke: the riddle of the Four Horsemen, word for word. The same riddle is posted under two other posts. Another comment tells readers to look higher.
+
+The account has five posts in all: cattle mutilations, a president who betrayed the aliens, creatures in the swamps, this map, and a claim that the film of the president's death is a performance. When each one appears may depend on how far the story has gone.
+
+### Where the map is
+
+The drawing is Mount Kalaga Park, north up, about three and a half kilometres across. Every drawn feature has its twin on the ground: the highway arcing along the north, the Kalaga River winding down from it, the narrow lake in the middle, the scatter of small lakes inside the highway's loop, and the road along the south.
+
+Eight lines start from one point on the west shore of Lake Tallaloko, a short walk east of Evergreen. Four more run free across the western half, and one thin black line cuts the map from top to bottom. A small dot marks nearly every crossing, so the dots alone do not single out a place.
+
+We fitted the drawing to the land on five of its features. The fit holds to about twenty metres, and the lines on our map are drawn from it.
+
+Places: Where the lines meet ([map](https://theleonidasecrets.com/#r=place%3Aley-hub))
+
+### What the crossings mark
+
+Most crossings mark nothing we can find. Three land on something.
+
+| Crossing | Where | What is there | Grade |
+|---|---|---|---|
+| The line west from the lake, and the long black line | The Abandoned Amphitheater, Mount Kalaga Park | The bell of dread, the riddle's black line. The two lines cross within seventy metres of the bell | CONFIRMED |
+| The line west from the lake, and the red line running north to south | Six hundred metres west of the bell | A place where a ghostly haze gathers and pushes visitors away | LEAD |
+| The line south-west from the lake, and a red line from the north | The summit of Mount Kalaga | A meditation spot at the very top, four hundred metres up. A flag stands a little to the north | LEAD |
+
+Places: The bell crossing ([map](https://theleonidasecrets.com/#r=place%3Aley-bell)), The ghost crossing ([map](https://theleonidasecrets.com/#r=place%3Aley-ghost)), The summit crossing ([map](https://theleonidasecrets.com/#r=place%3Aley-summit))
+
+### Look higher
+
+A comment under the post tells readers to look higher. Two readings fit.
+
+Up: the summit holds things placed high on the mountain. A meteor shower, a shadow in the shape of a biker, telephones in the woods, the remains of a parachutist, and a flag on the very top.
+
+North: two of the free lines lean toward each other and meet just past the top edge of the drawing, on the Moreau riverside, near a cottage whose garage door the story opens and shuts. That point lies beyond the map, so we can place it only roughly.
+
+A second knot of four lines sits in the south-west, on a cliff above the highway. A billboard nearby carries someone's things on its platform, a hundred and forty metres up.
+
+Places: Past the edge of the map ([map](https://theleonidasecrets.com/#r=place%3Aley-north)), The second knot ([map](https://theleonidasecrets.com/#r=place%3Aley-southwest))
+
+### The bell's letters
+
+Players read the stones at the bell as letters, counting A as zero: the left stone as G, H and I, the right as G, C and E, and the bell itself as A.
+
+Their reading agrees with our cipher, which we worked out separately from the monuments' pedestals. The left stone is three of our glyphs drawn over each other: six, seven and eight. The right holds six and four, and a third sign we cannot read yet. The bell's sign is the one we predicted as zero.
+
+So the glyphs may be letters as much as digits, written one over another. Still unread: the signs for one, two and nine, the letters B, C and J.
+
+Places: The bell of dread ([map](https://theleonidasecrets.com/#r=place%3Abell-tower))
+
+### Near the lines: the burnt tower
+
+Players who read every watchtower log in the hills are sent to the tower that burnt down. At night, they say, the radio crackles with static as they climb.
+
+It is the firewatch tower in Moreau, north of the mountain. A scorched armchair, a radio and its antennas are all that is left, and it is the only tower in the hills without a logbook.
+
+Under it a cave opens, its entrance taped off. At the bottom, beside a pool, someone has made a den: a camping chair, beer and wine, magazines, tissues, a beach towel. A crushed car lies at the far end. Two hundred and fifty metres to the north-west is an old gold mine with carts, ropes and a pile of bones.
+
+The tower stands about a hundred metres from the nearest ley line: close, but not on it. Nothing we found ties it to the Four Horsemen.
+
+Places: The burnt tower ([map](https://theleonidasecrets.com/#r=place%3Aburnt-tower)), The cave under the tower ([map](https://theleonidasecrets.com/#r=place%3Atower-cave)), The old gold mine ([map](https://theleonidasecrets.com/#r=place%3Agold-mine))
+
+## Community reports
+
+| Report | Grade | From |
+|---|---|---|
+| The lines lead to the cabin, and two lines cross at the black bell. | CONFIRMED | Community |
+| Where ley lines cross, things happen. The other crossings are worth a visit. | LEAD | Community |
+| The symbols on the stones are letters written on top of each other, and together they spell a word. | THEORY | Community |
+| Read every watchtower log, then climb the burnt tower at night: the radio gives static as you walk up. | LEAD | Community |
+
+## Confirmations
+
+Add a row when you check something in this file yourself (see [CONTRIBUTING](../CONTRIBUTING.md)). A LEAD becomes CONFIRMED after two independent confirmations.
+
+| Finding | Result | Who | Date | How (platform, steps, link to your own clip) |
+|---|---|---|---|---|
+| | | | | |

@@ -1,0 +1,185 @@
+# The Four Horsemen
+
+> **LA-04-H** · Status: **Partly solved** · Opened 2026-11-24 · Updated 2026-11-29 · [Case file on the map](https://theleonidasecrets.com/#file=four-horsemen)
+
+Four horses in four metals stand on a monument above Manifest Canyon. A riddle names their colours. Each line points to a place, each place hides a glyph, and the glyphs open a door at Lake Tallaloko.
+
+## Places
+
+| Place | Area | Grade | What is there | Map |
+|---|---|---|---|---|
+| Monument of Leonidan Supremacy | Manifest Canyon, Kelly County | CONFIRMED | Four rearing horses in gold, bronze, black and green, each crowned by a symbol on a rod. The plaque gives the stallions as wildlife, corruption, humanity and yeyo. On some nights lightning strikes the globe. Two figures lie on it, frozen together. The green horse is the green line of the riddle. Its pedestal carries the glyph for four. | [map](https://theleonidasecrets.com/#r=place%3Amonument) |
+| The founders' obelisk | Rialto Islands, Vice City | CONFIRMED | Four statues in the same four metals stand around an obelisk: green to the north, bronze east, black south, gold west. The emblems lie flat between them, and every pedestal carries a small glyph. The gold figure is the father of desire. Its glyph reads seven. | [map](https://theleonidasecrets.com/#r=place%3Aobelisk) |
+| Big Entrance | Future Leonida Art Museum, Dalton Island | CONFIRMED | A bronze by Innis B. Gray, acquired in 2023. The entrance to heavenly harmony. The bronze symbol is carved into the museum wall here. One metre away, facing the same way, a single glyph: three. The museum walls carry more glyphs, near the constellation in the sculpture park. | [map](https://theleonidasecrets.com/#r=place%3Abig-entrance) |
+| The drawing over the pool | Sculpture park, Dalton Island | CONFIRMED | Two walls face each other across a shallow pool beside the earth piece. Both carry the same large drawing of circles, hexagons and triangles. The drawing has a bold sign in one corner, but here that corner is cut away. The sign never shows on these walls. It shows in one place only: a cabin wall at Lake Tallaloko. | [map](https://theleonidasecrets.com/#r=place%3Amuseum-drawing) |
+| The constellation | Sculpture park, Dalton Island | LEAD | Sixteen stars joined by lines on a dark slab. Players read it as Pegasus, the winged horse. Its plaque names it Shoal. It is no map of the other sculptures: we tested that, and it fits no better than chance. Community lead: shoal means shallow water. Is there a place to stand? | [map](https://theleonidasecrets.com/#r=place%3Ashoal) |
+| Demeter | Sculpture park, Dalton Island | LEAD | A bronze by Sarah Sawyer, 1998, among arcs carrying the signs of the zodiac. Community lead: a place to stand, or a time to look up. Nothing confirmed. | [map](https://theleonidasecrets.com/#r=place%3Ademeter) |
+| The bell of dread | Abandoned Amphitheater, Mount Kalaga Park | CONFIRMED | A stone bell tower in a ruined amphitheater, six hundred metres from the cabin. The black symbol is carved on its western face. On the eastern face: a hooked glyph we read as zero. Two large circles of glyphs mark the pillars at the entrance. A social post calls the place creepy, and mentions words theatre kids would not know. | [map](https://theleonidasecrets.com/#r=place%3Abell-tower) |
+| Evergreen | Lake Tallaloko | CONFIRMED | Six identical cabins stand here. Only this one has the room. A summoning circle of glyphs on the floor, a banner of four glyphs, five candles, a keypad, a lockbox, a projector, a camera by the door. On the table: the Queen of Pentacles, The Devil, Ten of Swords. The deck is topped by The Tower. The keypad takes four digits. The riddle gives them. | [map](https://theleonidasecrets.com/#r=place%3Aevergreen) |
+| The party | Lake Tallaloko | CONFIRMED | A hundred and forty metres west of Evergreen, a cabin dressed for a party. A video camera. An injector pen. A small locked safe. Drugs and wine. The community matches it to the party in the projector film. Glyphs are carved on its outer walls. | [map](https://theleonidasecrets.com/#r=place%3Aparty-cabin) |
+| The sign on the cabin wall | Lake Tallaloko | CONFIRMED | On the west wall of a cabin, about a hundred and fifteen metres from Evergreen: the bold sign from the corner of the museum drawing. This is the only place in Leonida where it shows. It is none of the four symbols and none of the glyphs read so far. What it says is not yet known. | [map](https://theleonidasecrets.com/#r=place%3Asign-wall) |
+| The stallion in Gallo's tower | Tequesta Retreat, Vice City | THEORY | The only horse statue in Leonida: a stallion on a plinth, one foreleg raised, high up in Giorgio Gallo's tower. It stands among wrapped paintings, crates and military cargo, a few floors below the penthouse. Gallo appears in the projector film. Whether his stallion answers the four horses is our guess. | [map](https://theleonidasecrets.com/#r=place%3Agallo-stallion) |
+| The fountain | Lake Tallaloko resort | CONFIRMED | All four symbols lie in the floor of a basin split into five parts. Four parts are equal. The fifth is narrower, and empty. Seen from the centre, each symbol lies on the line to its own place in the riddle. Chance would do that about once in thirty tries. | [map](https://theleonidasecrets.com/#r=place%3Afountain) |
+| The resort restaurant | Lake Tallaloko resort | LEAD | Glyphs from the same hand as on Dalton Island are carved into its walls. Community lead: the man on the table is seen eating here with the one who recruited him. An event, if there is one, is not visible to us. | [map](https://theleonidasecrets.com/#r=place%3Arestaurant) |
+| The research station | Open sea, south-west | CONFIRMED | One of five identical stations on the seabed. Only this one carries the name BURG INDUSTRIES, a large 1 on its hatch, and walls covered in a script that is not the horsemen's. A laptop holds an email. A safe holds a meteorite. The community traces the email to Zanda Burg, chief executive of Burg Industries. | [map](https://theleonidasecrets.com/#r=place%3Afacility) |
+| The store in Watson Bay | Watson Bay | THEORY | Guides send you through the back door to a computer, and a cipher sheet on its screen. Of the shops in Watson Bay, this one fits: its only computer stands just inside the rear door. | [map](https://theleonidasecrets.com/#r=place%3Awatson-store) |
+| An office above a gas station | Watson Bay | THEORY | Upstairs, between the office computers, someone keeps a crystal ball, a skull, a singing bowl and the same tarot cards as the cabin. Probably a believer, not a clue. | [map](https://theleonidasecrets.com/#r=place%3Agas-office) |
+| The Idler family tomb | Bluegrass cemetery | THEORY | A crime family's mausoleum. Let us eat and drink, for tomorrow we die. On the floor: a ring of candles, a skull, the Queen of Pentacles and The Devil. The same two cards as the cabin. No symbols. A coincidence, or someone else's ritual. | [map](https://theleonidasecrets.com/#r=place%3Atomb) |
+
+## Write-up
+
+### The monument
+
+On a hill above Manifest Canyon stands the Monument of Leonidan Supremacy. Four rearing horses, in gold, bronze, black and green, face the four winds. Above each head, on a thin rod, hangs a symbol.
+
+The plaque says the four stallions stand for wildlife, corruption, humanity and yeyo. It says nothing about the lightning that strikes the globe on certain nights, or the two figures who lie on top of it, frozen together.
+
+The lightning has a trigger. A traffic cone sits on the green horse's head. Players who shoot it or knock it off bring a storm, and one saw lightning strike the globe at about a quarter past nine at night and set it burning. In the world the burnt globe stays hidden until the game switches it on, and that switch sits exactly on the globe.
+
+Places: Monument of Leonidan Supremacy ([map](https://theleonidasecrets.com/#r=place%3Amonument))
+
+### The riddle
+
+The riddle on the monument gives each horse a line of its own. Gold is a father who leads. Bronze is a way in. Black is a bell that mourns. Green is the horse itself, the one everyone fears.
+
+One line for each colour. One place for each line.
+
+| Line | Place | Glyph found there | Digit |
+|---|---|---|---|
+| Gold, the father of desire | The founders' obelisk, Rialto Islands | g-7 | 7 |
+| Bronze, the entrance | Big Entrance, Dalton Island | g-3 | 3 |
+| Black, the bell of dread | Bell tower, Mount Kalaga Park | g-0 | 0 |
+| Green, the stallion | The green horse itself | g-4 | 4 |
+
+Places: The founders' obelisk ([map](https://theleonidasecrets.com/#r=place%3Aobelisk)), Big Entrance ([map](https://theleonidasecrets.com/#r=place%3Abig-entrance)), The bell of dread ([map](https://theleonidasecrets.com/#r=place%3Abell-tower)), Monument of Leonidan Supremacy ([map](https://theleonidasecrets.com/#r=place%3Amonument))
+
+### The key in stone
+
+Every place in the riddle carries a second, smaller glyph beside its symbol. They belong to one alphabet, carved in the same hand on Dalton Island, at the amphitheater and all around the resort at Lake Tallaloko.
+
+Both monuments carry a glyph on every pedestal. Read in the order of the verse they give 6834 and 7548. Those are decoys. Only the glyph beside each line's own symbol counts. Read that way, the four places spell 7304.
+
+The digit for the hooked glyph at the bell tower is our prediction. The other three come from the community's key.
+
+### Evergreen
+
+Six identical cabins stand by Lake Tallaloko. Only one of them has the room. Its outer walls are bare; the cabins around it are carved with glyphs.
+
+Inside: a circle of glyphs on the floor with the four symbols at its points, a banner of four glyphs, candles, a keypad, a lockbox, a projector with a small box beneath it, and a camera by the door. On the table, three cards: the Queen of Pentacles, The Devil, Ten of Swords. The deck beside them is topped by The Tower, a tower struck by lightning.
+
+Downstairs, a table is laid for one: a plate of food, a single fork, a used napkin, a cup of coffee, a glass and a jug of water. The meal belongs to the room. When the room is there, so is the plate. Someone ate in Evergreen before the ceremony.
+
+The only blade in the house is a kitchen knife beside that plate. There is no ceremonial knife on the altar.
+
+The keypad takes 7304.
+
+Places: Evergreen ([map](https://theleonidasecrets.com/#r=place%3Aevergreen)), The party ([map](https://theleonidasecrets.com/#r=place%3Aparty-cabin))
+
+### The sign on the cabin wall
+
+On Dalton Island, beside the earth piece of the sculpture park, two walls face each other across a shallow pool. Both carry the same large drawing: circles, hexagons and triangles, joined by long straight lines.
+
+The drawing has a bold sign in one corner. A reader noticed it never shows on those walls. They were right. Both walls are cut so that corner is left out.
+
+The sign appears in exactly one place: on the west wall of a cabin at Lake Tallaloko, about a hundred and fifteen metres from Evergreen. It is none of the four symbols, and none of the glyphs we have read so far.
+
+Places: The drawing over the pool ([map](https://theleonidasecrets.com/#r=place%3Amuseum-drawing)), The sign on the cabin wall ([map](https://theleonidasecrets.com/#r=place%3Asign-wall)), Evergreen ([map](https://theleonidasecrets.com/#r=place%3Aevergreen))
+
+### The fountain
+
+At the resort near the cabin, all four symbols lie in the floor of a fountain. The basin is split into five parts by dark lines. Four parts are equal and hold one symbol each. The fifth is narrower, and empty.
+
+Seen from the centre of the fountain, each symbol lies on the line to its own place in the riddle, two of them pointing at it and two pointing away. We turned and mirrored the pattern every way we could; it lines up this well about once in thirty tries. Suggestive. Not proof.
+
+Places: The fountain ([map](https://theleonidasecrets.com/#r=place%3Afountain)), The resort restaurant ([map](https://theleonidasecrets.com/#r=place%3Arestaurant))
+
+### Before the door
+
+The trail does not start at the monument. Guides send players first to a research station on the seabed, far to the south-west. Of five identical stations, only one bears the name BURG INDUSTRIES, a large 1 on its hatch, and walls crowded with a script of its own. A laptop holds an email; a safe holds a meteorite.
+
+Then to a store in Watson Bay, through the back door, to a computer and a cipher sheet on its screen.
+
+Places: The research station ([map](https://theleonidasecrets.com/#r=place%3Afacility)), The store in Watson Bay ([map](https://theleonidasecrets.com/#r=place%3Awatson-store)), An office above a gas station ([map](https://theleonidasecrets.com/#r=place%3Agas-office))
+
+### The film
+
+Behind the code, the projector shows a film: a party, masked guests, and a man on a table.
+
+A hundred and forty metres west of Evergreen stands a cabin dressed for that party. A video camera. An injector pen. A small locked safe. Drugs and wine.
+
+The community has named the masked guests: Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds, Dante Fresh and Andrew Node. All six are known in Leonida. The man on the table is not.
+
+The film runs thirty-five and a half seconds, without sound.
+
+Places: The party ([map](https://theleonidasecrets.com/#r=place%3Aparty-cabin))
+
+### The circle
+
+A reader paused the film at a pool party, in daylight, and marked two faces: Giorgio Gallo, and Senator Camila Fuentes.
+
+Gallo is a man with a penthouse full of cameras and a laptop that keeps everything. Fuentes is a State Senator who also sings. Elsewhere in Leonida, someone jokes about a Camila Fuentes snuff video. A conspiracy post calls her a corruption queen in league with Node.
+
+The hard drive at the heart of the story is dirt that a billionaire and a senator will have to pay for. Node is Leonida's best-known billionaire.
+
+Our reading: the film shows the same circle the drive holds secrets on. Whether the film itself is on the drive, we cannot say.
+
+Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=place%3Agallo-stallion)), The party ([map](https://theleonidasecrets.com/#r=place%3Aparty-cabin))
+
+### The stallion in the tower
+
+There is only one horse statue in all of Leonida. It stands in Giorgio Gallo's tower in Tequesta Retreat: a stallion on a plinth, one foreleg raised, among wrapped paintings, crates and military cargo.
+
+Gallo is known for his giant statues. This one carries no symbol, and it is not one of the four. Whether it answers the horses on the monument is our guess, nothing more.
+
+Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=place%3Agallo-stallion)), Monument of Leonidan Supremacy ([map](https://theleonidasecrets.com/#r=place%3Amonument))
+
+### What the files do not hold
+
+The community asked us to check four more doors. None of them opened.
+
+The knife. The Tallaloko Knife is handed over when the room opens. Nothing we can read gives it a power, a scene or a place to be used. If it does more, that is written where we cannot see.
+
+The restaurant. No scene is staged at the resort restaurant. The people placed there stand, browse and keep watch. Nobody is set to sit down and eat. The only meal we found is the one in Evergreen.
+
+Shoal and Demeter. No open water lies within a hundred and fifty metres of either piece, and nothing there waits for the night. The only water near the drawing is the shallow pool between its two walls.
+
+The sky. Leonida's night sky has a Milky Way and two fields of stars, but they are not a map of the real sky. The stars are thinnest exactly where the Milky Way runs, which real stars never are. As far as we can read, there is no Pegasus up there to line up with.
+
+If any of these hides a trigger, it is in the parts of the game that stay sealed.
+
+Places: The constellation ([map](https://theleonidasecrets.com/#r=place%3Ashoal)), Demeter ([map](https://theleonidasecrets.com/#r=place%3Ademeter)), The resort restaurant ([map](https://theleonidasecrets.com/#r=place%3Arestaurant)), The drawing over the pool ([map](https://theleonidasecrets.com/#r=place%3Amuseum-drawing))
+
+### Open questions
+
+- Who is the man on the table?
+- Who ate the meal at Evergreen, and was it him?
+- Is the film among the files on the hard drive?
+- What does the sign on the cabin wall say, and why does it show only there?
+- What does the narrow, empty fifth part of the fountain mean?
+- Does the constellation on Dalton Island, Shoal, ask you to stand somewhere?
+- What do the rest of the glyphs in the summoning circle say?
+- What did the two figures on the globe see before the lightning?
+
+Places: The sign on the cabin wall ([map](https://theleonidasecrets.com/#r=place%3Asign-wall)), The constellation ([map](https://theleonidasecrets.com/#r=place%3Ashoal)), Demeter ([map](https://theleonidasecrets.com/#r=place%3Ademeter)), The resort restaurant ([map](https://theleonidasecrets.com/#r=place%3Arestaurant)), The Idler family tomb ([map](https://theleonidasecrets.com/#r=place%3Atomb))
+
+## Community reports
+
+| Report | Grade | From |
+|---|---|---|
+| The masked guests are Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds, Dante Fresh and Andrew Node. | NOT CONFIRMED | Community |
+| The party cabin, 142 metres west of Evergreen, holds a camcorder, an injector pen and a small safe. | CONFIRMED | Community |
+| The restaurant walls at the resort use glyphs from the same hand as Dalton Island. | CONFIRMED | Community |
+| The horse pedestals read 6834 and 7548 in verse order. Checked at the war monument: one glyph beside each horse, reading six, eight, then three or two (one glyph we cannot pin down), then four. At Salton we find seven, four and eight, but no five. Nowhere to enter either number is known. | LEAD | Community |
+| Shoot the traffic cone off the green horse's head: a storm comes, and lightning strikes the globe and sets it on fire. | LEAD | Community |
+| Try the constellation, titled Shoal: shallow water, perhaps one of the puddles on Mount Kalaga, or the Demeter piece just north of it. | LEAD | Community |
+| The bold sign in the corner of the museum drawing does not appear on the museum walls. | CONFIRMED | Community |
+| Real constellations appear in the night sky, so the constellation piece may point at a place in the sky. Checked: the sky's stars are not the real ones. | THEORY | Community |
+| Giorgio Gallo and Senator Camila Fuentes can be seen at the pool party in the projector film. | NOT CONFIRMED | Community |
+
+## Confirmations
+
+Add a row when you check something in this file yourself (see [CONTRIBUTING](../CONTRIBUTING.md)). A LEAD becomes CONFIRMED after two independent confirmations.
+
+| Finding | Result | Who | Date | How (platform, steps, link to your own clip) |
+|---|---|---|---|---|
+| | | | | |
