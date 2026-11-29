@@ -2,6 +2,14 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: The man in the Belville garage, and the egg on the mast is confirmed ([file](mysteries/pop-culture-and-crossovers.md))
+
+The Belville house that matches the photo hidden in the 2021 remaster of *San Andreas* has a second layer. Break into the garage and you stand in the den of a man who has worked out that his world has edges: he cannot buy a ticket to Los Santos, cannot drive past the state line, and has noticed people who look the same and doors with nothing behind them. Jared of the GTA VI Mapping community found the house; xGarbett's pictures and a second player's clip show the garage. CONFIRMED in [Crossovers](mysteries/pop-culture-and-crossovers.md). That the two people in his notes, J and L, are Jason and Lucia is a reading (THEORY). The game's readable text has none of the notes, so the wording rests on the pictures.
+
+The literal Easter egg on the radio mast moves from LEAD to CONFIRMED: MrDalekJD's clip is a second player's showing of the nest and the cutscene. The tower's name and the windscreen ending are still open.
+
+Two curiosities join the [other claims](claims/other.md): the Spaceship House in Ambrosia, where sitting in the roof chair after 02:00 brings a UFO past (row 32, CONFIRMED: Dexerto's guide and GosuNoob's clip), and the Fossilized Prints in a riverbed at Moreau (row 33, CONFIRMED: TheGamingRevolution's clip and PowerPyx's list).
+
 ## 2026-11-29: A hidden lab at the radar base, and the serums are not known to be sold ([file](claims/other.md))
 
 A guide (gta6autos, 2026-11-27) places a clean drug lab inside the ruined Mill Station Radar Base in Grassrivers, with an item called Experimental Drug on a table beside a patient's chair. The Leonida Anomalies Archive checked the game world: the radar base does hold one hidden room fitted out as a full lab, and the game's text has the item's name. The lab and the item are CONFIRMED ([other claims](claims/other.md), row 28); that the drug raises maximum Health for good rests on one guide and stays a LEAD (row 29).
