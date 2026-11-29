@@ -55,6 +55,7 @@ Two hundred and fifty metres south of the flock lie pieces of a rocket that expl
 |---|---|---|
 | A shipwreck caused the pink flamingo lawn. A crate was dumped and there are flamingos everywhere. Some stand up and give a hitmarker. | CONFIRMED | Community |
 | They are cocaine flamingos: there is cocaine inside. | CONFIRMED | Community |
+| The wrecked freighter has a name: the scanning app records it as the Wreck of the Meerwunder and blames its cargo for Leonida's plastic flamingos. On board: a magazine that unlocks a tattoo called Beached Cargo, scuba gear, cash and a collectible card in the control room. Guides disagree on which of the Featherstone islands it lies on. | LEAD | Postmode ([clip](https://www.youtube.com/watch?v=8yU8FvLG644); not viewed), via [GTA 6 Bugs](https://gta6bugs.com/easter-eggs/wreck-of-the-meerwunder-flamingo-ship) (2026-11-27) and [HeistAtlas](https://heistatlas.com/en/database/secrets/meerwunder/); both pages rest on the one clip |
 
 ## Tested and rejected
 
@@ -65,7 +66,7 @@ Two hundred and fifty metres south of the flock lie pieces of a rocket that expl
 Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../theories/gallos-flamingos.md), [The three red lights are the Featherstone beacons](../theories/the-three-red-lights.md).
 
 - Who buys the cocaine from the flamingos?
-- Was the Featherstone freighter Gallo's, and where was it going?
+- Was the Featherstone freighter Gallo's, and where was it going? Players now give it a name, the Meerwunder (LEAD); wanted: a second player's screenshot of the scan.
 - What happened at the flamingo-damage spot by Milezero Airbase?
 
 ## World checks (Leonida Anomalies Archive)
@@ -78,6 +79,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The cheat | Inflatable Flamingo exists as an item name | CONFIRMED |
 | The Featherstone spill | 444 lawn flamingos around a wrecked freighter, 64 containers, rigging, life rings and three lockboxes | CONFIRMED |
 | Bilgeco containers | Three in the Featherstone wreck; none at the Leonard County wreck or the Belpoint fire. Bilgeco is Gallo's company, with a cocaine scandal in the news | CONFIRMED |
+| The freighter's name | The name Meerwunder is not in the game's readable text; a tattoo called Beached Cargo is | NOT CONFIRMED (the name) / CONFIRMED (the tattoo) |
 
 ## Confirmations
 

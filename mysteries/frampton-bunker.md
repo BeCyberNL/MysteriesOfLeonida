@@ -32,7 +32,7 @@ THEORY: The Frampton Island bunker may be another Cold War installation alongsid
 
 | Report | Grade | From |
 |---|---|---|
-| Frampton Island bunker keypad takes `3612` and opens a dark staircase to an audio/visual scene. | LEAD | u7buy (commercial guide; needs independent video confirmation) |
+| Frampton Island bunker keypad takes `3612`. A player's clip now shows it: a door in the hillside, a hallway to a wall marked for water analysis and testing, one man in his underwear on a heap of sewage under a pipe, and a lit campfire behind the bunker. Nothing reacts. One first-hand source; the earlier guide was a commercial aggregator and does not count. | LEAD | Dynasty ([clip](https://www.youtube.com/watch?v=SF1ABspXgjE), 2026-11-23; description read, not the video) |
 | Additional buried bunkers in northern Lummox County have no confirmed access keys yet. | LEAD | Community mapping |
 | Three of the bodies in the bunker have been named from screenshots: Dr. Merle, a man the poster ties to a moderator of the NoFlushers' forum, and a body that looks like Jason. The post also cites a water-plant email that mentions a clone numbered 01079. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
 | The body that looks like Jason cannot be damaged, while the other bodies can. | LEAD | The same post ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)) |
@@ -55,7 +55,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The Frampton Island bunker | A keypad and a metal bunker door on the island; the interior below holds a pile of bodies | CONFIRMED |
-| The code 3612 | Not readable from the world; still needs a player's clip | LEAD |
+| The code 3612 | Not readable from the world. One player's clip (Dynasty) shows it working; a second player would confirm it. The clip describes one body where we count several below the door | LEAD |
 
 ## Confirmations
 

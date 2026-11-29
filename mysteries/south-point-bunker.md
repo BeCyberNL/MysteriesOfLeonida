@@ -39,6 +39,7 @@ This solves where the game's "NHI escape protocol" evacuation announcements play
 | A second planet in the dream: in the room with the solar system, past the room of eggs, a large planet shows on the far left only when you walk up to it. Touching it instead of Earth plays a separate scene, a trip through space to a blue world. Reported 2026-11-25 on r/GTA by u/Good-Performance-725; ViceCityDB lists two more players who reproduced it. Their posts could not be read from here. | LEAD | [ViceCityDB](https://vicecitydb.org/secrets/alien-dream-hidden-planet) |
 | A UFO is also reported over the rooftops of Washington Beach, at the end of a chain of three dead snipers. See [The sniper chain](sniper-chain.md). | LEAD | See that file |
 | The keypad code itself: two guides give `2314` for this door where the sources above give `2134`: Dexerto's UFO guide (2026-11-20) and Red Bull's list by Phil Briel (2026-11-23). Neither guide shows the writer's own play. The code may differ between saves, or one of the two may be a slip. | CONFLICTING | [Dexerto](https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/), [Red Bull](https://www.redbull.com/int-en/gta-6-easter-eggs) |
+| A third code, and a reason: Kirk McKeand writes that in his game the code was `2341`, found by counting the lines drawn above the keypad in the dream, and that the airfield door takes the same code. GTA-Xtreme, from its own save, gives `2134` or `2341`; Game Rant's code list calls it a random order of 1, 2, 3 and 4. So the code most likely differs from save to save: read it from your own dream. | CONFLICTING | Kirk McKeand, [The Big Lead](https://www.thebiglead.com/gta-6-keypad-door-code-south-point-airfield/) (2026-11-19, first person); [GTA-Xtreme](https://www.gta-xtreme.com/en/gta-6-mysterious-location) (2026-11-21); [Game Rant](https://gamerant.com/gta-6-safe-codes-keypad-combinations-door-passwords-list/) (2026-11-22) |
 
 ## Tested and rejected
 
@@ -46,7 +47,7 @@ This solves where the game's "NHI escape protocol" evacuation announcements play
 
 ## Open questions
 
-- The keypad code (CONFLICTING): is it `2134`, `2314`, or different in every save? A clip of the dream and the keypad from one save would settle it.
+- The keypad code (CONFLICTING): `2134`, `2314` and now `2341` are all reported, and one first-person account says the code comes from counting lines above the keypad in the dream. Is it different in every save? Two players' clips of the dream and the keypad, each from their own save, would settle it.
 - Does the South Point Airfield bunker share any direct link with Facility 1 or the Wild Hog Point mural?
 - What is the blue world the second planet in the dream shows, and does the scene play only once?
 
@@ -58,7 +59,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 |---|---|---|
 | The announcements | The game's text holds both: the evacuation order for the NHI escape protocol, and the line that the protocol is complete | CONFIRMED |
 | Subject NHI 01 | A recorded line about a controlled feeding protocol for Subject NHI 01 | CONFIRMED |
-| The keypad code | Neither `2134` nor `2314` appears in the game's readable text, so the text cannot settle which is right | NOT CONFIRMED |
+| The keypad code | None of `2134`, `2314` or `2341` appears in the game's readable text, so the text cannot settle which is right. That fits a code the game makes up per save | NOT CONFIRMED |
 
 ## Confirmations
 

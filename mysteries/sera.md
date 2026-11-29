@@ -58,10 +58,10 @@ Two announcements in the game's text order an evacuation because an **NHI escape
 
 | Report | Grade | From |
 |---|---|---|
+| One of the artists of the sculptures across the street from the helipad is called Sarah: the plaques in the sculpture park name Sarah Sawyer as the artist of Demeter, Shoal and Obstructions. | CONFIRMED | The same post ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)); the plaques were read in the game world by the Leonida Anomalies Archive |
 | A van covered in 'Sera is real' propaganda stands outside a green house in Millport. | LEAD | Community |
 | The back of the ferry ticket to and from Dalton Island shows the craft's light patterns. | LEAD | Community |
 | The back of the sign that welcomes you to the Dalton Island Helipad is written over by hand: it insists that SERA is real and adds "SERA controls us". Shown in a player's in-game screenshot. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)); one source |
-| One of the artists of the sculptures across the street from the helipad is called Sarah. | LEAD | The same post ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)); no artist of that name in the game's readable text |
 | The handwriting plays on that artist's name. | THEORY | The same post ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)) |
 | The game labels the bronze door on Dalton Island as the SERA bunker. Checked: no such label in anything we can read. | NOT CONFIRMED | Community |
 
@@ -75,7 +75,8 @@ Theories about this file: [SERA is ARES: the mystery points to Mars](../theories
 
 - Where else does SERA appear: signs, apps, radio?
 - ~~What is on the back of the Dalton helipad sign?~~ Answered (LEAD): handwriting saying that SERA is real and that it controls us, in one player's screenshot ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)). Wanted: a second player's own screenshot or clip, which would make it CONFIRMED.
-- Who wrote on the sign, and is one of the sculptors across the street really called Sarah?
+- Who wrote on the sign? The sculptor across the street is real: the park's plaques name Sarah Sawyer (CONFIRMED, 2026-11-29). Why would the writing play on her name?
+- Dalton Island is modelled on a real private island; does anything in that history carry over? Background: [Dalton Island and the real Fisher Island](../trivia/places/dalton-island-and-fisher-island.md).
 - What does the back of the Dalton ferry ticket show?
 - Does anything tie the C0-B8 rocket to SERA?
 - Players say the first man shot in [The sniper chain](sniper-chain.md) in Washington Beach is a SERA man in a car (LEAD). What marks him as SERA, and is he the passer-by who drops the Dalton Island ferry ticket?
@@ -88,6 +89,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 |---|---|---|
 | The NHI announcements | Both exist in the game's text; see the South Point bunker | CONFIRMED |
 | The C0-B8 wreckage | Four pieces: three on Featherstone Island and one in western Moreau | CONFIRMED |
+| The sculptors by the helipad | The plaques in the sculpture park name Sarah Sawyer (Demeter, Shoal, Obstructions), Innis B. Gray (Big Entrance) and Leroy Ellis (Untitled (Melting)) | CONFIRMED |
 | A SERA bunker | No name, object, room or switch for one in the readable world | NOT CONFIRMED |
 | The Dalton helipad sign | The sign stands in Dalton, Vice Beach. Neither the handwriting nor even the sign's own front lettering shows in what we can read, so the writing sits in a layer we cannot see. Not finding it is no evidence against it | UNKNOWN |
 

@@ -75,6 +75,18 @@ The keypad takes 7304.
 
 Places: Evergreen ([map](https://theleonidasecrets.com/#r=place%3Aevergreen)), The party ([map](https://theleonidasecrets.com/#r=place%3Aparty-cabin))
 
+### The six cabins
+
+The six cabins have names. A community map labels them, and its labels fall on the six cabins one for one: Lake View, Angler's Retreat, Woodland Whisper, Creaking Pine, Forest Fern and Evergreen. Lake View is the party cabin.
+
+Five of them hang one framed old photo or sketch. Lake View has the war monument: an obelisk with two rearing horses. Woodland Whisper has the bell tower of the amphitheater. Creaking Pine, the cabin with the fishing gear, has a horse falling from the top of a column. Forest Fern has a drawing of a flying horse. Angler's Retreat has a pencil sketch of boats full of rowers on a lake. Evergreen, the ritual cabin, hangs none.
+
+The carvings on the cabin walls are each cabin's initials in the glyph alphabet: L and V at Lake View, W and W at Woodland Whisper, C and P at Creaking Pine, F and F at Forest Fern. That checks six letters of the community's glyph key without using the key. By the same rule Angler's Retreat should carry A and R, and Evergreen an E. Nobody has shown those yet, and we found no carving on Evergreen's own walls.
+
+The banner in the ritual room and the Tallaloko Knife carry the same four glyphs in the same order. With the community's key they read C T Z N; the Z is a guess. What the word means is a theory: see [The glyphs are letters as much as digits](../theories/glyphs-are-letters.md).
+
+Places: Evergreen ([map](https://theleonidasecrets.com/#r=place%3Aevergreen)), The party ([map](https://theleonidasecrets.com/#r=place%3Aparty-cabin))
+
 ### The sign on the cabin wall
 
 On Dalton Island, beside the earth piece of the sculpture park, two walls face each other across a shallow pool. Both carry the same large drawing: circles, hexagons and triangles, joined by long straight lines.
@@ -150,16 +162,26 @@ Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=pl
 | The party cabin, 142 metres west of Evergreen, holds a camcorder, an injector pen and a small safe. | CONFIRMED | Community |
 | The restaurant walls at the resort use glyphs from the same hand as Dalton Island. | CONFIRMED | Community |
 | The bold sign in the corner of the museum drawing does not appear on the museum walls. | CONFIRMED | Community |
+| The six cabins at Lake Tallaloko are called Lake View, Angler's Retreat, Woodland Whisper, Creaking Pine, Forest Fern and Evergreen. Lake View is the party cabin and Evergreen the ritual cabin. | CONFIRMED | A community map handed to the Archive on 2026-11-29 (its maker is not known to us); every label matches a cabin in the game world. Four of the names also appear on players' screenshots in [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) |
+| The glyphs carved on the cabin walls are the cabins' initials: L and V at Lake View, W and W at Woodland Whisper, C and P at Creaking Pine, F and F at Forest Fern. In the comments u/Maxw96 had questioned which carvings sit on which cabin; the map settles it. | CONFIRMED | The same community map, checked against the carvings on those four cabins in the game world |
+| The banner in the ritual room and the Tallaloko Knife carry the same four glyphs in the same order. | CONFIRMED | [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/); checked in the game world by the Leonida Anomalies Archive |
 | The six masked guests are Andrew Node, Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Morris and Gil Reynolds; Camila is known by her gold bangles, matched across the slides, a shooting range and her office. | PARTLY CONFIRMED | BROTHCARROT (slides matched by eye), Bars [SM0D] (game data) |
 | The horse pedestals read 6834 and 7548 in verse order. Checked at the war monument: one glyph beside each horse, reading six, eight, then three or two (one glyph we cannot pin down), then four. At Salton we find seven, four and eight, but no five. Nowhere to enter either number is known. | LEAD | Community |
 | Shoot the traffic cone off the green horse's head: a storm comes, and lightning strikes the globe and sets it on fire. | LEAD | Community |
 | Walk up to the monument: the controller starts to vibrate and the statue gives off a pattern of beeps. No time, weather or chapter was given. | LEAD | u/akspree on r/GTA6, reported 2026-11-19 by [VGTimes](https://vgtimes.com/gaming-news/175119-gta-6-mystery-grows-around-strange-symbols-near-manifest-canyon.html) |
 | Try the constellation, titled Shoal: shallow water, perhaps one of the puddles on Mount Kalaga, or the Demeter piece just north of it. | LEAD | Community |
+| By the same rule Angler's Retreat carries A and R, and Evergreen an E. | LEAD | Follows from the rule; nobody has shown these carvings |
+| A glyph key cut from in-game screenshots: the ten digits, A/0 to J/9, from the email and the floor ring, and more letters (L, M, N, O, P, R, S, T, V, W and Z, with U or Y unsure) from the floor ring, the cabin carvings and a chart. K, Q and X have not been found. | LEAD | A post on r/GTAVIMystery ([The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/)); six of its letters are confirmed by the cabin initials above |
+| Those four glyphs read C T Z N. The Z is a guess: u/Krazyflipz asked about it and u/TheDodoXIII called it a logical guess. | LEAD | [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) and its comments |
+| The letter T is carved at Lake Tallaloko, and a cluster of glyphs by Big Entrance, read as Olympus Mons, gives U and Y. | LEAD | u/TheDodoXIII, in the comments of [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) |
+| A swimming pool with symbols lies at the hotel complex on the beach in the south of Dalton Island. | LEAD | u/RaiKyoto94, in the comments of [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) |
+| A symbol that looks like a rock sits in a cabinet in Sal's house. | LEAD | A commenter ([profile](https://www.reddit.com/user/Daddy_Shr00mz)) on [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) |
 | Andrew Node keeps a sheet of replicas: each row has a number, a position, a status (failed, incomplete or complete), whether the replica was put back among people, and a letter for the state of the original, A or D. The only replicas put back with success are ones whose original is marked D. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
 | A NoFlushers group chat, numbered as batch 027, has one member asking whether this is the group without clones and another asking how anyone could know. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
 | An alert in the game's messaging app reads "WE HAVE LOCATED NODE" and is cut off by a system disconnect. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
 | The club's chat, called Tallaloko Lovers, is now shown in a screenshot: Node asks a member signed ZB for a hit piece, ZB asks for another copy of himself that must feel pain, for longevity data, and both say they are going to Tallaloko. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
 | Zanda Burg's orientation email for Burg Industries is about longevity, calls the reader a guinea pig for living forever, and is signed with the riddle's four colour lines. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
+| CTZN stands for citizens, the word painted on the SERA van in Millport. | THEORY | u/TheDodoXIII, in the comments of [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/); see [The glyphs are letters](../theories/glyphs-are-letters.md) |
 | Node is behind the hunt on [Hyde Island](hyde-island.md), meant to evolve mankind, and behind the agrochemical firm Mutandis. | THEORY | u/Bangchucker, in the comments of [The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/); the game's readable text ties neither to Node |
 | The beeps at the monument are Morse code. Nobody has published a decoding. | THEORY | u/akspree on r/GTA6, via [VGTimes](https://vgtimes.com/gaming-news/175119-gta-6-mystery-grows-around-strange-symbols-near-manifest-canyon.html) |
 | Real constellations appear in the night sky, so the constellation piece may point at a place in the sky. Checked: the sky's stars are not the real ones. | THEORY | Community |
@@ -195,6 +217,14 @@ Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../
 - What do the rest of the glyphs in the summoning circle say?
 - What did the two figures on the globe see before the lightning?
 - When does the monument beep, and what is the pattern? A clip with the sound, the time and the weather would settle it.
+- Which glyphs are carved at Angler's Retreat and at Evergreen? The initials rule predicts A and R, and E. A screenshot of either would confirm two or three more letters.
+- What do K, Q and X look like? The community's key has not found them.
+- Is the egg finished? A commenter ([profile](https://www.reddit.com/user/PM_ME_YOUR_QUEST_PLZ)) on [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) points out that nobody has shown the bronze door open.
+- A plaque in the sculpture park on Dalton Island shows planet symbols: Earth, Venus and a third. One reading ties it to the First Point of Aries. Which is the third symbol, and does the plaque give a date or a direction?
+- Does CTZN on the banner and the knife mean citizens, and if so, whose?
+- Ria Cosmosa's twelve horoscope posts talk of answers in the skies and of all being revealed soon ([trivia](../trivia/notes-and-logs/ria-cosmosa-horoscopes.md)). Do they point at the star and planet clues here, or are they only a joke? (THEORY)
+
+Background on the island itself: [Dalton Island and the real Fisher Island](../trivia/places/dalton-island-and-fisher-island.md).
 
 Places: The sign on the cabin wall ([map](https://theleonidasecrets.com/#r=place%3Asign-wall)), The constellation ([map](https://theleonidasecrets.com/#r=place%3Ashoal)), Demeter ([map](https://theleonidasecrets.com/#r=place%3Ademeter)), The resort restaurant ([map](https://theleonidasecrets.com/#r=place%3Arestaurant)), The Idler family tomb ([map](https://theleonidasecrets.com/#r=place%3Atomb))
 
@@ -209,6 +239,11 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The pedestal glyphs | One glyph beside each horse: six, eight, then three or two, then four | CONFIRMED (glyphs) / THEORY (as a code) |
 | Other gold knives | A gold sacrificial knife and a gold ceremonial cup exist as treasure the game hands out. They are not the Tallaloko Knife | CONFIRMED (objects) |
 | The cloning storyline | Dr. Merle's NoFlushers accuse Andrew Node of harvesting DNA and making clones; a post calls Fuentes a corruption queen in league with Node | CONFIRMED |
+| The cabins' pictures | Five of the six cabins hang one framed old photo or sketch: the war monument's obelisk with two rearing horses, the amphitheater bell tower, a horse falling from the top of a column, a drawing of a flying horse, and a pencil sketch of boats full of rowers on a lake. Evergreen hangs none | CONFIRMED |
+| The cabin names | The six labels of a community map fall on the six cabins, each within a metre. The names themselves are not in the game's readable text; players' screenshots show them on plaques | CONFIRMED |
+| The carvings as initials | The carvings at Lake View, Woodland Whisper, Creaking Pine and Forest Fern are the ones the map shows for those names. No carving is recorded at Angler's Retreat or on Evergreen | CONFIRMED (four cabins) / LEAD (the other two) |
+| The banner and the knife | The banner in the ritual room and the Tallaloko Knife show the same four glyphs in the same order | CONFIRMED |
+| The word citizens | The van in Millport is painted with warnings about "the citizens", and a man called Cal speaks of the citizens of SERA. No line spells out CTZN | CONFIRMED (the word) / THEORY (the reading) |
 | The masked guests | Camila Fuentes, Donatello Lambrini and Morris are characters with faces of their own; Gil Reynolds and Andrew Node are named in the game's text; Morris and Dante Fresh are two different men. The hare masks themselves are not readable to us | PARTLY CONFIRMED |
 | A keypad near the monument | A lone keypad on a farm building at the foot of the hill, about 300 m south of the monument. Untested with 6834 | LEAD |
 | The club's chat | Not in the game's readable text (drawn on screen or built by scripts); known from players' screenshots | LEAD |

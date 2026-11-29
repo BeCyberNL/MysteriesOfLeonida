@@ -10,3 +10,4 @@ Leonida is divided into **five main counties** plus island chains and keys.
 | Mariana County & Grassrivers | [mariana-county.md](mariana-county.md) |
 | Leonard County | [leonard-county.md](leonard-county.md) |
 | Millport | [millport.md](millport.md) |
+| Dalton Island and the real Fisher Island | [dalton-island-and-fisher-island.md](dalton-island-and-fisher-island.md) |

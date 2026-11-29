@@ -33,7 +33,9 @@ THEORY: The Port Gellhorn Missing Tourists chain and the Mo Watkins photo trail 
 | Report | Grade | From |
 |---|---|---|
 | Missing-person posters around Port Gellhorn / Rusty Anchor lead to a multi-step Missing Tourists killer investigation. | CONFIRMED | GameSpot / r/GTA6 |
-| Crawling into a hangar/garage hole north of Mo Watkins at night reveals photo clues to district killer sites. | LEAD | r/GTA6 |
+| The photo trail: an abandoned red hangar across from Watkins' auto parts holds three photos. Each leads to a body: in a trailer, in a submerged car and in a scrapyard. | CONFIRMED | I.Eat.Games ([clip](https://www.youtube.com/watch?v=zVYs8kleLg8), 2026-11-23), GTA Network ([clip](https://www.youtube.com/watch?v=qHwZmHbbvxI), 2026-11-25), OpenQuestline ([clip](https://www.youtube.com/watch?v=IsqgaiGp828), 2026-11-22), RUSH PLAY ([clip](https://www.youtube.com/watch?v=D8GSFCktG5I), 2026-11-21); first reported on r/GTA6 |
+| The whole chain: read the missing-person poster at the Starlet Motel, find the three bodies, report each one to the tip line, then go back to the hangar as Lucia with no mission running and no wanted level. The hotline does not call Jason. There are two endings, depending on whether Lucia goes in alone or with Jason. <details><summary>Spoiler: the killer</summary>The man from the tip line itself, Alvan West, with a trophy room. The game's text has him introducing himself as being with the phone line, and an objective to kill him.</details> | CONFIRMED | The same four clips, and WhizL ([clip](https://www.youtube.com/watch?v=IEnuMNvJdmg), 2026-11-27); the clips' descriptions were read, not the videos |
+| A secret underground mine is tied to the killer. No place given. | LEAD | WhizL ([clip](https://www.youtube.com/watch?v=IEnuMNvJdmg), 2026-11-27) |
 
 ## Tested and rejected
 
@@ -41,7 +43,9 @@ THEORY: The Port Gellhorn Missing Tourists chain and the Mo Watkins photo trail 
 
 ## Open questions
 
-- How many district locations are in the Mo Watkins photographic trail, and is there a final confrontation?
+- ~~How many district locations are in the Mo Watkins photographic trail, and is there a final confrontation?~~ Answered (CONFIRMED, 2026-11-29): three photos, three bodies, and a final meeting at the hangar with two endings.
+- Where is the underground mine WhizL ties to the killer (LEAD), and what is in it?
+- What does each of the two endings give?
 
 ## World checks (Leonida Anomalies Archive)
 
@@ -51,6 +55,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 |---|---|---|
 | The missing tourists | Lines about a woman who keeps finding the missing tourists' bodies, and a trailer park from creepy photos | CONFIRMED |
 | Mo Watkins | Named in the game's text | CONFIRMED |
+| The man from the phone line | The game's text has a man who introduces himself to Lucia, and in another version to Jason, as being with the phone line, and an objective to kill him | CONFIRMED |
 
 ## Confirmations
 
