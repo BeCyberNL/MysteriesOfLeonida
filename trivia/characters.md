@@ -24,3 +24,4 @@ Story, side-quest, mystery and historical figures referenced in Leonida's myster
 - **Yasmani:** Fence in Little Cuba / Vice City who buys high-value jewellery (such as the Evergreen lockbox haul).
 - **Kent Paul:** Appears inside the retro 2002 Malibu Club reached through the Vice City Portal.
 - **Elijah G. Rubens:** In-universe author of *The Cowboy's Prayer is to Die Young* (the *Red Dead Redemption 2* novel at Brian's Boat Works).
+- **Martha Washington & Lyle McKenzie ("Leonida Lovebirds"):** 20th-century outlaw couple commemorated by the cabin north of Moreau (Martha's 1922 pistol) and the Bonanza shed on Rockledge Rd (Lyle's H&L .38 revolver and scrapbook).
