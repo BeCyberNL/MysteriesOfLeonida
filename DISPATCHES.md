@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: Ten new mystery files — solved, partly solved, and open leads
+
+Added ten new case files covering major solved mysteries ([Project Rumba](mysteries/project-rumba.md), [South Point Airfield NHI-01](mysteries/south-point-bunker.md), [The Vice City Portal](mysteries/vice-city-portal.md), [St. Lucia Lighthouse & Ghost Ship](mysteries/ghost-ship.md), [Hyde Island Survival Trap](mysteries/hyde-island.md), [Crossovers](mysteries/pop-culture-and-crossovers.md)), partly solved chains ([Skunk Ape](mysteries/skunk-ape.md), [Port Gellhorn's Missing Tourists](mysteries/port-gellhorn-killings.md), [Frampton Island Bunker](mysteries/frampton-bunker.md)), and the open [Wild Hog Point Mural](mysteries/wild-hog-point.md).
+
 ## 2026-11-29: Marbelle Hotel (955214), Big Pine hatch (085355), and NHI-01 ([seal](mysteries/the-seal.md), [sera](mysteries/sera.md), [ley-lines](mysteries/ley-lines.md), [flamingo-spill](mysteries/flamingo-spill.md))
 
 Confirmed that the Crosstown stairwell's six digits (`955214`) belong to the **Marbelle Hotel** rooftop note and open its ground-floor safe (cash and Crowex Ambassador "Breakfast" watch), not the Big Pine hatch. The Big Pine hatch (Project Rumba) opens with **085355** (`OBSESS` from President Russo's safe `2975` on Sharktooth Island). Also located the **NHI escape protocol** announcement at the South Point Airfield Alien Bunker (Subject NHI-01), added the Stone Hills Tower shed code (**69185**) and logbook details, and documented the **125** cocaine flamingos' black-and-white beak tell and rewards.

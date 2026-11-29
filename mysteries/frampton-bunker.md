@@ -1,0 +1,51 @@
+# The Frampton Island Bunker & Buried Bunkers
+
+> **LA-27-B** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-11-29
+
+A bunker on Frampton Island north-east of Lummox County opens with keypad code `3612`, while community mappers continue searching northern Lummox County for rumoured buried facilities with no active keypads yet.
+
+## Places
+
+| Place | Area | Grade | What is there | Map |
+|---|---|---|---|---|
+| Frampton Island bunker | Frampton Island, north-east of Lummox County | LEAD | Bunker keypad takes `3612`, opening a dark staircase down to a disturbing audio/visual scene. | — |
+| Northern Lummox buried bunkers | Northern Lummox County | LEAD | Rumoured deeply buried military facilities with no confirmed access keys or active keypads yet. | — |
+
+## Write-up
+
+### What was found
+
+North-east of Lummox County on **Frampton Island**, guides report a bunker keypad that accepts **`3612`** (traced from underground military maps), opening a dark staircase down into a disturbing environmental audio/visual scene.
+
+Meanwhile, community mapping threads note rumours of additional deeply buried military bunkers in northern Lummox County that currently lack confirmed codes or active keypads.
+
+### How to see it
+
+1. Travel to Frampton Island north-east of Lummox County and locate the bunker keypad.
+2. Enter `3612` and descend the staircase.
+
+### What it might mean
+
+THEORY: The Frampton Island bunker may be another Cold War installation alongside [Sharktooth Island and Big Pine](project-rumba.md), or a standalone environmental horror vignette.
+
+## Community reports
+
+| Report | Grade | From |
+|---|---|---|
+| Frampton Island bunker keypad takes `3612` and opens a dark staircase to an audio/visual scene. | LEAD | u7buy (commercial guide; needs independent video confirmation) |
+| Additional buried bunkers in northern Lummox County have no confirmed access keys yet. | LEAD | Community mapping |
+
+## Tested and rejected
+
+- None recorded yet.
+
+## Open questions
+
+- Where in-game is `3612` derived from (beyond the general mention of underground military maps)?
+- Are any other northern Lummox County bunkers enterable?
+
+## Confirmations
+
+| Finding | Result | Who | Date | How (platform, steps, link to your own clip) |
+|---|---|---|---|---|
+| | | | | |

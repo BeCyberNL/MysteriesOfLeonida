@@ -1,0 +1,51 @@
+# South Point Airfield Alien Bunker (Subject NHI-01)
+
+> **LA-18-N** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-29
+
+An alien abduction outside Port Gellhorn leads through a dream sequence to a hidden underground facility beneath South Point Airfield, where picking up Subject NHI-01 triggers the "NHI escape protocol" evacuation broadcast.
+
+## Places
+
+| Place | Area | Grade | What is there | Map |
+|---|---|---|---|---|
+| Port Gellhorn abduction site | Near Port Gellhorn, Kelly County | CONFIRMED | Around 02:00, an abandoned car with flashing lights triggers a UFO abduction and dream sequence. | — |
+| South Point Airfield bunker | Hamlet, Grassrivers | CONFIRMED | Radio tower roof hatch leads to a keypad (`2134`), a whiteboard panel (`4, 3, 4, 3, 1`), and Subject NHI-01 in the medical OP room. | — |
+
+## Write-up
+
+### What was found
+
+Around 2:00 AM near Port Gellhorn, an abandoned car with flashing lights triggers a UFO abduction and an alien dream sequence that reveals keypad code **`2134`**. At **South Point Airfield** in the Grassrivers, players can scale the fence by the radio tower, climb to the roof, drop through the hatch, and enter `2134` to descend into an underground facility.
+
+Inside, audio logs and laboratory whiteboards give the control panel solution (**`4, 3, 4, 3, 1`** to turn all indicator lights green). Entering the medical "OP" room and picking up **Subject NHI-01** triggers the automated **"NHI escape protocol"** announcement, a containment breach alarm, and a nerve agent flood. Sprinting back to the surface triggers a government ambush, a rescuing UFO, and permanent upgrades to **Max Health, Stamina, and Focus**.
+
+### How to see it
+
+1. Trigger the 02:00 AM abduction near Port Gellhorn to receive the dream clue (`2134`).
+2. At South Point Airfield, scale the fence left of the radio tower, climb to the roof, and enter the hatch.
+3. Enter `2134` on the keypad, take the elevator down, and set the control panel to `4, 3, 4, 3, 1`.
+4. Pick up Subject NHI-01 in the medical OP room and escape to the surface before the nerve agent kills you.
+
+### What it might mean
+
+This solves where the game's "NHI escape protocol" evacuation announcements play (see [SERA](sera.md)).
+
+## Community reports
+
+| Report | Grade | From |
+|---|---|---|
+| Keypad `2134` and panel `4, 3, 4, 3, 1` unlock Subject NHI-01 and trigger the "NHI escape protocol" escape sequence. | CONFIRMED | RetroBroker / GameSpot / GTA6Heists |
+
+## Tested and rejected
+
+- None recorded yet.
+
+## Open questions
+
+- Does the South Point Airfield bunker share any direct link with Facility 1 or the Wild Hog Point mural?
+
+## Confirmations
+
+| Finding | Result | Who | Date | How (platform, steps, link to your own clip) |
+|---|---|---|---|---|
+| | | | | |

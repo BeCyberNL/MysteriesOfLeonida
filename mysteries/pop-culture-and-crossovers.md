@@ -1,0 +1,49 @@
+# Leonida Crossovers & Pop-Culture Easter Eggs
+
+> **LA-28-E** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-29
+
+Confirmed standalone homage locations and universe-crossover items across Leonida, from *Dexter* and *Red Dead Redemption 2* to Rockstar's own past titles.
+
+## Places
+
+| Place | Area | Grade | What is there | Map |
+|---|---|---|---|---|
+| Trinity Apartments | Washington Island, Vice Beach | CONFIRMED | Homage to Dexter Morgan's apartment: rope, gloves, trash bag, syringe, knife on the roof/balconies, and a *Slice of Life*-style boat at the docks. | — |
+| Brian's Boat Works & Marina | Key Lento | CONFIRMED | Office holds *The Cowboy's Prayer is to Die Young* by Elijah G. Rubens, recounting *Red Dead Redemption 2* events at Cairn Lake with Flaco Hernández, New Austin, Armadillo and Blackwater. | — |
+
+## Write-up
+
+### What was found
+
+- **Trinity Apartments (*Dexter*):** On Washington Island in Vice Beach, the Trinity Apartments feature toolboxes, rope, gloves, a trash bag, a syringe and a knife on the roof and balconies, plus a nearby boat resembling Dexter Morgan's *Slice of Life*.
+- ***The Cowboy's Prayer is to Die Young* (*Red Dead Redemption 2*):** Inside the office at Brian's Boat Works & Marina in Key Lento sits a western novel by "Elijah G. Rubens" that retells a bounty hunter's encounter with Flaco Hernández at Cairn Lake and names New Austin, Armadillo and Blackwater—alongside Arthur Morgan's hat at a yard sale and an Arthur doll on a chihuahua.
+- **Franchise & absurd world callbacks:** Players have also documented structural nods to *San Andreas* (Belville house), references to Michael De Santa, a Giant Mutant Crab, and dogs riding jet skis.
+
+### How to see it
+
+1. Visit Trinity Apartments on Washington Island (Vice Beach) and climb to the roof/balconies and nearby dock.
+2. Visit the office at Brian's Boat Works & Marina in Key Lento to inspect the western novel.
+
+### What it might mean
+
+THEORY: *The Cowboy's Prayer is to Die Young* fuels debate over whether *Red Dead Redemption* is historical fiction or actual history within the *Grand Theft Auto* universe.
+
+## Community reports
+
+| Report | Grade | From |
+|---|---|---|
+| Trinity Apartments (*Dexter*) and *The Cowboy's Prayer is to Die Young* (*RDR2*) confirmed in-game. | CONFIRMED | IGN / GameSpot / Rock Paper Shotgun / Red Bull |
+
+## Tested and rejected
+
+- None recorded yet.
+
+## Open questions
+
+- None; all listed homages are confirmed in-world.
+
+## Confirmations
+
+| Finding | Result | Who | Date | How (platform, steps, link to your own clip) |
+|---|---|---|---|---|
+| | | | | |
