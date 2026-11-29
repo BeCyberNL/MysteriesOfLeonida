@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: Expanded Trivia ([trivia](trivia/README.md))
+
+Added Leonida's five counties to [Places](trivia/places.md), all 23 WAiNK Sculptures to [Monuments](trivia/monuments.md), the full cast and voice actors to [Characters](trivia/characters.md), and created [Apps, Radio & Brands](trivia/apps-radio-and-brands.md).
+
 ## 2026-11-29: Added Tenebrae Lux ([file](mysteries/tenebrae-lux.md))
 
 Added a case file for the *Tenebrae Lux* JoySystem minigame (*Feng Shui*), documenting its randomized bunker phone puzzle, 11 notes, fourth-wall narrator, and shadow-creature / lunar-calendar leads.

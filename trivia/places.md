@@ -1,6 +1,6 @@
 # Places of Leonida
 
-Key regions, towns, islands and landmarks referenced across the mysteries.
+Leonida is divided into **five main counties**—**Vice-Dale County** (southeast), **Leonard County** (northeast), **Kelly County** (west/central), **Mariana County** (south/southwest) and **Lummox County** (north)—alongside island chains and keys.
 
 ## Vice City & Vice-Dale County
 
