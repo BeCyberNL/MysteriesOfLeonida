@@ -75,6 +75,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | Bermúdez's confession | In the game's text he says he killed President Russo, and asks who would believe him if he said the IAA did it | CONFIRMED |
 | The program's two choices | The game's text holds both lines the computer shows, in capitals: find the source, and break the cycle | CONFIRMED |
 | The reward pistol | The Brainwasher 1922 exists as an item | CONFIRMED |
+| The reward tattoo | A tattoo called Brainwashed exists by name in the game's text. That it is the tattoo the program hands out is our match by name; no player's picture of it is logged here | CONFIRMED (the name) |
 | The file number | A line that is only the four digits 0612 exists in the game's text | CONFIRMED |
 | Bunker photos | Photos the player posts from the bunkers draw comments that Russo is in there, and that his soul was sucked out of him | CONFIRMED |
 | Keypad `090607` | The digits are not in the game's readable text; keypad codes usually are not | NOT CONFIRMED |

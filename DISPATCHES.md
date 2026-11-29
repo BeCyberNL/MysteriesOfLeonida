@@ -2,6 +2,12 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: What people say after the flush and after the beam ([file](mysteries/frampton-bunker.md))
+
+The Leonida Anomalies Archive read the game's reply options and the talks they belong to. All of it is the game's own text, so the lines are CONFIRMED to exist; how and when each one plays stays a LEAD until a player shows it. Dr. Merle's story carries the clone idea past rumour: his sewage plant mission ends at what he calls a cloning chamber, and afterwards his own followers warn that he has been replaced ([The Frampton Island bunker](mysteries/frampton-bunker.md), behind a spoiler fold). That the Dr. Merle among the bunker's bodies is the original is a THEORY, added to [the clone theory](theories/the-clone-on-the-table.md).
+
+After the abduction near Port Gellhorn the woman talks about eggs and the player character has lost three days; the man who waits to be taken has replies about Area 69 and can be visited again ([South Point](mysteries/south-point-bunker.md), LEAD). The last Skunk Ape hunt has a stretch played as a frog and then a fly ([The Skunk Ape](mysteries/skunk-ape.md), CONFIRMED: PowerPyx's walkthrough plus the game's text). Two names: a tattoo called Brainwashed ([Project Rumba](mysteries/project-rumba.md)) and three serums, one of them SERA Serum ([SERA](mysteries/sera.md)).
+
 ## 2026-11-29: Six secrets nobody has found yet ([file](mysteries/unfound-secrets.md))
 
 The game sorts its hidden content into families, and almost every piece has a place we can point to. Six do not: the game sets their places while it runs, so only players can find them. They are a secret with a "beach lady" scene; a secret at a chimney, grouped with the secret barn door at Bonanza and its scrap of a book; a secret with a "lobster shack man" scene, grouped with the meteor shower; a secret with no scene at all; a puzzle with a "car reveal" scene; and a puzzle with a vehicle scene. Each is a LEAD: it exists in the game, and its place is unknown ([Six secrets nobody has found yet](mysteries/unfound-secrets.md), checked by the Leonida Anomalies Archive). The same check shows the game files the sniper nests of Washington Beach as a secret, with a scene of a dead IAA agent, and the Four Horsemen room as a puzzle with no scenes of its own. If you find one of the six, tell us where and what started it.
