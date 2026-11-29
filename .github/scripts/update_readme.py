@@ -83,7 +83,12 @@ def parse_sources_and_contributors() -> tuple[list[str], list[str], list[str]]:
             name, url, platform, _, _, kind = parts[1], parts[2], parts[3], parts[4], parts[5], parts[6]
             if "Weak" in kind:
                 continue
-            entry = f"**{name}** ({platform})"
+            m_url = re.search(r"\((https?://[^)]+)\)", url)
+            href = m_url.group(1) if m_url else url.strip()
+            if href.startswith("http"):
+                entry = f"**[{name}]({href})** ({platform})"
+            else:
+                entry = f"**{name}** ({platform})"
             if "Primary" in kind:
                 primary.append(entry)
             else:
