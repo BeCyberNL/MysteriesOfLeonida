@@ -1,0 +1,7 @@
+# Claims — They Were Here
+
+| # | Claim | Grade | Where in game (area, landmark) | Conditions (chapter, time, weather, character) | Source URL | Author | Date | Timestamp |
+|---|---|---|---|---|---|---|---|---|
+| 1 | An abandoned car with flashing lights near Port Gellhorn triggers a UFO abduction at 02:00 | CONFIRMED | Near Port Gellhorn | ~02:00 | [Reddit](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg6MnqxupBoXDuqx11s2s2gx3mkjQOLxddQUjH0lLK0qbRJ31UKIpk8lxxKDqmtoNCmWHxAZWNpYtYPrb5M1KNYPdJZx-uBlCorfNpMh4nrVk_M9hsiD5AhhjRjFwrHUR5mx759w2DX_rWZbgJNl3g7O_di8aQXZaHsai7vBB0Eg==) | r/GTA6 | Nov 2026 | Thread |
+| 2 | The 02:00 abduction leads to an alien dream sequence revealing keypad code `2134` for South Point Airfield | CONFIRMED | South Point Airfield | After 02:00 abduction | [RetroBroker](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIC8RfBsotxuMjJtpU6qCm17jVkIiC1k3zR1DlOCYLbt5KZO2Mbk8SRRRWOXiuFr4vUDNR43z9XYQFq0np0F6Y1GnJCjT3wk4L_iMTObXoR4goM6ip4JV_NixoS7KmIcGj83kIaRbckBMmvSoPJRJa87YSGHYwRefGZA4MMVg1lQAEi61NUCIQ) | RetroBroker | Nov 2026 | Guide |
+| 3 | Rescuing UFO appears outside South Point Airfield when escaping with Subject NHI-01 | CONFIRMED | South Point Airfield | During NHI-01 escape | [GameSpot](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHouXKaIa1rSSfBgRTIzSYFm2q-eYKi73NJntx9I2Po606Kay7rlpcmxbjOGg7eZ5T1S-umSmqd1Qrmud-n1h4LEZx4LU_RKhbniwRXR6Tk3AL40RP87p2iLkKtIIbkk93B1o9jetRunOGjDMQ4mk6jyReZ4EjSiVeaJVi8tpaolNbA9tU=) | GameSpot | Nov 2026 | Guide |
