@@ -57,6 +57,8 @@ Two hundred and fifty metres south of the flock lie pieces of a rocket that expl
 | They are cocaine flamingos: there is cocaine inside. | CONFIRMED | Community |
 | The wrecked freighter has a name: the scanning app lists it as a curiosity, the Wreck of the Meerwunder, in the Featherstone Islands. | CONFIRMED | Postmode ([clip](https://www.youtube.com/watch?v=8yU8FvLG644); not viewed) and PowerPyx's list of curiosities by HardyBoy, with screenshots ([guide](https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/), 2026-11-18) |
 | The scan's text blames the freighter's cargo for Leonida's plastic flamingos. On board: a magazine that unlocks a tattoo called Beached Cargo, scuba gear, cash and a collectible card in the control room. Guides disagree on which of the Featherstone islands it lies on. | LEAD | Postmode ([clip](https://www.youtube.com/watch?v=8yU8FvLG644); not viewed), via [GTA 6 Bugs](https://gta6bugs.com/easter-eggs/wreck-of-the-meerwunder-flamingo-ship) (2026-11-27) and [HeistAtlas](https://heistatlas.com/en/database/secrets/meerwunder/); both pages rest on the one clip |
+| At the burning container on Belpoint's beach, a body lies on the ground by the fire next to a knocked-over camping chair. One cocaine flamingo stands there, one inside the container and one on a yellow container in the water. More flamingos are being burned at the houses in the south-east of the island. Who the dead person is and who lit the fire is not said. | LEAD | PowerPyx's flamingo guide, from their own play ([guide](https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/)); [games.gg](https://games.gg/grand-theft-auto-vi/guides/all-cocaine-flamingo-locations-in-gta-6/) (2026-11-19) repeats the same list and is not a second source |
+| Three cocaine flamingos stand on the beach beside the Meerwunder, a meteorite chunk lies against the wreck under its fallen mast, and the card is at the top of the control room. This guide puts the wreck on the north side of the south-east island. | LEAD | [The Big Lead](https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/) (collectibles guide; no finder named) |
 
 ## Tested and rejected
 
@@ -66,9 +68,10 @@ Two hundred and fifty metres south of the flock lie pieces of a rocket that expl
 
 Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../theories/gallos-flamingos.md), [The three red lights are the Featherstone beacons](../theories/the-three-red-lights.md).
 
-- Who buys the cocaine from the flamingos? One guide says the packages can be sold to any fence and names no special buyer (LEAD: [GTA 6 Bugs](https://gta6bugs.com/collectibles/cocaine-flamingos), 2026-11-25; no finder named).
+- Who buys the cocaine from the flamingos? One guide says the packages can be sold to any fence and names no special buyer (LEAD: [GTA 6 Bugs](https://gta6bugs.com/collectibles/cocaine-flamingos), 2026-11-25; no finder named). PowerPyx's guide says the same: a fence takes it, and selling is not needed for completion ([guide](https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/)). No source names a special buyer, and the game's readable text has no line about one. Still open.
 - Was the Featherstone freighter Gallo's, and where was it going? Its name is settled: the Wreck of the Meerwunder (CONFIRMED). Wanted: the scan's own text on screen, and anything that ties the Meerwunder to Bilgeco.
-- What happened at the flamingo-damage spot by Milezero Airbase?
+- What happened at the flamingo-damage spot by Milezero Airbase? A search on 2026-11-29 found no player report of it.
+- Who is the dead person by the burning container at Belpoint, and who is burning the flamingos there?
 
 ## World checks (Leonida Anomalies Archive)
 
