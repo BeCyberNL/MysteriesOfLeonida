@@ -17,6 +17,11 @@ Confirmed standalone homage locations and universe-crossover items across Leonid
 
 - **Trinity Apartments (*Dexter*):** On Washington Island in Vice Beach, the Trinity Apartments feature toolboxes, rope, gloves, a trash bag, a syringe and a knife on the roof and balconies, plus a nearby boat resembling Dexter Morgan's *Slice of Life*.
 - ***The Cowboy's Prayer is to Die Young* (*Red Dead Redemption 2*):** Inside the office at Brian's Boat Works & Marina in Key Lento sits a western novel by "Elijah G. Rubens" that retells a bounty hunter's encounter with Flaco Hernández at Cairn Lake and names New Austin, Armadillo and Blackwater—alongside Arthur Morgan's hat at a yard sale and an Arthur doll on a chihuahua.
+- **Domestobot (*Vice City Stories*):** Inside Levelheaded Machining Co. on NW 17th St in Salton (accessed via the roof), holstering weapons and performing a taunt/middle-finger gesture near the hidden Domestobot opens a compartment with $1,400 and a **Crowex Submerge** watch.
+- **Haunted Cane Field (*In the Tall Grass*):** North of Belleville in Leonard County, entering the sugarcane/corn field at night triggers a child's voice calling out (*"Hey mister..."*).
+- ***The Last of Us* Mushroom Hiding Spot:** In East Lumis County, a giant mushroom-shaped structure holds a ladder, bedding, playing cards and an acoustic guitar (near a red barn with a monster truck).
+- **Leonida Lovebirds (Martha & Lyle):** A Bonnie-and-Clyde hideout north of Moreau in Lummox County (Martha's 1922 pistol in the cellar fireplace) paired with the Bonanza Shed (rusty Declasse Vamos holding Lyle's H&L .38 revolver and scrapbook).
+- **Vice City Oceanarium Mermaid & Dead Bungee Jumper:** A hidden mermaid-and-manatee exhibit inside the Vice City Oceanarium (Catalan Keys), and a dead bungee-jumper accident near a green bridge in Capri.
 - **Franchise & absurd world callbacks:** Players have also documented structural nods to *San Andreas* (Belville house), references to Michael De Santa, a Giant Mutant Crab, and dogs riding jet skis.
 
 ### How to see it

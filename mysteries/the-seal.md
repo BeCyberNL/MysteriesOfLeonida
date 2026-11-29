@@ -23,7 +23,7 @@ A chain players are walking step by step: an underwater station marked with a la
 
 Five research stations sit on the seabed, each under a research buoy, each fitted out as a drug lab with a diving base. Only one is different.
 
-Its back room is covered in hand-drawn symbols: stick figures with round heads, alien heads and a domed craft. Over them hang the name BURG INDUSTRIES and a large 1 in an orange circle. A meteorite lies on the seabed twenty-four metres away. Players call it Facility 1.
+Its back room is covered in hand-drawn symbols: stick figures with round heads, alien heads and a domed craft. Over them hang the name BURG INDUSTRIES and a large 1 in an orange circle. A meteorite lies on the seabed twenty-four metres away, and the safe inside (code `80085`) holds a sellable meteorite tied to a beach encounter that grants a stamina boost. Players call it Facility 1.
 
 Places: Facility 1 ([map](https://theleonidasecrets.com/#r=place%3Aseal-facility))
 
