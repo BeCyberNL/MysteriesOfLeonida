@@ -14,6 +14,8 @@ The man strapped to the table in the ritual room's film is a clone of Zanda Burg
 | The film shows masked guests around a man on a table | CONFIRMED | The ritual room's projector |
 | The Frampton Island bunker holds a pile of bodies | CONFIRMED | World check in [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
 | A sewage company's terminal on Gloriana Key runs a Project Remus that counts replacements, and failed ones, across three treatment plants, one of them called Frampton | LEAD | Read from an in-game screen by the Leonida Anomalies Archive; no player's report yet. See [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
+| The Gloriana Key sewage works has a basement with a flushing chamber and a whiteboard of DNA-extraction steps, and the Frampton bunker's code is circled on that board | LEAD | Seen in the game world by the Leonida Anomalies Archive; no player's report yet. See [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
+| The scene that fills the Frampton pile has places for Dr. Merle, Jason, Lucia and one more corpse | LEAD | The same check, behind a spoiler fold in [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
 | In the club's chat, Node asks Burg for a hit piece on the NoFlushers; Burg asks for a copy of himself, "same as before", that has no soul and must feel pain, for longevity | LEAD | A screenshot of the Tallaloko Lovers chat in [a post on r/GTAVIMystery](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/); one source |
 | Node keeps a sheet of replicas, and the only ones put back among people with success are those whose original is marked D | LEAD | The same post; that D means dead is our reading |
 | The bodies there are near-naked men in briefs, as the man on the table is; the poster names three of them, one a double of Jason that takes no damage | LEAD | The same post |
@@ -26,6 +28,14 @@ Node needs the NoFlushers discredited because they are right about him. Burg's p
 Added 2026-11-29: the game's own text carries the clone idea past rumour. Dr. Merle asks to be flushed into what he takes for Node's cloning chamber, and afterwards his own followers warn that he has been replaced. Whether that is true inside the story or only what the NoFlushers believe, the text does not say. If it is true, the body the poster names as Dr. Merle in the Frampton bunker would be the original, which is the same rule as on Node's sheet: the copy walks once the original is gone.
 
 Added 2026-11-29, later: a terminal of a waste and sewage company on Gloriana Key shows a Project Remus with figures for replacements and three treatment plants, Frampton among them. Remus is the twin of Romulus, a fitting name for a project that makes doubles; sewage is where the NoFlushers say Node takes his DNA; and Frampton is the island with the bunker of bodies. That is a reading: the screen names neither Node nor clones. One caution for anyone checking this story: the e-mails players read in it (Zanda Burg's, Marcus Fielding's) are not in the game's text either. Like the terminal, they are pictures on in-game screens, so they can only be checked from players' screenshots.
+
+Added 2026-11-29, evening: the terminal's home is now known, and it joins the two ends of the story.
+
+<details><summary>Spoiler: Dr. Merle's mission</summary>
+
+The sewage works on Gloriana Key, where Dr. Merle's mission plays, has a basement with a flushing chamber and a laboratory corner. Its whiteboard lists real steps of DNA extraction and, circled in red, the code of the Frampton bunker. The mission ends in that bunker, and the scene that fills the pile has places for Dr. Merle, Jason, Lucia and one more corpse. So the game itself links a place where DNA is taken from sewage to the place where the bodies lie. What it still does not show is a copy being made, or Andrew Node's name on any of it. A stronger reading, still THEORY: if your own character steps into the chamber, the body on the pile is the original and you play on as the copy.
+
+</details>
 
 ## What would prove it
 
@@ -47,4 +57,5 @@ Add a row for or against, with your evidence.
 | u/Bangchucker | 2026-11-29 | For (a wider reading) | Ties Node to the Hyde Island hunt and to Mutandis, in the comments of [The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/); no line in the game's readable text joins them |
 | Leonida Anomalies Archive | 2026-11-29 | For | The game's text has Dr. Merle's cloning chamber lines, the posts that call him a confirmed clone and the stranger who says he flushed him; see [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
 | Leonida Anomalies Archive | 2026-11-29 | For (a reading) | The Project Remus terminal on Gloriana Key: replacements counted across sewage plants, one called Frampton; see [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
+| Leonida Anomalies Archive | 2026-11-29 | For | The basement of the Gloriana Key sewage works: a flushing chamber, DNA-extraction notes and the Frampton bunker's code on one whiteboard; see [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
 | | | | |

@@ -2,6 +2,12 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: The code to the bunker of bodies is written in the clone lab ([file](mysteries/frampton-bunker.md))
+
+The Project Remus terminal has a home: the sewage works on Gloriana Key, where Dr. Merle's mission plays. The rest sits behind spoiler folds in [The Frampton Island bunker](mysteries/frampton-bunker.md). In short: a basement with a flushing chamber and a laboratory corner, a whiteboard of DNA-extraction steps, and on that board, circled in red, the number 3612 that players type into the bunker's keypad on Frampton Island. So the open question of where the code comes from has an answer. The Leonida Anomalies Archive saw all of it in the game world; no player has shown the basement or the board yet, so the reports are LEADs, and that the works is a clone laboratory stays a THEORY (added to [the clone theory](theories/the-clone-on-the-table.md)). Of the terminal's three plants, Zephyr Island has only a raw sewage dump, Frampton only the bunker, and Bialke is nowhere else in the game. Wanted: a screenshot of the whiteboard, and a second player's clip of the code opening the door.
+
+Also from the game's text, each a LEAD until a player shows it. The tapes in the [South Point bunker](mysteries/south-point-bunker.md) speak of raw milk that works like a drug and of cattle abductions in the state. Rita, the psychic in Grayson, gives readings that follow what you have done, two of them warnings about something beneath the earth ([other claims](claims/other.md), row 38). And five codes are said out loud during jobs and scenes, among them `5297` between President Russo and a handler (row 39; an open question in [Project Rumba](mysteries/project-rumba.md)).
+
 ## 2026-11-29: Hyde Island's boathouse is confirmed, and the guides disagree on the payout ([file](mysteries/hyde-island.md))
 
 A pass over the guide sites turned up no new mystery, but it sharpened four files. On [Hyde Island](mysteries/hyde-island.md) the ending is now CONFIRMED: PowerPyx's own walkthrough and the game's lines agree that the hunt ends at a boathouse, where a bag on a boat gives back your gear and the money. The amount is CONFLICTING: PowerPyx says $30,000 in two halves, Dexerto $20,000 to $30,000. That the rifle must be taken from the hunter's body, the television voice and the restart after dying are LEADs.

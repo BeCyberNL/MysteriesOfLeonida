@@ -57,6 +57,8 @@ THEORY: Project Rumba ties President Russo's 1965 assassination to an MKUltra-st
 
 ## Open questions
 
+- What does `5297` open? In a scene between President Russo and a handler, one of them says the four digits and asks whether the other was told the protocol. The line is in the game's text; what it belongs to, and whether the number is the same in every game, is not readable. See row 39 in [the other claims](../claims/other.md).
+
 Theories about this file: [José Bermúdez was made into Russo's killer at Big Pine](../theories/bermudez-the-conditioned-killer.md).
 
 - Does any other buried bunker in Lummox County share a cipher with Project Rumba?
