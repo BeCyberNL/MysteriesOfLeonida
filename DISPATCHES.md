@@ -2,6 +2,12 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: A knife at the end of a yellow rope, and a yacht with blood on the deck ([file](claims/other.md))
+
+Two finds from players' clips went into [other claims](claims/other.md). The Explorer's Knife (row 49, CONFIRMED) lies in the flooded cave at Selkie Hole, west of Emerald Springs: take the free scuba gear at the entrance and follow the yellow guide rope north. Three players show the route, a weapon page agrees, and the game has an item of that name. One of them counts eight meteorites in the same caves, which stays a LEAD.
+
+The second is a LEAD on one short clip: a notepad in a crashed plane in the Grassrivers points to a yacht called the Undaunted, west of Bobcat Key, with bodies in the water, blood below deck and a rusted one-of-a-kind SMG on the seabed under the hull (row 50). The gun and a plane-crash notepad exist by name in the game's text; nobody else has shown the yacht yet.
+
 ## 2026-11-29: A prepper's bunker unlocks hurricanes, and a hitman gets into your car ([file](claims/other.md))
 
 A sweep of all eight beats added five finds and moved three. New in [other claims](claims/other.md): Freddie's bunker on Lake Leonida, a hidden two-visit job that switches on hurricanes in free roam (row 44, CONFIRMED on three players' clips and the game's own lines about being stuck in a survivalist's bunker), and the backyard wrestling match against the Gentrifier in Hamlet, which pays out a Luchador Mask (row 45, CONFIRMED). As LEADs: a cup in a storage unit that gets you dropped from a helicopter (row 46), a hilltop campsite with a glowing van and a phone video that cuts out (row 47), and a huge skeleton on the seabed off Mariana County (row 48).
