@@ -2,6 +2,12 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: The president's safe code is a radio message, reordered ([file](mysteries/project-rumba.md))
+
+An open question in [Project Rumba](mysteries/project-rumba.md) is answered. The game has a spoken line with the digits `5297` and a question about the protocol, and nobody could say what it opened. Two guides now show it: in the Sharktooth Island bunker, answering the red phone at the president's desk starts a radio message with those digits and the words Protocol #2. A paper in the desk drawer gives Protocol #2 as `2341`, the order in which to read them, and that makes the safe code `2975`. CONFIRMED on Hold To Reset's own run, GTA Base's matching steps and the line in the game.
+
+Three LEADs went in beside it. GTA Base lists a third choice on the conditioning computer, to open your eyes, which the other guide does not name. Hold To Reset's writer followed the trail past the program (the steps are behind a spoiler fold) to a meeting with Jose at the Steel Drop, where both men tap the table; whether the taps mean anything is a new open question. And the same writer says the Lampedusa's plaques tell of agents dressed as a rumba band, which fits the band in the note on the spy boat.
+
 ## 2026-11-29: A spy boat in the Keys, with a note that names the president ([file](claims/other.md))
 
 A pass over new players' clips added three things. In [other claims](claims/other.md) the Derelict Spy Vessel is CONFIRMED (row 51): a wrecked boat on the southern tip of the Permit Keys with a hatch in its deck, and under the hatch a free, one-of-a-kind suppressed pistol, the Assassin Nipper .38. Three players show it and the game has the gun by name.

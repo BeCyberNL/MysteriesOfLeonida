@@ -1,6 +1,6 @@
 # President Russo's Bunkers & Project Rumba
 
-> **LA-09-R** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-29
+> **LA-09-R** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-30
 
 A hidden conspiracy chain starting with Jose Bermudez in Downtown Vice City leads through two Cold War bunkers—on Sharktooth Island and in Big Pine—and culminates in an MKUltra-style conditioning sequence called Project Rumba.
 
@@ -22,6 +22,10 @@ Talking to Jose Bermudez at the Friends of Freedom memorial sends players to a s
 
 Converting `OBSESS` into calculator digits gives **`085355`**, which unlocks the ground hatch in the woods west of **Big Pine**. Restoring power inside grants the **Cold War 5.56** assault rifle and a permanent, respawning **Hauners Ridgway** armoured tank. Pressing the red button in the Big Pine control room unlocks a previously sealed conditioning room near the hatch; sitting in the chair triggers the **Project Rumba** mind-control sequence, awarding a permanent **Focus upgrade**, a special weapon variant, and a unique tattoo.
 
+### Where the safe code comes from
+
+The safe code is not written anywhere in the bunker; it is worked out. Sitting in the president's chair and answering the red phone starts a radio in the next room. The transmission gives four digits, `5297`, and names Protocol #2. A classified paper in the desk drawer says Protocol #2 is `2341`, and each of those figures says which digit of the message to take: the second, the third, the fourth, then the first. That turns `5297` into `2975`. Two guides give the same steps, one of them from the writer's own run, and the game has the spoken line with the four digits and the question about the protocol (CONFIRMED, 2026-11-30).
+
 ### How to see it
 
 1. Speak to Jose Bermudez at the Friends of Freedom monument in eastern Downtown Vice City.
@@ -39,6 +43,12 @@ The loop breaks when the player takes a pistol from under a photo in the later v
 
 </details>
 
+<details><summary>Spoiler: what one player found after the program (LEAD)</summary>
+
+One guide writer carried on after waking up. By his account the dossier from the black site can be handed to Jose, who lies passed out on the couch in his Little Cuba apartment. Standing at night by the memorial plaque at the Lampedusa's pool, with the character who sat in the chair, blurs the screen and starts rumba music; watching the assassination clip on the phone there makes the character shoot a man in the pool, which brings the police. Jose then waits at the Steel Drop on the coast of East Lummox County. While the two sit and talk, both tap the table, and the writer wonders whether the taps are a message; nobody has read one yet. One player's account so far.
+
+</details>
+
 ### What it might mean
 
 THEORY: Project Rumba ties President Russo's 1965 assassination to an MKUltra-style conditioning programme and, via the *Chiliad '62* photograph, to Leonida's wider alien-coverup lore.
@@ -50,7 +60,11 @@ THEORY: Project Rumba ties President Russo's 1965 assassination to an MKUltra-st
 | `010317` opens Sharktooth Island bunker; `2975` opens its safe for Russo's 1922 Pistol and `OBSESS` clue. | CONFIRMED | GameSpot / ShowGamer / YouTube |
 | `085355` opens the Big Pine hatch for the Cold War 5.56, Ridgway tank, and Project Rumba room. | CONFIRMED | GameSpot / Beebom / YouTube |
 | The conditioning program inside the Big Pine site can be finished: reception clock, red phones, keypad `090607`, password `President Russo 0612`, then the two choices on the computer. Reward: a lasting Focus increase, a tattoo and the Brainwasher 1922 pistol. Shown on video 2026-11-22 by three players independently. | CONFIRMED | [Robbin Rams](https://www.youtube.com/watch?v=vS-4jNTQOuo), [男巫Brian](https://www.youtube.com/watch?v=7I71RaW8R5k), [xGarbett](https://x.com/xGarbett/status/2124355284793487369); steps as written up by [The Click](https://www.theclick.gg/gta-6-secret-bunker-codes/) and [ViceCityDB](https://vicecitydb.org/secrets/presidents-bunker-brainwashing-program) |
+| The Sharktooth safe code is worked out from a radio message: answering the red phone at the president's desk starts a transmission with the digits `5297` and the words Protocol #2; a paper in the desk drawer gives Protocol #2 as `2341`, the order in which to read the digits, which makes `2975`. | CONFIRMED | [Hold To Reset](https://holdtoreset.com/gta-6-presidents-bunkers-guide/) (enricofairme, own run, 2026-11-22); the same steps on [GTA Base](https://www.gtabase.com/gta-6/strangers/president-russos-bunkers); the spoken line is in the game's text |
 | A note to an agent on a wrecked spy boat in the Permit Keys names Joe S. Russo, the Lampedusa in Vice Beach, a Rumba band and a pool area at 11:15 on November 21. The boat and the suppressed pistol beside the note are CONFIRMED (row 51 in [the other claims](../claims/other.md)); the note's wording rests on one player's description (row 52). | LEAD | [Postmode](https://www.youtube.com/watch?v=nx6Ux-PcHQA) (2026-11-18) |
+| The conditioning computer has a third choice, to open your eyes, which comes before the other two. One guide lists it; the other guide names only two choices and calls the first by another name. | LEAD | [GTA Base](https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing); against it [Hold To Reset](https://holdtoreset.com/gta-6-brainwashed-guide/) |
+| After the program the trail goes on: the dossier to Jose in his apartment, a scene at the Lampedusa's pool at night with rumba music, then a meeting with Jose at the Steel Drop in East Lummox County where both men tap the table. Details behind the spoiler fold in the write-up. | LEAD | [Hold To Reset](https://holdtoreset.com/gta-6-brainwashed-guide/) (enricofairme, own run, updated 2026-11-28) |
+| The plaques at the Lampedusa say the IAA covered up the assassination with agents dressed as a rumba band. | LEAD | [Hold To Reset](https://holdtoreset.com/gta-6-presidents-bunkers-guide/); the game's text has handlers insisting on Rumba musicians (see World checks) |
 
 ## Tested and rejected
 
@@ -58,9 +72,10 @@ THEORY: Project Rumba ties President Russo's 1965 assassination to an MKUltra-st
 
 ## Open questions
 
-- What does `5297` open? In a scene between President Russo and a handler, one of them says the four digits and asks whether the other was told the protocol. The line is in the game's text; what it belongs to, and whether the number is the same in every game, is not readable. See row 39 in [the other claims](../claims/other.md).
-- Is there a third choice on the conditioning computer? The game's text has a line in capitals that says to open your eyes, next to the two choices players have shown. Wanted: a clip of the screen with all the options.
-- The Old Note on the spy boat (LEAD): can a second player post its full text? Who is Agent Trogon, is the November 21 in it the day before Russo was shot, and is its Rumba band where the project got its name (THEORY)?
+- ~~What does `5297` open?~~ Answered 2026-11-30 (CONFIRMED): it is the radio message in the Sharktooth Island bunker. Read in the order Protocol #2 gives (`2341`), it becomes the safe code `2975`. Source: [Hold To Reset](https://holdtoreset.com/gta-6-presidents-bunkers-guide/), with [GTA Base](https://www.gtabase.com/gta-6/strangers/president-russos-bunkers) and the spoken line in the game's text. Whether the message is the same in every game is still not shown; both guides and the older reports give the same safe code.
+- Is there a third choice on the conditioning computer? Partly answered 2026-11-30 (LEAD): GTA Base lists a choice to open your eyes, taken first, before finding the source and breaking the cycle. Hold To Reset's writer names only two choices. The game's text has all three lines in capitals. Wanted: a clip of the screen with all the options.
+- The Old Note on the spy boat (LEAD): can a second player post its full text? Who is Agent Trogon, is the November 21 in it the day before Russo was shot, and is its Rumba band where the project got its name (THEORY)? New on 2026-11-30: a guide says the Lampedusa's plaques tell of agents dressed as a rumba band, and the game's text has handlers who insist the men must be Rumba musicians. That fits the note's band; a picture of the plaques is wanted.
+- Do Jose and the player tap out a message at the Steel Drop? One guide writer saw both tap the table through the whole talk and found no meaning in it. Wanted: a clip of the scene with the taps counted.
 
 Theories about this file: [José Bermúdez was made into Russo's killer at Big Pine](../theories/bermudez-the-conditioned-killer.md).
 
@@ -86,7 +101,11 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | Bunker photos | Photos the player posts from the bunkers draw comments that Russo is in there, and that his soul was sucked out of him | CONFIRMED |
 | Where Russo died | A sponsored post in the game calls the Lampedusa's pool the place where President Russo was assassinated | CONFIRMED |
 | A Rumba band | One line in the game's text lists a twenty-four-hour bar and a Rumba band among a place's attractions; which place it advertises is not readable | CONFIRMED (the line) |
+| The radio message | The game's text has a spoken line with the digits 5297 and a question about being told the protocol. The figures 2341 and 2975 are not in the readable text | CONFIRMED (the line) |
+| Rumba in the program | Lines in the game's text say the subjects must be Rumba musicians, that they now react violently to rumba played very loud and to pictures of a man built like the target, and that playing rumba to threats is part of the program | CONFIRMED (the lines) |
+| The dossier | An item called Old Dossier exists, and a prompt to give a dossier | CONFIRMED (the names) |
 | The note on the spy boat | The pistol found with it, the Assassin Nipper .38, exists as an item. The note's words and the name of the agent are not in the game's readable text | NOT CONFIRMED (the note) |
+| The Steel Drop | The name exists in the game's text; the meeting with Jose and the tapping are not readable there | NOT CONFIRMED (the scene) |
 | Keypad `090607` | The digits are not in the game's readable text; keypad codes usually are not | NOT CONFIRMED |
 
 ## Confirmations
