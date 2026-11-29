@@ -1,0 +1,33 @@
+# 6834 and 7548 open something nobody has found
+
+> Status: **THEORY** · Strength: **Weak** · Opened 2026-11-29 · Updated 2026-11-29 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md)
+
+The pedestal numbers are codes for a keypad still to be found, not decoys.
+
+## What it rests on
+
+| Piece | Grade | Where |
+|---|---|---|
+| One glyph stands beside each horse; in verse order they read six, eight, three or two, four | CONFIRMED | The world |
+| A lone keypad stands on a farm building about 300 m below the monument | LEAD | The world |
+| Guides call both numbers decoys | CONFLICTING | Guides |
+
+## The reasoning
+
+Rockstar has used dates and readings as codes before, and a keypad stands within sight of the monument.
+
+## What would prove it
+
+- 6834 or 7548 opening anything
+
+## What would break it
+
+- Both tried at every remaining keypad without result
+
+## Discussion
+
+Add a row for or against, with your evidence.
+
+| Who | Date | For / against | Evidence (link to your own clip or a source) |
+|---|---|---|---|
+| | | | |

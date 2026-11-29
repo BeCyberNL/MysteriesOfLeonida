@@ -45,6 +45,8 @@ THEORY: Project Rumba ties President Russo's 1965 assassination to an MKUltra-st
 
 ## Open questions
 
+Theories about this file: [José Bermúdez was made into Russo's killer at Big Pine](../theories/bermudez-the-conditioned-killer.md).
+
 - Does any other buried bunker in Lummox County share a cipher with Project Rumba?
 
 ## World checks (Leonida Anomalies Archive)

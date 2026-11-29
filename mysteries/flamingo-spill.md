@@ -62,6 +62,8 @@ Two hundred and fifty metres south of the flock lie pieces of a rocket that expl
 
 ## Open questions
 
+Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../theories/gallos-flamingos.md), [The three red lights are the Featherstone beacons](../theories/the-three-red-lights.md).
+
 - Who buys the cocaine from the flamingos?
 - Was the Featherstone freighter Gallo's, and where was it going?
 - What happened at the flamingo-damage spot by Milezero Airbase?

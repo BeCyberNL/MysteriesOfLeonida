@@ -31,6 +31,10 @@ Thanks for helping. This repo is a notebook, not a vault: it holds what people f
 
 New mystery? Copy [templates/mystery.md](templates/mystery.md) into `mysteries/` and add it to the README table.
 
+## Adding a theory
+
+A theory joins pieces into a story; it never upgrades a finding. Copy [templates/theory.md](templates/theory.md) into `theories/`, list every piece it rests on with its grade, and say what would prove it and what would break it. Add it to [theories/README.md](theories/README.md). Argue for or against an existing theory in its Discussion table.
+
 ## Confirming
 
 Every mystery file ends with a **Confirmations** table. Add one row per check:

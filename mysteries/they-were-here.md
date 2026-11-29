@@ -58,6 +58,8 @@ There is no jetpack.
 
 ## Open questions
 
+Theories about this file: [The fire-tower logbooks tell the UFO story](../theories/the-gliding-man.md).
+
 - What switches the hidden craft over the Grassrivers on?
 - Who are the people whose clothes lie where they stood?
 - Does the bunker under South Point tie to Facility 1?

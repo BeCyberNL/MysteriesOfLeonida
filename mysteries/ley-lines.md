@@ -10,13 +10,13 @@ An account that posts as #RealLeonida shares a hand-drawn map: ley lines under M
 |---|---|---|---|---|
 | Where the lines meet | Lake Tallaloko, Lummox County | CONFIRMED | Eight of the map's lines start here, on the west shore of the lake. Evergreen stands a short walk to the west. | [map](https://theleonidasecrets.com/#r=place%3Aley-hub) |
 | The bell crossing | Abandoned Amphitheater, Mount Kalaga Park | CONFIRMED | The line west from the lake crosses the long black line here. The bell of dread hangs in its tower seventy metres away: the riddle's black line. | [map](https://theleonidasecrets.com/#r=place%3Aley-bell) |
-| The ghost crossing | Mount Kalaga Park, Lummox County | LEAD | The line west from the lake crosses the red line that runs north to south. Close by, a ghostly haze gathers and pushes visitors away. | [map](https://theleonidasecrets.com/#r=place%3Aley-ghost) |
-| The summit crossing | Summit of Mount Kalaga, Lummox County | LEAD | Two lines cross at the top of the mountain, beside a meditation spot four hundred metres up. A flag stands a little to the north. A meteor shower, telephones in the woods and the remains of a parachutist lie on the slopes around. | [map](https://theleonidasecrets.com/#r=place%3Aley-summit) |
-| Past the edge of the map | Moreau riverside, Lummox County | THEORY | Two of the free lines meet here, just beyond the top of the drawing. A cottage nearby has a garage door that the story opens and shuts. Placed roughly: the point lies off the map, so it may be a hundred metres out. | [map](https://theleonidasecrets.com/#r=place%3Aley-north) |
-| The second knot | Mount Kalaga Park, Lummox County | LEAD | Four lines meet on a cliff above the highway. A billboard nearby holds someone's things on its platform, a hundred and forty metres up. | [map](https://theleonidasecrets.com/#r=place%3Aley-southwest) |
 | The burnt tower | Moreau, Lummox County | CONFIRMED | A firewatch tower that burnt down. A scorched armchair, a radio and its antennas remain. The only tower in the hills without a logbook. At night, players report static on the radio as they climb. About a hundred metres from the nearest ley line: close, but not on it. | [map](https://theleonidasecrets.com/#r=place%3Aburnt-tower) |
 | The cave under the tower | Moreau, Lummox County | CONFIRMED | The entrance is taped off. The cave runs beneath the tower, down to a pool. At the bottom someone has made a den: a camping chair, beer and wine, magazines, tissues, a beach towel. A crushed car lies at the far end. | [map](https://theleonidasecrets.com/#r=place%3Atower-cave) |
 | The old gold mine | Moreau, Lummox County | CONFIRMED | Mine carts, ropes and tarps in an old working, two hundred and fifty metres from the burnt tower. In one corner, a pile of bones. | [map](https://theleonidasecrets.com/#r=place%3Agold-mine) |
+| The ghost crossing | Mount Kalaga Park, Lummox County | LEAD | The line west from the lake crosses the red line that runs north to south. Close by, a ghostly haze gathers and pushes visitors away. | [map](https://theleonidasecrets.com/#r=place%3Aley-ghost) |
+| The summit crossing | Summit of Mount Kalaga, Lummox County | LEAD | Two lines cross at the top of the mountain, beside a meditation spot four hundred metres up. A flag stands a little to the north. A meteor shower, telephones in the woods and the remains of a parachutist lie on the slopes around. | [map](https://theleonidasecrets.com/#r=place%3Aley-summit) |
+| The second knot | Mount Kalaga Park, Lummox County | LEAD | Four lines meet on a cliff above the highway. A billboard nearby holds someone's things on its platform, a hundred and forty metres up. | [map](https://theleonidasecrets.com/#r=place%3Aley-southwest) |
+| Past the edge of the map | Moreau riverside, Lummox County | THEORY | Two of the free lines meet here, just beyond the top of the drawing. A cottage nearby has a garage door that the story opens and shuts. Placed roughly: the point lies off the map, so it may be a hundred metres out. | [map](https://theleonidasecrets.com/#r=place%3Aley-north) |
 
 ## Write-up
 
@@ -90,14 +90,16 @@ Places: The burnt tower ([map](https://theleonidasecrets.com/#r=place%3Aburnt-to
 |---|---|---|
 | The lines lead to the cabin, and two lines cross at the black bell. | CONFIRMED | Community |
 | Where ley lines cross, things happen. The other crossings are worth a visit. | LEAD | Community |
-| The symbols on the stones are letters written on top of each other, and together they spell a word. | THEORY | Community |
 | Read every watchtower log, then climb the burnt tower at night: the radio gives static as you walk up. | LEAD | Community |
+| The symbols on the stones are letters written on top of each other, and together they spell a word. | THEORY | Community |
 
 ## Tested and rejected
 
 - ~~The logbooks' smoke bearings mark a place~~: taken from the three standing towers, the bearings never cross at one spot, whichever tower is which.
 
 ## Open questions
+
+Theories about this file: [The glyphs are letters as much as digits](../theories/glyphs-are-letters.md), [The fire-tower logbooks tell the UFO story](../theories/the-gliding-man.md), [The three red lights are the Featherstone beacons](../theories/the-three-red-lights.md).
 
 - What does the voice on the Moreau radio say?
 - What are the three red lights the tower's transmitter faces?
@@ -113,9 +115,9 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The fire towers | Three standing towers about 860 m from the summit (west, east and north) and the burnt one in Moreau. A logbook stands in each standing tower, and another in a small shed | CONFIRMED |
 | The KEEP OUT paint | The western tower's shed has a switch, and the painted warning can be turned on and off | CONFIRMED |
 | The burnt tower's radio | Nothing near the burnt tower can be switched: the night static is played by the game's scripts alone | CONFIRMED |
-| The smoke bearings as a map | From the three standing towers, the logged bearings never cross at one place, whichever tower is which | DEBUNKED (as a triangulation) |
 | The three red lights | Navigation beacons stand on the Featherstone sandbars about 2 km west-north-west of the tower, next to the freighter wreck | LEAD |
 | A shed with a code | A lone keypad on a house by a dock in western Moreau, about 800 m south-west of the burnt tower | LEAD |
+| The smoke bearings as a map | From the three standing towers, the logged bearings never cross at one place, whichever tower is which | DEBUNKED (as a triangulation) |
 
 ## Confirmations
 

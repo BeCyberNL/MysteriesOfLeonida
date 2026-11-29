@@ -1,3 +1,6 @@
 #!/bin/sh
+# Sort every table with a Grade column (strongest first) and stage the files that changed,
+# then rebuild the README mystery table, credits and mysteries/INDEX.md.
+python .github/scripts/sort_grades.py | while read -r f; do git add "$f"; done
 python .github/scripts/update_readme.py
 git add README.md mysteries/INDEX.md

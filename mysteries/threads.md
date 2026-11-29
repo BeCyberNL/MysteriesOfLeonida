@@ -103,6 +103,8 @@ Ideas we tested against the world. Each one failed.
 
 ## Open questions
 
+Theories about this file: [José Bermúdez was made into Russo's killer at Big Pine](../theories/bermudez-the-conditioned-killer.md).
+
 - Do the three wired lines (the riddle and the film, the Russo assassination, the seal) meet anywhere?
 - Is the man on the table Zanda Burg's clone?
 

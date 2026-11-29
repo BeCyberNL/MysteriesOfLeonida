@@ -77,6 +77,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) first. The short version: **text only, n
 | Path | What it holds |
 |---|---|
 | [mysteries/](mysteries/INDEX.md) | One file per mystery: places, write-up, community reports, tested and rejected, open questions, world checks, confirmations |
+| [theories/](theories/README.md) | Readings that join confirmed pieces into a story, each with what would prove or break it |
 | [trivia/](trivia/README.md) | Reference notes: places, monuments, characters, emails, SMS, notes and logbooks, apps and radio |
 | [DISPATCHES.md](DISPATCHES.md) | What changed, newest first |
 | [claims/](claims/README.md) | The sourced sweep's claim tables, one per mystery |
@@ -84,7 +85,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) first. The short version: **text only, n
 | [sources.md](sources.md) | Every source the sweep used |
 | [drafts/](drafts/README.md) | The sweep's proposed additions, kept as a record |
 | [PLAN.md](PLAN.md) | How the sweep was run |
-| [templates/mystery.md](templates/mystery.md) | The layout for a new mystery |
+| [templates/](templates/mystery.md) | Layouts for a new [mystery](templates/mystery.md) or [theory](templates/theory.md) |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to add, confirm or debunk |
 | [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) | CC BY 4.0, and what it does not cover |
 

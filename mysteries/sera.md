@@ -58,15 +58,17 @@ Two announcements in the game's text order an evacuation because an **NHI escape
 
 | Report | Grade | From |
 |---|---|---|
-| The game labels the bronze door on Dalton Island as the SERA bunker. Checked: no such label in anything we can read. | NOT CONFIRMED | Community |
 | A van covered in 'Sera is real' propaganda stands outside a green house in Millport. | LEAD | Community |
 | The back of the ferry ticket to and from Dalton Island shows the craft's light patterns. | LEAD | Community |
+| The game labels the bronze door on Dalton Island as the SERA bunker. Checked: no such label in anything we can read. | NOT CONFIRMED | Community |
 
 ## Tested and rejected
 
 - ~~A SERA bunker on Dalton Island~~: no name, object, room or switch for one in the readable world; the "bronze door" is the label panel of the Big Entrance artwork.
 
 ## Open questions
+
+Theories about this file: [SERA is ARES: the mystery points to Mars](../theories/sera-is-ares.md).
 
 - Where else does SERA appear: signs, apps, radio?
 - What is on the back of the Dalton helipad sign?
@@ -79,10 +81,10 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 
 | What we checked | Result | Grade |
 |---|---|---|
-| A SERA bunker | No name, object, room or switch for one in the readable world | NOT CONFIRMED |
-| The Dalton helipad sign | The sign's own surface is plain concrete. Any SERA graffiti must be a separate layer we have not found | NOT CONFIRMED |
 | The NHI announcements | Both exist in the game's text; see the South Point bunker | CONFIRMED |
 | The C0-B8 wreckage | Four pieces: three on Featherstone Island and one in western Moreau | CONFIRMED |
+| A SERA bunker | No name, object, room or switch for one in the readable world | NOT CONFIRMED |
+| The Dalton helipad sign | The sign's own surface is plain concrete. Any SERA graffiti must be a separate layer we have not found | NOT CONFIRMED |
 
 ## Confirmations
 

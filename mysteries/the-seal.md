@@ -99,9 +99,9 @@ Places: The hatch with a keypad ([map](https://theleonidasecrets.com/#r=place%3A
 |---|---|---|
 | Facility 1, the underwater station, is step one. Step two is the Poppers store, where an email shows symbols. | CONFIRMED (as steps of the Four Horsemen, not of the seal) | Community |
 | A symbol in a Grayson house leads to a building in Crosstown. Going up its stairs, the room goes dark and LIES appears on the wall. | CONFIRMED | Community |
-| A note lies on the Crosstown rooftop. When everything is done, a door unlocks at the Grayson building with the same markings. | LEAD | Community |
 | A cat outside the Grayson building leads to a pet cemetery. | CONFIRMED | Community |
 | An island left of the military base has a building with the same symbols, tagged D-207. | CONFIRMED | Community |
+| A note lies on the Crosstown rooftop. When everything is done, a door unlocks at the Grayson building with the same markings. | LEAD | Community |
 
 ## Tested and rejected
 
@@ -109,6 +109,8 @@ Places: The hatch with a keypad ([map](https://theleonidasecrets.com/#r=place%3A
 - ~~The Poppers email holds the toy symbols~~: it is Marcus Fielding's glyph chart for [The Four Horsemen](four-horsemen.md).
 
 ## Open questions
+
+Theories about this file: [The circle stays young on meteorite](../theories/meteorite-longevity.md), [The haunting followed the realtor from Grayson to Crosstown](../theories/the-haunting-followed-the-realtor.md).
 
 - What are the eighteen toy symbols for, and which shop sells the toys?
 - Which door in Grayson opens at the end of the seal chain, if any (distinct from the `2727` Grayson garage side door in Moses' Declasse Vamos job)?

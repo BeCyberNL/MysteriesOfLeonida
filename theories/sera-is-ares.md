@@ -1,0 +1,34 @@
+# SERA is ARES: the mystery points to Mars
+
+> Status: **THEORY** · Strength: **Moderate** · Opened 2026-11-29 · Updated 2026-11-29 · Mysteries: [SERA](../mysteries/sera.md), [The Four Horsemen](../mysteries/four-horsemen.md)
+
+SERA spelled backwards is ARES, and the Four Horsemen's emblems are Ares' children: the trail leads on to Mars, perhaps in later content.
+
+## What it rests on
+
+| Piece | Grade | Where |
+|---|---|---|
+| SERA appears in the game: an item (SERA Serum) and a line about the citizens of SERA | CONFIRMED | Game text |
+| The four emblems are Eros, Deimos, Harmonia and Phobos, the children of Ares; Phobos and Deimos are Mars' moons | LEAD | Players' reading of Fielding's chart |
+| The Truther van says they are on Mars | LEAD | Community screenshot |
+| The ritual room's banner reads CTZN, a citizen | THEORY | Players' reading |
+
+## The reasoning
+
+A space agency whose name is the war god's reversed, beside a riddle built on the war god's children, is unlikely to be chance.
+
+## What would prove it
+
+- Any in-game reference that joins SERA and the Four Horsemen
+
+## What would break it
+
+- SERA shown to be a plain parody with no tie to the riddle
+
+## Discussion
+
+Add a row for or against, with your evidence.
+
+| Who | Date | For / against | Evidence (link to your own clip or a source) |
+|---|---|---|---|
+| | | | |
