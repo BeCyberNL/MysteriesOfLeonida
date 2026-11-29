@@ -63,7 +63,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) first. The short version: **text only, n
 
 The write-ups in this repo are licensed under [CC BY 4.0](LICENSE): share and build on them freely, with credit to
 "Mysteries of Leonida contributors" and a link back. Contributions are accepted under the same license. Game names,
-marks and in-game text belong to their owners and are not covered.
+marks and in-game text belong to their owners and are not covered: see [NOTICE.md](NOTICE.md).
 
 ---
 
