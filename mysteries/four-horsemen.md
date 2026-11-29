@@ -107,7 +107,9 @@ Behind the code, the projector shows a film: a party, masked guests, and a man o
 
 A hundred and forty metres west of Evergreen stands a cabin dressed for that party. A video camera. An injector pen. A small locked safe. Drugs and wine.
 
-The community has named the masked guests: Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds, Dante Fresh and Andrew Node. All six are known in Leonida. The man on the table is not.
+The community has named the six masked guests: Andrew Node, Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds and a man called Morris. All six are known in Leonida. The man on the table is not.
+
+Camila gives herself away by her wrist: a stack of gold bangles she also wears at a shooting range and in her own office, under the flag. An earlier list had Dante Fresh as the sixth guest, but Dante turns up unmasked at the parties, and Morris and Dante are two different men in the game. In Leonida's news, Gil Reynolds is a porn entrepreneur, which may say who shot the film (THEORY).
 
 The film runs thirty-five and a half seconds, without sound.
 
@@ -166,7 +168,8 @@ Places: The sign on the cabin wall ([map](https://theleonidasecrets.com/#r=place
 
 | Report | Grade | From |
 |---|---|---|
-| The masked guests are Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds, Dante Fresh and Andrew Node. | NOT CONFIRMED | Community |
+| The six masked guests are Andrew Node, Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Morris and Gil Reynolds; Camila is known by her gold bangles, matched across the slides, a shooting range and her office. | PARTLY CONFIRMED | BROTHCARROT (slides matched by eye), Bars [SM0D] (game data) |
+| The masked guests are Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds, Dante Fresh and Andrew Node. | SUPERSEDED (Dante Fresh appears unmasked; the sixth guest is Morris) | Community |
 | The party cabin, 142 metres west of Evergreen, holds a camcorder, an injector pen and a small safe. | CONFIRMED | Community |
 | The restaurant walls at the resort use glyphs from the same hand as Dalton Island. | CONFIRMED | Community |
 | The horse pedestals read 6834 and 7548 in verse order. Checked at the war monument: one glyph beside each horse, reading six, eight, then three or two (one glyph we cannot pin down), then four. At Salton we find seven, four and eight, but no five. Nowhere to enter either number is known. | LEAD | Community |
@@ -187,6 +190,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The pedestal glyphs | One glyph beside each horse: six, eight, then three or two, then four | CONFIRMED (glyphs) / THEORY (as a code) |
 | A keypad near the monument | A lone keypad on a farm building at the foot of the hill, about 300 m south of the monument. Untested with 6834 | LEAD |
 | Other gold knives | A gold sacrificial knife and a gold ceremonial cup exist as treasure the game hands out. They are not the Tallaloko Knife | CONFIRMED (objects) |
+| The masked guests | Camila Fuentes, Donatello Lambrini and Morris are characters with faces of their own; Gil Reynolds and Andrew Node are named in the game's text; Morris and Dante Fresh are two different men. The hare masks themselves are not readable to us | PARTLY CONFIRMED |
 
 ## Confirmations
 
