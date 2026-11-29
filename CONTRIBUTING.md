@@ -57,6 +57,12 @@ in a *Tested and rejected* list, so nobody spends a night on them again.
 - Dates as YYYY-MM-DD.
 - Put story spoilers in a `<details><summary>Spoiler: ...</summary> ... </details>` block.
 
+## License of contributions
+
+By opening a pull request or an issue with a finding, you agree that your text is published under
+[CC BY 4.0](LICENSE), like the rest of the repo, and that you may share it. Credit stays with you: name yourself in
+the report or the Confirmations row.
+
 ## The files under mysteries/
 
 They start from the case files on [theleonidasecrets.com](https://theleonidasecrets.com) and grow with your additions.
