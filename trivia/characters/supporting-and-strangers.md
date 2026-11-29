@@ -19,3 +19,13 @@
 - **Kent Paul:** Appears in the 2002 Malibu Club reached via the Vice City Portal.
 - **Elijah G. Rubens:** In-universe author of *The Cowboy's Prayer is to Die Young* (*RDR2* novel).
 - **Street / Social Archetypes:** *Leonida Joker*, *Thrillbilly Mud Girl*, *Crotch Grab Guy*, *Selfie Guy*.
+
+## Strangers known so far only from the game's text
+
+Read from the game's reply options and the talks they belong to by the Leonida Anomalies Archive on 2026-11-29. The lines exist; where and when each scene plays is open until a player shows it.
+
+- **The fisherman and the Finbuster:** A fisherman has built a device he calls the Finbuster and boasts that it could empty the ocean in a week. The player collects it, throws it into the water and watches. Afterwards there are questions to answer, with the truth or with a lie; the lies on offer blame an algae bloom or a "mass fish suicide", and the coastguard comes into it. He promises a Finbuster 2.0.
+- **Freddie's bunker bar:** Freddie is a survivalist with a show that people listen to. The player has to find a way into his bunker, can ask to be let in and ask for a drink, follows him, and later asks whether the upgrades are ready. Guide sites list a hurricane scene at his bunker; no first-hand source for it has been read yet.
+- **Kyle McKittrick and the Mutandis agent:** See [other claims](../../claims/other.md), rows 30 and 31.
+- **A reply about clones:** In a talk between Jason and Lucia about getting matching tattoos, one of the replies on offer is "Maybe You're a Clone". It is a joke in a private talk, not evidence for [the clone theory](../../theories/the-clone-on-the-table.md).
+- **Three tattoo names:** The High Priestess Tarot, Women From Venus and Men From Mars. How each is earned is not readable.

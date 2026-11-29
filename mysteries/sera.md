@@ -79,7 +79,7 @@ Theories about this file: [SERA is ARES: the mystery points to Mars](../theories
 - Dalton Island is modelled on a real private island; does anything in that history carry over? Background: [Dalton Island and the real Fisher Island](../trivia/places/dalton-island-and-fisher-island.md).
 - What does the back of the Dalton ferry ticket show?
 - Does anything tie the C0-B8 rocket to SERA?
-- Where is SERA Serum sold, and what does it do? The game's text names it next to an Advanced Serum and a Special Serum (CONFIRMED, the names only). Wanted: a player's picture of the shelf or the shop menu.
+- How do you get SERA Serum, and what does it do? The game's text names it next to an Advanced Serum, a Special Serum and a Prepper Injector (CONFIRMED, the names only) and counts all four among the things a player can unlock. Whether they are bought, given or found is not readable; this question used to ask where they are sold, which nothing supports (corrected 2026-11-29). Wanted: a player's screenshot of one in the inventory, a menu or a mission. The Experimental Drug in the hidden lab at the Mill Station Radar Base is a different item ([other claims](../claims/other.md), row 28).
 - Players say the first man shot in [The sniper chain](sniper-chain.md) in Washington Beach is a SERA man in a car (LEAD). What marks him as SERA, and is he the passer-by who drops the Dalton Island ferry ticket?
 
 ## World checks (Leonida Anomalies Archive)
@@ -91,7 +91,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The NHI announcements | Both exist in the game's text; see the South Point bunker | CONFIRMED |
 | The C0-B8 wreckage | Four pieces: three on Featherstone Island and one in western Moreau | CONFIRMED |
 | The sculptors by the helipad | The plaques in the sculpture park name Sarah Sawyer (Demeter, Shoal, Obstructions), Innis B. Gray (Big Entrance) and Leroy Ellis (Untitled (Melting)) | CONFIRMED |
-| SERA Serum | Three item names stand together in the game's text: SERA Serum, Advanced Serum and Special Serum. Where they are sold and what they do is not readable | CONFIRMED (the names) |
+| SERA Serum | Four item names stand together in the game's text: SERA Serum, Advanced Serum, Special Serum and Prepper Injector, all among the game's unlockable items. How you get them (bought, given or found) and what they do is not readable | CONFIRMED (the names) |
 | A SERA bunker | No name, object, room or switch for one in the readable world | NOT CONFIRMED |
 | The Dalton helipad sign | The sign stands in Dalton, Vice Beach. Neither the handwriting nor even the sign's own front lettering shows in what we can read, so the writing sits in a layer we cannot see. Not finding it is no evidence against it | UNKNOWN |
 

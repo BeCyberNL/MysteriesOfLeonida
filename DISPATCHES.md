@@ -2,6 +2,14 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: A hidden lab at the radar base, and the serums are not known to be sold ([file](claims/other.md))
+
+A guide (gta6autos, 2026-11-27) places a clean drug lab inside the ruined Mill Station Radar Base in Grassrivers, with an item called Experimental Drug on a table beside a patient's chair. The Leonida Anomalies Archive checked the game world: the radar base does hold one hidden room fitted out as a full lab, and the game's text has the item's name. The lab and the item are CONFIRMED ([other claims](claims/other.md), row 28); that the drug raises maximum Health for good rests on one guide and stays a LEAD (row 29).
+
+A correction in [SERA](mysteries/sera.md): the file asked where SERA Serum is sold. Nothing shows that it is sold. The game's text only has four item names (SERA Serum, Advanced Serum, Special Serum, Prepper Injector) among the things a player can unlock. How you get them is open, and the lab drug above is not one of them.
+
+Also new: Kyle McKittrick's last job, with the man from Mutandis and the hazmat suit (CONFIRMED: PowerPyx's walkthrough plus the game's text, row 30); guides disagree on whether his strawberry raises Stamina for good (CONFLICTING, row 31); and a short list of strangers known so far only from the game's text, the fisherman with the Finbuster and Freddie's bunker bar among them ([trivia](trivia/characters/supporting-and-strangers.md)).
+
 ## 2026-11-29: What people say after the flush and after the beam ([file](mysteries/frampton-bunker.md))
 
 The Leonida Anomalies Archive read the game's reply options and the talks they belong to. All of it is the game's own text, so the lines are CONFIRMED to exist; how and when each one plays stays a LEAD until a player shows it. Dr. Merle's story carries the clone idea past rumour: his sewage plant mission ends at what he calls a cloning chamber, and afterwards his own followers warn that he has been replaced ([The Frampton Island bunker](mysteries/frampton-bunker.md), behind a spoiler fold). That the Dr. Merle among the bunker's bodies is the original is a THEORY, added to [the clone theory](theories/the-clone-on-the-table.md).
