@@ -1,0 +1,7 @@
+# Camila Fuentes
+
+- **Role:** Leonida State Senator and former pop star.
+- **Story / Mystery Notes:**
+  - The encrypted hard drive from Locker 17 holds compromising footage of her snorting cocaine at a party.
+  - Elsewhere in Leonida, someone jokes about a Camila Fuentes snuff video, and a conspiracy post calls her a corruption queen in league with Andrew Node.
+  - Community sleuths identify her among the six masked guests in the Evergreen projector film.
