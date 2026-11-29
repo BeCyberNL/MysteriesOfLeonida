@@ -74,7 +74,7 @@ Places: The bell of dread ([map](https://theleonidasecrets.com/#r=place%3Abell-t
 
 ### Near the lines: the burnt tower
 
-Players who read every watchtower log in the hills are sent to the tower that burnt down. At night, they say, the radio crackles with static as they climb.
+Players who read every watchtower log in the hills (spanning June 7–16, including a storm on June 13, a Switchback Tower sighting of the "Gliding Man" on June 14 at 23:59, notes between Kalaga Tower coworkers A. Majuelo and P. Jermaine, smoke bearings such as `287° 20'`, and a Stone Hills Tower shed unlocked with **69185** from a sticky note) are sent to the tower that burnt down. At night, they say, the radio crackles with static as they climb, and a transmitter at the back points northwest toward three red warning lights on a small sandbar island.
 
 It is the firewatch tower in Moreau, north of the mountain. A scorched armchair, a radio and its antennas are all that is left, and it is the only tower in the hills without a logbook.
 

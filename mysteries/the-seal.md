@@ -12,10 +12,10 @@ A chain players are walking step by step: an underwater station marked with a la
 | Rita's tarot house | Grayson, Lummox County | CONFIRMED | A psychic who can be visited five times. On the last visit her eyes flare red. | [map](https://theleonidasecrets.com/#r=place%3Aseal-tarot) |
 | The seal shop | Grayson, Lummox County | CONFIRMED | An abandoned realtor's office turned shrine, marked with the seal. The realtor's notepad lies on the desk. | [map](https://theleonidasecrets.com/#r=place%3Aseal-office) |
 | A house with the same eyes | Grayson, Lummox County | CONFIRMED | The same drawn eyes and occult graffiti as the shop and the stairwell, without the seal. | [map](https://theleonidasecrets.com/#r=place%3Aseal-house) |
-| The stairwell that goes dark | Crosstown, Vice City | CONFIRMED | LIES, BURN, GET OUT, the seal, and six digits that climb the stairs. Hidden until the game turns them on. | [map](https://theleonidasecrets.com/#r=place%3Aseal-stairwell) |
+| The stairwell that goes dark | Crosstown, Vice City | CONFIRMED | The abandoned Marbelle Hotel (NW 8th Street): LIES, BURN, GET OUT, the seal, and six digits (955214) that climb the stairs. Hidden until the game turns them on. | [map](https://theleonidasecrets.com/#r=place%3Aseal-stairwell) |
 | The pet cemetery | Grayson, Lummox County | CONFIRMED | A feral cat waits among the small graves. | [map](https://theleonidasecrets.com/#r=place%3Aseal-cemetery) |
-| D-207 | Riquezas Keys, Mariana County | CONFIRMED | An abandoned office with the drawn eyes, the stairwell's graffiti and birds-are-watching slogans. D-207 is stencilled on its walls. | [map](https://theleonidasecrets.com/#r=place%3Aseal-island) |
-| The hatch with a keypad | Big Pine, Grassrivers | LEAD | The only keypad on a secret hatch in Leonida. A place to try the stairwell's digits. | [map](https://theleonidasecrets.com/#r=place%3Aseal-hatch) |
+| D-207 | Riquezas Keys, Mariana County | CONFIRMED | An abandoned office (Goose Key / Radome area) with the drawn eyes, the stairwell's graffiti, birds-are-watching slogans ("Don't disturb the birds", "Birds are a hoax"), a feathered skull, flamingo statues and cash. D-207 is stencilled on its walls. | [map](https://theleonidasecrets.com/#r=place%3Aseal-island) |
+| The hatch with a keypad | Big Pine, Grassrivers | DEBUNKED (for 955214) | A Cold War bunker hatch behind a sealed hangar (Project Rumba). Opened with 085355 (from OBSESS in President Russo's safe 2975 on Sharktooth Island), not 955214. Holds a Cold War 5.56 rifle and a Ridgway armoured vehicle. | [map](https://theleonidasecrets.com/#r=place%3Aseal-hatch) |
 
 ## Write-up
 
@@ -33,7 +33,7 @@ The next step, players say, is an email at a store called Poppers that shows a r
 
 The symbols turn up on the bases of eighteen novelty toys, one symbol each: a microphone, a fist, a hand holding a microphone, a tulip, a pointing hand, a hand sign, a popsicle, lips with a tongue, a popsicle between lips, a flower, lips, lips with an eye, a devil heart, handcuffs, an eye mask, a cat mask, an eye, and a keyhole with an eye. An ordinary toy of the same range carries none.
 
-The game puts these toys on the shelves itself, so we cannot say where each one stands. We have not found the store either: no sign or line we can read names it.
+The game puts these toys on the shelves itself, so we cannot say where each one stands. Community guides identify the store as **Poppers Convenience Store** in Watson Bay, where Marcus Fielding's email on the back-room computer displays a symbol-to-digit chart for the Four Horsemen cipher.
 
 ### The psychic in Grayson
 
@@ -57,7 +57,7 @@ In Crosstown, Vice City, an abandoned block keeps candles, a dartboard and drug 
 
 LIES, under three arrows pointing up. BURN. NO MORE. GET OUT. Hex signs, an eye in a hand, and the seal.
 
-On one wall six digits climb with the stairs, each a little higher and further along than the last. Read from the bottom up they give 9 5 5 2 1 4. No text in the game holds that number.
+On one wall six digits climb with the stairs, each a little higher and further along than the last. Read from the bottom up they give 9 5 5 2 1 4. Community guides identify this building as the **Marbelle Hotel** on NW 8th Street in southern Crosstown (east of Pawn & Gun), a *Silent Hill* homage where climbing to the top floor triggers fog and whispers. An old note on the roof gives the code **955214**, which opens the **ground-floor safe** behind the hotel desk for cash and the **Crowex Ambassador "Breakfast"** luxury watch.
 
 Places: The stairwell that goes dark ([map](https://theleonidasecrets.com/#r=place%3Aseal-stairwell))
 
@@ -89,17 +89,14 @@ Places: D-207 ([map](https://theleonidasecrets.com/#r=place%3Aseal-island))
 
 ### Where a six-figure code could go
 
-Leonida has a single keypad on a secret hatch, among the pines of Big Pine in the Grassrivers. Nothing we can read ties the stairwell's digits to it, but it is the obvious place to try.
+Leonida has a single keypad on a secret hatch, among the pines of Big Pine in the Grassrivers. Community testing has shown that `955214` belongs to the Marbelle Hotel ground-floor safe, not this hatch. The Big Pine hatch (part of President Russo's bunkers / "Project Rumba") is opened with **085355**—derived from the word `OBSESS` on the back of a photo inside President Russo's safe (`2975`) on Sharktooth Island—and contains a Cold War 5.56 rifle and the Ridgway armoured vehicle.
 
 Places: The hatch with a keypad ([map](https://theleonidasecrets.com/#r=place%3Aseal-hatch))
 
 ### Open questions
 
-- Which store is Poppers, and which symbols does its email show, in what order?
-- What does the note on the Crosstown roof say? The game places it itself.
-- Which door in Grayson opens at the end?
-- What is D-207?
-- Do the stairwell's digits open the hatch at Big Pine?
+- Which door in Grayson opens at the end of the seal chain, if any (distinct from the `2727` Grayson garage side door in Moses' Declasse Vamos job)?
+- What is D-207's broader connection to the seal?
 
 ## Community reports
 

@@ -52,7 +52,7 @@ That is our reading. The world says nothing more.
 
 ### Loose ends
 
-Two announcements in the game's text have no place yet. One orders an evacuation because an NHI escape protocol has started; the other says the protocol is complete. NHI is the usual short form for non-human intelligence. Where they play, we do not know.
+Two announcements in the game's text order an evacuation because an **NHI escape protocol** has started, and later state that the protocol is complete. Community guides confirm this plays at the **South Point Airfield Alien Bunker** (Hamlet/Grassrivers): after entering the tower hatch, using keypad code `2134`, and solving the whiteboard panel (`4, 3, 4, 3, 1`), picking up **Subject NHI-01** in the medical "OP" room triggers the NHI escape protocol alarm, a nerve agent flood, a government ambush outside, a rescuing UFO, and permanent stat boosts.
 
 ## Community reports
 

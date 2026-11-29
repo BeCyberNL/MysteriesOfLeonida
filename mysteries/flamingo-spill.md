@@ -26,9 +26,7 @@ Places: The flamingo spill ([map](https://theleonidasecrets.com/#r=place%3Afl-sp
 
 ### What is inside
 
-Most of the flamingos are ordinary garden ornaments. Players found a few that stand upright, lock your aim when you point at them, and hold cocaine.
-
-The world has a flamingo made to hold cocaine. It is not placed on the map: the game puts it down itself, among the ordinary ones.
+Most of the flamingos are ordinary garden ornaments (with black-and-yellow beaks). Community guides confirm there are **125** cocaine flamingos across Leonida, identifiable by their **black-and-white beaks**. Shooting one breaks it open and drops a package of cocaine that can be sold to a fence. Destroying **50** unlocks the *Inflatable Flamingo* vehicle cheat (usable after the story), and collecting **100 of 125** counts toward 100% completion.
 
 ### Where else they turn up
 

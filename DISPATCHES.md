@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: Marbelle Hotel (955214), Big Pine hatch (085355), and NHI-01 ([seal](mysteries/the-seal.md), [sera](mysteries/sera.md), [ley-lines](mysteries/ley-lines.md), [flamingo-spill](mysteries/flamingo-spill.md))
+
+Confirmed that the Crosstown stairwell's six digits (`955214`) belong to the **Marbelle Hotel** rooftop note and open its ground-floor safe (cash and Crowex Ambassador "Breakfast" watch), not the Big Pine hatch. The Big Pine hatch (Project Rumba) opens with **085355** (`OBSESS` from President Russo's safe `2975` on Sharktooth Island). Also located the **NHI escape protocol** announcement at the South Point Airfield Alien Bunker (Subject NHI-01), added the Stone Hills Tower shed code (**69185**) and logbook details, and documented the **125** cocaine flamingos' black-and-white beak tell and rewards.
+
 ## 2026-11-29: The seal ([file](mysteries/the-seal.md))
 
 A chain players are following from Facility 1 runs through a psychic in Grayson, an abandoned shop marked with an occult seal, and a Crosstown stairwell that goes dark and writes LIES on its walls. Six digits climb the stairs. A new file follows every step we could confirm, as far as an island stencilled D-207.
