@@ -2,6 +2,14 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: A spy boat in the Keys, with a note that names the president ([file](claims/other.md))
+
+A pass over new players' clips added three things. In [other claims](claims/other.md) the Derelict Spy Vessel is CONFIRMED (row 51): a wrecked boat on the southern tip of the Permit Keys with a hatch in its deck, and under the hatch a free, one-of-a-kind suppressed pistol, the Assassin Nipper .38. Three players show it and the game has the gun by name.
+
+The note that lies with the gun is a LEAD (row 52) and belongs to [Project Rumba](mysteries/project-rumba.md): by one player's description it is addressed to an Agent Trogon and names Joe S. Russo, the Lampedusa in Vice Beach, a Rumba band and a pool area at 11:15 on November 21. The game itself says Russo was assassinated at the Lampedusa's pool. Whether the note is an order from that plot is a reading; a second player's picture of the note is wanted.
+
+In [Crossovers](mysteries/pop-culture-and-crossovers.md), a LEAD: a painting from *Undead Nightmare* in a garage in the northernmost building of the Rialto Islands, from one player's post.
+
 ## 2026-11-29: An old face from Liberty City, and a comic about pills ([file](mysteries/pop-culture-and-crossovers.md))
 
 Two entries went into [Crossovers](mysteries/pop-culture-and-crossovers.md). The first is CONFIRMED and sits behind a spoiler fold: a late-story cameo by a lead character from an earlier game, seen by Kotaku's writer in his own playthrough and matched by a line in the game that greets the man by name. Which mission holds each scene is still open.
