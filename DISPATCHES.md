@@ -2,6 +2,14 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: The forum's notes on the portal, and a name for the realtor's office ([file](mysteries/vice-city-portal.md))
+
+The GTAForums thread on easter eggs could be read for the first time, and it holds players' own accounts. For [the Vice City portal](mysteries/vice-city-portal.md) that means the steps from two players who did the chain themselves (CONFIRMED): the breaker and button at the Key Lento radio tower, the twelve substations in the order of the sentence, and one sticker button per stop in the order of the old cheat. Kent Paul phones afterwards, more than once (CONFIRMED, two players). The wording of the text message, the run as Lucia, a fix for a tower TV that stays dark and three switches at the Hamlet power station are LEADs. Who solved it first is now CONFLICTING: two outlets credit one YouTuber, the forum credits the member who wrote it up there.
+
+In [the seal](mysteries/the-seal.md), two players describe the realtor's office in Grayson from the street (CONFIRMED; it would not open for them). One gives the sign as Benson Real Estate Office, and a third says a travelling aura reader in Grayson starts a questline that opens the door; both are LEADs.
+
+In [Crossovers](mysteries/pop-culture-and-crossovers.md) two LEADs moved to CONFIRMED on more listeners: the street talk about Mount Chiliad and the podcast guest from Los Santos. New and CONFIRMED: a heavy sleeper the hotel staff call Mr. Ye, from one player and the staff's lines in the game. That he stands for a real rapper is the finder's reading (THEORY).
+
 ## 2026-11-30: A warehouse that only opens for Jason at night ([file](claims/other.md))
 
 A pass over the guide sites added one CONFIRMED find and four LEADs. The CONFIRMED one is in [other claims](claims/other.md), row 53: on NE 17th Street in Vice City's Decor District a garage shutter stands slightly open at night when you play as Jason. Inside, malfunctioning robot dolls climb out of crates and grab him, and a collectible card lies on the desk. Two writers played it themselves (Kotaku and Game Rant), and the game has lines in which the lead tells someone about the attack.

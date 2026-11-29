@@ -1,6 +1,6 @@
 # The Vice City Portal
 
-> **LA-21-V** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-29
+> **LA-21-V** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-30
 
 An elaborate electrical-substation puzzle across Leonida opens a purple time-travel portal at T.H. Power Station Reactor 2, sending Jason back to a retro PS2-style recreation of the 2002 Malibu Club.
 
@@ -35,7 +35,13 @@ A tribute to *Grand Theft Auto: Vice City* (2002), using its time-acceleration c
 | Report | Grade | From |
 |---|---|---|
 | 12 substations in order open the 19:00–06:00 portal at T.H. Power Station Reactor 2 to the 2002 Malibu Club. | CONFIRMED | Eurogamer / CreativeBloq / WhatCulture |
-| Who solved it: two outlets credit the YouTuber Memeio, who worked the chain out around 2026-11-20 after about three days of searching. Their account of it: a switch and a button at the radio tower in Key Lento put the Malibu Club's logo on a TV, the twelve substations spell a sentence, a text message then names Reactor 2 and the hours, and the reward is Tommy Vercetti's shirt. His own post was not read from here, so the credit rests on the two reports. | LEAD | Brent Koepp for [Vice](https://www.vice.com/en/article/gta-6-tommy-vercetti-shirt-vice-city-easter-egg/) (2026-11-23), [Gizbot](https://www.gizbot.com/gaming/news/gta-6-rockstar-hidden-tribute-to-vice-city-tommy-vercetti-129901.html) (2026-11-25) |
+| The chain, step by step, from a player who posted his own run on GTAForums (2026-11-22, recorded on PS5) and a second who repeated it and filmed it (2026-11-24, after about four hours and several tries). At the radio tower in Key Lento, flip the breaker and press the button so the old TV shows a 1986 advert for the Malibu Club. Visit the twelve substations in the order their graffiti spells the sentence (L, IF, EI, S, P, A, SS, IN, G, ME, B, Y). Each substation has stickers marked W, A, D and a dot; press one per stop, in the order of the old console cheat: D, D, dot, A, dot, A, A, A, dot, W, D, W. Then go to Reactor 2 at night. A taxi ride resets the count. Only the tower answers with a sound; the substations give no sign that a press counted. | CONFIRMED | [pedro alduare](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072876889) and [RockGermany](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072878040) on GTAForums |
+| Kent Paul phones you afterwards. The first player says the call comes right after the trip and is not the last one; another has had three follow-up calls so far and does not know yet whether they lead anywhere. | CONFIRMED | [pedro alduare](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072876889), [SaintJimmy](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072878237) on GTAForums (2026-11-24) |
+| The text message after the twelfth substation reads `U-235 REACTOR2 19-06`, by the first player's account. The news reports say only that a message names Reactor 2 and the hours. | LEAD | [pedro alduare](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072876889) on GTAForums |
+| As Lucia the chain works the same: Kent Paul's lines differ a little and Lucia gets the shirt. | LEAD | [RJX74](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072877581) on GTAForums (2026-11-23) |
+| If the tower's TV does not change after the breaker and the button, sleeping, restarting the game and starting from scratch brought the Malibu logo up for one player. He guesses that dying, or pressing a substation button earlier, had left the chain in a bad state. | LEAD | [SaintJimmy](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072877297) on GTAForums (2026-11-23) |
+| Three switches at the Hamlet power station carry the same kind of messages (press dot, press A, press W); two of them can be used. Posted two days before the chain was written up, by a player who could not find what they were for. | LEAD | [abrim45](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072874768) on GTAForums (2026-11-20) |
+| Who solved it: two outlets credit the YouTuber Memeio, who worked the chain out around 2026-11-20 after about three days of searching. Their account of it: a switch and a button at the radio tower in Key Lento put the Malibu Club's logo on a TV, the twelve substations spell a sentence, a text message then names Reactor 2 and the hours, and the reward is Tommy Vercetti's shirt. His own post was not read from here, so the credit rests on the two reports. On GTAForums the write-up of 2026-11-22 is by pedro alduare, whom other members name as the finder; he says he also posted it on Reddit under another account name, that an AI tool helped him with the riddle, and that someone else may well have posted it before him. | CONFLICTING | Brent Koepp for [Vice](https://www.vice.com/en/article/gta-6-tommy-vercetti-shirt-vice-city-easter-egg/) (2026-11-23), [Gizbot](https://www.gizbot.com/gaming/news/gta-6-rockstar-hidden-tribute-to-vice-city-tommy-vercetti-129901.html) (2026-11-25); [pedro alduare](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072877840) on GTAForums (2026-11-23) |
 
 ## Tested and rejected
 
@@ -44,6 +50,10 @@ A tribute to *Grand Theft Auto: Vice City* (2002), using its time-acceleration c
 ## Open questions
 
 - Does the Mount Kalaga pump/electrical panel interact with the same grid or only share a substation asset?
+- Where do Kent Paul's later calls lead (CONFIRMED that he calls)? The first player passes on hearsay that he can be met in person in Leonida; nobody has shown it. Wanted: a recording of each call.
+- Who posted the solution first, and when: Memeio around 2026-11-20, or the GTAForums and Reddit write-up of 2026-11-22 (CONFLICTING)? A dated link to each would settle it.
+- Is the T.H. Power Station north of Key Lento, as the table above says, or east of Hamlet, as the forum write-up says? And are the three switches at the Hamlet power station (LEAD) part of the chain?
+- What resets the count besides a taxi ride: sleeping, dying, pressing a button twice?
 
 ## World checks (Leonida Anomalies Archive)
 
@@ -52,6 +62,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The Malibu Club | The club's own patrons and music exist in the game, and one character boasts of running the Malibu Club into the ground | CONFIRMED |
+| The text message and Kent Paul's calls | The game's readable text has no line with the message players quote, and none that names Kent Paul; phone calls of this kind may not be in the text we can read | NOT CONFIRMED (in text) |
 
 ## Confirmations
 

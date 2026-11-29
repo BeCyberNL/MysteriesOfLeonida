@@ -1,6 +1,6 @@
 # The seal
 
-> **LA-13-S** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-11-29 · [Case file on the map](https://theleonidasecrets.com/#file=the-seal)
+> **LA-13-S** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=the-seal)
 
 A chain players are walking step by step: an underwater station marked with a large 1, symbols hidden under toys, a psychic in Grayson, an occult seal, and a Crosstown stairwell that goes dark and writes LIES on its walls. Every place in this file stands in the world. What waits at the end is not known yet.
 
@@ -101,8 +101,11 @@ Places: The hatch with a keypad ([map](https://theleonidasecrets.com/#r=place%3A
 | A symbol in a Grayson house leads to a building in Crosstown. Going up its stairs, the room goes dark and LIES appears on the wall. | CONFIRMED | Community |
 | A cat outside the Grayson building leads to a pet cemetery. | CONFIRMED | Community |
 | An island left of the military base has a building with the same symbols, tagged D-207. | CONFIRMED | Community |
+| The realtor's office from the street, seen on release day: an abandoned real estate office in Grayson with strange graffiti and candles all over. The player could not get in, not even by shooting the windows. A second player asks about the same place eleven days later. | CONFIRMED | [BennyGod](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072872301) (2026-11-18) and [RJX74](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072881281) (2026-11-29) on GTAForums |
 | After the stairwell goes dark, the roof door opens onto a city under thick fog and darkness. The fog is said to stay until you open the ground-floor safe, leave the area, or switch to the other character elsewhere on the map. If the roof door stays locked, go down and climb again. Mannequins face the corners on the way up. | LEAD | [Dexerto](https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/); a guide that shows no play of its own, and one source for the three ways to end the fog. Hold To Reset's own [guide](https://holdtoreset.com/gta-6-marbelle-hotel-guide-silent-hill-easter-egg/) (2026-11-22) shows the lights going out, the markings and the fog over the city from the roof, and a pipe and a collectible card on the top floor, but does not say how the fog ends |
 | A note lies on the Crosstown rooftop. When everything is done, a door unlocks at the Grayson building with the same markings. | LEAD | Community |
+| The sign on the building reads Benson Real Estate Office. | LEAD | [RJX74](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072881281) on GTAForums (2026-11-29) |
+| The office door opens through a hidden questline: a travelling woman who gives aura readings turns up in Grayson from time to time, and you have to talk to her. No further steps given. She may be the roadside psychic Scarlet Sun ([other claims](../claims/other.md), row 22); that match is our reading, the poster does not name her. | LEAD | [fortnitefatboy](https://gtaforums.com/topic/1008037-gta-vi-easter-eggs-references/?do=findComment&comment=1072877292) on GTAForums (2026-11-23) |
 
 ## Tested and rejected
 
@@ -114,7 +117,8 @@ Places: The hatch with a keypad ([map](https://theleonidasecrets.com/#r=place%3A
 Theories about this file: [The circle stays young on meteorite](../theories/meteorite-longevity.md), [The haunting followed the realtor from Grayson to Crosstown](../theories/the-haunting-followed-the-realtor.md).
 
 - What are the eighteen toy symbols for, and which shop sells the toys?
-- Which door in Grayson opens at the end of the seal chain, if any (distinct from the `2727` Grayson garage side door in Moses' Declasse Vamos job)?
+- Which door in Grayson opens at the end of the seal chain, if any (distinct from the `2727` Grayson garage side door in Moses' Declasse Vamos job)? Two LEADs now point at the realtor's office itself: the rooftop note, and a forum post that says a travelling aura reader in Grayson starts a questline that opens it. Wanted: a player who got inside, with the steps.
+- Is the realtor's office signed Benson Real Estate Office (LEAD), and is the aura reader Scarlet Sun?
 - What is D-207's broader connection to the seal?
 
 ## World checks (Leonida Anomalies Archive)
@@ -128,6 +132,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | D-207 | Flamingo statues inside and outside, a skull, and the bird graffiti on the walls | CONFIRMED |
 | The Big Pine hatch | The only keypad on a secret hatch in Leonida | CONFIRMED |
 | The toy symbols | Eighteen novelty toys carry one symbol each on the base; an ordinary toy of the same range carries none. What they are for is not known | CONFIRMED (toys) / open (purpose) |
+| The office's name | The game's readable text has no line that names a Benson real estate office; a sign on a wall is a picture, which this check cannot read | NOT CONFIRMED (in text) |
 
 ## Confirmations
 
