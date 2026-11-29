@@ -8,26 +8,28 @@ to its marker.
 
 ## The Mysteries
 
+<!-- MYSTERIES:START -->
 | Mystery | Status | In short |
 |---|---|---|
-| [The Wild Hog Point Mural](mysteries/wild-hog-point.md) | Open | The radome mural near Port Gellhorn (*"Aliens are closer than you think"*), golden eye, `93`, `FM/MF/TM` and sittable chair. |
-| [SERA](mysteries/sera.md) | Open | The Truther van, the C0-B8 rocket wreckage, and the SERA bunker that is not there. |
-| [The ley lines](mysteries/ley-lines.md) | Open | The conspiracy map of Mount Kalaga, its crossings, the burnt fire tower, its cave and the gold mine. |
-| [Do the threads connect?](mysteries/threads.md) | Open | Which links between the mysteries are real, which are only echoes, and which were tested and cut. |
-| [They Were Here](mysteries/they-were-here.md) | Open | The hidden craft over the Grassrivers, craters, lights and the people who vanished. |
-| [Tenebrae Lux](mysteries/tenebrae-lux.md) | Partly solved | JoySystem minigame (*Feng Shui*) with randomized bunker phone puzzles, 11 notes, shadow creatures and lunar/calendar leads. |
-| [The Frampton Island Bunker](mysteries/frampton-bunker.md) | Partly solved | Frampton Island (`3612`) and rumoured buried bunkers in northern Lummox County. |
-| [Port Gellhorn's Missing Tourists](mysteries/port-gellhorn-killings.md) | Partly solved | Missing-person posters around Port Gellhorn and the night-time Mo Watkins hangar photo trail. |
-| [The Skunk Ape (Mr. Mangrove)](mysteries/skunk-ape.md) | Partly solved | Grassrivers flyers, crashed plane trail, Mr. Mangrove encounters and the Stefan Haggard lead. |
-| [The Four Horsemen](mysteries/four-horsemen.md) | Partly solved | The monument's riddle, the glyph key, the code to the Evergreen lodge, the ritual room and its film. The lightning at the monument. |
-| [The seal](mysteries/the-seal.md) | Partly solved | Facility 1, the toy symbols, Rita the psychic, the seal shop in Grayson, the Crosstown stairwell (LIES, six digits), the realtor's notes, the pet cemetery, D-207. |
-| [Crossovers & Pop-Culture Easter Eggs](mysteries/pop-culture-and-crossovers.md) | Solved | Trinity Apartments (*Dexter*), *The Cowboy's Prayer is to Die Young* (*RDR2*), Domestobot, Haunted Cane Field, *TLOU* spot and Leonida Lovebirds. |
-| [Hyde Island Survival Trap](mysteries/hyde-island.md) | Solved | Tranquilizer ambush, explosive collar survival hunt and Island Poacher FF-50. |
-| [St. Lucia Lighthouse & The Ghost Ship](mysteries/ghost-ship.md) | Solved | Little Hardin Island's 1909 keeper ghosts, the Cursed Knife and the green ghost ship. |
-| [The Vice City Portal](mysteries/vice-city-portal.md) | Solved | LPL Tower and 12 substations opening the 19:00–06:00 portal at T.H. Power Station to the 2002 Malibu Club. |
-| [South Point Airfield Alien Bunker](mysteries/south-point-bunker.md) | Solved | Port Gellhorn 02:00 abduction, keypad `2134`, Subject NHI-01 and the "NHI escape protocol". |
-| [President Russo's Bunkers & Project Rumba](mysteries/project-rumba.md) | Solved | Jose Bermudez, Sharktooth Island (`010317` / `2975`), Big Pine (`085355`) and the Project Rumba conditioning room. |
-| [The flamingo spill](mysteries/flamingo-spill.md) | Solved | The freighter wreck on Featherstone Island and the 125 cocaine flamingos. |
+| [Do the threads connect?](mysteries/threads.md) | Open | Every file in this archive seems to touch the others. We sorted each link by how it was found: wired together in the world itself, sharing only a theme, or tested and cut. |
+| [SERA](mysteries/sera.md) | Open | Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the god of war. A van in Millport is painted with warnings about it, and a rocket's wreckage lies in the hills. A rumour of a SERA bunker on Dalton Island spread fast. We looked: it is not in anything we can read. |
+| [The ley lines](mysteries/ley-lines.md) | Open | An account that posts as #RealLeonida shares a hand-drawn map: ley lines under Mount Kalaga and Lake Tallaloko, where visitors from space are said to charge their ships. We laid the map over Leonida. Its lines meet at the lake beside Evergreen, one crossing sits on the bell of dread, and the riddle itself is posted in the comments. |
+| [The Wild Hog Point Mural](mysteries/wild-hog-point.md) | Open | Inside an old radar dome at Wild Hog Point near Port Gellhorn sits a dense wall mural—*"Aliens are closer than you think"*—surrounded by a golden eye, moon phases, numbers and a sittable chair in the centre of the room. |
+| [They Were Here](mysteries/they-were-here.md) | Open | A disc three hundred and eighty metres wide hangs a hundred and fifty metres over the Grassrivers, hidden until something switches it on. Across the state: craters, lights in the sky, and clothes left lying where people stood. |
+| [Port Gellhorn's Missing Tourists & Serial Killer Chain](mysteries/port-gellhorn-killings.md) | Partly solved | Missing-person posters around Port Gellhorn and a hidden night-time crawlspace north of Mo Watkins kick off dark serial-killer investigation chains across Leonida's backwaters. |
+| [Tenebrae Lux (JoySystem Minigame)](mysteries/tenebrae-lux.md) | Partly solved | Unlocked during the *Feng Shui* mission on Jason's JoySystem console, *Tenebrae Lux* is a black-and-white walking-simulator puzzle game hiding 11 notes, randomized bunker phone codes, shadow creatures and a fourth-wall-breaking narrator. |
+| [The Four Horsemen](mysteries/four-horsemen.md) | Partly solved | Four horses in four metals stand on a monument above Manifest Canyon. A riddle names their colours. Each line points to a place, each place hides a glyph, and the glyphs open a door at Lake Tallaloko. |
+| [The Frampton Island Bunker & Buried Bunkers](mysteries/frampton-bunker.md) | Partly solved | A bunker on Frampton Island north-east of Lummox County opens with keypad code `3612`, while community mappers continue searching northern Lummox County for rumoured buried facilities with no active keypads yet. |
+| [The seal](mysteries/the-seal.md) | Partly solved | A chain players are walking step by step: an underwater station marked with a large 1, symbols hidden under toys, a psychic in Grayson, an occult seal, and a Crosstown stairwell that goes dark and writes LIES on its walls. Every place in this file stands in the world. What waits at the end is not known yet. |
+| [The Skunk Ape (Mr. Mangrove)](mysteries/skunk-ape.md) | Partly solved | Flyers near gun stores and the Grassrivers point to Leonida's regional cryptid—the Skunk Ape ("Mr. Mangrove")—alongside bulletin-board clues about a streamer hunting San Andreas-style myths on the peaks. |
+| [Hyde Island Survival Trap](mysteries/hyde-island.md) | Solved | Landing on Hyde Island north of Lummox County (or triggering a mainland couch-loading ambush) leaves the player tranquilized, fitted with an explosive collar, and hunted through a *Hard Target* / *Manhunt* survival game. |
+| [Leonida Crossovers & Pop-Culture Easter Eggs](mysteries/pop-culture-and-crossovers.md) | Solved | Confirmed standalone homage locations and universe-crossover items across Leonida, from *Dexter* and *Red Dead Redemption 2* to Rockstar's own past titles. |
+| [President Russo's Bunkers & Project Rumba](mysteries/project-rumba.md) | Solved | A hidden conspiracy chain starting with Jose Bermudez in Downtown Vice City leads through two Cold War bunkers—on Sharktooth Island and in Big Pine—and culminates in an MKUltra-style conditioning sequence called Project Rumba. |
+| [South Point Airfield Alien Bunker (Subject NHI-01)](mysteries/south-point-bunker.md) | Solved | An alien abduction outside Port Gellhorn leads through a dream sequence to a hidden underground facility beneath South Point Airfield, where picking up Subject NHI-01 triggers the "NHI escape protocol" evacuation broadcast. |
+| [St. Lucia Lighthouse & The Ghost Ship](mysteries/ghost-ship.md) | Solved | On Little Hardin Island, two 1909 lighthouse keepers re-enact a fatal argument after midnight, leading players out into the fog to recover the glowing Cursed Knife and witness a spectral green ghost ship. |
+| [The flamingo spill](mysteries/flamingo-spill.md) | Solved | A freighter ran aground on Featherstone Island and spilled its cargo along the beach: shipping containers and hundreds of pink lawn flamingos. Players found that a few of them stand apart and are full of cocaine. The world agrees, and it has more flamingos like them. |
+| [The Vice City Portal](mysteries/vice-city-portal.md) | Solved | An elaborate electrical-substation puzzle across Leonida opens a purple time-travel portal at T.H. Power Station Reactor 2, sending Jason back to a retro PS2-style recreation of the 2002 Malibu Club. |
+<!-- MYSTERIES:END -->
 
 Reading order and one-line summaries: [mysteries/INDEX.md](mysteries/INDEX.md). Places, monuments, characters and in-game texts: [trivia/README.md](trivia/README.md). What changed lately:
 [DISPATCHES.md](DISPATCHES.md).
@@ -69,6 +71,52 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) first. The short version: **text only, n
 - **Quote little.** A few words of in-game text to identify something, not whole notes, emails or dialogue.
 - **Credit people.** Say who found it. Name the Discord or the post if it came from somewhere else.
 - **No spoilers without a warning** for story missions: put them under a `<details>` block.
+
+## Credits
+
+<!-- CREDITS:START -->
+This archive is built from community discoveries, clips and confirmations.
+
+### Community & Primary Finders
+- **r/GTAVIMystery (Mystery Megathread)** (Reddit)
+- **r/GTA6 (Launch & Mystery Threads)** (Reddit)
+- **r/GTA6unmoderated** (Reddit)
+- **Robbin Rams (Meteorite / Facility 1)** (YouTube)
+- **Robbin Rams (Haunted Cane Field)** (YouTube)
+- **Robbin Rams (Domestobot)** (YouTube)
+- **Robbin Rams (*TLOU* Mushroom Spot)** (YouTube)
+- **Robbin Rams (Leonida Lovebirds)** (YouTube)
+- **WhizL (Monument of Leonidan Supremacy)** (YouTube)
+- **WhizL (Ghost Ship & Cursed Knife)** (YouTube)
+- **MysteriesOfLeonida (GitHub)** (GitHub)
+- **The Leonida Secrets** (Web / Map)
+
+### Guides, Wikis & Editorial Sources
+- **GameSpot (Russo / NHI-01 / Lighthouse / Dexter)** (Guide site)
+- **PowerPyx (C0-B8 / Flamingos / Hyde / WAiNK)** (Guide site)
+- **IGN (WAiNK / Tallaloko Knife / Dexter)** (Guide site)
+- **Eurogamer (Vice City Portal / Apps / Sculptures)** (Guide site)
+- **Vice (Marbelle Hotel / Grayson / Lighthouse)** (Guide site)
+- **Rock Paper Shotgun (Hyde Island / RDR2 Book)** (Guide site)
+- **GTA Base (Russo / Flamingos / WAiNK / Characters)** (Database)
+- **GTA Boom (Poppers / Grayson / Lighthouse)** (Guide site)
+- **Beebom (Marbelle Hotel / Big Pine / Gallo)** (Guide site)
+- **MetaForge (Cocaine Flamingos / WAiNK)** (Guide site)
+- **NoobFeed (Marbelle Hotel)** (Guide site)
+- **RetroBroker (South Point Airfield)** (Guide site)
+- **Dexerto (Cursed Knife / Marbelle / Hyde)** (News / Guide)
+- **Red Bull (Skunk Ape / Vault / RDR2)** (Editorial)
+- **MapNinja (C0-B8 / Oceanarium Mermaid)** (Interactive Map)
+- **ViceCityDB (Monument Globe / Domestobot)** (Guide site)
+- **CreativeBloq (Vice City Portal / Billboards)** (Editorial)
+- **IntoIndieGames (Facility 1 / Poppers)** (Guide site)
+- **TPoseGaming (Firewatch Towers / Moreau)** (Guide site)
+- **TheLeonida (Marbelle Hotel)** (Guide site)
+- **Kotaku / Aftermath (*Tenebrae Lux*)** (Editorial)
+
+### Repository Contributors
+- BeCyber
+<!-- CREDITS:END -->
 
 ## License
 
