@@ -58,6 +58,7 @@ THEORY: Project Rumba ties President Russo's 1965 assassination to an MKUltra-st
 ## Open questions
 
 - What does `5297` open? In a scene between President Russo and a handler, one of them says the four digits and asks whether the other was told the protocol. The line is in the game's text; what it belongs to, and whether the number is the same in every game, is not readable. See row 39 in [the other claims](../claims/other.md).
+- Is there a third choice on the conditioning computer? The game's text has a line in capitals that says to open your eyes, next to the two choices players have shown. Wanted: a clip of the screen with all the options.
 
 Theories about this file: [José Bermúdez was made into Russo's killer at Big Pine](../theories/bermudez-the-conditioned-killer.md).
 
@@ -79,6 +80,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The reward pistol | The Brainwasher 1922 exists as an item | CONFIRMED |
 | The reward tattoo | A tattoo called Brainwashed exists by name in the game's text. That it is the tattoo the program hands out is our match by name; no player's picture of it is logged here | CONFIRMED (the name) |
 | The file number | A line that is only the four digits 0612 exists in the game's text | CONFIRMED |
+| The other numbers on the computer | Next to 0612 the game's text has three more lines of four digits only (1337, 0117 and 1121), which look like the wrong answers offered beside it. Besides the two known choices at the end, a third line in capitals tells you to open your eyes | CONFIRMED (the lines) |
 | Bunker photos | Photos the player posts from the bunkers draw comments that Russo is in there, and that his soul was sucked out of him | CONFIRMED |
 | Keypad `090607` | The digits are not in the game's readable text; keypad codes usually are not | NOT CONFIRMED |
 

@@ -67,6 +67,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The stages the guides describe | The game's text places Skeeter's on the edge of the Grassrivers, has a remark about a boar, a line praising the player's work with "those effigies", an advert calling Pelican Valley a cryptid hotbed, and lines about saving tranquilizer darts for Mr. Mangrove and hitting him from the air. Kirk promises payment after the hunt | CONFIRMED |
 | The two endings | No line in the readable text states the final choice or what it pays. The text does have lines in which the player demands to know who Harry Sherrick is, and one saying the thing out there is him | CONFIRMED (the name) / NOT CONFIRMED (the pay) |
 | The frog section | The game's text has an objective to eat a fly, a prompt to hold and release a button for a hop, a one-word fail message for a dead frog, and a voice that says to look for the bodies, eat the flies, and that "we are the swamp" | CONFIRMED |
+| After the first sighting | The game's text has Jason and Lucia talking it over: arms, legs and a lot of hair, a question about what they are breathing, and neither knowing how they got back to the car. It matches the mist and the blackout the guides describe | CONFIRMED (the lines) |
 
 ## Confirmations
 

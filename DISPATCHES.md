@@ -2,6 +2,12 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: The ghost woman in your car is confirmed, and a voice in the sewer knows your name ([file](claims/other.md))
+
+A first-hand guide and the game's own lines now agree on the ghost woman players call La Llorona ([other claims](claims/other.md), row 40, CONFIRMED): alone on the northern back roads between 01:00 and 04:00 the engine dies, she crawls onto the car, and the car stays haunted afterwards. The game's text holds more than anyone has shown: a trapped voice, lights that switch themselves on, and a line about the car being set on fire.
+
+From the game's text, each a LEAD until a player shows it: a strange voice that calls Jason or Lucia by name and asks them to join it, which the GTA Wiki's event list seems to place at a sewer grate in Vice City (row 41); a place where voices of guilt work on the two (row 42); a naked man begging the aliens to come back (row 43); Andrew of the Hollow Earth camp, his hat and his excavator ([crossovers](mysteries/pop-culture-and-crossovers.md)); and the residents of the Sands of Time who each seem to own a rock ([ley lines](mysteries/ley-lines.md)).
+
 ## 2026-11-29: The code to the bunker of bodies is written in the clone lab ([file](mysteries/frampton-bunker.md))
 
 The Project Remus terminal has a home: the sewage works on Gloriana Key, where Dr. Merle's mission plays. The rest sits behind spoiler folds in [The Frampton Island bunker](mysteries/frampton-bunker.md). In short: a basement with a flushing chamber and a laboratory corner, a whiteboard of DNA-extraction steps, and on that board, circled in red, the number 3612 that players type into the bunker's keypad on Frampton Island. So the open question of where the code comes from has an answer. The Leonida Anomalies Archive saw all of it in the game world; no player has shown the basement or the board yet, so the reports are LEADs, and that the works is a clone laboratory stays a THEORY (added to [the clone theory](theories/the-clone-on-the-table.md)). Of the terminal's three plants, Zephyr Island has only a raw sewage dump, Frampton only the bunker, and Bialke is nowhere else in the game. Wanted: a screenshot of the whiteboard, and a second player's clip of the code opening the door.
