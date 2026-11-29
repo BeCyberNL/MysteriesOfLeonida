@@ -121,7 +121,7 @@ Read what Leonida says about the six, and a pattern shows. Gil Reynolds runs a p
 
 ### Who is on the table? (THEORY)
 
-Leonida has a whole movement against Andrew Node, the NoFlushers, led by a Dr. Merle: they say Node harvests DNA at the sewage plant and makes clones of people (CONFIRMED, game text). In the club's chat, as players have shown it, Node asks Zanda Burg for a hit piece against the NoFlushers, and Burg's price is a copy of himself, "same as before": the last one has no soul, and it has to feel pain, for longevity (players' screenshots). So the man on the table may be Zanda Burg's clone, made by Node and hurt in the rite that keeps the circle young. Every piece is in the game; the joining is a theory.
+Leonida has a whole movement against Andrew Node, the NoFlushers, led by a Dr. Merle: they say Node harvests DNA at the sewage plant and makes clones of people (CONFIRMED, game text). In the club's chat, as players have shown it, Node asks Zanda Burg for a hit piece against the NoFlushers, and Burg's price is a copy of himself, "same as before": the last one has no soul, and it has to feel pain, for longevity (a screenshot in [a post on r/GTAVIMystery](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/), LEAD). The same post shows a sheet of Node's replicas and names bodies in the [Frampton Island bunker](frampton-bunker.md) (LEADs, below). So the man on the table may be Zanda Burg's clone, made by Node and hurt in the rite that keeps the circle young. Every piece is in the game; the joining is a theory.
 
 ### The circle
 
@@ -155,6 +155,12 @@ Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=pl
 | Shoot the traffic cone off the green horse's head: a storm comes, and lightning strikes the globe and sets it on fire. | LEAD | Community |
 | Walk up to the monument: the controller starts to vibrate and the statue gives off a pattern of beeps. No time, weather or chapter was given. | LEAD | u/akspree on r/GTA6, reported 2026-11-19 by [VGTimes](https://vgtimes.com/gaming-news/175119-gta-6-mystery-grows-around-strange-symbols-near-manifest-canyon.html) |
 | Try the constellation, titled Shoal: shallow water, perhaps one of the puddles on Mount Kalaga, or the Demeter piece just north of it. | LEAD | Community |
+| Andrew Node keeps a sheet of replicas: each row has a number, a position, a status (failed, incomplete or complete), whether the replica was put back among people, and a letter for the state of the original, A or D. The only replicas put back with success are ones whose original is marked D. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
+| A NoFlushers group chat, numbered as batch 027, has one member asking whether this is the group without clones and another asking how anyone could know. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
+| An alert in the game's messaging app reads "WE HAVE LOCATED NODE" and is cut off by a system disconnect. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
+| The club's chat, called Tallaloko Lovers, is now shown in a screenshot: Node asks a member signed ZB for a hit piece, ZB asks for another copy of himself that must feel pain, for longevity data, and both say they are going to Tallaloko. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
+| Zanda Burg's orientation email for Burg Industries is about longevity, calls the reader a guinea pig for living forever, and is signed with the riddle's four colour lines. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
+| Node is behind the hunt on [Hyde Island](hyde-island.md), meant to evolve mankind, and behind the agrochemical firm Mutandis. | THEORY | u/Bangchucker, in the comments of [The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/); the game's readable text ties neither to Node |
 | The beeps at the monument are Morse code. Nobody has published a decoding. | THEORY | u/akspree on r/GTA6, via [VGTimes](https://vgtimes.com/gaming-news/175119-gta-6-mystery-grows-around-strange-symbols-near-manifest-canyon.html) |
 | Real constellations appear in the night sky, so the constellation piece may point at a place in the sky. Checked: the sky's stars are not the real ones. | THEORY | Community |
 | Giorgio Gallo and Senator Camila Fuentes can be seen at the pool party in the projector film. | NOT CONFIRMED | Community |
@@ -208,6 +214,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The club's chat | Not in the game's readable text (drawn on screen or built by scripts); known from players' screenshots | LEAD |
 | The beeps at the monument | No line in the game's readable text mentions the beeps or Morse code, so the pattern cannot be read from here; it has to be recorded at the monument | NOT CONFIRMED (in text) |
 | Burg and Fielding's emails | Not in the readable text either: Zanda Burg, Burg Industries and Marcus Fielding have no lines | NOT CONFIRMED (in text) |
+| The replica screens | Node's sheet of replicas, the NoFlushers batch chat, the alert about Node and the Tallaloko Lovers chat are not in the game's readable text. Such screens are drawn or built on screen, so not finding them is no evidence against them | NOT CONFIRMED (in text) |
 
 ## Confirmations
 

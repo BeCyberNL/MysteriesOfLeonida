@@ -11,12 +11,15 @@ The man strapped to the table in the ritual room's film is a clone of Zanda Burg
 | Leonida's NoFlushers (Dr. Merle and his No-Flush Manifesto) accuse Andrew Node of harvesting DNA and making clones | CONFIRMED | Game text |
 | A post calls Camila Fuentes a corruption queen in league with Node | CONFIRMED | Game text |
 | The film shows masked guests around a man on a table | CONFIRMED | The ritual room's projector |
-| In the club's chat, Node asks Burg for a hit piece on the NoFlushers; Burg asks for a copy of himself, "same as before", that has no soul and must feel pain, for longevity | LEAD | Players' screenshots of an in-game computer |
+| The Frampton Island bunker holds a pile of bodies | CONFIRMED | World check in [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
+| In the club's chat, Node asks Burg for a hit piece on the NoFlushers; Burg asks for a copy of himself, "same as before", that has no soul and must feel pain, for longevity | LEAD | A screenshot of the Tallaloko Lovers chat in [a post on r/GTAVIMystery](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/); one source |
+| Node keeps a sheet of replicas, and the only ones put back among people with success are those whose original is marked D | LEAD | The same post; that D means dead is our reading |
+| The bodies there are near-naked men in briefs, as the man on the table is; the poster names three of them, one a double of Jason that takes no damage | LEAD | The same post |
 | Burg Industries is a longevity company | LEAD | Players' guides |
 
 ## The reasoning
 
-Node needs the NoFlushers discredited because they are right about him. Burg's price for the hit piece is another copy of himself, and his earlier copy is "unusable". Node is the one person in Leonida accused of making copies of people. The film's victim is never named.
+Node needs the NoFlushers discredited because they are right about him. Burg's price for the hit piece is another copy of himself, and his earlier copy is "unusable". Node is the one person in Leonida accused of making copies of people. The film's victim is never named. If Node's sheet is what it looks like, a copy only passes among people once its original is gone, and the bunker on Frampton Island is where the failed ones end up: bodies in briefs, like the man on the table.
 
 ## What would prove it
 
@@ -34,4 +37,6 @@ Add a row for or against, with your evidence.
 
 | Who | Date | For / against | Evidence (link to your own clip or a source) |
 |---|---|---|---|
+| A poster on r/GTAVIMystery | 2026-11-29 | For | Screenshots of the chat, Node's sheet of replicas and the bunker's bodies: [The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/) |
+| u/Bangchucker | 2026-11-29 | For (a wider reading) | Ties Node to the Hyde Island hunt and to Mutandis, in the comments of [The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/); no line in the game's readable text joins them |
 | | | | |

@@ -31,4 +31,7 @@ Add a row for or against, with your evidence.
 
 | Who | Date | For / against | Evidence (link to your own clip or a source) |
 |---|---|---|---|
+| u/Sea-Wrongdoer-104 | 2026-11-29 | For | Points out that SERA backwards is Ares, in the comments of [the helipad sign post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/) |
+| [A commenter](https://www.reddit.com/user/Bonus_mosher) | 2026-11-29 | For | The same point, in the same comments ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)) |
+| [A commenter](https://www.reddit.com/user/PM_ME_YOUR_QUEST_PLZ) | 2026-11-29 | Against | Reads SERA as simply the game's stand-in for NASA, in the same comments ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)) |
 | | | | |

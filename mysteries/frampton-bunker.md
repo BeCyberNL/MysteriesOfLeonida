@@ -34,6 +34,9 @@ THEORY: The Frampton Island bunker may be another Cold War installation alongsid
 |---|---|---|
 | Frampton Island bunker keypad takes `3612` and opens a dark staircase to an audio/visual scene. | LEAD | u7buy (commercial guide; needs independent video confirmation) |
 | Additional buried bunkers in northern Lummox County have no confirmed access keys yet. | LEAD | Community mapping |
+| Three of the bodies in the bunker have been named from screenshots: Dr. Merle, a man the poster ties to a moderator of the NoFlushers' forum, and a body that looks like Jason. The post also cites a water-plant email that mentions a clone numbered 01079. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
+| The body that looks like Jason cannot be damaged, while the other bodies can. | LEAD | The same post ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)) |
+| The bodies are replicas made by Andrew Node; see [The Four Horsemen](four-horsemen.md) for his sheet of replicas. | THEORY | The same post ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)) |
 
 ## Tested and rejected
 
@@ -43,6 +46,7 @@ THEORY: The Frampton Island bunker may be another Cold War installation alongsid
 
 - Where in-game is `3612` derived from (beyond the general mention of underground military maps)?
 - Are any other northern Lummox County bunkers enterable?
+- Who are the bodies? One post names three of them (LEAD). Wanted: a second player's own clip of the faces, and of the body that takes no damage.
 
 ## World checks (Leonida Anomalies Archive)
 
