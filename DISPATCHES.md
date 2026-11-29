@@ -2,6 +2,12 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: A prepper's bunker unlocks hurricanes, and a hitman gets into your car ([file](claims/other.md))
+
+A sweep of all eight beats added five finds and moved three. New in [other claims](claims/other.md): Freddie's bunker on Lake Leonida, a hidden two-visit job that switches on hurricanes in free roam (row 44, CONFIRMED on three players' clips and the game's own lines about being stuck in a survivalist's bunker), and the backyard wrestling match against the Gentrifier in Hamlet, which pays out a Luchador Mask (row 45, CONFIRMED). As LEADs: a cup in a storage unit that gets you dropped from a helicopter (row 46), a hilltop campsite with a glowing van and a phone video that cuts out (row 47), and a huge skeleton on the seabed off Mariana County (row 48).
+
+In [Crossovers](mysteries/pop-culture-and-crossovers.md) a new entry is CONFIRMED: a man in a dark suit who climbs into your car in Vice City, makes you run a red light and has you drive him to Harborside Park, read as the hitman from *Collateral*. Two players show it and the game has his lines for both Jason and Lucia. The clown in the lift moves from LEAD to CONFIRMED on two writers' own visits, and so do the turtles by Lake Tallaloko, now in two players' posts and two guides. Two older rows got harder to read rather than easier: a second guide says the Kraken is a metal structure and not a creature (row 35), and a guide puts Nancy's tower hut in Manifest Canyon with a code on a monitor, against the two players' Mount Kalaga (row 14, now CONFLICTING). Tootsie the cow has her second, third and fourth player.
+
 ## 2026-11-29: The bunker code is yours alone, and the Mario block is confirmed ([file](mysteries/south-point-bunker.md))
 
 A pass over the open leads with one new first-hand guide site (Hold To Reset) and several players' clips moved five things. In [the South Point bunker](mysteries/south-point-bunker.md) the keypad code is settled (CONFIRMED): two first-person accounts agree that you read it by counting the lines above the keypad in the dream and that every playthrough gets its own, which is why `2134`, `2314`, `2341` and now `2143` were all reported. The second planet in the dream has a second account too and is CONFIRMED; nobody knows what the blue world is.
