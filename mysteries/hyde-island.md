@@ -16,7 +16,7 @@ Landing on Hyde Island north of Lummox County (or triggering a mainland couch-lo
 
 Exploring **Hyde Island** across the Moreau River (or helping a woman load a couch into a truck on the mainland) triggers an ambush where the protagonist is struck by a tranquilizer dart and wakes up inside a shipping container wearing an explosive collar. Players must scavenge limited supplies, evade or eliminate tracking dogs and a sniper hunter, and escape the island.
 
-Surviving the hunt rewards roughly **$15,000–$30,000** in cash and the unique **Island Poacher FF-50** sniper rifle variant.
+Surviving the hunt rewards a cash payout and the unique **Island Poacher FF-50** sniper rifle variant. The guides differ on the amount (see Community reports).
 
 ### How to see it
 
@@ -32,6 +32,12 @@ An homage to *Hard Target*, *Saw*, and Rockstar's own *Manhunt*.
 | Report | Grade | From |
 |---|---|---|
 | Tranquilizer ambush leads to explosive-collar survival hunt on Hyde Island, awarding cash and Island Poacher FF-50. | CONFIRMED | PowerPyx / GameSpot / Rock Paper Shotgun |
+| The hunt ends at a boathouse: once the hunter is down, go to the marked boathouse, step onto the boat and take the bag on the seat to get your gear and the money back. The game shows three objectives in turn: survive, go to the boathouse, retrieve gear. | CONFIRMED | Gage's own walkthrough for [PowerPyx](https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/) (2026-11-23), plus the game's own lines (see World checks); [Dexerto](https://www.dexerto.com/wikis/gta-6/easter-eggs/hyde-island-hunt-easter-egg-manhuntsaw/) agrees |
+| The rifle is not handed over at the end: it has to be picked up from the hunter's body before you leave the island. | LEAD | [PowerPyx](https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/) (own walkthrough); Dexerto says the same but shows no play of its own |
+| The hunt itself: one dog and one armoured man with a sniper rifle and green night-vision goggles. Lit spots hold the weapons: a pistol with two bullets straight ahead, a shotgun on a stack of containers to the north-west, ammunition and an adrenaline shot to the south. A shotgun blast to the legs knocks the hunter down. | LEAD | [PowerPyx](https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/) (own walkthrough, 2026-11-23) |
+| Dying does not end it for good: you wake on the mainland and can start again by going back to the island. The couch encounter that also leads here is a random event in Vice City. | LEAD | [PowerPyx](https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/); one source |
+| Before the container opens, a figure speaks through an old television and counts down ten seconds. Swimming away or crossing the fence does not work, because the collar stays live during the hunt. | LEAD | [Dexerto](https://www.dexerto.com/wikis/gta-6/easter-eggs/hyde-island-hunt-easter-egg-manhuntsaw/); a guide that shows no play of its own |
+| The payout. PowerPyx gives $30,000, half paid into the banking app and half in cash. Dexerto gives a range of $20,000 to $30,000. This file earlier said $15,000 to $30,000, which may be the two halves read as a range. | CONFLICTING | [PowerPyx](https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/) against [Dexerto](https://www.dexerto.com/wikis/gta-6/easter-eggs/hyde-island-hunt-easter-egg-manhuntsaw/) |
 
 ## Tested and rejected
 
@@ -39,7 +45,8 @@ An homage to *Hard Target*, *Saw*, and Rockstar's own *Manhunt*.
 
 ## Open questions
 
-- None; the encounter and rewards are complete.
+- How much does the hunt pay? The guides give $30,000 in two halves, or $20,000 to $30,000. Wanted: a player's clip of the bag on the boat with the amounts on screen.
+- Who is the voice on the television, and does the hunter have a name? The encounter itself is complete.
 
 ## World checks (Leonida Anomalies Archive)
 
@@ -48,6 +55,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The reward | The Island Poacher FF-50 Sniper exists as an item | CONFIRMED |
+| The boathouse | The game has a spoken line that puts a boathouse on the island's western shore, where you get your belongings and a cash prize back, and the objectives to go to the boathouse and to retrieve gear. The line names no amount | CONFIRMED (the lines) |
 
 ## Confirmations
 

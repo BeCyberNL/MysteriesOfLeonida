@@ -2,6 +2,12 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: Hyde Island's boathouse is confirmed, and the guides disagree on the payout ([file](mysteries/hyde-island.md))
+
+A pass over the guide sites turned up no new mystery, but it sharpened four files. On [Hyde Island](mysteries/hyde-island.md) the ending is now CONFIRMED: PowerPyx's own walkthrough and the game's lines agree that the hunt ends at a boathouse, where a bag on a boat gives back your gear and the money. The amount is CONFLICTING: PowerPyx says $30,000 in two halves, Dexerto $20,000 to $30,000. That the rifle must be taken from the hunter's body, the television voice and the restart after dying are LEADs.
+
+Smaller LEADs: the abduction near Port Gellhorn only starts when you come alone ([South Point](mysteries/south-point-bunker.md)); the fog after the Crosstown stairwell lifts when the hotel safe is opened ([the seal](mysteries/the-seal.md)); and a second guide names the building of the clown in the lift ([Crossovers](mysteries/pop-culture-and-crossovers.md), still a LEAD).
+
 ## 2026-11-29: Project Remus, the craft over the radar base, and the SOS island is confirmed ([file](mysteries/frampton-bunker.md))
 
 A computer screen in a building on Gloriana Key shows a sewage company's terminal for something called Project Remus: figures for replacements, a flush override, and three treatment plants, one of them called Frampton. The Leonida Anomalies Archive read it from the game world; none of its words is in the game's spoken or written text, and no player has reported the screen yet, so it is a LEAD in [The Frampton Island bunker](mysteries/frampton-bunker.md). That it is Andrew Node's cloning at work (Remus being the twin of Romulus) is a THEORY, added to [the clone theory](theories/the-clone-on-the-table.md). Wanted: a screenshot of the terminal, and where exactly it stands.
