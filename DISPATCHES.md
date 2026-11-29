@@ -2,6 +2,12 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: Five leads get their second source ([file](claims/other.md))
+
+A pass over the open leads in [the other claims](claims/other.md), looking for a second source and a match in the game's text. Five rows move from LEAD to CONFIRMED. The Capri police cage: surrender at one or two stars and you wake in a cage in a garage; three guides and two players' clips agree, and the game's text has the cage keys and the police shotgun that waits in the boot outside ([GameRant](https://gamerant.com/gta-6-capri-cops-secret-mission-cell-keys/)). The sewage plant mission with Dr. Merle: a second walkthrough matches the first step for step, and the game's text has the code, his question at the diner and the lie told to the plant's workers ([GTA Base](https://www.gtabase.com/gta-6/strangers/the-final-flush)); the two guides place the plant differently, Hamlet or Gloriana Key. The Port Gellhorn devil: four guides agree on the garage, the van, the fire and the boss, and the game's text has the two men, the throne and the rewards by name; the hours differ by guide. The merman in the Shoeless Keys and the pet cemetery at Grayson each have a writer who was there themselves ([merman](https://gamerant.com/gta-6-merman-easter-egg-spray-water-choice-location/), [cemetery](https://gamerant.com/gta-6-black-ghost-cat-grayson-pet-cemetery-sematary-easter-egg/)).
+
+Still LEADs after the same search: the SOS island (clip titles only), the hut on Mount Kalaga, the cracked globe in Manifest Canyon and the Moreau Tower rows. Nothing new was found for them.
+
 ## 2026-11-29: A correction on the cabin carvings, and a man who wants to be taken ([file](mysteries/four-horsemen.md))
 
 A correction first. Earlier today we graded "the carvings are the cabins' initials" CONFIRMED before every carving had been read. Now they have been. L and V at Lake View, F at Forest Fern and C at Creaking Pine stand (CONFIRMED). W and W at Woodland Whisper is CONFLICTING: a players' screenshot shows two glyphs alike, and in the game world we read two different ones. Creaking Pine's P was not found, and Angler's Retreat and Evergreen show no carving we can read (NOT CONFIRMED). The initials rule itself is a THEORY with three clear matches ([The Four Horsemen](mysteries/four-horsemen.md), [The glyphs are letters](theories/glyphs-are-letters.md)).
