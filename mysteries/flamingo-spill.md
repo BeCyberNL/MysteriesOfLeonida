@@ -41,6 +41,10 @@ The flock on Featherstone is not alone.
 
 Places: A second wreck ([map](https://theleonidasecrets.com/#r=place%3Afl-leonard)), The burning container ([map](https://theleonidasecrets.com/#r=place%3Afl-belpoint)), The flamingo warehouse ([map](https://theleonidasecrets.com/#r=place%3Afl-salton)), Flamingo damage ([map](https://theleonidasecrets.com/#r=place%3Afl-milezero))
 
+### Whose cargo
+
+Three of the containers on the beach carry the name Bilgeco, Giorgio Gallo's shipping company. Leonida's news is full of it: twenty tons of cocaine found on a Bilgeco container ship, its fleet impounded, and Gallo summoned to explain himself to the Senate (CONFIRMED). Our reading (THEORY): the freighter on Featherstone was one of Gallo's, and the flamingos were how the cocaine travelled. Gallo is one of the masked guests in the Four Horsemen's film.
+
 ### Nearby
 
 Two hundred and fifty metres south of the flock lie pieces of a rocket that exploded after launch. They belong to another file.
@@ -61,6 +65,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | Cocaine flamingos | A flamingo made to hold cocaine exists. The game places it itself, so the guides' count of 125 cannot be read from the map | CONFIRMED (object) |
 | The cheat | Inflatable Flamingo exists as an item name | CONFIRMED |
 | The Featherstone spill | 444 lawn flamingos around a wrecked freighter, 64 containers, rigging, life rings and three lockboxes | CONFIRMED |
+| Bilgeco containers | Three in the Featherstone wreck; none at the Leonard County wreck or the Belpoint fire. Bilgeco is Gallo's company, with a cocaine scandal in the news | CONFIRMED |
 
 ## Confirmations
 

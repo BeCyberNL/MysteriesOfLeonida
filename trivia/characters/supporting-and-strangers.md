@@ -10,7 +10,9 @@
 - **Andy** *(Mallory Wu)*, **Billy** *(Spenser Granese)*, and **Dr. Merle:** Strangers & Freaks contacts.
 - **Boobie Ike & Real Dimez:** Music/nightlife figures tied to *Only Raw Records*.
 - **Abraham Gonzalez, Andrés de León, Benedict Halifax:** High-society clients and officials.
-- **Donatello Lambrini, Gil Reynolds, Dante Fresh:** Known Leonida figures identified among the masked guests in the Evergreen film.
+- **Donatello Lambrini, Gil Reynolds:** Known Leonida figures identified among the masked guests in the Evergreen film. Lambrini is an award-winning actor who runs a studio and is seen with very young partners; Reynolds runs the porn studio Booty Bang and keeps young with dolphin blood.
+- **Dante Fresh:** Mo Money Music; mansion parties called celebrity orgies and talk of his private tapes. Once named as a masked guest, now replaced by Morris (Dante appears unmasked).
+- **Morris:** The sixth masked guest, known only from game data (BROTHCARROT, Bars [SM0D]).
 - **Stefan Haggard:** Camper mentioned on bulletin boards livestreaming a myth hunt on peaks.
 - **Moses:** Side-quest contact for the `2727` Grayson garage Declasse Vamos job.
 - **Yasmani:** Fence in Little Cuba / Vice City who buys high-value jewellery.

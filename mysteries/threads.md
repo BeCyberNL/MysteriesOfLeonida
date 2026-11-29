@@ -27,6 +27,7 @@ The four places of the monument's riddle carry one alphabet of glyphs, carved in
 | Evergreen | The film | The projector in the room plays it | WIRED |
 | The film | The hard drive | Its guests are the people the drive is dirt on; Leonida jokes about a snuff video with the senator's name on it | WIRED |
 | The ley-line map | The riddle | The riddle is posted word for word under the map, and two of its lines cross at the bell | WIRED |
+| The flamingo spill | The Four Horsemen | Three Bilgeco containers in the wreck; Bilgeco is Giorgio Gallo's company, and Gallo is a masked guest | WIRED |
 
 Places: Monument of Leonidan Supremacy ([map](https://theleonidasecrets.com/#r=place%3Amonument)), Evergreen ([map](https://theleonidasecrets.com/#r=place%3Aevergreen)), The party ([map](https://theleonidasecrets.com/#r=place%3Aparty-cabin)), The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=place%3Agallo-stallion))
 
@@ -68,6 +69,7 @@ These share a theme with the Four Horsemen, and with each other. We found no mar
 | The resort fountain | The riddle's places | Its dark lines point at them; that happens by chance about once in thirty tries | ECHO |
 | SERA | The Four Horsemen | SERA backwards is ARES, father of the riddle's four emblems; two of them name the moons of Mars | ECHO |
 | Facility 1 | The craft over the Grassrivers | The station's back room is drawn full of aliens and a domed craft | ECHO |
+| The ritual room | Andrew Node's clones | A circle that wants to stay young, a rite that needs pain, and a billionaire accused of making copies of people | ECHO |
 
 ### Cut
 

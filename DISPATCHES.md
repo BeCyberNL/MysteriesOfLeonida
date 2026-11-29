@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: The clone, Gallo's flamingos and the confession
+
+A sweep of the game's text for the masked circle: Leonida's NoFlushers accuse Andrew Node of cloning people, and in the club's chat Zanda Burg asks for a copy of himself, so the man on the table may be Burg's clone ([Four Horsemen](mysteries/four-horsemen.md), THEORY). Three Bilgeco containers in the Featherstone wreck tie the cocaine flamingos to Giorgio Gallo ([Flamingo spill](mysteries/flamingo-spill.md)). José Bermúdez confesses to killing President Russo ([Project Rumba](mysteries/project-rumba.md)). Not in the text at all: Zanda Burg, Burg Industries, Marcus Fielding and Morris.
+
 ## 2026-11-29: Six masks, six names ([file](mysteries/four-horsemen.md))
 
 BROTHCARROT matched the masked guests in the ritual-room film to people in the slides, and Bars [SM0D] confirmed the set from game data: Andrew Node, Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds and a man called Morris. Camila is known by her gold bangles. Morris replaces Dante Fresh in the earlier list: Dante appears unmasked at the parties, and the two are different men in the game.

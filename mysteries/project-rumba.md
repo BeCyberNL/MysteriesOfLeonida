@@ -58,6 +58,8 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The OBSESS photo | A photo of a bunker hatch exists that the game hands out; it is not placed on the map | CONFIRMED |
 | Under the Big Pine hatch | About 80 CCTV monitors, rows of old chairs, four reclining chairs made for drug trips, and gun cases: the conditioning room | CONFIRMED |
 | The Ridgway | The armoured vehicle exists in the game | CONFIRMED |
+| Bermúdez's confession | In the game's text he says he killed President Russo, and asks who would believe him if he said the IAA did it | CONFIRMED |
+| Bunker photos | Photos the player posts from the bunkers draw comments that Russo is in there, and that his soul was sucked out of him | CONFIRMED |
 
 ## Confirmations
 

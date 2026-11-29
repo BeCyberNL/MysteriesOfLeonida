@@ -115,6 +115,14 @@ The film runs thirty-five and a half seconds, without sound.
 
 Places: The party ([map](https://theleonidasecrets.com/#r=place%3Aparty-cabin))
 
+### Who the guests are
+
+Read what Leonida says about the six, and a pattern shows. Gil Reynolds runs a porn studio, and the news says he keeps his skin young with dolphin blood. Dante Fresh, named before Morris, throws mansion parties people call celebrity orgies, and there is talk of his private tapes. Donatello Lambrini is an award-winning actor who runs a studio and is seen with very young partners. Giorgio Gallo chairs a shipping company whose ship was caught with twenty tons of cocaine. Camila Fuentes is a senator, in the Senate that decides whether those ships stay impounded. Andrew Node is a billionaire half of Leonida believes is cloning people (all CONFIRMED as lines in the game's text).
+
+### Who is on the table? (THEORY)
+
+Leonida has a whole movement against Andrew Node, the NoFlushers, led by a Dr. Merle: they say Node harvests DNA at the sewage plant and makes clones of people (CONFIRMED, game text). In the club's chat, as players have shown it, Node asks Zanda Burg for a hit piece against the NoFlushers, and Burg's price is a copy of himself, "same as before": the last one has no soul, and it has to feel pain, for longevity (players' screenshots). So the man on the table may be Zanda Burg's clone, made by Node and hurt in the rite that keeps the circle young. Every piece is in the game; the joining is a theory.
+
 ### The circle
 
 A reader paused the film at a pool party, in daylight, and marked two faces: Giorgio Gallo, and Senator Camila Fuentes.
@@ -191,6 +199,9 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | A keypad near the monument | A lone keypad on a farm building at the foot of the hill, about 300 m south of the monument. Untested with 6834 | LEAD |
 | Other gold knives | A gold sacrificial knife and a gold ceremonial cup exist as treasure the game hands out. They are not the Tallaloko Knife | CONFIRMED (objects) |
 | The masked guests | Camila Fuentes, Donatello Lambrini and Morris are characters with faces of their own; Gil Reynolds and Andrew Node are named in the game's text; Morris and Dante Fresh are two different men. The hare masks themselves are not readable to us | PARTLY CONFIRMED |
+| The cloning storyline | Dr. Merle's NoFlushers accuse Andrew Node of harvesting DNA and making clones; a post calls Fuentes a corruption queen in league with Node | CONFIRMED |
+| The club's chat | Not in the game's readable text (drawn on screen or built by scripts); known from players' screenshots | LEAD |
+| Burg and Fielding's emails | Not in the readable text either: Zanda Burg, Burg Industries and Marcus Fielding have no lines | NOT CONFIRMED (in text) |
 
 ## Confirmations
 
