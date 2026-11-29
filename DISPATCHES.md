@@ -2,6 +2,12 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: The bunker code is yours alone, and the Mario block is confirmed ([file](mysteries/south-point-bunker.md))
+
+A pass over the open leads with one new first-hand guide site (Hold To Reset) and several players' clips moved five things. In [the South Point bunker](mysteries/south-point-bunker.md) the keypad code is settled (CONFIRMED): two first-person accounts agree that you read it by counting the lines above the keypad in the dream and that every playthrough gets its own, which is why `2134`, `2314`, `2341` and now `2143` were all reported. The second planet in the dream has a second account too and is CONFIRMED; nobody knows what the blue world is.
+
+In [Crossovers](mysteries/pop-culture-and-crossovers.md) the floating block that drops a J cap and an L cap is CONFIRMED on three players' clips (Postmode, Jackknife Finnegan, Ben-Gun) and one guide's own run, and its place is settled: the ruined Lawton Co. Paper Mill south-east of Moreau. The egg thrown from the radio mast has a second account of the windscreen ending. On [Hyde Island](mysteries/hyde-island.md) the hunt's details, the rifle on the hunter's body and the restart after dying are CONFIRMED on two own walkthroughs; the payout stays CONFLICTING, with a third figure of $20,000. And the Experimental Drug in the radar base lab does raise maximum Health for good ([other claims](claims/other.md), row 29, LEAD to CONFIRMED: Zady Nite's own run, Hold To Reset and a clip by 100% Guides).
+
 ## 2026-11-29: The ghost woman in your car is confirmed, and a voice in the sewer knows your name ([file](claims/other.md))
 
 A first-hand guide and the game's own lines now agree on the ghost woman players call La Llorona ([other claims](claims/other.md), row 40, CONFIRMED): alone on the northern back roads between 01:00 and 04:00 the engine dies, she crawls onto the car, and the car stays haunted afterwards. The game's text holds more than anyone has shown: a trapped voice, lights that switch themselves on, and a line about the car being set on fire.
