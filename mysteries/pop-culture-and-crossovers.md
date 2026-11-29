@@ -57,6 +57,7 @@ THEORY: *The Cowboy's Prayer is to Die Young* fuels debate over whether *Red Dea
 
 - The Hollow Earth stand (CONFIRMED as a place): what does Lucia say there, does Jason react too, and does the Hollow Earth Society lead anywhere?
 - The listed homages in the write-up are confirmed in-world. The film car on Vespucci Island is answered (CONFIRMED, 2026-11-29): a second player shows it, and the game calls it a '97 Penumbra FF. Open: is it always in that garage?
+- The Leonida Lovebirds' shed in Bonanza: the game has a secret barn door at Bonanza with a scrap of a book, grouped with a secret at a chimney that nobody has found ([Six secrets nobody has found yet](unfound-secrets.md), LEAD). Is the shed that barn door, and where is the chimney?
 - The egg on the radio mast (LEAD): is it the Bluegrass Radio Mast, and can a second player show the climb and the cutscene?
 - The Mount Chiliad talk (LEAD): which bar, which mission, and does every player hear it? A clip with the subtitles on would settle it.
 - The *Scarface* hotel room (CONFIRMED): which hotel is it by its in-game name, and does the scene play for both characters?

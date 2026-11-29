@@ -105,6 +105,7 @@ Theories about this file: [The glyphs are letters as much as digits](../theories
 - What are the three red lights the tower's transmitter faces?
 - Does the burnt tower tie to the Four Horsemen at all?
 - What do the other crossings of the lines mark?
+- The meteor shower on the slopes of Mount Kalaga: the game groups it with a secret nobody has found, a scene called "lobster shack man" ([Six secrets nobody has found yet](unfound-secrets.md), LEAD). Does the shower lead to him?
 
 ## World checks (Leonida Anomalies Archive)
 
