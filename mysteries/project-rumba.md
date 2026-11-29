@@ -12,6 +12,7 @@ A hidden conspiracy chain starting with Jose Bermudez in Downtown Vice City lead
 | Little Cuba apartment | Little Cuba, Vice City | CONFIRMED | A salmon-coloured building on NW 4th Avenue holding blueprints, audio recordings and photos pointing to the bunkers. | — |
 | Sharktooth Island bunker | Sharktooth Island, Leonard County | CONFIRMED | Bunker door takes code `010317`. Inside, safe code `2975` holds Russo's 1922 Pistol and a photo marked `OBSESS` on the back. | — |
 | Big Pine IAA Black Site | Big Pine, North Mariana County | CONFIRMED | Tree-mounted keypad takes `085355` (`OBSESS`). Holds the Cold War 5.56 rifle, a respawning Hauners Ridgway tank, and the Project Rumba conditioning room. | — |
+| The conditioning program | Inside the Big Pine black site | CONFIRMED | A chair facing a monitor starts a looping facility that exists in two times. Its control-room keypad takes `090607`; the computer there takes the password `President Russo 0612`. | — |
 
 ## Write-up
 
@@ -28,6 +29,16 @@ Converting `OBSESS` into calculator digits gives **`085355`**, which unlocks the
 3. Enter `010317` at the Sharktooth Island bunker and open its safe with `2975`.
 4. Enter `085355` on the tree-mounted keypad behind the sealed hangar west of Big Pine, restore power, then press the red button in the control room and sit in the chair in the newly opened hallway room.
 
+### Inside the program
+
+Players have now walked the conditioning sequence to its end. After the second bunker is open, the other button on its door terminal opens a corridor to a chair facing a monitor. Sitting down drops Jason into a facility that loops: a reception with a clock, red telephones that ring, and a control room. Setting the reception clock switches the place between an intact version and a ruined one. The calls on the red phones give what the locks need: three batch numbers (9, 6 and 7) make the control-room keypad code `090607`, and a subject name with a file number makes the computer password `President Russo 0612`, typed with the space. On the computer the program offers two choices, one after the other: first find the source, then break the cycle.
+
+<details><summary>Spoiler: how the loop ends</summary>
+
+The loop breaks when the player takes a pistol from under a photo in the later version of the lab, goes back, and shoots former President Russo as he runs down a corridor, before he gets away. The player wakes with a lasting Focus increase, a new tattoo, and a pistol called the Brainwasher 1922 lying next to the television.
+
+</details>
+
 ### What it might mean
 
 THEORY: Project Rumba ties President Russo's 1965 assassination to an MKUltra-style conditioning programme and, via the *Chiliad '62* photograph, to Leonida's wider alien-coverup lore.
@@ -38,6 +49,7 @@ THEORY: Project Rumba ties President Russo's 1965 assassination to an MKUltra-st
 |---|---|---|
 | `010317` opens Sharktooth Island bunker; `2975` opens its safe for Russo's 1922 Pistol and `OBSESS` clue. | CONFIRMED | GameSpot / ShowGamer / YouTube |
 | `085355` opens the Big Pine hatch for the Cold War 5.56, Ridgway tank, and Project Rumba room. | CONFIRMED | GameSpot / Beebom / YouTube |
+| The conditioning program inside the Big Pine site can be finished: reception clock, red phones, keypad `090607`, password `President Russo 0612`, then the two choices on the computer. Reward: a lasting Focus increase, a tattoo and the Brainwasher 1922 pistol. Shown on video 2026-11-22 by three players independently. | CONFIRMED | [Robbin Rams](https://www.youtube.com/watch?v=vS-4jNTQOuo), [男巫Brian](https://www.youtube.com/watch?v=7I71RaW8R5k), [xGarbett](https://x.com/xGarbett/status/2124355284793487369); steps as written up by [The Click](https://www.theclick.gg/gta-6-secret-bunker-codes/) and [ViceCityDB](https://vicecitydb.org/secrets/presidents-bunker-brainwashing-program) |
 
 ## Tested and rejected
 
@@ -61,7 +73,11 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | Under the Big Pine hatch | About 80 CCTV monitors, rows of old chairs, four reclining chairs made for drug trips, and gun cases: the conditioning room | CONFIRMED |
 | The Ridgway | The armoured vehicle exists in the game | CONFIRMED |
 | Bermúdez's confession | In the game's text he says he killed President Russo, and asks who would believe him if he said the IAA did it | CONFIRMED |
+| The program's two choices | The game's text holds both lines the computer shows, in capitals: find the source, and break the cycle | CONFIRMED |
+| The reward pistol | The Brainwasher 1922 exists as an item | CONFIRMED |
+| The file number | A line that is only the four digits 0612 exists in the game's text | CONFIRMED |
 | Bunker photos | Photos the player posts from the bunkers draw comments that Russo is in there, and that his soul was sucked out of him | CONFIRMED |
+| Keypad `090607` | The digits are not in the game's readable text; keypad codes usually are not | NOT CONFIRMED |
 
 ## Confirmations
 

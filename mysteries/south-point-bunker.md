@@ -35,6 +35,8 @@ This solves where the game's "NHI escape protocol" evacuation announcements play
 | Report | Grade | From |
 |---|---|---|
 | Keypad `2134` and panel `4, 3, 4, 3, 1` unlock Subject NHI-01 and trigger the "NHI escape protocol" escape sequence. | CONFIRMED | RetroBroker / GameSpot / GTA6Heists |
+| The abduction itself: on the rural roads east of Port Gellhorn, near the Starlet Motel, a car with flickering lights marks a trail to a clearing where a craft is lifting someone. Help her, walk back to her car, and the craft takes the player, who wakes three days later. From Chapter 2, at night, as Jason or Lucia; the car is not always there. First reported 2026-11-18. | CONFIRMED | [@nfxce_](https://x.com/nfxce_/status/2123181628415430991) (first report), [Dan Allen Gaming](https://www.youtube.com/watch?v=72Lakfd7q4E) (clip), [ViceCityDB](https://vicecitydb.org/secrets/ufo-abduction-the-truth-is-out-there) |
+| A second planet in the dream: in the room with the solar system, past the room of eggs, a large planet shows on the far left only when you walk up to it. Touching it instead of Earth plays a separate scene, a trip through space to a blue world. Reported 2026-11-25 on r/GTA by u/Good-Performance-725; ViceCityDB lists two more players who reproduced it. Their posts could not be read from here. | LEAD | [ViceCityDB](https://vicecitydb.org/secrets/alien-dream-hidden-planet) |
 
 ## Tested and rejected
 
@@ -43,6 +45,7 @@ This solves where the game's "NHI escape protocol" evacuation announcements play
 ## Open questions
 
 - Does the South Point Airfield bunker share any direct link with Facility 1 or the Wild Hog Point mural?
+- What is the blue world the second planet in the dream shows, and does the scene play only once?
 
 ## World checks (Leonida Anomalies Archive)
 

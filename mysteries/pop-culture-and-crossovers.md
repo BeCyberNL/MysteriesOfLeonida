@@ -39,6 +39,8 @@ THEORY: *The Cowboy's Prayer is to Die Young* fuels debate over whether *Red Dea
 |---|---|---|
 | Trinity Apartments (*Dexter*) and *The Cowboy's Prayer is to Die Young* (*RDR2*) confirmed in-game. | CONFIRMED | IGN / GameSpot / Rock Paper Shotgun / Red Bull |
 | A car read as a nod to the first *The Fast and the Furious* film (the green coupe Paul Walker's character drives) is parked in the garage of a villa near the middle of Vespucci Island, in the Rialto Islands. Steps given: open the side door next to the garage, unlock the car, cut the alarm on the garage wall before driving off. Reported 2026-11-19 with the writer's own screenshots. The guide uses the real car's name and does not give the name the game shows. | LEAD | Brent Koepp, [Vice](https://www.vice.com/en/article/gta-6-paul-walker-mitsubishi-eclipse-location/) |
+| A literal Easter egg: a bird's nest full of eggs sits at the top of a very tall radio mast. Take an egg, throw it off the edge, and a short cutscene follows the egg down onto a car's windscreen. The climb takes about seven minutes. X user xGarbett's clip is relayed by IBTimes UK (2026-11-19) without a link or a tower name; the GTA Wiki names the tower as the Bluegrass Radio Mast. | LEAD | xGarbett, via [IBTimes UK](https://www.ibtimes.co.uk/gta-6-player-discovers-literal-easter-egg-leonida-1833342); place from the [GTA Wiki](https://gta.wiki/w/Bluegrass_Radio_Mast) |
+| Passers-by talk about Mount Chiliad: early in the story, when Donnie sends Jason to meet him and Brian at a bar, people near the bar can be heard talking about strange things on Mount Chiliad, with a bunker under the mountain that holds jetpacks and eggs. Posted on r/GTA6 by u/Tr1angleChoke; a second player, u/SprungVenus, says they heard it too. Relayed 2026-11-20; the article's writer did not hear it himself, and the bar is not named. | LEAD | u/Tr1angleChoke, via Richard Breslin, [GAMINGbible](https://www.gamingbible.com/news/gta-6-gta-5-mount-chiliad-mystery-easter-egg-802897-20261120) |
 
 ## Tested and rejected
 
@@ -47,6 +49,8 @@ THEORY: *The Cowboy's Prayer is to Die Young* fuels debate over whether *Red Dea
 ## Open questions
 
 - The listed homages in the write-up are confirmed in-world. Open: the film car on Vespucci Island (LEAD). What does the game call it, is it always in that garage, and can a second player show it?
+- The egg on the radio mast (LEAD): is it the Bluegrass Radio Mast, and can a second player show the climb and the cutscene?
+- The Mount Chiliad talk (LEAD): which bar, which mission, and does every player hear it? A clip with the subtitles on would settle it.
 
 ## World checks (Leonida Anomalies Archive)
 
@@ -55,6 +59,8 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The book | Cowboy's Prayer exists as an item | CONFIRMED |
+| The egg on the radio mast | The game's readable text has no line about a nest egg or a thrown egg, and no radio mast by that name; its egg lines belong to a guarded-egg event | NOT CONFIRMED |
+| The Mount Chiliad talk | The only Mount Chiliad line found in the game's readable text is a social post by a survivalist remembering the mountain. No line about a bunker, jetpacks and eggs under it was found; street talk may not be in the text we can read | NOT CONFIRMED |
 | The film car on Vespucci Island | The game's readable text does not use the real car's name anywhere, so the car must carry another name in the game. Not found by name; the garage itself was not checked. | NOT CONFIRMED |
 
 ## Confirmations

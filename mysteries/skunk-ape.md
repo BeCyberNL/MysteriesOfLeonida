@@ -34,6 +34,7 @@ THEORY: The Skunk Ape continues Rockstar's tradition of Bigfoot/Sasquatch crypti
 |---|---|---|
 | Flyers, smartphone articles, and crashed-plane trail lead to Skunk Ape ("Mr. Mangrove") encounters in the Grassrivers. | CONFIRMED | r/GTA6 / Red Bull |
 | Bulletin board mentions camper Stefan Haggard livestreaming a myth hunt on peaks. | LEAD | r/GTA6 |
+| The Skunk Ape is a hunt in several stages with a cryptid investigator called Kirk: spores and pollen that knock you out, effigies hidden in the swamp, a mutated boar, a nest and night trips, a helicopter chase with tranquilizers, and an ending where the player chooses whether to shoot the creature or the investigator. Summary published 2026-11-19; it relays a walkthrough by The Big Lead and names no places. | LEAD | Matt Konopka, [Dread Central](https://www.dreadcentral.com/news/598338/gta-vi-has-a-full-blown-bigfoot-horror-mystery-hidden-in-its-swamps/) |
 
 ## Tested and rejected
 
@@ -42,7 +43,7 @@ THEORY: The Skunk Ape continues Rockstar's tradition of Bigfoot/Sasquatch crypti
 ## Open questions
 
 - Can Stefan Haggard or his campsite be found on Mount Kalaga or another peak?
-- Is there a second trigger after the initial Mr. Mangrove encounter?
+- Is there a second trigger after the initial Mr. Mangrove encounter? Answered in part (LEAD, Dread Central): the first encounter opens a hunt in stages with an investigator called Kirk. Still open: where each stage starts, and what each ending gives.
 
 ## World checks (Leonida Anomalies Archive)
 
@@ -51,6 +52,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | Mr. Mangrove | A character with his own outfit and dozens of lines; passers-by shout about skunk ape sightings | CONFIRMED |
+| Kirk and the hunt | The game's text has an objective to return to Kirk, objectives to inspect an effigy, and lines about the creature's spores clinging to the player. A man says everyone will shut up once he brings in Mr. Mangrove | CONFIRMED |
 
 ## Confirmations
 

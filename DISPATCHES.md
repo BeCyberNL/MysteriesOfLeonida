@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: Inside the conditioning program, and eight more reports ([file](mysteries/project-rumba.md))
+
+A wide sweep of guides, wikis and finders' clips. The conditioning program under Big Pine can be finished: three players show the reception clock, the red phones, keypad `090607` and the computer password on video, and the game's text holds the program's two choices and its reward pistol ([Project Rumba](mysteries/project-rumba.md), CONFIRMED). The Skunk Ape turns out to be a hunt in stages with an investigator called Kirk ([Skunk Ape](mysteries/skunk-ape.md), LEAD from Dread Central; the game's text agrees on Kirk, the effigies and the spores). A second planet in the abduction dream leads to a blue world ([South Point](mysteries/south-point-bunker.md), LEAD). New in [Crossovers](mysteries/pop-culture-and-crossovers.md): an egg thrown from a radio mast, now with a place (LEAD), and passers-by talking about Mount Chiliad (LEAD). New in [other claims](claims/other.md): the Immortal Man of Key Lento, the cell tower caller who knows Jason's name, the woman on the bonnet near Grayson and Cool Dog (all CONFIRMED by finders' clips or a first-hand account), and the Capri pentagram (LEAD). Wanted: places for the Skunk Ape stages, and a clip of the Mount Chiliad talk.
+
 ## 2026-11-29: A film car on Vespucci Island ([file](mysteries/pop-culture-and-crossovers.md))
 
 Vice's Brent Koepp reports, with his own screenshots, a car in a villa garage near the middle of Vespucci Island that he reads as a nod to the first *The Fast and the Furious* film ([Crossovers](mysteries/pop-culture-and-crossovers.md), LEAD, via [Vice](https://www.vice.com/en/article/gta-6-paul-walker-mitsubishi-eclipse-location/)). The guide uses the real car's name; the game's readable text does not, so the name the game shows is still open. Wanted: a second player's clip of the garage and the car's name on screen.
