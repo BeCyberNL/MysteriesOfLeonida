@@ -9,18 +9,20 @@ The glyphs stand for letters as well as digits, and stacked glyphs spell words.
 | Piece | Grade | Where |
 |---|---|---|
 | The bell tower's stones show several glyphs drawn on top of each other | CONFIRMED | The world |
-| The carvings on four cabins at Lake Tallaloko are the cabins' initials: L V, W W, C P, F F | CONFIRMED | A community map, checked in the world ([The Four Horsemen](../mysteries/four-horsemen.md)) |
+| Three cabins at Lake Tallaloko carry their initials in the community's key: L and V at Lake View, F at Forest Fern, C at Creaking Pine | CONFIRMED | A community map; every carving read in the world ([The Four Horsemen](../mysteries/four-horsemen.md)) |
 | The ritual banner and the Tallaloko Knife carry the same four glyphs in the same order | CONFIRMED | The world |
 | The word citizens is painted on the SERA van in Millport, and a man called Cal speaks of the citizens of SERA | CONFIRMED | The game's text |
 | Fielding's chart pairs each glyph with a letter and a digit (A/0 to J/9) | LEAD | Players' screenshots |
 | With the community's key the four glyphs read C T Z N; the Z is a guess | LEAD | [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) on r/GTAVIMystery |
+| Woodland Whisper carries W and W | CONFLICTING | A players' screenshot shows two glyphs alike; in the world we read two different ones |
+| The carvings are the cabins' initials as a rule (Creaking Pine's P not found; no carving at Angler's Retreat or Evergreen) | THEORY | Corrected 2026-11-29: first graded CONFIRMED before every carving was read |
 | CTZN stands for citizens | THEORY | u/TheDodoXIII, in the comments of [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) |
 
 ## The reasoning
 
 A chart that gives each glyph a letter invites words; the stones stack glyphs as if spelling.
 
-The cabins now show the alphabet at work: four of them are signed with their own initials, so the glyphs do spell. The one row that reads as a word is the four glyphs shared by the banner and the knife. Read with the key they give C T Z N, and the nearest word is citizens, which the game already uses for SERA's people. The weak point is the Z: no cabin initial checks it, and the key's own makers call it a guess.
+The cabins show the alphabet at work, in part: three of them carry glyphs that are their own initials in the key (L and V, F, C), which is hard to get by chance. One cabin is contested and two show no carving, so the initials rule is not proven (corrected 2026-11-29). The one row that reads as a word is the four glyphs shared by the banner and the knife. Read with the key they give C T Z N, and the nearest word is citizens, which the game already uses for SERA's people. The weak point is the Z: no cabin initial checks it, and the key's own makers call it a guess.
 
 ## What would prove it
 
