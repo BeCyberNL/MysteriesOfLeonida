@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: The monument beeps ([file](mysteries/four-horsemen.md))
+
+A player on r/GTA6, u/akspree, reports that the controller vibrates and the statue beeps in a pattern when you walk up to the Monument of Leonidan Supremacy ([Four Horsemen](mysteries/four-horsemen.md), LEAD, via [VGTimes](https://vgtimes.com/gaming-news/175119-gta-6-mystery-grows-around-strange-symbols-near-manifest-canyon.html)). That the beeps are Morse code is a THEORY: nobody has published a decoding, and the game's readable text does not mention them. Wanted: a second player's clip with the sound, the time and the weather.
+
 ## 2026-11-29: The clone, Gallo's flamingos and the confession ([file](mysteries/four-horsemen.md))
 
 A sweep of the game's text for the masked circle: Leonida's NoFlushers accuse Andrew Node of cloning people, and in the club's chat Zanda Burg asks for a copy of himself, so the man on the table may be Burg's clone ([Four Horsemen](mysteries/four-horsemen.md), THEORY). Three Bilgeco containers in the Featherstone wreck tie the cocaine flamingos to Giorgio Gallo ([Flamingo spill](mysteries/flamingo-spill.md)). José Bermúdez confesses to killing President Russo ([Project Rumba](mysteries/project-rumba.md)). Not in the text at all: Zanda Burg, Burg Industries, Marcus Fielding and Morris.

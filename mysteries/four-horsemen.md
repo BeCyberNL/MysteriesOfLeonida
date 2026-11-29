@@ -153,7 +153,9 @@ Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=pl
 | The six masked guests are Andrew Node, Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Morris and Gil Reynolds; Camila is known by her gold bangles, matched across the slides, a shooting range and her office. | PARTLY CONFIRMED | BROTHCARROT (slides matched by eye), Bars [SM0D] (game data) |
 | The horse pedestals read 6834 and 7548 in verse order. Checked at the war monument: one glyph beside each horse, reading six, eight, then three or two (one glyph we cannot pin down), then four. At Salton we find seven, four and eight, but no five. Nowhere to enter either number is known. | LEAD | Community |
 | Shoot the traffic cone off the green horse's head: a storm comes, and lightning strikes the globe and sets it on fire. | LEAD | Community |
+| Walk up to the monument: the controller starts to vibrate and the statue gives off a pattern of beeps. No time, weather or chapter was given. | LEAD | u/akspree on r/GTA6, reported 2026-11-19 by [VGTimes](https://vgtimes.com/gaming-news/175119-gta-6-mystery-grows-around-strange-symbols-near-manifest-canyon.html) |
 | Try the constellation, titled Shoal: shallow water, perhaps one of the puddles on Mount Kalaga, or the Demeter piece just north of it. | LEAD | Community |
+| The beeps at the monument are Morse code. Nobody has published a decoding. | THEORY | u/akspree on r/GTA6, via [VGTimes](https://vgtimes.com/gaming-news/175119-gta-6-mystery-grows-around-strange-symbols-near-manifest-canyon.html) |
 | Real constellations appear in the night sky, so the constellation piece may point at a place in the sky. Checked: the sky's stars are not the real ones. | THEORY | Community |
 | Giorgio Gallo and Senator Camila Fuentes can be seen at the pool party in the projector film. | NOT CONFIRMED | Community |
 | The masked guests are Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds, Dante Fresh and Andrew Node. | SUPERSEDED (Dante Fresh appears unmasked; the sixth guest is Morris) | Community |
@@ -186,6 +188,7 @@ Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../
 - Does the constellation on Dalton Island, Shoal, ask you to stand somewhere?
 - What do the rest of the glyphs in the summoning circle say?
 - What did the two figures on the globe see before the lightning?
+- When does the monument beep, and what is the pattern? A clip with the sound, the time and the weather would settle it.
 
 Places: The sign on the cabin wall ([map](https://theleonidasecrets.com/#r=place%3Asign-wall)), The constellation ([map](https://theleonidasecrets.com/#r=place%3Ashoal)), Demeter ([map](https://theleonidasecrets.com/#r=place%3Ademeter)), The resort restaurant ([map](https://theleonidasecrets.com/#r=place%3Arestaurant)), The Idler family tomb ([map](https://theleonidasecrets.com/#r=place%3Atomb))
 
@@ -203,6 +206,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The masked guests | Camila Fuentes, Donatello Lambrini and Morris are characters with faces of their own; Gil Reynolds and Andrew Node are named in the game's text; Morris and Dante Fresh are two different men. The hare masks themselves are not readable to us | PARTLY CONFIRMED |
 | A keypad near the monument | A lone keypad on a farm building at the foot of the hill, about 300 m south of the monument. Untested with 6834 | LEAD |
 | The club's chat | Not in the game's readable text (drawn on screen or built by scripts); known from players' screenshots | LEAD |
+| The beeps at the monument | No line in the game's readable text mentions the beeps or Morse code, so the pattern cannot be read from here; it has to be recorded at the monument | NOT CONFIRMED (in text) |
 | Burg and Fielding's emails | Not in the readable text either: Zanda Burg, Burg Industries and Marcus Fielding have no lines | NOT CONFIRMED (in text) |
 
 ## Confirmations
