@@ -62,6 +62,17 @@ Two announcements in the game's text order an evacuation because an **NHI escape
 | A van covered in 'Sera is real' propaganda stands outside a green house in Millport. | LEAD | Community |
 | The back of the ferry ticket to and from Dalton Island shows the craft's light patterns. | LEAD | Community |
 
+## Tested and rejected
+
+- ~~A SERA bunker on Dalton Island~~: no name, object, room or switch for one in the readable world; the "bronze door" is the label panel of the Big Entrance artwork.
+
+## Open questions
+
+- Where else does SERA appear: signs, apps, radio?
+- What is on the back of the Dalton helipad sign?
+- What does the back of the Dalton ferry ticket show?
+- Does anything tie the C0-B8 rocket to SERA?
+
 ## World checks (Leonida Anomalies Archive)
 
 Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.

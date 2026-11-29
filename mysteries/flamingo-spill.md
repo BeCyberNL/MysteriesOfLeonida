@@ -56,6 +56,16 @@ Two hundred and fifty metres south of the flock lie pieces of a rocket that expl
 | A shipwreck caused the pink flamingo lawn. A crate was dumped and there are flamingos everywhere. Some stand up and give a hitmarker. | CONFIRMED | Community |
 | They are cocaine flamingos: there is cocaine inside. | CONFIRMED | Community |
 
+## Tested and rejected
+
+- None recorded yet.
+
+## Open questions
+
+- Who buys the cocaine from the flamingos?
+- Was the Featherstone freighter Gallo's, and where was it going?
+- What happened at the flamingo-damage spot by Milezero Airbase?
+
 ## World checks (Leonida Anomalies Archive)
 
 Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.

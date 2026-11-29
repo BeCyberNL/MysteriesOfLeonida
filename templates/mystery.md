@@ -39,6 +39,14 @@ THEORY: your reading, with the reasoning.
 
 - 
 
+## World checks (Leonida Anomalies Archive)
+
+Filled in by the maintainers after checking the game world itself: what stands where, what the game can switch on, which items and lines exist.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| | | |
+
 ## Confirmations
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |

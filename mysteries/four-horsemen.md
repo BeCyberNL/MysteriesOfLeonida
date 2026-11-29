@@ -143,7 +143,22 @@ Gallo is known for his giant statues. This one carries no symbol, and it is not 
 
 Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=place%3Agallo-stallion)), Monument of Leonidan Supremacy ([map](https://theleonidasecrets.com/#r=place%3Amonument))
 
-### What the files do not hold
+## Community reports
+
+| Report | Grade | From |
+|---|---|---|
+| The six masked guests are Andrew Node, Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Morris and Gil Reynolds; Camila is known by her gold bangles, matched across the slides, a shooting range and her office. | PARTLY CONFIRMED | BROTHCARROT (slides matched by eye), Bars [SM0D] (game data) |
+| The masked guests are Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds, Dante Fresh and Andrew Node. | SUPERSEDED (Dante Fresh appears unmasked; the sixth guest is Morris) | Community |
+| The party cabin, 142 metres west of Evergreen, holds a camcorder, an injector pen and a small safe. | CONFIRMED | Community |
+| The restaurant walls at the resort use glyphs from the same hand as Dalton Island. | CONFIRMED | Community |
+| The horse pedestals read 6834 and 7548 in verse order. Checked at the war monument: one glyph beside each horse, reading six, eight, then three or two (one glyph we cannot pin down), then four. At Salton we find seven, four and eight, but no five. Nowhere to enter either number is known. | LEAD | Community |
+| Shoot the traffic cone off the green horse's head: a storm comes, and lightning strikes the globe and sets it on fire. | LEAD | Community |
+| Try the constellation, titled Shoal: shallow water, perhaps one of the puddles on Mount Kalaga, or the Demeter piece just north of it. | LEAD | Community |
+| The bold sign in the corner of the museum drawing does not appear on the museum walls. | CONFIRMED | Community |
+| Real constellations appear in the night sky, so the constellation piece may point at a place in the sky. Checked: the sky's stars are not the real ones. | THEORY | Community |
+| Giorgio Gallo and Senator Camila Fuentes can be seen at the pool party in the projector film. | NOT CONFIRMED | Community |
+
+## Tested and rejected
 
 The community asked us to check four more doors. None of them opened.
 
@@ -159,7 +174,7 @@ If any of these hides a trigger, it is in the parts of the game that stay sealed
 
 Places: The constellation ([map](https://theleonidasecrets.com/#r=place%3Ashoal)), Demeter ([map](https://theleonidasecrets.com/#r=place%3Ademeter)), The resort restaurant ([map](https://theleonidasecrets.com/#r=place%3Arestaurant)), The drawing over the pool ([map](https://theleonidasecrets.com/#r=place%3Amuseum-drawing))
 
-### Open questions
+## Open questions
 
 - Who is the man on the table?
 - Who ate the meal at Evergreen, and was it him?
@@ -171,21 +186,6 @@ Places: The constellation ([map](https://theleonidasecrets.com/#r=place%3Ashoal)
 - What did the two figures on the globe see before the lightning?
 
 Places: The sign on the cabin wall ([map](https://theleonidasecrets.com/#r=place%3Asign-wall)), The constellation ([map](https://theleonidasecrets.com/#r=place%3Ashoal)), Demeter ([map](https://theleonidasecrets.com/#r=place%3Ademeter)), The resort restaurant ([map](https://theleonidasecrets.com/#r=place%3Arestaurant)), The Idler family tomb ([map](https://theleonidasecrets.com/#r=place%3Atomb))
-
-## Community reports
-
-| Report | Grade | From |
-|---|---|---|
-| The six masked guests are Andrew Node, Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Morris and Gil Reynolds; Camila is known by her gold bangles, matched across the slides, a shooting range and her office. | PARTLY CONFIRMED | BROTHCARROT (slides matched by eye), Bars [SM0D] (game data) |
-| The masked guests are Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds, Dante Fresh and Andrew Node. | SUPERSEDED (Dante Fresh appears unmasked; the sixth guest is Morris) | Community |
-| The party cabin, 142 metres west of Evergreen, holds a camcorder, an injector pen and a small safe. | CONFIRMED | Community |
-| The restaurant walls at the resort use glyphs from the same hand as Dalton Island. | CONFIRMED | Community |
-| The horse pedestals read 6834 and 7548 in verse order. Checked at the war monument: one glyph beside each horse, reading six, eight, then three or two (one glyph we cannot pin down), then four. At Salton we find seven, four and eight, but no five. Nowhere to enter either number is known. | LEAD | Community |
-| Shoot the traffic cone off the green horse's head: a storm comes, and lightning strikes the globe and sets it on fire. | LEAD | Community |
-| Try the constellation, titled Shoal: shallow water, perhaps one of the puddles on Mount Kalaga, or the Demeter piece just north of it. | LEAD | Community |
-| The bold sign in the corner of the museum drawing does not appear on the museum walls. | CONFIRMED | Community |
-| Real constellations appear in the night sky, so the constellation piece may point at a place in the sky. Checked: the sky's stars are not the real ones. | THEORY | Community |
-| Giorgio Gallo and Senator Camila Fuentes can be seen at the pool party in the projector film. | NOT CONFIRMED | Community |
 
 ## World checks (Leonida Anomalies Archive)
 

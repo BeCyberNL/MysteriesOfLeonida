@@ -4,6 +4,10 @@
 
 Every file in this archive seems to touch the others. We sorted each link by how it was found: wired together in the world itself, sharing only a theme, or tested and cut.
 
+## Places
+
+This file links the others: its places are theirs. Each section names the places it rests on.
+
 ## Write-up
 
 ### How we grade a link
@@ -71,18 +75,6 @@ These share a theme with the Four Horsemen, and with each other. We found no mar
 | Facility 1 | The craft over the Grassrivers | The station's back room is drawn full of aliens and a domed craft | ECHO |
 | The ritual room | Andrew Node's clones | A circle that wants to stay young, a rite that needs pain, and a billionaire accused of making copies of people | ECHO |
 
-### Cut
-
-Ideas we tested against the world. Each one failed.
-
-- The constellation on Dalton Island is not a map of the sculptures. It fits them no better than random dots.
-- The night sky holds no real constellations to line up with.
-- No hour of the day and no weather changes anything at the riddle's places. The only exception is the lightning at the monument.
-- The symbol on the hotel tower over the club is the hotel's own lettering, not a glyph.
-- The security monitor that flips between camera angles shows generic pictures, shared by shops all over Leonida.
-- The bonfire in the film matches no fire place on the map.
-- There is no SERA bunker on Dalton Island: no name, object, room or switch for one in anything we can read.
-
 ### The pattern
 
 Leonida keeps telling one story: powerful people doing terrible things in private, on camera, and paying to keep it quiet. The cult in the cabin, the hard drive, the billionaire's cameras, the president's assassin. They are variations on one theme.
@@ -96,6 +88,31 @@ And Leonida knows how this looks. Its feeds are full of people certain that ever
 | Report | Grade | From |
 |---|---|---|
 | Everything is connected: the cult, the senator, the billionaire, the president's murder and the craft. | THEORY | Community |
+
+## Tested and rejected
+
+Ideas we tested against the world. Each one failed.
+
+- The constellation on Dalton Island is not a map of the sculptures. It fits them no better than random dots.
+- The night sky holds no real constellations to line up with.
+- No hour of the day and no weather changes anything at the riddle's places. The only exception is the lightning at the monument.
+- The symbol on the hotel tower over the club is the hotel's own lettering, not a glyph.
+- The security monitor that flips between camera angles shows generic pictures, shared by shops all over Leonida.
+- The bonfire in the film matches no fire place on the map.
+- There is no SERA bunker on Dalton Island: no name, object, room or switch for one in anything we can read.
+
+## Open questions
+
+- Do the three wired lines (the riddle and the film, the Russo assassination, the seal) meet anywhere?
+- Is the man on the table Zanda Burg's clone?
+
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| Every WIRED link | Each rests on a mark, object or name found in both places; the checks sit in the files it links | CONFIRMED |
 
 ## Confirmations
 

@@ -72,6 +72,22 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) first. The short version: **text only, n
 - **Credit people.** Say who found it. Name the Discord or the post if it came from somewhere else.
 - **No spoilers without a warning** for story missions: put them under a `<details>` block.
 
+## What is where
+
+| Path | What it holds |
+|---|---|
+| [mysteries/](mysteries/INDEX.md) | One file per mystery: places, write-up, community reports, tested and rejected, open questions, world checks, confirmations |
+| [trivia/](trivia/README.md) | Reference notes: places, monuments, characters, emails, SMS, notes and logbooks, apps and radio |
+| [DISPATCHES.md](DISPATCHES.md) | What changed, newest first |
+| [claims/](claims/README.md) | The sourced sweep's claim tables, one per mystery |
+| [crosscheck.md](crosscheck.md) | The sweep's cross-check: grade changes, conflicts, corrections |
+| [sources.md](sources.md) | Every source the sweep used |
+| [drafts/](drafts/README.md) | The sweep's proposed additions, kept as a record |
+| [PLAN.md](PLAN.md) | How the sweep was run |
+| [templates/mystery.md](templates/mystery.md) | The layout for a new mystery |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to add, confirm or debunk |
+| [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) | CC BY 4.0, and what it does not cover |
+
 ## Credits
 
 <!-- CREDITS:START -->

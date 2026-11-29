@@ -46,6 +46,14 @@ THEORY: The `FM/MF/TM` markings may point to radio frequencies or time windows, 
 - Does sitting in the centre chair at a specific moon phase or time (e.g. as Jason) trigger an event?
 - What do `93` and `FM/MF/TM` refer to?
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The mural's words | Not in the game's readable text: they are painted on the wall | NOT CONFIRMED (in text) |
+
 ## Confirmations
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |

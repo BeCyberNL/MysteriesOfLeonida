@@ -93,12 +93,6 @@ Leonida has a single keypad on a secret hatch, among the pines of Big Pine in th
 
 Places: The hatch with a keypad ([map](https://theleonidasecrets.com/#r=place%3Aseal-hatch))
 
-### Open questions
-
-- What are the eighteen toy symbols for, and which shop sells the toys?
-- Which door in Grayson opens at the end of the seal chain, if any (distinct from the `2727` Grayson garage side door in Moses' Declasse Vamos job)?
-- What is D-207's broader connection to the seal?
-
 ## Community reports
 
 | Report | Grade | From |
@@ -108,6 +102,17 @@ Places: The hatch with a keypad ([map](https://theleonidasecrets.com/#r=place%3A
 | A note lies on the Crosstown rooftop. When everything is done, a door unlocks at the Grayson building with the same markings. | LEAD | Community |
 | A cat outside the Grayson building leads to a pet cemetery. | CONFIRMED | Community |
 | An island left of the military base has a building with the same symbols, tagged D-207. | CONFIRMED | Community |
+
+## Tested and rejected
+
+- ~~955214 opens the Big Pine hatch~~: it does not; the hatch takes 085355 (see [Project Rumba](project-rumba.md)).
+- ~~The Poppers email holds the toy symbols~~: it is Marcus Fielding's glyph chart for [The Four Horsemen](four-horsemen.md).
+
+## Open questions
+
+- What are the eighteen toy symbols for, and which shop sells the toys?
+- Which door in Grayson opens at the end of the seal chain, if any (distinct from the `2727` Grayson garage side door in Moses' Declasse Vamos job)?
+- What is D-207's broader connection to the seal?
 
 ## World checks (Leonida Anomalies Archive)
 

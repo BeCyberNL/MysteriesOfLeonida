@@ -4,6 +4,10 @@
 
 A disc three hundred and eighty metres wide hangs a hundred and fifty metres over the Grassrivers, hidden until something switches it on. Across the state: craters, lights in the sky, and clothes left lying where people stood.
 
+## Places
+
+Thirty places across Leonida, plotted on the map: [open the case file](https://theleonidasecrets.com/#file=they-were-here).
+
 ## Write-up
 
 ### The ship
@@ -41,6 +45,31 @@ There is no jetpack.
 - What switches the ship on?
 - Where do the vanished go, and do they come back?
 - Why do the craters only appear after the camps are destroyed?
+
+## Community reports
+
+| Report | Grade | From |
+|---|---|---|
+| The 2 am abduction near Port Gellhorn gives code 2134 for South Point Airfield. Taking Subject NHI-01 brings the escape protocol, an ambush and a rescuing craft. | CONFIRMED | RetroBroker / GameSpot (guides); see [South Point bunker](south-point-bunker.md) |
+
+## Tested and rejected
+
+- None recorded yet.
+
+## Open questions
+
+- What switches the hidden craft over the Grassrivers on?
+- Who are the people whose clothes lie where they stood?
+- Does the bunker under South Point tie to Facility 1?
+
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The craft | A disc about 380 m wide, 150 m over the Grassrivers, hidden until the game switches it on | CONFIRMED |
+| The NHI announcements | Both lines exist in the game's text; they play in the bunker under South Point | CONFIRMED |
 
 ## Confirmations
 

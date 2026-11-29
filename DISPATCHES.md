@@ -2,7 +2,7 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
-## 2026-11-29: The clone, Gallo's flamingos and the confession
+## 2026-11-29: The clone, Gallo's flamingos and the confession ([file](mysteries/four-horsemen.md))
 
 A sweep of the game's text for the masked circle: Leonida's NoFlushers accuse Andrew Node of cloning people, and in the club's chat Zanda Burg asks for a copy of himself, so the man on the table may be Burg's clone ([Four Horsemen](mysteries/four-horsemen.md), THEORY). Three Bilgeco containers in the Featherstone wreck tie the cocaine flamingos to Giorgio Gallo ([Flamingo spill](mysteries/flamingo-spill.md)). José Bermúdez confesses to killing President Russo ([Project Rumba](mysteries/project-rumba.md)). Not in the text at all: Zanda Burg, Burg Industries, Marcus Fielding and Morris.
 
@@ -10,7 +10,7 @@ A sweep of the game's text for the masked circle: Leonida's NoFlushers accuse An
 
 BROTHCARROT matched the masked guests in the ritual-room film to people in the slides, and Bars [SM0D] confirmed the set from game data: Andrew Node, Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds and a man called Morris. Camila is known by her gold bangles. Morris replaces Dante Fresh in the earlier list: Dante appears unmasked at the parties, and the two are different men in the game.
 
-## 2026-11-29: World checks, corrections and working links
+## 2026-11-29: World checks, corrections and working links ([index](mysteries/INDEX.md))
 
 Every mystery file the game world can speak to now has a **World checks** table: what stands where, what the game can switch on, and which items and lines exist, checked by the Leonida Anomalies Archive. Confirmed this way: the Marbelle Hotel safe, the Sharktooth bunker and its safe, the conditioning room under the Big Pine hatch, the bodies in the Frampton bunker, the NHI escape protocol lines, the ghost ship, the cocaine flamingo and more. Not confirmed: a SERA bunker, and SERA graffiti on the Dalton helipad sign itself.
 

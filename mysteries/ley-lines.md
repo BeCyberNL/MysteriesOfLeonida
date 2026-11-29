@@ -93,6 +93,17 @@ Places: The burnt tower ([map](https://theleonidasecrets.com/#r=place%3Aburnt-to
 | The symbols on the stones are letters written on top of each other, and together they spell a word. | THEORY | Community |
 | Read every watchtower log, then climb the burnt tower at night: the radio gives static as you walk up. | LEAD | Community |
 
+## Tested and rejected
+
+- ~~The logbooks' smoke bearings mark a place~~: taken from the three standing towers, the bearings never cross at one spot, whichever tower is which.
+
+## Open questions
+
+- What does the voice on the Moreau radio say?
+- What are the three red lights the tower's transmitter faces?
+- Does the burnt tower tie to the Four Horsemen at all?
+- What do the other crossings of the lines mark?
+
 ## World checks (Leonida Anomalies Archive)
 
 Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
