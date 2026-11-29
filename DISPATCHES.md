@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: A film car on Vespucci Island ([file](mysteries/pop-culture-and-crossovers.md))
+
+Vice's Brent Koepp reports, with his own screenshots, a car in a villa garage near the middle of Vespucci Island that he reads as a nod to the first *The Fast and the Furious* film ([Crossovers](mysteries/pop-culture-and-crossovers.md), LEAD, via [Vice](https://www.vice.com/en/article/gta-6-paul-walker-mitsubishi-eclipse-location/)). The guide uses the real car's name; the game's readable text does not, so the name the game shows is still open. Wanted: a second player's clip of the garage and the car's name on screen.
+
 ## 2026-11-29: The monument beeps ([file](mysteries/four-horsemen.md))
 
 A player on r/GTA6, u/akspree, reports that the controller vibrates and the statue beeps in a pattern when you walk up to the Monument of Leonidan Supremacy ([Four Horsemen](mysteries/four-horsemen.md), LEAD, via [VGTimes](https://vgtimes.com/gaming-news/175119-gta-6-mystery-grows-around-strange-symbols-near-manifest-canyon.html)). That the beeps are Morse code is a THEORY: nobody has published a decoding, and the game's readable text does not mention them. Wanted: a second player's clip with the sound, the time and the weather.

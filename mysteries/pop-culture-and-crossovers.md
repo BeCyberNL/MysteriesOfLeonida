@@ -38,6 +38,7 @@ THEORY: *The Cowboy's Prayer is to Die Young* fuels debate over whether *Red Dea
 | Report | Grade | From |
 |---|---|---|
 | Trinity Apartments (*Dexter*) and *The Cowboy's Prayer is to Die Young* (*RDR2*) confirmed in-game. | CONFIRMED | IGN / GameSpot / Rock Paper Shotgun / Red Bull |
+| A car read as a nod to the first *The Fast and the Furious* film (the green coupe Paul Walker's character drives) is parked in the garage of a villa near the middle of Vespucci Island, in the Rialto Islands. Steps given: open the side door next to the garage, unlock the car, cut the alarm on the garage wall before driving off. Reported 2026-11-19 with the writer's own screenshots. The guide uses the real car's name and does not give the name the game shows. | LEAD | Brent Koepp, [Vice](https://www.vice.com/en/article/gta-6-paul-walker-mitsubishi-eclipse-location/) |
 
 ## Tested and rejected
 
@@ -45,7 +46,7 @@ THEORY: *The Cowboy's Prayer is to Die Young* fuels debate over whether *Red Dea
 
 ## Open questions
 
-- None; all listed homages are confirmed in-world.
+- The listed homages in the write-up are confirmed in-world. Open: the film car on Vespucci Island (LEAD). What does the game call it, is it always in that garage, and can a second player show it?
 
 ## World checks (Leonida Anomalies Archive)
 
@@ -54,6 +55,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The book | Cowboy's Prayer exists as an item | CONFIRMED |
+| The film car on Vespucci Island | The game's readable text does not use the real car's name anywhere, so the car must carry another name in the game. Not found by name; the garage itself was not checked. | NOT CONFIRMED |
 
 ## Confirmations
 
