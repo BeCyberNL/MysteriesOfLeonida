@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: Added Tenebrae Lux ([file](mysteries/tenebrae-lux.md))
+
+Added a case file for the *Tenebrae Lux* JoySystem minigame (*Feng Shui*), documenting its randomized bunker phone puzzle, 11 notes, fourth-wall narrator, and shadow-creature / lunar-calendar leads.
+
 ## 2026-11-29: Added Trivia reference folder ([trivia](trivia/README.md))
 
 Created the `trivia/` folder with reference pages for [Places](trivia/places.md), [Monuments](trivia/monuments.md), [Characters](trivia/characters.md), and [Messages, Emails & Notes](trivia/messages-and-emails.md).

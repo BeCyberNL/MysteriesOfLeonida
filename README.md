@@ -25,7 +25,8 @@ to its marker.
 | [The Skunk Ape (Mr. Mangrove)](mysteries/skunk-ape.md) | Partly solved | Grassrivers flyers, crashed plane trail, Mr. Mangrove encounters and the Stefan Haggard lead. |
 | [Port Gellhorn's Missing Tourists](mysteries/port-gellhorn-killings.md) | Partly solved | Missing-person posters around Port Gellhorn and the night-time Mo Watkins hangar photo trail. |
 | [The Frampton Island Bunker](mysteries/frampton-bunker.md) | Partly solved | Frampton Island (`3612`) and rumoured buried bunkers in northern Lummox County. |
-| [Crossovers & Pop-Culture Easter Eggs](mysteries/pop-culture-and-crossovers.md) | Solved | Trinity Apartments (*Dexter*), *The Cowboy's Prayer is to Die Young* (*RDR2*) and franchise callbacks. |
+| [Crossovers & Pop-Culture Easter Eggs](mysteries/pop-culture-and-crossovers.md) | Solved | Trinity Apartments (*Dexter*), *The Cowboy's Prayer is to Die Young* (*RDR2*), Domestobot, Haunted Cane Field, *TLOU* spot and Leonida Lovebirds. |
+| [Tenebrae Lux](mysteries/tenebrae-lux.md) | Partly solved | JoySystem minigame (*Feng Shui*) with randomized bunker phone puzzles, 11 notes, shadow creatures and lunar/calendar leads. |
 | [Do the threads connect?](mysteries/threads.md) | Open | Which links between the mysteries are real, which are only echoes, and which were tested and cut. |
 
 Reading order and one-line summaries: [mysteries/INDEX.md](mysteries/INDEX.md). Places, monuments, characters and in-game texts: [trivia/README.md](trivia/README.md). What changed lately:
