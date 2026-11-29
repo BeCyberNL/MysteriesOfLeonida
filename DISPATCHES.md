@@ -2,9 +2,15 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-29: World checks, corrections and working links
+
+Every mystery file the game world can speak to now has a **World checks** table: what stands where, what the game can switch on, and which items and lines exist, checked by the Leonida Anomalies Archive. Confirmed this way: the Marbelle Hotel safe, the Sharktooth bunker and its safe, the conditioning room under the Big Pine hatch, the bodies in the Frampton bunker, the NHI escape protocol lines, the ghost ship, the cocaine flamingo and more. Not confirmed: a SERA bunker, and SERA graffiti on the Dalton helipad sign itself.
+
+Corrected: the Poppers email belongs to the Four Horsemen (Fielding's glyph chart), not to the toy symbols in [The seal](mysteries/the-seal.md). New leads: the three red lights may be navigation beacons on the Featherstone sandbars, a lone keypad on a farm building below the war monument, and a keypad on a house by a dock in western Moreau. Source links now point at the real pages instead of temporary search redirects.
+
 ## 2026-11-29: Expanded Trivia ([trivia](trivia/README.md))
 
-Added Leonida's five counties to [Places](trivia/places.md), all 23 WAiNK Sculptures to [Monuments](trivia/monuments.md), the full cast and voice actors to [Characters](trivia/characters.md), and created [Apps, Radio & Brands](trivia/apps-radio-and-brands.md).
+Added Leonida's five counties to [Places](trivia/places/README.md), all 23 WAiNK Sculptures to [Monuments](trivia/monuments/README.md), the full cast and voice actors to [Characters](trivia/characters/README.md), and created [Apps, Radio & Brands](trivia/apps-and-radio/README.md).
 
 ## 2026-11-29: Added Tenebrae Lux ([file](mysteries/tenebrae-lux.md))
 
@@ -12,7 +18,7 @@ Added a case file for the *Tenebrae Lux* JoySystem minigame (*Feng Shui*), docum
 
 ## 2026-11-29: Added Trivia reference folder ([trivia](trivia/README.md))
 
-Created the `trivia/` folder with reference pages for [Places](trivia/places.md), [Monuments](trivia/monuments.md), [Characters](trivia/characters.md), and [Messages, Emails & Notes](trivia/messages-and-emails.md).
+Created the `trivia/` folder with reference pages for [Places](trivia/places/README.md), [Monuments](trivia/monuments/README.md), [Characters](trivia/characters/README.md), and [Messages, Emails & Notes](trivia/README.md).
 
 ## 2026-11-29: Ten new mystery files — solved, partly solved, and open leads
 

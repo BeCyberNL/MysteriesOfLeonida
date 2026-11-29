@@ -64,8 +64,10 @@ def build_mysteries_table(entries: list[dict[str, str]]) -> str:
 def build_index_table(entries: list[dict[str, str]]) -> str:
     rows = ["| # | Mystery | Status | Updated | Summary |", "|---|---|---|---|---|"]
     for i, e in enumerate(entries, start=1):
+        # INDEX.md lives inside mysteries/, so its links are relative to that folder
+        link = e["file"].removeprefix("mysteries/")
         rows.append(
-            f"| {i} | [{e['title']}]({e['file']}) | {e['status']} | {e['updated']} | {e['summary']} |"
+            f"| {i} | [{e['title']}]({link}) | {e['status']} | {e['updated']} | {e['summary']} |"
         )
     return "\n".join(rows)
 

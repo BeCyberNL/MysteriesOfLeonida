@@ -15,7 +15,7 @@ A chain players are walking step by step: an underwater station marked with a la
 | The stairwell that goes dark | Crosstown, Vice City | CONFIRMED | The abandoned Marbelle Hotel (NW 8th Street): LIES, BURN, GET OUT, the seal, and six digits (955214) that climb the stairs. Hidden until the game turns them on. | [map](https://theleonidasecrets.com/#r=place%3Aseal-stairwell) |
 | The pet cemetery | Grayson, Lummox County | CONFIRMED | A feral cat waits among the small graves. | [map](https://theleonidasecrets.com/#r=place%3Aseal-cemetery) |
 | D-207 | Riquezas Keys, Mariana County | CONFIRMED | An abandoned office (Goose Key / Radome area) with the drawn eyes, the stairwell's graffiti, birds-are-watching slogans ("Don't disturb the birds", "Birds are a hoax"), a feathered skull, flamingo statues and cash. D-207 is stencilled on its walls. | [map](https://theleonidasecrets.com/#r=place%3Aseal-island) |
-| The hatch with a keypad | Big Pine, Grassrivers | DEBUNKED (for 955214) | A Cold War bunker hatch behind a sealed hangar (Project Rumba). Opened with 085355 (from OBSESS in President Russo's safe 2975 on Sharktooth Island), not 955214. Holds a Cold War 5.56 rifle and a Ridgway armoured vehicle. | [map](https://theleonidasecrets.com/#r=place%3Aseal-hatch) |
+| The hatch with a keypad | Big Pine, Grassrivers | CONFIRMED | A Cold War bunker hatch behind a sealed hangar (Project Rumba). Opened with 085355 (from OBSESS in President Russo's safe 2975 on Sharktooth Island), not 955214. Holds a Cold War 5.56 rifle and a Ridgway armoured vehicle. | [map](https://theleonidasecrets.com/#r=place%3Aseal-hatch) |
 
 ## Write-up
 
@@ -27,13 +27,13 @@ Its back room is covered in hand-drawn symbols: stick figures with round heads, 
 
 Places: Facility 1 ([map](https://theleonidasecrets.com/#r=place%3Aseal-facility))
 
-### Step two: symbols under the toys
+### The toy symbols (not the Poppers email)
 
-The next step, players say, is an email at a store called Poppers that shows a row of symbols.
+Players first called this step two, after an email at a store called Poppers. That email turned out to belong to the Four Horsemen: it is Marcus Fielding's chart of glyphs and digits at Poppers Convenience Store in Watson Bay (see [The Four Horsemen](four-horsemen.md)). Facility 1's email, with the verse, is part of the same chain. The toy symbols below are a separate set.
 
 The symbols turn up on the bases of eighteen novelty toys, one symbol each: a microphone, a fist, a hand holding a microphone, a tulip, a pointing hand, a hand sign, a popsicle, lips with a tongue, a popsicle between lips, a flower, lips, lips with an eye, a devil heart, handcuffs, an eye mask, a cat mask, an eye, and a keyhole with an eye. An ordinary toy of the same range carries none.
 
-The game puts these toys on the shelves itself, so we cannot say where each one stands. Community guides identify the store as **Poppers Convenience Store** in Watson Bay, where Marcus Fielding's email on the back-room computer displays a symbol-to-digit chart for the Four Horsemen cipher.
+The game puts these toys on the shelves itself, so we cannot say where each one stands, and what the symbols are for is still open.
 
 ### The psychic in Grayson
 
@@ -95,6 +95,7 @@ Places: The hatch with a keypad ([map](https://theleonidasecrets.com/#r=place%3A
 
 ### Open questions
 
+- What are the eighteen toy symbols for, and which shop sells the toys?
 - Which door in Grayson opens at the end of the seal chain, if any (distinct from the `2727` Grayson garage side door in Moses' Declasse Vamos job)?
 - What is D-207's broader connection to the seal?
 
@@ -102,11 +103,23 @@ Places: The hatch with a keypad ([map](https://theleonidasecrets.com/#r=place%3A
 
 | Report | Grade | From |
 |---|---|---|
-| Facility 1, the underwater station, is step one. Step two is the Poppers store, where an email shows symbols. | LEAD | Community |
+| Facility 1, the underwater station, is step one. Step two is the Poppers store, where an email shows symbols. | CONFIRMED (as steps of the Four Horsemen, not of the seal) | Community |
 | A symbol in a Grayson house leads to a building in Crosstown. Going up its stairs, the room goes dark and LIES appears on the wall. | CONFIRMED | Community |
 | A note lies on the Crosstown rooftop. When everything is done, a door unlocks at the Grayson building with the same markings. | LEAD | Community |
 | A cat outside the Grayson building leads to a pet cemetery. | CONFIRMED | Community |
 | An island left of the military base has a building with the same symbols, tagged D-207. | CONFIRMED | Community |
+
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The Crosstown stairwell building (the Marbelle Hotel) | A reinforced safe stands in the building, where the guides put the 955214 safe | CONFIRMED |
+| The stairwell markings | Hidden until the game switches them on. The seal appears only in the Grayson shop, its office and this stairwell | CONFIRMED |
+| D-207 | Flamingo statues inside and outside, a skull, and the bird graffiti on the walls | CONFIRMED |
+| The Big Pine hatch | The only keypad on a secret hatch in Leonida | CONFIRMED |
+| The toy symbols | Eighteen novelty toys carry one symbol each on the base; an ordinary toy of the same range carries none. What they are for is not known | CONFIRMED (toys) / open (purpose) |
 
 ## Confirmations
 

@@ -44,6 +44,16 @@ A standalone maritime ghost story, distinct from the Tallaloko Knife in [The Fou
 
 - None; the encounter and reward are complete.
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The ghost ship | A ghost-ship object exists that the game places itself | CONFIRMED |
+| The Cursed Knife | Exists as an item | CONFIRMED |
+| St. Lucia Lighthouse | An in-game ad calls it one of the oldest lighthouses in the country, north of Waning Sands | CONFIRMED |
+
 ## Confirmations
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |

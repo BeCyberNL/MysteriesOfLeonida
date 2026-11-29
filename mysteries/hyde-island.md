@@ -41,6 +41,14 @@ An homage to *Hard Target*, *Saw*, and Rockstar's own *Manhunt*.
 
 - None; the encounter and rewards are complete.
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The reward | The Island Poacher FF-50 Sniper exists as an item | CONFIRMED |
+
 ## Confirmations
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |

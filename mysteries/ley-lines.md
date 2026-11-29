@@ -93,6 +93,19 @@ Places: The burnt tower ([map](https://theleonidasecrets.com/#r=place%3Aburnt-to
 | The symbols on the stones are letters written on top of each other, and together they spell a word. | THEORY | Community |
 | Read every watchtower log, then climb the burnt tower at night: the radio gives static as you walk up. | LEAD | Community |
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The fire towers | Three standing towers about 860 m from the summit (west, east and north) and the burnt one in Moreau. A logbook stands in each standing tower, and another in a small shed | CONFIRMED |
+| The KEEP OUT paint | The western tower's shed has a switch, and the painted warning can be turned on and off | CONFIRMED |
+| The burnt tower's radio | Nothing near the burnt tower can be switched: the night static is played by the game's scripts alone | CONFIRMED |
+| The smoke bearings as a map | From the three standing towers, the logged bearings never cross at one place, whichever tower is which | DEBUNKED (as a triangulation) |
+| The three red lights | Navigation beacons stand on the Featherstone sandbars about 2 km west-north-west of the tower, next to the freighter wreck | LEAD |
+| A shed with a code | A lone keypad on a house by a dock in western Moreau, about 800 m south-west of the burnt tower | LEAD |
+
 ## Confirmations
 
 Add a row when you check something in this file yourself (see [CONTRIBUTING](../CONTRIBUTING.md)). A LEAD becomes CONFIRMED after two independent confirmations.

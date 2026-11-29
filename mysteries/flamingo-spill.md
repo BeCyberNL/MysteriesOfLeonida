@@ -52,6 +52,16 @@ Two hundred and fifty metres south of the flock lie pieces of a rocket that expl
 | A shipwreck caused the pink flamingo lawn. A crate was dumped and there are flamingos everywhere. Some stand up and give a hitmarker. | CONFIRMED | Community |
 | They are cocaine flamingos: there is cocaine inside. | CONFIRMED | Community |
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| Cocaine flamingos | A flamingo made to hold cocaine exists. The game places it itself, so the guides' count of 125 cannot be read from the map | CONFIRMED (object) |
+| The cheat | Inflatable Flamingo exists as an item name | CONFIRMED |
+| The Featherstone spill | 444 lawn flamingos around a wrecked freighter, 64 containers, rigging, life rings and three lockboxes | CONFIRMED |
+
 ## Confirmations
 
 Add a row when you check something in this file yourself (see [CONTRIBUTING](../CONTRIBUTING.md)). A LEAD becomes CONFIRMED after two independent confirmations.

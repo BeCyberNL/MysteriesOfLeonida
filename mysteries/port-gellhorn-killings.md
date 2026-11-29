@@ -43,6 +43,15 @@ THEORY: The Port Gellhorn Missing Tourists chain and the Mo Watkins photo trail 
 
 - How many district locations are in the Mo Watkins photographic trail, and is there a final confrontation?
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The missing tourists | Lines about a woman who keeps finding the missing tourists' bodies, and a trailer park from creepy photos | CONFIRMED |
+| Mo Watkins | Named in the game's text | CONFIRMED |
+
 ## Confirmations
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |

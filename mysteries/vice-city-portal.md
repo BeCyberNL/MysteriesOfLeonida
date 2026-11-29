@@ -44,6 +44,14 @@ A tribute to *Grand Theft Auto: Vice City* (2002), using its time-acceleration c
 
 - Does the Mount Kalaga pump/electrical panel interact with the same grid or only share a substation asset?
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The Malibu Club | The club's own patrons and music exist in the game, and one character boasts of running the Malibu Club into the ground | CONFIRMED |
+
 ## Confirmations
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |

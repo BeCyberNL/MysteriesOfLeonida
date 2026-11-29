@@ -25,7 +25,7 @@ Flipping the LPL Tower switch and 12 substations in sequence (without fast trave
 
 | Report | Grade | From |
 |---|---|---|
-| 12 substations open Reactor 2 portal (19:00–06:00) to 2002 Malibu Club with Kent Paul. | CONFIRMED | [Eurogamer](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHjSxUUvxaSs1AzRWmKJKjwcg9PfzTv9vd_ocmjepforxRLr6-MlyDVGwXiae9GVjT8b-4qyIRuFGjEZWZpvsZea38VFq3bXxv3JO_ha2BdpGK7NP89JufIdB5bF3YxxdmMGESZRAo-6WTZ4o_ni53w5vlubwMfw6A), [CreativeBloq](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSLd25v2PU20z8HEwwnGRUmYt-Eg2vmtVxG-5huRBu7YDL0Z_NLS4xJGlg1FidmEf_Zx7QjQxgmbDy8OCq8NRB8-MIcy5VDAv0Kq0K59VzWX4WtGLaVYDF1DZr-CPV-kiW09__rp3fEkYv8Il7Qnq0rWzN67BRr-BMC5C61YpBkb8zO9xUxj-ntzCrPGqV25A=) |
+| 12 substations open Reactor 2 portal (19:00–06:00) to 2002 Malibu Club with Kent Paul. | CONFIRMED | [Eurogamer](https://www.eurogamer.net/gta-6-vice-city-portal-easter-egg-location), [CreativeBloq](https://www.creativebloq.com/news/the-best-gta-6-easter-eggs-from-mario-hats-to-time-travel) |
 
 ---
 
@@ -45,7 +45,7 @@ Two 1909 lighthouse keeper ghosts on Little Hardin Island lead players to an off
 
 | Report | Grade | From |
 |---|---|---|
-| 1909 keepers Godfrey Asher & Frank Pudney appear 22:00–04:00; 01:30 fog wreck holds Cursed Knife & Ghost Ship. | CONFIRMED | [WhizL](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5Le4qxLQVHvnsAClDVBLs47WI5JUrwwEKWTf7RHeeJsXOo9ucihMNu5fjNg_Nvp3Pv_hCX2DYMuHV9yBV-eiVIGT_y0jM8a5j9T78vjR2oK_XD1uqWE4xyin3vdDD0WE=), [GameSpot](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxEE-z6yF8JbG_Rb5tFCWrAYC_ILicAQLT-QSGXphE0jJCNj0Rg-onHgg7IasV7nfTwfeAFnheXuQvw-4AHj2qaP_054bsQCR3ipB1I6z5N8T8-MJgvRFEu4mSghHq3_dyzugoEE1NiyYZfFzG_uw3jo_J9uGGOpbr-dVq) |
+| 1909 keepers Godfrey Asher & Frank Pudney appear 22:00–04:00; 01:30 fog wreck holds Cursed Knife & Ghost Ship. | CONFIRMED | [WhizL](https://www.youtube.com/shorts/o4Vi6YLPgJo), [GameSpot](https://www.gamespot.com/articles/gta-6-ghost-ship-haunted-lighthouse/) |
 
 ---
 
@@ -59,7 +59,7 @@ A tranquilizer ambush traps the player on Hyde Island with an explosive collar, 
 
 | Report | Grade | From |
 |---|---|---|
-| Surviving Hyde Island awards $15,000–$30,000 and the Island Poacher FF-50 sniper rifle. | CONFIRMED | [PowerPyx](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUrIKcJKyPQCIs1dsMzU3_s6BCMDK5B_TyWg51lz76Bcj1PjUkNk9Bq9yVi1PlWN-dfoDuhel4MxNmPrfjacRzWxU1DcXCTWO5b-emiYnqleA0-usRC1gMttuITHvrJMF5infqk9gnIlKU1qZJ27ZfCcoCd2DQLw==), [Rock Paper Shotgun](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZGAd573e_4vzXsO7-5UHVRuiG1LHlF1EiXKEk6ujq_58zgGMqdN5ePP-aBjbTRGQWxR9wfiBuSI3FxBJR-FcrZpggSGx8ETQJATpp3K_S2me4HxGfGYiRQrs0eEgVKDDE3UIfENJsmI0Wrwa5UmK0) |
+| Surviving Hyde Island awards $15,000–$30,000 and the Island Poacher FF-50 sniper rifle. | CONFIRMED | [PowerPyx](https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/), [Rock Paper Shotgun](https://www.rockpapershotgun.com/gta-6-saw-trap-easter-egg) |
 
 ---
 
@@ -73,7 +73,7 @@ An alien mural inside the Wild Hog Point radome (*"Aliens are closer than you th
 
 | Report | Grade | From |
 |---|---|---|
-| Mural elements and sittable chair confirmed inside Wild Hog Point radome; full decode still open. | CONFIRMED / THEORY | [YouTube](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRDzOtmSTJa99nM0hAgC-xbGbFPD4KCVAcgpt2nsS3jxhiCfxKOzqUOEvw_X0Hg1N2tHFGnVz0BSVZlnsZSy25O9rvdPRpCTL75IweTXfWCUrRS26yAsSGr-HKvqYEdQ0=), [r/GTAVIMystery](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6RQJsny89oDCbUjT4ZCzPgtK9BGpBQF7D_RjUknegQzVcFc4mlOxTEOp50ystMGzQUzBcn0KtE3wWtbgDpMBycRxPlGBwpEsF1ECDbZ0SON0LhMLD1xKT7eKtj3TnzbJLZn9EE0V9fLYdXKZYPCwqTg4BjzNw4F102w_8eD9y0dgw6PWqtRh59C8_2jCc) |
+| Mural elements and sittable chair confirmed inside Wild Hog Point radome; full decode still open. | CONFIRMED / THEORY | [YouTube](https://www.youtube.com/watch?v=13Ay99eUyLU), [r/GTAVIMystery](https://www.reddit.com/r/GTAVIMystery/comments/1y0y233/i_think_i_found_our_gta_vi_mural/) |
 
 ---
 
@@ -87,4 +87,4 @@ Unlocked during *Feng Shui*, *Tenebrae Lux* features randomized bunker phone puz
 
 | Report | Grade | From |
 |---|---|---|
-| Bunker phone codes are randomized per player via clock angles, calendars and audio logs. | CONFIRMED | [r/GTA](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH12SE08e3Hj1iKJTSxNxeiVAavzpdBaYwjYkSh66VJBHQuA7orAWd9xK90LgZ2LMY847Pq5NddCQA2S5jDL96Nqz1RHm81j7FPRkFlcXSfQGfvGvefKPhQAolWXLcexDCA1CO2b44OTcdemlPwDul9ytPnmyuAbPc=), [Kotaku](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE167Y--2ybpEnR338egoudqYty_AIFP1lHOxAVO6V2vMLj4jj6XruM4VLzbaz17Mu1KGkBuB95vHffYmhSvYo0-pikNMIyDZ_QJcTJeg4CERVPeH1N7Z3L6eagcBIkPNDy-P-lK4-3r8gByNOeZJQveE0aG4cmljffqBHT2cLHKB6Xv1AuoQ_R0y383N4OAxTjb_QNQqFaCTtx58UJETA-Yqzuov8HfB2v1VU0DK7XBM0l8ZKmf6qekwblJV4=) |
+| Bunker phone codes are randomized per player via clock angles, calendars and audio logs. | CONFIRMED | [r/GTA](https://www.reddit.com/r/GTA/comments/1y1am5z/tenebrae_lux_bugged/), [Kotaku](https://kotaku.com/gta-6s-tenebrae-lux-is-a-hilarious-parody-of-video-game-auteurs-and-a-surprisingly-good-puzzle-diversion-2000758837) |

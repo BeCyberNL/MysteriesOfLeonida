@@ -44,6 +44,14 @@ THEORY: The Skunk Ape continues Rockstar's tradition of Bigfoot/Sasquatch crypti
 - Can Stefan Haggard or his campsite be found on Mount Kalaga or another peak?
 - Is there a second trigger after the initial Mr. Mangrove encounter?
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| Mr. Mangrove | A character with his own outfit and dozens of lines; passers-by shout about skunk ape sightings | CONFIRMED |
+
 ## Confirmations
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |

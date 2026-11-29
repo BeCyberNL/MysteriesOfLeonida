@@ -44,6 +44,15 @@ This solves where the game's "NHI escape protocol" evacuation announcements play
 
 - Does the South Point Airfield bunker share any direct link with Facility 1 or the Wild Hog Point mural?
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The announcements | The game's text holds both: the evacuation order for the NHI escape protocol, and the line that the protocol is complete | CONFIRMED |
+| Subject NHI 01 | A recorded line about a controlled feeding protocol for Subject NHI 01 | CONFIRMED |
+
 ## Confirmations
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |

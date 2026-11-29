@@ -47,6 +47,18 @@ THEORY: Project Rumba ties President Russo's 1965 assassination to an MKUltra-st
 
 - Does any other buried bunker in Lummox County share a cipher with Project Rumba?
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The Sharktooth Island bunker | A bunker door with a keypad and a notepad outside; inside, a large reinforced safe and a recorder | CONFIRMED |
+| Russo's pistol | Russo's 1922 Pistol exists as an item | CONFIRMED |
+| The OBSESS photo | A photo of a bunker hatch exists that the game hands out; it is not placed on the map | CONFIRMED |
+| Under the Big Pine hatch | About 80 CCTV monitors, rows of old chairs, four reclining chairs made for drug trips, and gun cases: the conditioning room | CONFIRMED |
+| The Ridgway | The armoured vehicle exists in the game | CONFIRMED |
+
 ## Confirmations
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |

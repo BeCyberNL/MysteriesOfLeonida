@@ -47,6 +47,14 @@ THEORY: *The Cowboy's Prayer is to Die Young* fuels debate over whether *Red Dea
 
 - None; all listed homages are confirmed in-world.
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The book | Cowboy's Prayer exists as an item | CONFIRMED |
+
 ## Confirmations
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |

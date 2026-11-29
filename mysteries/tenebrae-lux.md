@@ -46,6 +46,14 @@ THEORY: Some `r/GTA6unmoderated` hunters suspect *Tenebrae Lux*'s calendar/lunar
 - Do the shadow creatures or 11 notes unlock an extra ending?
 - Is there any real link between *Tenebrae Lux* and Dalton Island / Tallaloko?
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The game in the game | Tenebrae Lux exists, with its own title screens and credits, and its own bunker set with clocks and calendars | CONFIRMED |
+
 ## Confirmations
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |

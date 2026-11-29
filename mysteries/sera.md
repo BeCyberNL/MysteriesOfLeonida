@@ -62,6 +62,17 @@ Two announcements in the game's text order an evacuation because an **NHI escape
 | A van covered in 'Sera is real' propaganda stands outside a green house in Millport. | LEAD | Community |
 | The back of the ferry ticket to and from Dalton Island shows the craft's light patterns. | LEAD | Community |
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| A SERA bunker | No name, object, room or switch for one in the readable world | NOT CONFIRMED |
+| The Dalton helipad sign | The sign's own surface is plain concrete. Any SERA graffiti must be a separate layer we have not found | NOT CONFIRMED |
+| The NHI announcements | Both exist in the game's text; see the South Point bunker | CONFIRMED |
+| The C0-B8 wreckage | Four pieces: three on Featherstone Island and one in western Moreau | CONFIRMED |
+
 ## Confirmations
 
 Add a row when you check something in this file yourself (see [CONTRIBUTING](../CONTRIBUTING.md)). A LEAD becomes CONFIRMED after two independent confirmations.

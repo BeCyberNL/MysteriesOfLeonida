@@ -176,6 +176,18 @@ Places: The sign on the cabin wall ([map](https://theleonidasecrets.com/#r=place
 | Real constellations appear in the night sky, so the constellation piece may point at a place in the sky. Checked: the sky's stars are not the real ones. | THEORY | Community |
 | Giorgio Gallo and Senator Camila Fuentes can be seen at the pool party in the projector film. | NOT CONFIRMED | Community |
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The lightning | A switch sits exactly on the globe, and the burnt globe stays hidden until it is on | CONFIRMED |
+| The cone | A traffic cone sits on the green horse's head | CONFIRMED |
+| The pedestal glyphs | One glyph beside each horse: six, eight, then three or two, then four | CONFIRMED (glyphs) / THEORY (as a code) |
+| A keypad near the monument | A lone keypad on a farm building at the foot of the hill, about 300 m south of the monument. Untested with 6834 | LEAD |
+| Other gold knives | A gold sacrificial knife and a gold ceremonial cup exist as treasure the game hands out. They are not the Tallaloko Knife | CONFIRMED (objects) |
+
 ## Confirmations
 
 Add a row when you check something in this file yourself (see [CONTRIBUTING](../CONTRIBUTING.md)). A LEAD becomes CONFIRMED after two independent confirmations.

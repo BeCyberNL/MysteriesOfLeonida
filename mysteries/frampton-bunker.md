@@ -44,6 +44,15 @@ THEORY: The Frampton Island bunker may be another Cold War installation alongsid
 - Where in-game is `3612` derived from (beyond the general mention of underground military maps)?
 - Are any other northern Lummox County bunkers enterable?
 
+## World checks (Leonida Anomalies Archive)
+
+Checked by the Leonida Anomalies Archive in the game world itself: what stands where, what the game can switch on, which items and lines exist. These checks do not replace players' in-game confirmations below.
+
+| What we checked | Result | Grade |
+|---|---|---|
+| The Frampton Island bunker | A keypad and a metal bunker door on the island; the interior below holds a pile of bodies | CONFIRMED |
+| The code 3612 | Not readable from the world; still needs a player's clip | LEAD |
+
 ## Confirmations
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |
