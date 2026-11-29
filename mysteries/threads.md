@@ -108,6 +108,7 @@ Theories about this file: [José Bermúdez was made into Russo's killer at Big P
 - Do the three wired lines (the riddle and the film, the Russo assassination, the seal) meet anywhere?
 - Is the man on the table Zanda Burg's clone?
 - Is Dr. Merle replaced by a clone after his sewage plant mission? The game's text has posts that say so (CONFIRMED that the lines exist); see [The Frampton Island bunker](frampton-bunker.md).
+- Does Project Remus tie the cloning story to Frampton? A sewage company's terminal on Gloriana Key counts replacements and lists a treatment plant called Frampton (LEAD: the screen is in the game world, no player has reported it yet); see [The Frampton Island bunker](frampton-bunker.md).
 
 ## World checks (Leonida Anomalies Archive)
 

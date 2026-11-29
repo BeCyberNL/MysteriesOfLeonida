@@ -35,6 +35,7 @@ A tribute to *Grand Theft Auto: Vice City* (2002), using its time-acceleration c
 | Report | Grade | From |
 |---|---|---|
 | 12 substations in order open the 19:00–06:00 portal at T.H. Power Station Reactor 2 to the 2002 Malibu Club. | CONFIRMED | Eurogamer / CreativeBloq / WhatCulture |
+| Who solved it: two outlets credit the YouTuber Memeio, who worked the chain out around 2026-11-20 after about three days of searching. Their account of it: a switch and a button at the radio tower in Key Lento put the Malibu Club's logo on a TV, the twelve substations spell a sentence, a text message then names Reactor 2 and the hours, and the reward is Tommy Vercetti's shirt. His own post was not read from here, so the credit rests on the two reports. | LEAD | Brent Koepp for [Vice](https://www.vice.com/en/article/gta-6-tommy-vercetti-shirt-vice-city-easter-egg/) (2026-11-23), [Gizbot](https://www.gizbot.com/gaming/news/gta-6-rockstar-hidden-tribute-to-vice-city-tommy-vercetti-129901.html) (2026-11-25) |
 
 ## Tested and rejected
 
