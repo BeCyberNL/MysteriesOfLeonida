@@ -2,6 +2,12 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: A warehouse that only opens for Jason at night ([file](claims/other.md))
+
+A pass over the guide sites added one CONFIRMED find and four LEADs. The CONFIRMED one is in [other claims](claims/other.md), row 53: on NE 17th Street in Vice City's Decor District a garage shutter stands slightly open at night when you play as Jason. Inside, malfunctioning robot dolls climb out of crates and grab him, and a collectible card lies on the desk. Two writers played it themselves (Kotaku and Game Rant), and the game has lines in which the lead tells someone about the attack.
+
+The LEADs: a fountain in southern Capri that tops up Health, Stamina and Focus for a while (row 54; two guides, and the game has the name Fountain Of Youth, but nobody shows it); a crashed powered paraglider in a tree at Bobcat Bight with a one-of-a-kind pistol in the wreck (row 55; one guide); and in [Crossovers](mysteries/pop-culture-and-crossovers.md), a true-crime podcast whose guest is a side character from the previous game, and a garage in Key Lento dressed like a kill room from a well-known series. Open: whether the paraglider has anything to do with the Gliding Man in the firewatch logs, and whether that garage is the taped-off stilt house already in the file.
+
 ## 2026-11-30: The president's safe code is a radio message, reordered ([file](mysteries/project-rumba.md))
 
 An open question in [Project Rumba](mysteries/project-rumba.md) is answered. The game has a spoken line with the digits `5297` and a question about the protocol, and nobody could say what it opened. Two guides now show it: in the Sharktooth Island bunker, answering the red phone at the president's desk starts a radio message with those digits and the words Protocol #2. A paper in the desk drawer gives Protocol #2 as `2341`, the order in which to read them, and that makes the safe code `2975`. CONFIRMED on Hold To Reset's own run, GTA Base's matching steps and the line in the game.
