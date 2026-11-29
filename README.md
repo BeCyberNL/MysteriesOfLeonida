@@ -6,28 +6,28 @@ still open. Everyone can add a finding, confirm someone else's, or knock one dow
 The map that goes with it: **[theleonidasecrets.com](https://theleonidasecrets.com)**. Every place in these files links
 to its marker.
 
-## The mysteries
+## The Mysteries
 
 | Mystery | Status | In short |
 |---|---|---|
-| [The Four Horsemen](mysteries/four-horsemen.md) | Partly solved | The monument's riddle, the glyph key, the code to the Evergreen lodge, the ritual room and its film. The lightning at the monument. |
-| [The seal](mysteries/the-seal.md) | Partly solved | Facility 1, the toy symbols, Rita the psychic, the seal shop in Grayson, the Crosstown stairwell (LIES, six digits), the realtor's notes, the pet cemetery, D-207. |
-| [They Were Here](mysteries/they-were-here.md) | Open | The hidden craft over the Grassrivers, craters, lights and the people who vanished. |
+| [The Wild Hog Point Mural](mysteries/wild-hog-point.md) | Open | The radome mural near Port Gellhorn (*"Aliens are closer than you think"*), golden eye, `93`, `FM/MF/TM` and sittable chair. |
 | [SERA](mysteries/sera.md) | Open | The Truther van, the C0-B8 rocket wreckage, and the SERA bunker that is not there. |
 | [The ley lines](mysteries/ley-lines.md) | Open | The conspiracy map of Mount Kalaga, its crossings, the burnt fire tower, its cave and the gold mine. |
-| [The flamingo spill](mysteries/flamingo-spill.md) | Solved | The freighter wreck on Featherstone Island and the 125 cocaine flamingos. |
-| [President Russo's Bunkers & Project Rumba](mysteries/project-rumba.md) | Solved | Jose Bermudez, Sharktooth Island (`010317` / `2975`), Big Pine (`085355`) and the Project Rumba conditioning room. |
-| [South Point Airfield Alien Bunker](mysteries/south-point-bunker.md) | Solved | Port Gellhorn 02:00 abduction, keypad `2134`, Subject NHI-01 and the "NHI escape protocol". |
-| [The Vice City Portal](mysteries/vice-city-portal.md) | Solved | LPL Tower and 12 substations opening the 19:00–06:00 portal at T.H. Power Station to the 2002 Malibu Club. |
-| [St. Lucia Lighthouse & The Ghost Ship](mysteries/ghost-ship.md) | Solved | Little Hardin Island's 1909 keeper ghosts, the Cursed Knife and the green ghost ship. |
-| [Hyde Island Survival Trap](mysteries/hyde-island.md) | Solved | Tranquilizer ambush, explosive collar survival hunt and Island Poacher FF-50. |
-| [The Wild Hog Point Mural](mysteries/wild-hog-point.md) | Open | The radome mural near Port Gellhorn (*"Aliens are closer than you think"*), golden eye, `93`, `FM/MF/TM` and sittable chair. |
-| [The Skunk Ape (Mr. Mangrove)](mysteries/skunk-ape.md) | Partly solved | Grassrivers flyers, crashed plane trail, Mr. Mangrove encounters and the Stefan Haggard lead. |
-| [Port Gellhorn's Missing Tourists](mysteries/port-gellhorn-killings.md) | Partly solved | Missing-person posters around Port Gellhorn and the night-time Mo Watkins hangar photo trail. |
-| [The Frampton Island Bunker](mysteries/frampton-bunker.md) | Partly solved | Frampton Island (`3612`) and rumoured buried bunkers in northern Lummox County. |
-| [Crossovers & Pop-Culture Easter Eggs](mysteries/pop-culture-and-crossovers.md) | Solved | Trinity Apartments (*Dexter*), *The Cowboy's Prayer is to Die Young* (*RDR2*), Domestobot, Haunted Cane Field, *TLOU* spot and Leonida Lovebirds. |
-| [Tenebrae Lux](mysteries/tenebrae-lux.md) | Partly solved | JoySystem minigame (*Feng Shui*) with randomized bunker phone puzzles, 11 notes, shadow creatures and lunar/calendar leads. |
 | [Do the threads connect?](mysteries/threads.md) | Open | Which links between the mysteries are real, which are only echoes, and which were tested and cut. |
+| [They Were Here](mysteries/they-were-here.md) | Open | The hidden craft over the Grassrivers, craters, lights and the people who vanished. |
+| [Tenebrae Lux](mysteries/tenebrae-lux.md) | Partly solved | JoySystem minigame (*Feng Shui*) with randomized bunker phone puzzles, 11 notes, shadow creatures and lunar/calendar leads. |
+| [The Frampton Island Bunker](mysteries/frampton-bunker.md) | Partly solved | Frampton Island (`3612`) and rumoured buried bunkers in northern Lummox County. |
+| [Port Gellhorn's Missing Tourists](mysteries/port-gellhorn-killings.md) | Partly solved | Missing-person posters around Port Gellhorn and the night-time Mo Watkins hangar photo trail. |
+| [The Skunk Ape (Mr. Mangrove)](mysteries/skunk-ape.md) | Partly solved | Grassrivers flyers, crashed plane trail, Mr. Mangrove encounters and the Stefan Haggard lead. |
+| [The Four Horsemen](mysteries/four-horsemen.md) | Partly solved | The monument's riddle, the glyph key, the code to the Evergreen lodge, the ritual room and its film. The lightning at the monument. |
+| [The seal](mysteries/the-seal.md) | Partly solved | Facility 1, the toy symbols, Rita the psychic, the seal shop in Grayson, the Crosstown stairwell (LIES, six digits), the realtor's notes, the pet cemetery, D-207. |
+| [Crossovers & Pop-Culture Easter Eggs](mysteries/pop-culture-and-crossovers.md) | Solved | Trinity Apartments (*Dexter*), *The Cowboy's Prayer is to Die Young* (*RDR2*), Domestobot, Haunted Cane Field, *TLOU* spot and Leonida Lovebirds. |
+| [Hyde Island Survival Trap](mysteries/hyde-island.md) | Solved | Tranquilizer ambush, explosive collar survival hunt and Island Poacher FF-50. |
+| [St. Lucia Lighthouse & The Ghost Ship](mysteries/ghost-ship.md) | Solved | Little Hardin Island's 1909 keeper ghosts, the Cursed Knife and the green ghost ship. |
+| [The Vice City Portal](mysteries/vice-city-portal.md) | Solved | LPL Tower and 12 substations opening the 19:00–06:00 portal at T.H. Power Station to the 2002 Malibu Club. |
+| [South Point Airfield Alien Bunker](mysteries/south-point-bunker.md) | Solved | Port Gellhorn 02:00 abduction, keypad `2134`, Subject NHI-01 and the "NHI escape protocol". |
+| [President Russo's Bunkers & Project Rumba](mysteries/project-rumba.md) | Solved | Jose Bermudez, Sharktooth Island (`010317` / `2975`), Big Pine (`085355`) and the Project Rumba conditioning room. |
+| [The flamingo spill](mysteries/flamingo-spill.md) | Solved | The freighter wreck on Featherstone Island and the 125 cocaine flamingos. |
 
 Reading order and one-line summaries: [mysteries/INDEX.md](mysteries/INDEX.md). Places, monuments, characters and in-game texts: [trivia/README.md](trivia/README.md). What changed lately:
 [DISPATCHES.md](DISPATCHES.md).
