@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: What the scanning app says about the amphitheater ([file](mysteries/four-horsemen.md))
+
+A pass over the open questions of [the Four Horsemen](mysteries/four-horsemen.md) found no answers this time, but one finder adds four LEADs. Postmode's clips describe the scanning app's entry for the amphitheater: the place is best known for a viral video in which a man claimed to have watched a ritual human sacrifice there, and the entry explains why nobody should believe him (he was arrested and died while held). The same finder reports a small Latin plaque on Dalton Island near Big Entrance, an entry for Big Entrance that advises against looking into its signs, and a carving under the bell with the word Bigness beside it. All four rest on one source and are not in the game's readable text. That the Latin line echoes Revelation 17:8 is the finder's reading (THEORY). Three new open questions ask for screenshots.
+
 ## 2026-11-30: The forum's notes on the portal, and a name for the realtor's office ([file](mysteries/vice-city-portal.md))
 
 The GTAForums thread on easter eggs could be read for the first time, and it holds players' own accounts. For [the Vice City portal](mysteries/vice-city-portal.md) that means the steps from two players who did the chain themselves (CONFIRMED): the breaker and button at the Key Lento radio tower, the twelve substations in the order of the sentence, and one sticker button per stop in the order of the old cheat. Kent Paul phones afterwards, more than once (CONFIRMED, two players). The wording of the text message, the run as Lucia, a fix for a tower TV that stays dark and three switches at the Hamlet power station are LEADs. Who solved it first is now CONFLICTING: two outlets credit one YouTuber, the forum credits the member who wrote it up there.

@@ -1,6 +1,6 @@
 # The Four Horsemen
 
-> **LA-04-H** · Status: **Partly solved** · Opened 2026-11-24 · Updated 2026-11-29 · [Case file on the map](https://theleonidasecrets.com/#file=four-horsemen)
+> **LA-04-H** · Status: **Partly solved** · Opened 2026-11-24 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=four-horsemen)
 
 Four horses in four metals stand on a monument above Manifest Canyon. A riddle names their colours. Each line points to a place, each place hides a glyph, and the glyphs open a door at Lake Tallaloko.
 
@@ -174,6 +174,10 @@ Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=pl
 | Shoot the traffic cone off the green horse's head: a storm comes, and lightning strikes the globe and sets it on fire. | LEAD | Community |
 | Walk up to the monument: the controller starts to vibrate and the statue gives off a pattern of beeps. No time, weather or chapter was given. | LEAD | u/akspree on r/GTA6, reported 2026-11-19 by [VGTimes](https://vgtimes.com/gaming-news/175119-gta-6-mystery-grows-around-strange-symbols-near-manifest-canyon.html) |
 | The beeps and the vibration may be the scanning app's own cue. Near anything the app can scan, the game gives a controller vibration, a sound and a notice that a scan is nearby, and the monument is one of the app's sculptures. One site says outright that this is what players hear at the monument. Nobody has yet shown the monument's sound beside another sculpture's, or shown the monument silent once it has been scanned. | LEAD | [GTA 6 Bugs](https://gta6bugs.com/easter-eggs/monument-of-leonidan-supremacy) (updated 2026-11-27, drawing on comments under u/akspree's post); Gage for [PowerPyx](https://www.powerpyx.com/gta-6-all-waink-scan-locations/) (2026-11-18) on the cue in general |
+| The scanning app's entry for the amphitheater says the place is best known for a viral video in which a man claimed to have watched a ritual human sacrifice there. The entry then argues that he should not be believed: his account was closed, he was arrested, and he died while he was being held. The video has since been taken down. | LEAD | Postmode ([clip](https://www.youtube.com/watch?v=VTih4df03ug), 2026-11-22; description read, video not viewed); one source |
+| Under the bell of the amphitheater: a carved circle crossed by a diagonal line with a small circle at each end, and the word Bigness scratched beside it. Bigness is a clothing brand in Leonida, so the word may be only a tag. | LEAD | Postmode ([clip](https://www.youtube.com/watch?v=VTih4df03ug), 2026-11-22; description read, video not viewed); one source |
+| A small plaque on Dalton Island, near Big Entrance and a second structure carved with the same kind of signs, carries a line in Latin: "et mirabuntur inabitantes mortalem terram". | LEAD | Postmode ([clip](https://www.youtube.com/watch?v=z5sU_a7MahE), 2026-11-18; description read, video not viewed); one source |
+| The scanning app's entry for Big Entrance says its signs probably mean nothing, and advises against looking into them any further. | LEAD | Postmode ([clip](https://www.youtube.com/watch?v=z5sU_a7MahE), 2026-11-18; description read, video not viewed); one source |
 | Try the constellation, titled Shoal: shallow water, perhaps one of the puddles on Mount Kalaga, or the Demeter piece just north of it. | LEAD | Community |
 | The chessboard in the ritual cabin shows the Danvers opening (1.e4 e5 2.Qh5 Nc6 3.Bc4), which threatens Scholar's Mate. | LEAD | u/OwlOdyssey on r/GTAVIMystery ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y84arz/), 2026-11-29); read from a screenshot, one source. The board itself is a stock one (World checks) |
 | The Queen of Pentacles on the ritual table lies reversed. | LEAD | u/OwlOdyssey ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y84arz/)); one source |
@@ -196,6 +200,8 @@ Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=pl
 | CTZN stands for citizens, the word painted on the SERA van in Millport. | THEORY | u/TheDodoXIII, in the comments of [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/); see [The glyphs are letters](../theories/glyphs-are-letters.md) |
 | Node is behind the hunt on [Hyde Island](hyde-island.md), meant to evolve mankind, and behind the agrochemical firm Mutandis. | THEORY | u/Bangchucker, in the comments of [The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/); the game's readable text ties neither to Node |
 | The beeps at the monument are Morse code. Nobody has published a decoding. | THEORY | u/akspree on r/GTA6, via [VGTimes](https://vgtimes.com/gaming-news/175119-gta-6-mystery-grows-around-strange-symbols-near-manifest-canyon.html) |
+| The Latin line on Dalton Island is close to a verse in the Book of Revelation (17:8), about the people of the earth marvelling at a beast that rises from the pit. | THEORY | Postmode ([clip](https://www.youtube.com/watch?v=z5sU_a7MahE), 2026-11-18) |
+| The app's advice not to look into the signs at Big Entrance is an invitation to do just that. | THEORY | Postmode ([clip](https://www.youtube.com/watch?v=z5sU_a7MahE), 2026-11-18) |
 | Because real constellations appear, the constellation piece may point at a place in the sky. | THEORY | Community |
 | There are two alien scripts: one that goes with the meteorites, written on walls after a contamination breach, and one that goes with the Supremacy symbols and looks like circular Gallifreyan. | THEORY | u/OwlOdyssey ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y84arz/)) |
 | The Four Horsemen of the Apocalypse are a key to the statues. | THEORY | u/OwlOdyssey ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y84arz/)) |
@@ -245,6 +251,9 @@ Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../
 - Is the egg finished? A commenter ([profile](https://www.reddit.com/user/PM_ME_YOUR_QUEST_PLZ)) on [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) points out that nobody has shown the bronze door open.
 - A plaque in the sculpture park on Dalton Island shows planet symbols: Earth, Venus and a third. One reading ties it to the First Point of Aries. Which is the third symbol, and does the plaque give a date or a direction?
 - Does CTZN on the banner and the knife mean citizens, and if so, whose?
+- Who is the man in the amphitheater video, and is what he says he saw the scene in the projector film? The scanning app's entry is known from one clip (LEAD, 2026-11-30). Wanted: a screenshot of the whole entry.
+- Where exactly does the Latin plaque on Dalton Island hang, and what does it belong to? Wanted: a screenshot with the place.
+- Is the carving under the bell that Postmode describes, a circle crossed by a diagonal with a small circle at each end, the same as the hooked glyph we read as zero on the eastern face? If not, the bell tower carries one more sign than this file counts.
 - Ria Cosmosa's twelve horoscope posts talk of answers in the skies and of all being revealed soon ([trivia](../trivia/notes-and-logs/ria-cosmosa-horoscopes.md)). Do they point at the star and planet clues here, or are they only a joke? (THEORY)
 
 Background on the island itself: [Dalton Island and the real Fisher Island](../trivia/places/dalton-island-and-fisher-island.md).
@@ -276,6 +285,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The beeps at the monument | No line in the game's readable text mentions the beeps or Morse code, so the pattern cannot be read from here; it has to be recorded at the monument | NOT CONFIRMED (in text) |
 | Burg and Fielding's emails | Not in the readable text either: Zanda Burg, Burg Industries and Marcus Fielding have no lines | NOT CONFIRMED (in text) |
 | The replica screens | Node's sheet of replicas, the NoFlushers batch chat, the alert about Node and the Tallaloko Lovers chat are not in the game's readable text. Such screens are drawn or built on screen, so not finding them is no evidence against them | NOT CONFIRMED (in text) |
+| The scan entries and the Latin plaque | The scanning app's entries for Big Entrance and the amphitheater are not in the game's readable text, and neither is the Latin line, so their wording rests on the clip. What is there: a social post that calls the abandoned amphitheater creepy, and Bigness as a clothing brand with a dozen items | NOT CONFIRMED (in text) / CONFIRMED (the brand) |
 | A horse at the airport | No horse statue is found at the airport in what we can read | UNKNOWN |
 | The tarot card | Which way up the Queen of Pentacles lies could not be settled | UNKNOWN |
 | The stars | The game draws its stars one by one over the sky, not from a painted picture. No list of them is readable, so we can neither confirm nor reject a match with the real sky | UNKNOWN |
