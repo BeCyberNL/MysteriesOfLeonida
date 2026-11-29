@@ -1,13 +1,6 @@
 name: Auto-update README and Mysteries Index
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - "mysteries/*.md"
-      - "sources.md"
-      - ".github/scripts/update_readme.py"
   workflow_dispatch:
 
 permissions:
