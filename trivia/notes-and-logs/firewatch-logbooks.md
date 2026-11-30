@@ -1,6 +1,6 @@
 # Firewatch Logbooks (Mount Kalaga, June 7–16)
 
-Four Lummox County Firewatch towers stand in the hills around Mount Kalaga: Kalaga, Switchback and Stone Hills, and Moreau to the north, which has burnt down. Each standing tower keeps a logbook. Read together they tell one story, day by day. The pages below were read in the game world by the Leonida Anomalies Archive (CONFIRMED), and Jetro walks through all of them in [his video](https://www.youtube.com/watch?v=8KEDkjGP8vo). See [The ley lines](../../mysteries/ley-lines.md) and the theory [The fire-tower logbooks tell the UFO story](../../theories/the-gliding-man.md).
+Four Lummox County Firewatch towers stand in the hills around Mount Kalaga: Kalaga, Switchback and Stone Hills, and Moreau to the north, which has burnt down. Each standing tower keeps a logbook. Read together they tell one story, day by day. The pages below were read in the game world by the Leonida Anomalies Archive (CONFIRMED), and Jetro walks through all of them in [his video](https://www.youtube.com/watch?v=8KEDkjGP8vo). See [The ley lines](../../mysteries/ley-lines.md) and the theory [The fire-tower logbooks tell the UFO story](../../theories/the-gliding-man.md). Screenshots of Switchback's pages shared by Simon Senaviev in the WhizL Discord community (2026-11-30) add two bearings and the raccoons.
 
 ## Who keeps them
 
@@ -15,8 +15,8 @@ The video's summaries spell some names differently (S. Frost, M. Haron, A. Manue
 
 ## The story, day by day
 
-- **June 7–10:** weather notes, visibility and humidity, and banter. Moreau's operator, CN, starts radioing garbled things. Switchback notes smoke at a bearing and calls it a campfire; S. Frosh goes out to look.
-- **June 11:** at 23:00 Switchback logs weird lights in the sky over Moreau, and no reply on the radio.
+- **June 7–10:** weather notes, visibility and humidity, and banter. Moreau's operator, CN, starts radioing garbled things. On June 10 Switchback notes smoke at 286°30' and wonders whether it is a campfire; S. Frosh goes out to look and finds a heavily tattooed man barbecuing fourteen raccoons, who asks whether they want to share. A drawing of a roasting raccoon fills the page.
+- **June 11:** at 15:35 Switchback logs smoke at 102°15' and radios Moreau to confirm, but CN only jokes; at 18:00 the same bearing is all clear. At 23:00 Switchback logs weird lights in the sky over Moreau, and no reply on the radio.
 - **June 12:** Switchback logs more smoke plumes through the day; Stone Hills reports all clear and cannot confirm them. Moreau answers only with music: Stone Hills writes that the man at Moreau is playing dubstep on the radio, and that night D. Cortez scrawls that he must be high, asking about disco and northern lights over Moreau. S. Frosh goes for supplies.
 - **June 13:** a storm with under a mile of visibility. Every tower hears voices on Moreau's radio, as if several people were in there. D. Cortez draws a tall, long-armed shadow figure with an atom and an all-seeing eye around it, and then is gone.
 - **June 14:** the storm clears. Switchback: S. Frosh is still gone and not coming back, it seems. At 21:00 a radio call comes from Moreau that sounds like CN "but def not him". At 23:59 K. Bates writes that she sees the gliding man, and draws a figure gliding over smoke above the trees. Stone Hills: M. Herron writes "DC dead".

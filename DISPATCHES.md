@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: The Hollow Earth camp falls in ([file](mysteries/pop-culture-and-crossovers.md))
+
+Finds from the WhizL Discord community, checked in the game. <details><summary>Spoiler: the Hollow Earth ending</summary>Simon Senaviev's screenshot shows Andrew's camp slid into a flooded sinkhole, and the game builds that fallen camp, a scene at the sinkhole and Jason and Lucia's lines there (CONFIRMED).</details> For the middle door of the alien dream, the game has two suns made for the UFO story, one of them a nuclear sun, and the planet room holds eight planets and an alien one ([The South Point bunker](mysteries/south-point-bunker.md)). Switchback's logbook adds two smoke bearings and a man barbecuing fourteen raccoons. WhizL now calls the whole hunt the Doomsday Mystery (THEORY). Leads: rings on a Dalton pool floor, a radio bench full of numbers on Mount Kalaga, postcards that may hold a safe code, yellow and purple meteorite smoke, and a doomsday podcast.
+
 ## 2026-11-30: Gary has a friend in the shed ([file](claims/other.md))
 
 A separate fan-made 3D map, Leonida Secrets, shows the Open GTA 6 Map's easter-egg pins, and most of them were here already. The new ones, checked in the game: Gary, a Key Lento alligator who is not quite a pet, has company in a locked shed, Becky, whom the keeper threatens to set on Jason (CONFIRMED). A fortune teller in Key Lento sells bad advice for $1 and your future for $1,000; a drug runners' semi-submersible lies in the Grassrivers, with a twin at Flamingo Island; a submarine lies on the sea floor; Jason and Lucia's initials are carved in an oak in Ambrosia; and a dead hunter's camp marks one of two Skunk Ape cabins ([The Skunk Ape](mysteries/skunk-ape.md)). The game also names a creature Karkinos, most likely the giant crab (THEORY). Leads: two more South Point keypad codes, a manhole-tag trail with an eight-digit PIN, and an old man at a vineyard whom the pin takes for Tommy Vercetti ([Crossovers](mysteries/pop-culture-and-crossovers.md)).
