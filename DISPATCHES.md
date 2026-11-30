@@ -2,6 +2,14 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: The Frampton bunker code holds, and three older finds are settled ([file](mysteries/frampton-bunker.md))
+
+A sweep over all the beats moved four grades. In [the Frampton bunker](mysteries/frampton-bunker.md) the keypad code `3612` is CONFIRMED: three players have their own clips of the bunker, and two of them name the code. What lies under the pipe is now CONFLICTING, because the accounts differ (one man on a heap, one man hanging, or a pile of bodies); it may depend on whether Dr. Merle's mission is done. Public guides say the code was found by trying combinations, so the whiteboard in the sewage works still has no player's picture.
+
+In [other claims](claims/other.md) three rows are settled. The plane wreck in the Grassrivers whose notepad leads to a bloodied yacht west of Bobcat Key, with a one-of-a-kind SMG on the sea floor under it, is CONFIRMED on three players (row 50). The helicopter prank at Big House Storage is CONFIRMED on two writers' own runs, and the game has the outfit it leaves you with (row 46). The crab outpost's safe takes `0072` (row 25, CONFIRMED; five sources against one list with an extra digit). New beside them: which of three carved passwords opens the outpost's computer is CONFLICTING (row 56), and a laptop puzzle that ends at a garage with a pink bow is a LEAD (row 57).
+
+One new LEAD for [the Port Gellhorn killings](mysteries/port-gellhorn-killings.md): clips warn about a hole in the floor of a cave north of Dawson Dam, which one uploader names after the killer. It may be the underground place an earlier clip tied to him. The crashed paraglider (row 55) stays a LEAD with better steps: shoot the straps, and the pistol is on the seat.
+
 ## 2026-11-30: What the scanning app says about the amphitheater ([file](mysteries/four-horsemen.md))
 
 A pass over the open questions of [the Four Horsemen](mysteries/four-horsemen.md) found no answers this time, but one finder adds four LEADs. Postmode's clips describe the scanning app's entry for the amphitheater: the place is best known for a viral video in which a man claimed to have watched a ritual human sacrifice there, and the entry explains why nobody should believe him (he was arrested and died while held). The same finder reports a small Latin plaque on Dalton Island near Big Entrance, an entry for Big Entrance that advises against looking into its signs, and a carving under the bell with the word Bigness beside it. All four rest on one source and are not in the game's readable text. That the Latin line echoes Revelation 17:8 is the finder's reading (THEORY). Three new open questions ask for screenshots.
