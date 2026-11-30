@@ -212,6 +212,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[TheGamer (Jason and Mandy)](https://www.thegamer.com/gta-6-mandy-jason-history-theory/)** (Article)
 - **[MapMaster (community map)](https://mapmaster.io/games/grand-theft-auto-6/guides/Random%20Event)** (Map)
 - **[A Quiet After (the meteorite explained)](https://www.youtube.com/watch?v=pWIqey4dg5o)** (YouTube)
+- **[Leonida Secrets (fan 3D map)](https://github.com/ruchira-edirisinghe/leonida-secrets)** (Map)
 
 ### Repository Contributors
 - BeCyber

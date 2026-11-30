@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: Gary has a friend in the shed ([file](claims/other.md))
+
+The Leonida Secrets fan map shows the Open GTA 6 Map's easter-egg pins, and most of them were here already. The new ones, checked in the game: Gary, a Key Lento alligator who is not quite a pet, has company in a locked shed, Becky, whom the keeper threatens to set on Jason (CONFIRMED). A fortune teller in Key Lento sells bad advice for $1 and your future for $1,000; a drug runners' semi-submersible lies in the Grassrivers, with a twin at Flamingo Island; a submarine lies on the sea floor; Jason and Lucia's initials are carved in an oak in Ambrosia; and a dead hunter's camp marks one of two Skunk Ape cabins ([The Skunk Ape](mysteries/skunk-ape.md)). The game also names a creature Karkinos, most likely the giant crab (THEORY). Leads: two more South Point keypad codes, a manhole-tag trail with an eight-digit PIN, and an old man at a vineyard whom the pin takes for Tommy Vercetti ([Crossovers](mysteries/pop-culture-and-crossovers.md)).
+
 ## 2026-11-30: Burg's stations and the Sands of Time staff ([file](mysteries/four-horsemen.md))
 
 A Quiet After's meteorite explainer gathers what the guides say about Burg's five underwater stations: a longevity firm whose real subject is Burg, staff who must not touch the rock that only he may put into his body, and an email that tells them to watch a video called the Bio Insurgency Symposium, which nobody has found. The chats between the stations end with Facility One unanswered, and its objective never ends. At the Sands of Time the caretaker's laptop lists rock confiscation ([The ley lines](mysteries/ley-lines.md)). All LEADs; none of it is in the game's readable text.
