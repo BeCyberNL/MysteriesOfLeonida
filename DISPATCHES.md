@@ -2,6 +2,14 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: The sniper chain on film, Fielding's whole chart, and a meteorite tracker ([file](mysteries/sniper-chain.md))
+
+[The sniper chain](mysteries/sniper-chain.md) now plays out on a player's own clip. JackStarGaming filmed it as Lucia at night: on top of a car park near the Washington Hotel a paranoid man in a blue convertible is shot from the towers, and a UFO hovers over the roof and shoots away. Both are CONFIRMED, with the earlier account and clips. The nests he climbs are our three roofs, and the Internal Affairs nest, the one without a body, has a phone whose video shows its sniper locked by a red laser and shot (LEAD). Who the UFO takes is still open.
+
+[The Four Horsemen](mysteries/four-horsemen.md) now carries Fielding's chart in full: ten glyphs, A/0 to J/9, and the emblems' names, EROS, HARMONIA, DEIMOS and PHOBOS. Seven pairs are CONFIRMED by the numbers in the world; 1, 2 and 9 stay LEADs. From Robbin Rams' clips: two bodies burning on top of the monument (LEAD), the woman at the Sands of Time who found a meteorite on the roof and feels young again (CONFIRMED, in [the ley lines](mysteries/ley-lines.md)), and the Fatal Incursion memorial in Key Lento that points to the band's sunken plane off Abismo Key (CONFIRMED, [other claims](claims/other.md) row 58).
+
+New: a [meteorite tracker](trivia/collectibles/meteorites.md) with every reported chunk, 41 so far, and the landmarks we could place. Found one that is not there? Send it in. Two corrections: the Rusty Anchor bar is in Key Lento, not among the Port Gellhorn posters, and [the vehicle puzzle](mysteries/unfound-secrets.md) has a place, in Salton.
+
 ## 2026-11-30: The Frampton bunker code holds, and three older finds are settled ([file](mysteries/frampton-bunker.md))
 
 A sweep over all the beats moved four grades. In [the Frampton bunker](mysteries/frampton-bunker.md) the keypad code `3612` is CONFIRMED: three players have their own clips of the bunker, and two of them name the code. What lies under the pipe is now CONFLICTING, because the accounts differ (one man on a heap, one man hanging, or a pile of bodies); it may depend on whether Dr. Merle's mission is done. Public guides say the code was found by trying combinations, so the whiteboard in the sewage works still has no player's picture.

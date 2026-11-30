@@ -8,7 +8,7 @@ Flyers near gun stores and the Grassrivers point to Leonida's regional cryptid�
 
 | Place | Area | Grade | What is there | Map |
 |---|---|---|---|---|
-| Grassrivers flyers & Rusty Anchor | Grassrivers / Vice City | CONFIRMED | Flyers and community boards advertising a phone number and cryptid search leads. | — |
+| Grassrivers flyers | Grassrivers / Vice City | CONFIRMED | Flyers and community boards advertising a phone number and cryptid search leads. | — |
 | Crashed loot plane | Grassrivers | CONFIRMED | A crashed plane along the flyer/article trail where players scout for sightings. | — |
 | Road south of Hamlet, by Cottonmouth Lake | Grassrivers, Mariana County | CONFIRMED | The first sighting in the open world: the creature by the road, a chase into the swamp and an antlered effigy whose mist knocks the player out. | — |
 | Skeeter's bar | Hamlet, edge of the Grassrivers | CONFIRMED | A flyer asking whether you have seen the Skunk Ape; reading it adds Kirk to the phone's contacts. | — |
@@ -62,6 +62,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 
 | What we checked | Result | Grade |
 |---|---|---|
+| The Rusty Anchor | The game's text puts the Rusty Anchor bar in Key Lento, not in the Grassrivers. Earlier versions of this file listed it with the flyers; corrected 2026-11-30 | CONFIRMED |
 | Mr. Mangrove | A character with his own outfit and dozens of lines; passers-by shout about skunk ape sightings | CONFIRMED |
 | Kirk and the hunt | The game's text has an objective to return to Kirk, objectives to inspect an effigy, and lines about the creature's spores clinging to the player. A man says everyone will shut up once he brings in Mr. Mangrove | CONFIRMED |
 | The stages the guides describe | The game's text places Skeeter's on the edge of the Grassrivers, has a remark about a boar, a line praising the player's work with "those effigies", an advert calling Pelican Valley a cryptid hotbed, and lines about saving tranquilizer darts for Mr. Mangrove and hitting him from the air. Kirk promises payment after the hunt | CONFIRMED |

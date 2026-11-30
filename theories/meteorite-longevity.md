@@ -11,7 +11,9 @@ Burg's longevity rite draws on the meteorite his stations comb the seabed for.
 | A meteorite lies on the seabed by Facility 1 | CONFIRMED | The world |
 | Facility 1's safe holds a meteorite tied to a stamina boost | CONFIRMED | Guides (video) |
 | Gil Reynolds keeps young with dolphin blood | CONFIRMED | Game text (news) |
+| A Sands of Time resident found a meteorite on the roof and says it made her feel young; the home gave her a new lease on life | CONFIRMED | The world, the game's text and Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)) |
 | Burg Industries' stations comb the seabed for an ancient meteorite only Burg may touch | LEAD | Guides |
+| Emails tell of a billionaire in a midlife crisis who hunts meteorites, with a photo of him giving a thumbs-up with a knife in his chest | LEAD | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); not in the game's readable text |
 
 ## The reasoning
 
@@ -31,4 +33,5 @@ Add a row for or against, with your evidence.
 
 | Who | Date | For / against | Evidence (link to your own clip or a source) |
 |---|---|---|---|
+| Robbin Rams | 2026-11-30 | For | The meteorites give eternal youth (([clip](https://www.youtube.com/watch?v=MoczVW7bLL4))) |
 | | | | |

@@ -17,6 +17,7 @@ The glyphs stand for letters as well as digits, and stacked glyphs spell words.
 | Woodland Whisper carries W and W | CONFLICTING | A players' screenshot shows two glyphs alike; in the world we read two different ones |
 | The carvings are the cabins' initials as a rule (Creaking Pine's P not found; no carving at Angler's Retreat or Evergreen) | THEORY | Corrected 2026-11-29: first graded CONFIRMED before every carving was read |
 | CTZN stands for citizens | THEORY | u/TheDodoXIII, in the comments of [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) |
+| A conspiracy board's curse on the cistern belongs with the CTZN banner | THEORY | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); the game uses the cistern only as a NoFlushers slogan, for Dr. Merle |
 
 ## The reasoning
 

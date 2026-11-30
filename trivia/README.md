@@ -13,3 +13,4 @@ Reference notes for in-game places, monuments, characters, apps, radio stations,
 | [SMS & WhatUp](sms/README.md) | Individual summaries of WhatUp messages and SMS |
 | [Notes, Logbooks & Graffiti](notes-and-logs/README.md) | Physical notes, firewatch logbooks, photos, social posts and graffiti |
 | [Apps, Radio & Brands](apps-and-radio/README.md) | In-game phone apps, radio stations, websites and billboards |
+| [Collectibles](collectibles/README.md) | Trackers for collectibles across the map, spot by spot: the meteorite chunks |

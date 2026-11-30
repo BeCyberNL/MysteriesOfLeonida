@@ -61,6 +61,27 @@ Both monuments carry a glyph on every pedestal. Read in the order of the verse t
 
 The digit for the hooked glyph at the bell tower is our prediction. The other three come from the community's key.
 
+### Fielding's chart
+
+Marcus Fielding's email, on the back-room computer of Poppers Convenience Store in Watson Bay, is the key. It pairs ten glyphs with the letters A to J and the digits 0 to 9, and it names the four emblems. Here is the whole chart as players' screenshots of the email show it, with each glyph in words (the [case file on the map](https://theleonidasecrets.com/#file=four-horsemen) shows them redrawn).
+
+| Glyph | Letter | Digit | Grade |
+|---|---|---|---|
+| A circle with a hooked tail | A | 0 | CONFIRMED |
+| A circle beside a long stroke that ends in a small ring | D | 3 | CONFIRMED |
+| A circle inside an outer arc that ends in two small rings | E | 4 | CONFIRMED |
+| A broken triangle (the arrow) | F | 5 | CONFIRMED |
+| A four-pointed star with curved sides and a cross | G | 6 | CONFIRMED |
+| An ellipse with a hook and a square | H | 7 | CONFIRMED |
+| A hexagon with a triangle and an arc inside | I | 8 | CONFIRMED |
+| A circle crossed by one long stroke | B | 1 | LEAD |
+| A circle with a small ring on a stalk inside it | C | 2 | LEAD |
+| A circle with a lens and sparkles | J | 9 | LEAD |
+
+Seven pairs are borne out in the world: the four places of the riddle give 7304, the code that opens the door, and the pedestals of the war monument and the Rialto obelisk give 6834 and 7548 with the same readings. The other three, 1, 2 and 9, rest on the screenshots alone: no number in the world uses them yet. The circle beside a stroke that ends in a ring is D/3, not C/2: the code and both pedestal numbers need a 3 there. A circle crossed by two strokes, also carved at the resort, is none of A to J.
+
+The chart names the emblems too: the gold slashed ellipse is EROS (desire), the bronze cube in a hexagon is HARMONIA (harmony), the black slashed circle is DEIMOS (dread), and the green circle with two curls is PHOBOS (fear).
+
 ### Evergreen
 
 Six identical cabins stand by Lake Tallaloko. Only one of them has the room. Its outer walls are bare; the cabins around it are carved with glyphs.
@@ -169,9 +190,13 @@ Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=pl
 | The six cabins at Lake Tallaloko are called Lake View, Angler's Retreat, Woodland Whisper, Creaking Pine, Forest Fern and Evergreen. Lake View is the party cabin and Evergreen the ritual cabin. | CONFIRMED | A community map handed to the Archive on 2026-11-29 (its maker is not known to us); every label matches a cabin in the game world. Four of the names also appear on players' screenshots in [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) |
 | Three cabins carry their initials in the community's key: L and V side by side on Lake View's front wall, F at Forest Fern, C at Creaking Pine. | CONFIRMED | The community map and players' screenshots in [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/); every carving read in the game world by the Leonida Anomalies Archive (2026-11-29) |
 | The banner in the ritual room and the Tallaloko Knife carry the same four glyphs in the same order. | CONFIRMED | [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/); checked in the game world by the Leonida Anomalies Archive |
+| Fielding's chart, seven pairs: A/0, D/3, E/4, F/5, G/6, H/7 and I/8 (see Fielding's chart above). Each is borne out by a number in the world: 7304 at the riddle's places, 6834 and 7548 on the two monuments' pedestals. | CONFIRMED | Players' screenshots of the email ([The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/)); the numbers checked in the game world by the Leonida Anomalies Archive |
 | The six masked guests are Andrew Node, Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Morris and Gil Reynolds; Camila is known by her gold bangles, matched across the slides, a shooting range and her office. | PARTLY CONFIRMED | BROTHCARROT (slides matched by eye), Bars [SM0D] (game data) |
 | The horse pedestals read 6834 and 7548 in verse order. Checked at the war monument: one glyph beside each horse, reading six, eight, then three or two (one glyph we cannot pin down), then four. At Salton we find seven, four and eight, but no five. Nowhere to enter either number is known. | LEAD | Community |
 | Shoot the traffic cone off the green horse's head: a storm comes, and lightning strikes the globe and sets it on fire. | LEAD | Community |
+| On top of the monument, reached by helicopter: a parachute, a meteorite and two bodies, a man and a woman, burning in the flame. Taking the bodies away puts the flame out; after a reload they burn again. | LEAD | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); one source |
+| The monument's big door can be rammed open, but nothing is behind it. | LEAD | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); one source |
+| A conspiracy board names the NoFlushers, President Russo's killing, Area 69, Bigfoot, "don't trust the birds", the hollow truth and a curse on "the cistern". | LEAD | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); no place given |
 | Walk up to the monument: the controller starts to vibrate and the statue gives off a pattern of beeps. No time, weather or chapter was given. | LEAD | u/akspree on r/GTA6, reported 2026-11-19 by [VGTimes](https://vgtimes.com/gaming-news/175119-gta-6-mystery-grows-around-strange-symbols-near-manifest-canyon.html) |
 | The beeps and the vibration may be the scanning app's own cue. Near anything the app can scan, the game gives a controller vibration, a sound and a notice that a scan is nearby, and the monument is one of the app's sculptures. One site says outright that this is what players hear at the monument. Nobody has yet shown the monument's sound beside another sculpture's, or shown the monument silent once it has been scanned. | LEAD | [GTA 6 Bugs](https://gta6bugs.com/easter-eggs/monument-of-leonidan-supremacy) (updated 2026-11-27, drawing on comments under u/akspree's post); Gage for [PowerPyx](https://www.powerpyx.com/gta-6-all-waink-scan-locations/) (2026-11-18) on the cue in general |
 | The scanning app's entry for the amphitheater says the place is best known for a viral video in which a man claimed to have watched a ritual human sacrifice there. The entry then argues that he should not be believed: his account was closed, he was arrested, and he died while he was being held. The video has since been taken down. | LEAD | Postmode ([clip](https://www.youtube.com/watch?v=VTih4df03ug), 2026-11-22; description read, video not viewed); one source |
@@ -185,6 +210,8 @@ Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=pl
 | A computer called Rabbit Hole has pages that each point to another easter egg. | LEAD | u/OwlOdyssey ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y84arz/)); one source |
 | The r/GTAVIMystery Discord has nearly the whole glyph alphabet decoded, and has found one reward so far. | LEAD | A commenter ([profile](https://www.reddit.com/user/the_monotonist)) on [the same post](https://www.reddit.com/r/GTAVIMystery/comments/1y84arz/); nothing shown yet |
 | A glyph key cut from in-game screenshots: the ten digits, A/0 to J/9, from the email and the floor ring, and more letters (L, M, N, O, P, R, S, T, V, W and Z, with U or Y unsure) from the floor ring, the cabin carvings and a chart. K, Q and X have not been found. | LEAD | A post on r/GTAVIMystery ([The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/)); four of its letters (L, V, F and C) match the carvings found at their cabins |
+| Fielding's chart, three pairs: B/1, C/2 and J/9. No number in the world uses them yet. | LEAD | Players' screenshots of the email ([The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/)) |
+| The chart names the four emblems: EROS (desire, gold), HARMONIA (harmony, bronze), DEIMOS (dread, black) and PHOBOS (fear, green). | LEAD | Players' screenshots of the email ([The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/)); the names are not in the game's readable text |
 | Those four glyphs read C T Z N. The Z is a guess: u/Krazyflipz asked about it and u/TheDodoXIII called it a logical guess. | LEAD | [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) and its comments |
 | The letter T is carved at Lake Tallaloko, and a cluster of glyphs by Big Entrance, read as Olympus Mons, gives U and Y. | LEAD | u/TheDodoXIII, in the comments of [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) |
 | A swimming pool with symbols lies at the hotel complex on the beach in the south of Dalton Island. | LEAD | u/RaiKyoto94, in the comments of [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) |
@@ -196,8 +223,10 @@ Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=pl
 | Zanda Burg's orientation email for Burg Industries is about longevity, calls the reader a guinea pig for living forever, and is signed with the riddle's four colour lines. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/)); screenshots, one source |
 | Woodland Whisper carries W and W. A players' screenshot shows two glyphs alike; in the game world we read two different ones, a circle crossed by a long stroke and a circle with a spiral tail and a small ring. | CONFLICTING | [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) against the Archive's reading of the game world |
 | The night sky shows real constellations. Simon Senaviev picks out the Big Dipper and Boötes, with Virgo too low to see. The astronomy writer Karol Wójcicki names the Pleiades in Taurus, Scorpius and the Summer Triangle at dusk, and Orion and Canis Major before dawn: a late-August sky. He adds that the Moon is wrong, jumping between constellations within one night. Our own earlier check read the stars as not the real ones. | CONFLICTING | Simon Senaviev in the WhizL Discord community (2026-11-29); Karol Wójcicki (Z głową w gwiazdach), reported 2026-11-19 by [Spider's Web](https://spidersweb.pl/2026/11/gta-vi-uklad-gwiazd-na-niebie.html) and [Benchmark.pl](https://www.benchmark.pl/polak-odkryl-niezwykly-szczegol-w-gta-6-takiego-detalu-nikt-sie-nie-spodziewal-7352623596435456a); against the Archive's check under Tested and rejected |
+| The two can be saved if you reach them before the monument is scanned. | THEORY | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)) |
 | The carvings are the cabins' initials, as a rule. In the comments u/Maxw96 had questioned which carvings sit on which cabin. Three cabins fit, one is contested and two show no carving. | THEORY | The community map. Graded CONFIRMED here by mistake earlier on 2026-11-29 and corrected the same day |
 | CTZN stands for citizens, the word painted on the SERA van in Millport. | THEORY | u/TheDodoXIII, in the comments of [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/); see [The glyphs are letters](../theories/glyphs-are-letters.md) |
+| The board's line about the cistern belongs with the CTZN banner. | THEORY | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)). The game uses the cistern only as a NoFlushers slogan, for Dr. Merle; see [The glyphs are letters](../theories/glyphs-are-letters.md) |
 | Node is behind the hunt on [Hyde Island](hyde-island.md), meant to evolve mankind, and behind the agrochemical firm Mutandis. | THEORY | u/Bangchucker, in the comments of [The replicas](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/); the game's readable text ties neither to Node |
 | The beeps at the monument are Morse code. Nobody has published a decoding. | THEORY | u/akspree on r/GTA6, via [VGTimes](https://vgtimes.com/gaming-news/175119-gta-6-mystery-grows-around-strange-symbols-near-manifest-canyon.html) |
 | The Latin line on Dalton Island is close to a verse in the Book of Revelation (17:8), about the people of the earth marvelling at a beast that rises from the pit. | THEORY | Postmode ([clip](https://www.youtube.com/watch?v=z5sU_a7MahE), 2026-11-18) |
@@ -267,6 +296,9 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The lightning | A switch sits exactly on the globe, and the burnt globe stays hidden until it is on | CONFIRMED |
+| The two figures and the top | The game places a woman and a man on the platform inside the globe (the two figures), and a parachute bag on top. No room stands inside the monument, which fits an empty door. The meteorite and the flame are not in what we can read: the game places those while it runs | CONFIRMED (the figures and the bag) |
+| Fielding's chart against the world | The seven pairs A/0 and D/3 to I/8 give 7304 at the riddle's four places and 6834 and 7548 on the two monuments' pedestals, in verse order | CONFIRMED |
+| The board's phrases | Every phrase on it belongs to a strand the game already has: the NoFlushers, the Russo killing, Area 69, Bigfoot, the birds graffiti and the Hollow Earth slogan about the hollow truth. The cistern appears only as a NoFlushers slogan for Dr. Merle | CONFIRMED (the strands) |
 | The cone | A traffic cone sits on the green horse's head | CONFIRMED |
 | The pedestal glyphs | One glyph beside each horse: six, eight, then three or two, then four | CONFIRMED (glyphs) / THEORY (as a code) |
 | Other gold knives | A gold sacrificial knife and a gold ceremonial cup exist as treasure the game hands out. They are not the Tallaloko Knife | CONFIRMED (objects) |

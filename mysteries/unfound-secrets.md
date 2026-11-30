@@ -13,7 +13,7 @@ The game sorts its hidden content into families: discoverables, puzzles, secrets
 | The lobster shack man | Unknown | LEAD | A secret with a scene the game calls "lobster shack man". The game groups it with the meteor shower set piece. Exists in the game; place unknown. | — |
 | A secret with no scene | Unknown | LEAD | A secret that has no scene of its own at all. Exists in the game; place and content unknown. | — |
 | The car reveal | Unknown | LEAD | A puzzle with a scene the game calls "car reveal". Exists in the game; place unknown. | — |
-| The vehicle puzzle | Unknown | LEAD | A puzzle with a scene built around a vehicle. Exists in the game; place unknown. | — |
+| The vehicle puzzle | Salton, Vice City: a motel block with a work yard, beside a warehouse | LEAD | A puzzle with a scene built around a vehicle. Checked in the game world: it is set at a motel block in Salton, with a work yard full of cleaning sprays, gas tanks and pool chemicals, and a warehouse a few metres away with a gun vault, gunpowder and a workshop bench. No player has reported it yet. | — |
 
 ## Write-up
 
@@ -63,7 +63,7 @@ THEORY: the lobster shack man is a witness to the meteor shower, or tells you wh
 - The lobster shack man: where is it, and what triggers it? Does the meteor shower come first?
 - The secret with no scene: where is it, and what is it?
 - The car reveal: where is it, and what triggers it?
-- The vehicle puzzle: where is it, and what triggers it?
+- The vehicle puzzle: what triggers it? Its place is now known (Salton, see World checks). Wanted: a player who sees it happen there.
 - Wanted for each: a clip or a screenshot with the place, the time of day, the chapter and the character.
 
 ## World checks (Leonida Anomalies Archive)
@@ -73,6 +73,7 @@ Filled in by the maintainers after checking the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The six entries | Each one is on the game's list of hidden content; four are filed as secrets, two as puzzles | CONFIRMED (they exist) |
+| The vehicle puzzle's place | Set in Salton, Vice City, at a motel block with a work yard, three metres from a warehouse with a gun vault and a workshop bench. The car reveal is placed by the game while it runs, so it has no fixed place; the other four still have none | CONFIRMED (the place) |
 | The chimney and the Bonanza barn door | Filed in the same group | CONFIRMED (the grouping) |
 | The lobster shack man and the meteor shower | Filed in the same group | CONFIRMED (the grouping) |
 | The sniper nests | Filed as a secret, with a scene of a dead IAA agent | CONFIRMED |

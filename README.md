@@ -11,11 +11,11 @@ to its marker.
 <!-- MYSTERIES:START -->
 | Mystery | Status | In short |
 |---|---|---|
+| [The sniper chain](mysteries/sniper-chain.md) | Open | Three sniper nests sit on rooftops beside the beach in Washington Beach, one for each of three agencies: the FIB, the IAA and Internal Affairs. Two of them hold a dead sniper. The chain plays out in front of the player: at night a paranoid man in a car on top of a car park is shot from the towers, and a UFO hovers over the roof and shoots away. The nests, the bodies, the photos, the rifles, the shot and the UFO are now on players' own clips. Who shot whom, and who the UFO takes, are still open. |
 | [Do the threads connect?](mysteries/threads.md) | Open | Every file in this archive seems to touch the others. We sorted each link by how it was found: wired together in the world itself, sharing only a theme, or tested and cut. |
 | [SERA](mysteries/sera.md) | Open | Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the god of war. A van in Millport is painted with warnings about it, and a rocket's wreckage lies in the hills. A rumour of a SERA bunker on Dalton Island spread fast. We looked: it is not in anything we can read. |
 | [Six secrets nobody has found yet](mysteries/unfound-secrets.md) | Open | The game sorts its hidden content into families: discoverables, puzzles, secrets, collectibles and drug trips. Almost every piece has a place we can point to. Six do not. The game decides where they happen while it runs, so no check of the world can show the spot: only players can find them. This file lists the six as hunting targets. Each one exists in the game; where it is and what starts it is not known. |
 | [The ley lines](mysteries/ley-lines.md) | Open | An account that posts as #RealLeonida shares a hand-drawn map: ley lines under Mount Kalaga and Lake Tallaloko, where visitors from space are said to charge their ships. We laid the map over Leonida. Its lines meet at the lake beside Evergreen, one crossing sits on the bell of dread, and the riddle itself is posted in the comments. |
-| [The sniper chain](mysteries/sniper-chain.md) | Open | Three sniper nests sit on rooftops beside the beach in Washington Beach, one for each of three agencies: the FIB, the IAA and Internal Affairs. Two of them hold a dead sniper. Players report that the three were watching each other, that each shot the next, and that the last one standing was taken by a UFO. The nests, the bodies, the photos and the rifles are in the world. The order of the shots and the abduction are still one player's account. |
 | [The Wild Hog Point Mural](mysteries/wild-hog-point.md) | Open | Inside an old radar dome at Wild Hog Point near Port Gellhorn sits a dense wall mural—*"Aliens are closer than you think"*—surrounded by a golden eye, moon phases, numbers and a sittable chair in the centre of the room. |
 | [They Were Here](mysteries/they-were-here.md) | Open | A disc three hundred and eighty metres wide hangs a hundred and fifty metres over the Grassrivers, hidden until something switches it on. Across the state: craters, lights in the sky, and clothes left lying where people stood. |
 | [The Four Horsemen](mysteries/four-horsemen.md) | Partly solved | Four horses in four metals stand on a monument above Manifest Canyon. A riddle names their colours. Each line points to a place, each place hides a glyph, and the glyphs open a door at Lake Tallaloko. |
@@ -109,6 +109,9 @@ This archive is built from community discoveries, clips and confirmations.
 - **[WhizL (Ghost Ship & Cursed Knife)](https://www.youtube.com/shorts/o4Vi6YLPgJo)** (YouTube)
 - **[MysteriesOfLeonida (GitHub)](https://github.com/BeCyberNL/MysteriesOfLeonida)** (GitHub)
 - **[The Leonida Secrets](https://theleonidasecrets.com)** (Web / Map)
+- **[Robbin Rams (Fatal Incursion plane)](https://www.youtube.com/watch?v=2q3v4OmVDiQ)** (YouTube)
+- **[Robbin Rams (Bodies inside the 4 Horses monument)](https://www.youtube.com/watch?v=MoczVW7bLL4)** (YouTube)
+- **[JackStarGaming (UFO abduction and 3 snipers)](https://www.youtube.com/watch?v=h4zrdIu_MAc)** (YouTube)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)
@@ -132,8 +135,15 @@ This archive is built from community discoveries, clips and confirmations.
 - **[TPoseGaming (Firewatch Towers / Moreau)](https://tposegaming.com/gta-6-gliding-man/)** (Guide site)
 - **[TheLeonida (Marbelle Hotel)](https://theleonida.com/guides/gta-6-silent-hill-easter-egg-marbelle-hotel)** (Guide site)
 - **[Kotaku / Aftermath (*Tenebrae Lux*)](https://kotaku.com/gta-6s-tenebrae-lux-is-a-hilarious-parody-of-video-game-auteurs-and-a-surprisingly-good-puzzle-diversion-2000758837)** (Editorial)
+- **[The Big Lead (collectibles guide)](https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/)** (Guide)
+- **[GTA6Ops (meteorites)](https://gta6ops.com/collectibles/meteorites/)** (Guide)
+- **[GTA6 Pocket (meteorites)](https://gta6pocket.com/en/meteorites/)** (Guide)
+- **[TheClick (meteorite locations)](https://www.theclick.gg/gta-6-meteorite-locations/)** (Guide)
+- **[Power Up Gaming (meteorite routes)](https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/)** (Guide)
 
 ### Repository Contributors
+- NEXG3N
+- ifBars
 - BeCyber
 <!-- CREDITS:END -->
 

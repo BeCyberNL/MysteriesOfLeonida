@@ -89,6 +89,7 @@ Places: The burnt tower ([map](https://theleonidasecrets.com/#r=place%3Aburnt-to
 | Report | Grade | From |
 |---|---|---|
 | The lines lead to the cabin, and two lines cross at the black bell. | CONFIRMED | Community |
+| A woman on the beach by the Sands of Time holds a meteorite to her chest. She found the rock on the roof, has felt like a new woman since, calls it her lucky charm, and says the retirement village gave her a new lease on life. She stands under the home's parasols. | CONFIRMED | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); the game has her lines (checked by the Leonida Anomalies Archive) |
 | Where ley lines cross, things happen. The other crossings are worth a visit. | LEAD | Community |
 | Read every watchtower log, then climb the burnt tower at night: the radio gives static as you walk up. | LEAD | Community |
 | At the Sands of Time retirement home, residents sitting high around a fire talk about "the rocks": one thought they would come through the wall, one says a woman called Joan had hers down by the beach and that Karl got one too, and one asks why everybody has one but him. If the rocks are pieces of the meteorite, more residents hold one than the woman on the beach. | LEAD | Read from the game's text by the Leonida Anomalies Archive (2026-11-29); no player's clip of the fire yet. That the rocks are meteorite pieces is a reading |
@@ -119,6 +120,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The KEEP OUT paint | The western tower's shed has a switch, and the painted warning can be turned on and off | CONFIRMED |
 | The burnt tower's radio | Nothing near the burnt tower can be switched: the night static is played by the game's scripts alone | CONFIRMED |
 | The rocks at the Sands of Time fire | The game's text has the residents' lines about the rocks, about Joan on the beach and Karl, and the complaint of the one who has none. No line calls the rocks meteorites | CONFIRMED (the lines) |
+| The woman with the meteorite | A woman stands under the Sands of Time parasols at Vinewood Beach with a meteorite, the one meteorite the game places where we can read it. The game has her lines about the rock from the roof, feeling young again and her lucky charm | CONFIRMED |
 | The three red lights | Navigation beacons stand on the Featherstone sandbars about 2 km west-north-west of the tower, next to the freighter wreck | LEAD |
 | A shed with a code | A lone keypad on a house by a dock in western Moreau, about 800 m south-west of the burnt tower | LEAD |
 | The smoke bearings as a map | From the three standing towers, the logged bearings never cross at one place, whichever tower is which | DEBUNKED (as a triangulation) |

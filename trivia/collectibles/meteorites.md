@@ -1,0 +1,59 @@
+# Meteorite chunks
+
+> Status: **Open** · Opened 2026-11-30 · Updated 2026-11-30 · Mysteries: [The ley lines](../../mysteries/ley-lines.md), [The seal](../../mysteries/the-seal.md) · Theory: [The circle stays young on meteorite](../../theories/meteorite-longevity.md)
+
+Glowing pieces of meteorite lie all over Leonida: on beaches and islands, in caves, in safes and inside wrecks on the seabed. Pick them up with the prompt "Take Meteorite" and sell them at a pawn shop (Collectible Items) or to Kenton Rees, the treasure hunter in Key Lento. They glow, so they are easiest to see at night. This page tracks every spot players have reported, so the whole map can be covered.
+
+## How many there are
+
+Nobody knows yet. The game's own collection names nine meteorites (and three types: Iron, Lunar and Martian). Guides count 21, 36 (the GTABase map) or "over 70"; Robbin Rams speaks of 303 for 100 %, of which the community has documented 144 to 150, and says they come back the next in-game day (LEAD). The game places the chunks while it runs, so no file we can read lists their spots: only players can. The one meteorite the game places where we can read it is the one the woman at the Sands of Time holds.
+
+## Reported spots
+
+Grades follow [CONTRIBUTING.md](../../CONTRIBUTING.md). A spot shown in a player's own clip is a LEAD; a spot only in guides that show no play of their own is a LEAD too, never more. "Checked landmark" means the landmark the guides name stands there in the game world (checked by the Leonida Anomalies Archive); the chunk itself cannot be checked that way.
+
+| # | Area | Spot | Chunks | Grade | Checked landmark | Sources |
+|---|---|---|---|---|---|---|
+| 1 | Vinewood Beach (Sands of Time) | Held by a woman on the beach under the home's parasols | 1 | CONFIRMED | The woman and the meteorite (445, 4547) | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); the game's lines |
+| 3 | Facility 1 (underwater, west of Milezero Air Station) | In the safe (code 80085) | 1 | CONFIRMED | — | Robbin Rams ([clip](https://www.youtube.com/shorts/6genKyw4uX0)); GTA6Ops; GTA6 Pocket |
+| 2 | Sands of Time, Waning Sands | The desk in the downstairs office, past the pool table | 1 | LEAD | The home (319, 4433) | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
+| 4 | Facility 1 | On the seabed near the station: a large meteorite set piece; whether a chunk can be taken there is open | 1 | LEAD | The set piece lies there in the world | [The seal](../../mysteries/the-seal.md) |
+| 5 | Mount Kalaga National Park | Smoking crater at a wrecked campsite, halfway up the trail | 1 | LEAD | — | GTA6Ops (GTA6Bugs and Enzo's captures), TheClick, GTA6 Pocket, Power Up Gaming |
+| 6 | Killtelligence Provisions (Kalaga peak) | In the rocks below the tower to the south-east | 1 | LEAD | — | TheClick, GTA6 Pocket, The Big Lead |
+| 7 | East Lummox County | On a log on the tiny island just north of the M of the county name on the map | 1 | LEAD | — | TheClick, GTA6 Pocket, The Big Lead |
+| 8 | Belville | Under the bed in the garage of the UFO house, north edge of the town centre | 1 | LEAD | — | GTA6Ops (PC Gamer's visit), TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
+| 9 | Selkie Hole, Emerald Springs | In the flooded caves; from the third on, dive through the big central hole | 5 | LEAD | — | GTA6Ops (Vice Truth's clip shows two), TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
+| 10 | SOS island, south of Bobcat Key | By the SOS letters, and on the opposite beach | 2 | LEAD | The SOS letters (-7267, -3909) | GTA6Ops, TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
+| 11 | The Sandbars | North beach of the southernmost island, by a hovercraft wreck; under the pier of the largest northern island; north tip of the easternmost island; south tip of the small island in the east cluster | 4 | LEAD | The hovercraft wreck (-9114, 1794) | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
+| 12 | Zephyr Islands | North-east shore of the largest island, by a grounded luxury yacht | 1 | LEAD | — | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
+| 13 | Featherstone Islands | Against the Meerwunder wreck, under the fallen mast | 1 | LEAD | The wreck ([The flamingo spill](../../mysteries/flamingo-spill.md)) | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
+| 14 | Saint Attaway Islands | The small western island; by the trees on the high cliff of the south-eastern island | 2 | LEAD | — | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
+| 15 | Hyde Island | Under a bridge north of the small dock in the western inlet | 1 | LEAD | — | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
+| 16 | Frampton Islands | Two on the west coast of the main island (one by the northern cliff); the south-east tip of the south-eastern island; the same coast of the island below | 4 | LEAD | — | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
+| 17 | Abismo Key | Beside the carcass near the southern end, south of the blimp | 1 | LEAD | — | TheClick, GTA6 Pocket, The Big Lead |
+| 18 | Goose Key (Milezero Air Station) | Beside a carcass | 1 | LEAD | — | GTA6 Pocket |
+| 19 | Wetman Bay | A small island, beside a carcass | 1 | LEAD | — | GTA6 Pocket |
+| 20 | Leonida Bay | Under the lighthouse on the small island | 1 | LEAD | A lighthouse on a small island (-6054, -4908) | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
+| 21 | Key Lento (the guides' "Belpoint" pier) | Under the northern pier, next to a Santa statue | 1 | LEAD | Two Santa statues (-2803, -6142) and (-2761, -6149) | GTA6Ops, TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
+| 22 | Permit Keys | The beach about 30 m north of the Derelict Spy Vessel | 1 | LEAD | — | GTA6Ops, TheClick |
+| 23 | Lake Tallaloko ruined stone tower | The upper chamber, directly below the bell | 1 | LEAD | — | GTA6Ops (xGarbett's clip) |
+| 24 | Gellhorn Raceway, Port Gellhorn | The beach by the beached whale, a pink glow in the sand before the grass | 1 | LEAD | The beached whale (-7221, 1466) | GTA6Ops (Vice Keys' clip) |
+| 25 | On top of the Monument of Leonidan Supremacy | Beside the two bodies and a parachute | 1 | LEAD | — | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)) |
+| 26 | Underwater, off Abismo Key | In the front of the Fatal Incursion plane, 26 m down | 1 | LEAD | The plane (-3301, -7970) | Robbin Rams ([clip](https://www.youtube.com/watch?v=2q3v4OmVDiQ)) |
+| 27 | Underwater, east of Kenton's in Key Lento | Under a crashed helicopter | 1 | LEAD | A crashed helicopter 14 m down (-1472, -5977) | The Big Lead, Power Up Gaming |
+| 28 | Underwater, south-east of the helicopter | Inside a sunken ship, in through a hole in its side | 1 | LEAD | A sunken ship you can enter, 40 to 60 m down (-1350, -6200) | The Big Lead, Power Up Gaming |
+| 29 | Underwater, east of Kenton's | In the chassis of a crashed plane | 1 | LEAD | A WW2 plane 18 m down (-1102, -5463) or a small plane 38 m down (-776, -6590): which one is open | The Big Lead, Power Up Gaming |
+| 30 | Underwater, east of Kenton's | Under a crashed yacht, almost due east and twice as far as the island | 1 | LEAD | Perhaps the shipwreck 28 m down (-494, -5278): open | The Big Lead, Power Up Gaming |
+
+That is 41 chunks so far. Guides also name loose search areas without a spot: the trenches near Capri, the sunken research lab east of Little Hardin Island, the Keys south and east of Key Lento (under fallen trees, coastal stones and driftwood), Dudz Island and Watson Bay.
+
+## Open questions
+
+- How many chunks are there, and do they really come back the next in-game day?
+- Which wrecks are the guides' crashed plane and crashed yacht?
+- Where exactly is each island spot? A clip or a screenshot with the map open settles one.
+- Are the game's nine named meteorites special pieces, separate from the chunks?
+
+## Send yours
+
+Found a chunk that is not here, or one in a different place? Open an issue with your clip or a screenshot, the place and the time of day. Two players' own finds make a spot CONFIRMED.
