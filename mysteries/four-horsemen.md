@@ -328,4 +328,5 @@ Add a row when you check something in this file yourself (see [CONTRIBUTING](../
 
 | Finding | Result | Who | Date | How (platform, steps, link to your own clip) |
 |---|---|---|---|---|
+| Facility 1 (the research station): the safe opens with the code given in the email on the station's computer, and it holds a meteorite | Confirmed | The notebook's maintainer | 2026-11-30 | Own play: read the email on the station's computer, opened the safe with its code, found the meteorite inside |
 | | | | | |

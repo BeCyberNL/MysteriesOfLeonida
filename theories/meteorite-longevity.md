@@ -9,7 +9,7 @@ Burg's longevity rite draws on the meteorite his stations comb the seabed for.
 | Piece | Grade | Where |
 |---|---|---|
 | A meteorite lies on the seabed by Facility 1 | CONFIRMED | The world |
-| Facility 1's safe holds a meteorite tied to a stamina boost | CONFIRMED | Guides (video) |
+| Facility 1's safe holds a meteorite tied to a stamina boost | CONFIRMED | Guides (video); confirmed in play by the notebook's maintainer (2026-11-30) |
 | Gil Reynolds keeps young with dolphin blood | CONFIRMED | Game text (news) |
 | A Sands of Time resident found a meteorite on the roof and says it made her feel young; the home gave her a new lease on life | CONFIRMED | The world, the game's text and Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)) |
 | Burg Industries' stations comb the seabed for an ancient meteorite only Burg may touch | LEAD | Guides |

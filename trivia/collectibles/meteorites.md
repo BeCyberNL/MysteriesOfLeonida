@@ -15,7 +15,7 @@ Grades follow [CONTRIBUTING.md](../../CONTRIBUTING.md). A spot shown in a player
 | # | Area | Spot | Chunks | Grade | Checked landmark | Sources |
 |---|---|---|---|---|---|---|
 | 1 | Vinewood Beach (Sands of Time) | Held by a woman on the beach under the home's parasols | 1 | CONFIRMED | The woman and the meteorite (445, 4547) | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); the game's lines |
-| 3 | Facility 1 (underwater, west of Milezero Air Station) | In the safe (code 80085) | 1 | CONFIRMED | — | Robbin Rams ([clip](https://www.youtube.com/shorts/6genKyw4uX0)); GTA6Ops; GTA6 Pocket |
+| 3 | Facility 1 (underwater, west of Milezero Air Station) | In the safe (code 80085) | 1 | CONFIRMED | — | Robbin Rams ([clip](https://www.youtube.com/shorts/6genKyw4uX0)); GTA6Ops; GTA6 Pocket; confirmed in play by the notebook's maintainer (2026-11-30): the code is in the email on the station's computer |
 | 2 | Sands of Time, Waning Sands | The desk in the downstairs office, past the pool table | 1 | LEAD | The home (319, 4433) | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
 | 4 | Facility 1 | On the seabed near the station: a large meteorite set piece; whether a chunk can be taken there is open | 1 | LEAD | The set piece lies there in the world | [The seal](../../mysteries/the-seal.md) |
 | 5 | Mount Kalaga National Park | Smoking crater at a wrecked campsite, halfway up the trail | 1 | LEAD | — | GTA6Ops (GTA6Bugs and Enzo's captures), TheClick, GTA6 Pocket, Power Up Gaming |
@@ -53,6 +53,12 @@ That is 41 chunks so far. Guides also name loose search areas without a spot: th
 - Which wrecks are the guides' crashed plane and crashed yacht?
 - Where exactly is each island spot? A clip or a screenshot with the map open settles one.
 - Are the game's nine named meteorites special pieces, separate from the chunks?
+
+## Confirmations
+
+| Finding | Result | Who | Date | How (platform, steps, link to your own clip) |
+|---|---|---|---|---|
+| Spot 3, Facility 1: the safe opens with the code given in the email on the station's computer, and it holds a meteorite | Confirmed | The notebook's maintainer | 2026-11-30 | Own play: read the email on the station's computer, opened the safe with its code, found the meteorite inside |
 
 ## Send yours
 

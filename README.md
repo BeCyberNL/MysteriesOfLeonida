@@ -142,9 +142,9 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Power Up Gaming (meteorite routes)](https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/)** (Guide)
 
 ### Repository Contributors
+- BeCyber
 - NEXG3N
 - ifBars
-- BeCyber
 <!-- CREDITS:END -->
 
 ## License
