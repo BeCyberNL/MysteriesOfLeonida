@@ -35,6 +35,22 @@ The four places of the monument's riddle carry one alphabet of glyphs, carved in
 
 Places: Monument of Leonidan Supremacy ([map](https://theleonidasecrets.com/#r=place%3Amonument)), Evergreen ([map](https://theleonidasecrets.com/#r=place%3Aevergreen)), The party ([map](https://theleonidasecrets.com/#r=place%3Aparty-cabin)), The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=place%3Agallo-stallion))
 
+### The yacht wire
+
+A thread that runs through the story missions, from the first Jason mission to the last scene after the credits.
+
+In the opening mission Cal tells Jason that rich and powerful people are recruited on yachts, and asks him to look for yacht logs. In *Day Release* Lucia's friend Mattia takes Jason and Lucia to a party on a yacht called the **Otaria**. Mattia talks about his boss: rich, crazy, and good to him. Jason spots the passenger log, and Lucia photographs it to send to Cal. Three of the names on its pages are Dante Fresh, Camila Fuentes and Donatello Lambrini. Giorgio Gallo's own social account posts a photo of a yacht with OTARIA on its hull.
+
+Gallo holds the drive with the senator on it. In the finale his penthouse computer holds a backup of the drive "plus a whole lot more", and the screen sends it to Cal. After the credits Cal opens the file and says "No. Fucking. Way." What he sees is never shown.
+
+| From | To | What ties them | Grade |
+|---|---|---|---|
+| Cal's yacht talk | *Day Release* | Cal asks for yacht logs; Jason has Lucia photograph the Otaria's log for him | WIRED (LEAD: needs confirmations) |
+| The hard drive | Cal | The finale sends the backup of Gallo's files to Cal's computer; he opens one file after the credits | WIRED (LEAD: needs confirmations) |
+| The Otaria | The circle | The log names Dante Fresh, Camila Fuentes and Donatello Lambrini | LEAD |
+| The Otaria | Giorgio Gallo | Gallo's social account posts the Otaria; Mattia, who brings Jason and Lucia aboard, works for a rich boss | LEAD |
+| Cal's file | The circle | Nothing on screen names the file | THEORY, see [Cal's file is the circle's archive](../theories/cals-file-is-the-circles-archive.md) |
+
 ### A second wire
 
 The trail of the Russo assassination hands out a photograph. It is night, before a great mountain. A man in a dark suit shakes hands with a grey alien. On the back, in pen: Chiliad '62.
