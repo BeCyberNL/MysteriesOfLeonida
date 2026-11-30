@@ -2,6 +2,34 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: Tigers in the garages of a Peacock Bay mansion ([file](claims/other.md))
+
+A mansion in Vice City keeps Bengal tigers behind its garage doors: open one and a tiger comes out, and the owners set them on intruders. Dynasty shows it, and Game Rant meets the same house as the last stop of the Sahara Driver encounter, where the owner lets the tigers out if you taunt him. The Leonida Anomalies Archive found three tigers at the garage doors of a mansion in Peacock Bay, set there as part of that parcel run, so the two are one place. CONFIRMED: row 74 in [other claims](claims/other.md). How many tigers there are, and whether some are white, stay LEADs.
+
+## 2026-11-30: The Dumpster Lawyer ([file](claims/other.md))
+
+A man in a bow tie lives in the dumpsters of Vice City and Vice Beach, says he is your lawyer and asks for pills; later he trades a one-of-a-kind pistol, the Dumpster K17 MCD, for weed. Sirloin filmed him on launch day, and guides and the game's own lines agree: CONFIRMED, row 75 in [other claims](claims/other.md). Whether the gun takes two meetings or three is CONFLICTING. Dynasty calls him Saul Goodman; the Leonida Anomalies Archive notes that his lines are built on the catchphrase of Dr. Gonzo, the attorney of *Fear and Loathing in Las Vegas*, and that he brings up Las Venturas. Both readings are THEORY, in [Crossovers](mysteries/pop-culture-and-crossovers.md).
+
+## 2026-11-30: A bathtub of gasoline ([file](claims/other.md))
+
+At a gas station a man fills a bathtub in his pickup with gasoline, rants about the deep state when the clerk objects, sprays you if you come close, and usually blows up after he drives off. bandercoot and Postmode show him, the open community map has him at four stations, and the clerk's line is in the game: CONFIRMED, row 76 in [other claims](claims/other.md). Can he be saved? Nobody says so yet.
+
+## 2026-11-30: A football card for Messi fans ([file](mysteries/pop-culture-and-crossovers.md))
+
+Leon Correo, number 7 of the Vice City Club de Fútbol, long hair and a headband, 53 goals in 60 games: his gold card stands upstairs in a mansion in south-east Capri, with a silver and a dusty-pink one elsewhere. The card and its three colours are in the game's text, so it is CONFIRMED. That it stands for Lionel Messi and the club for Inter Miami is the reading of Gamer Guides and the news sites, and stays a THEORY ([Crossovers](mysteries/pop-culture-and-crossovers.md)).
+
+## 2026-11-30: The exploding whale ([file](claims/other.md))
+
+A dead whale lies on the beach south-west of Gellhorn Raceway. Walk up and it bursts, spilling cocaine, an empty wheelchair and a meteorite fragment. A player on r/GTA6 told it on the night after launch, and Postmode shows the place; the game lays four stages of the burst beside the carcass. CONFIRMED: row 77 in [other claims](claims/other.md). A gun or cash among the spoils is CONFLICTING, and whether the whale comes back is not known. Guides read it as a nod to the whale blown up on a beach in Florence, Oregon, in 1970.
+
+## 2026-11-30: The domes off Bobcat Key ([file](claims/other.md))
+
+Six concrete domes stand in the shallow sea off Bobcat Key, and the WAiNK app logs them as the Bobcat Key Experimental Home. Postmode dived under them and found nothing hidden. Players and two Florida newspapers see in them the Cape Romano Dome House off Marco Island, which also had six domes and fell to Hurricane Ian in 2022 (THEORY). The domes are CONFIRMED: row 78 in [other claims](claims/other.md).
+
+## 2026-11-30: The Deserted Home's safe ([file](claims/other.md))
+
+A vine-covered house by the swamp in Emerald Springs, logged by the WAiNK app as the Deserted Home, hides a locked safe: drop in through the roof. Guides give its code as 23554, painted on the outhouse roof behind the house, and the safe holds a gold Quinton Allen card. The house, the safe and the card are CONFIRMED (the game has the safe and the card); the code waits for a player's written account and stays a LEAD. Row 79 in [other claims](claims/other.md). By Postmode, the app's entry blames the Skunk Ape for most abandoned homes in Leonida ([The Skunk Ape](mysteries/skunk-ape.md)).
+
 ## 2026-11-30: Wilson's grave and the Payne family ([file](mysteries/pop-culture-and-crossovers.md))
 
 Two players found graves from films and games in the big cemetery in Bluegrass, north of Hamlet. u/Formal_Boss8093 found a headstone for Wilson with a volleyball in front of it (2026-11-26), the ball from *Cast Away*, and u/Complete_Ad_2270 a grave for Genesis Payne in the same row (2026-11-27), read as a nod to *Max Payne*. Dynasty's clip shows both, and more Payne graves. The Leonida Anomalies Archive found the ball in the game world: of the game's outdoor volleyballs, only one lies among graves, two metres from a headstone in that cemetery. Both are CONFIRMED in [Crossovers](mysteries/pop-culture-and-crossovers.md). An Addams family grave, a dog that mourns its owner and a castaway's raft at the edge of the map are LEADs.

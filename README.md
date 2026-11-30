@@ -129,6 +129,16 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Postmode (Pentagram as Lucia)](https://www.youtube.com/watch?v=x7fiBZAtFaU)** (YouTube)
 - **[Postmode (Aline's Thrift)](https://www.youtube.com/watch?v=aXOQbbZVCb4)** (YouTube)
 - **[Dynasty (Studio keyboard)](https://www.youtube.com/watch?v=SV2y9pYBxRE)** (YouTube)
+- **[Dynasty (Tigers in a mansion)](https://www.youtube.com/watch?v=dLzJ94n_2fo)** (YouTube)
+- **[Sirloin (Dumpster lawyer)](https://www.youtube.com/watch?v=5Udl0wuBC_E)** (YouTube)
+- **[Dynasty (Dumpster lawyer)](https://www.youtube.com/watch?v=2ycYuqwaaNA)** (YouTube)
+- **[bandercoot (Most doomed NPC)](https://www.youtube.com/watch?v=Rv219XOVJqc)** (YouTube)
+- **[Postmode (247 Gas, Key Lento)](https://www.youtube.com/watch?v=m_SSGuCBlF8)** (YouTube)
+- **[Postmode (Leon Correo card)](https://www.youtube.com/watch?v=mQxXrXxRMVQ)** (YouTube)
+- **[Postmode (Beached whale)](https://www.youtube.com/watch?v=7lCCZB39adY)** (YouTube)
+- **[Postmode (Bobcat Key Experimental Home)](https://www.youtube.com/watch?v=SuLFBMOHmuk)** (YouTube)
+- **[Postmode (Deserted Home)](https://www.youtube.com/watch?v=ydNq8b23W1Y)** (YouTube)
+- **[GosuNoob (Deserted Home safe code)](https://www.youtube.com/watch?v=93EzPz7itQw)** (YouTube)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)
@@ -173,6 +183,12 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Game Rant (Max Manhours)](https://gamerant.com/gta-6-how-find-max-manhours-belpoint-island-mystery/)** (Guide)
 - **[ShowGamer (Belpoint)](https://showgamer.com/en/guides/8122-gde-nayti-maksa-menhauersa-v-gta-6-tayna-ostrova-belpoynt)** (Guide)
 - **[TheGamer (Bonnie & Clyde easter egg)](https://www.thegamer.com/grand-theft-auto-6-bonnie-clyde-easter-egg-walkthrough/)** (Guide)
+- **[Game Rant (Sahara Driver)](https://gamerant.com/gta-6-sahara-delivery-driver-random-encounter-package-location/)** (Guide)
+- **[Open GTA 6 Map](https://fbritoferreira.github.io/gta6/)** (Map)
+- **[The Nerd Stash (Dumpster K17 MCD)](https://thenerdstash.com/gta-6-how-to-unlock-the-dumpster-k17-mcd-auto-pistol/)** (Guide)
+- **[Gamer Guides (Messi card)](https://www.gamerguides.com/grand-theft-auto-vi/guide/exploration/easter-eggs/theres-a-messi-topps-easter-egg-in-gta-vi)** (Guide)
+- **[Marco Eagle (Cape Romano Dome Homes)](https://www.yahoo.com/entertainment/articles/gone-not-forgotten-cape-romano-235829474.html)** (Press)
+- **[Game8 (Deserted Home safe)](https://game8.co/games/GTA-6/archives/640588)** (Guide)
 
 ### Repository Contributors
 - BeCyber

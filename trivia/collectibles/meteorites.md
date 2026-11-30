@@ -38,7 +38,7 @@ Grades follow [CONTRIBUTING.md](../../CONTRIBUTING.md). A spot shown in a player
 | 21 | Key Lento (the guides' "Belpoint" pier) | Under the northern pier, next to a Santa statue | 1 | LEAD | Two Santa statues (-2803, -6142) and (-2761, -6149) | GTA6Ops, TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
 | 22 | Permit Keys | The beach about 30 m north of the Derelict Spy Vessel | 1 | LEAD | — | GTA6Ops, TheClick |
 | 23 | Lake Tallaloko ruined stone tower | The upper chamber, directly below the bell | 1 | LEAD | — | GTA6Ops (xGarbett's clip) |
-| 24 | Gellhorn Raceway, Port Gellhorn | The beach by the beached whale, a pink glow in the sand before the grass | 1 | LEAD | The beached whale (-7221, 1466) | GTA6Ops (Vice Keys' clip) |
+| 24 | Gellhorn Raceway, Port Gellhorn | The beach by the beached whale, a pink glow in the sand before the grass | 1 | LEAD | The beached whale (-7221, 1466) | GTA6Ops (Vice Keys' clip); Postmode ([clip](https://www.youtube.com/watch?v=7lCCZB39adY), description: a meteorite among what the whale spills); Clipr ([clip](https://www.youtube.com/watch?v=aontawomR3U), description); see [other claims](../../claims/other.md) row 77 |
 | 25 | On top of the Monument of Leonidan Supremacy | Beside the two bodies and a parachute | 1 | LEAD | — | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)) |
 | 26 | Underwater, off Abismo Key | In the front of the Fatal Incursion plane, 26 m down | 1 | LEAD | The plane (-3301, -7970) | Robbin Rams ([clip](https://www.youtube.com/watch?v=2q3v4OmVDiQ)) |
 | 27 | Underwater, east of Kenton's in Key Lento | Under a crashed helicopter | 1 | LEAD | A crashed helicopter 14 m down (-1472, -5977) | The Big Lead, Power Up Gaming |
@@ -49,6 +49,7 @@ Grades follow [CONTRIBUTING.md](../../CONTRIBUTING.md). A spot shown in a player
 | 32 | Burg station 3 (underwater, west of Wild Hog Point) | On the counter beside the action figures | 1 | LEAD | The station stands there | Push Square |
 | 33 | Burg station 4 (underwater, north of Milezero Air Station) | On the table | 1 | LEAD | The station stands there | Push Square |
 | 34 | Burg station 5 (underwater, east of Key Lento) | On the counter beside the computer | 1 | LEAD | The station stands there | Push Square; [Game Rant](https://gamerant.com/gta-6-underwater-meteorite-research-facility-locations-code/) and [gamer.org](https://www.gamer.org/gta-6-underwater-meteorite-burg-facility-locations-safe-code/) place the five stations |
+| 35 | Emerald Springs, the Deserted Home | Inside the vine-covered house by the swamp; drop in through the hole in the roof | 1 | LEAD | The house and its safe ([other claims](../../claims/other.md) row 79) | GosuNoob ([clip](https://www.youtube.com/watch?v=93EzPz7itQw), description); GTABase's community map has a meteorite inside a house in Emerald Springs, reached through the roof, which may be this one |
 
 That is 41 chunks so far. Guides also name loose search areas without a spot: the trenches near Capri, the sunken research lab east of Little Hardin Island, the Keys south and east of Key Lento (under fallen trees, coastal stones and driftwood), Dudz Island and Watson Bay.
 
