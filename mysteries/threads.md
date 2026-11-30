@@ -43,10 +43,14 @@ In the opening mission Cal tells Jason that rich and powerful people are recruit
 
 Gallo holds the drive with the senator on it. In the finale his penthouse computer holds a backup of the drive "plus a whole lot more", and the screen sends it to CalZOne, which matches Cal's own social account, @Cal_zone. After the credits Cal opens the file and says "No. Fucking. Way." What he sees is never shown.
 
+The same evening on the yacht, a guest mentions Dante booking a floor at a hotel. Mattia takes Jason and Lucia on to a hotel party, where they jump from a balcony into the pool. Later Lucia texts Jason that it was a Dante Fresh party, as a news article shows. Back in Chapter 1, Jason's TV at his Key Lento house can show Weazel News asking whether Gallo's shipping company should answer for 20 tons of cocaine found aboard one of its ships. Senator Fuentes calls the Gallo family "friends of Leonida" and objects to the fleet being impounded, long before the story shows what Gallo holds over her.
+
 | From | To | What ties them | Grade |
 |---|---|---|---|
 | Cal's yacht talk | *Day Release* | Cal asks for yacht logs; Jason has Lucia photograph the Otaria's log for him | WIRED (LEAD: needs confirmations) |
 | The hard drive | Cal | The finale sends the backup of Gallo's files to Cal's computer; he opens one file after the credits | WIRED (LEAD: needs confirmations) |
+| The yacht | Dante Fresh | A guest mentions Dante's hotel booking; Mattia takes Jason and Lucia on to a hotel party, which Lucia later learns from the news was Dante's | LEAD |
+| The senator | Giorgio Gallo, in public | In Chapter 1, Weazel News on Jason's TV: Fuentes calls the Gallos "friends of Leonida" and opposes impounding their fleet after 20 tons of cocaine is found. Try after *Day Release*, before *Clear Skies*; the exact requirement is open | LEAD |
 | The Otaria | The circle | The log names Dante Fresh, Camila Fuentes and Donatello Lambrini | LEAD |
 | The Otaria | Giorgio Gallo | Gallo's social account posts the Otaria; Mattia, who brings Jason and Lucia aboard, works for Gallo (Raul says so in *Heavy Lifting*), and Gigi is asked after on board | LEAD |
 | Cal's file | The circle | Nothing on screen names the file | THEORY, see [Cal's file is the circle's archive](../theories/cals-file-is-the-circles-archive.md) |
