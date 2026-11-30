@@ -39,7 +39,7 @@ Places: Monument of Leonidan Supremacy ([map](https://theleonidasecrets.com/#r=p
 
 A thread that runs through the story missions, from the first Jason mission to the last scene after the credits.
 
-In the opening mission Cal tells Jason that rich and powerful people are recruited on yachts, and asks him to look for yacht logs. In *Day Release* Lucia's friend Mattia takes Jason and Lucia to a party on a yacht called the **Otaria**. Mattia talks about his boss: rich, crazy, and good to him. Jason spots the passenger log, and Lucia photographs it to send to Cal. Three of the names on its pages are Dante Fresh, Camila Fuentes and Donatello Lambrini. Giorgio Gallo's own social account posts a photo of a yacht with OTARIA on its hull.
+In the opening mission Cal tells Jason that rich and powerful people are recruited on yachts, and asks him to look for yacht logs. In *Day Release* Lucia's friend Mattia takes Jason and Lucia to a party on a yacht called the **Otaria**. Mattia talks about his boss: crazy, but good to him, and the reason Mattia wakes up in a penthouse. Someone on board asks whether Gigi is coming; Mattia says he is out of town. Later, in *Heavy Lifting*, Raul says Mattia worked for Giorgio Gallo, who calls himself Gigi. Jason spots the passenger log, and Lucia photographs it to send to Cal. Three of the names on its pages are Dante Fresh, Camila Fuentes and Donatello Lambrini. Giorgio Gallo's own social account posts a photo of a yacht with OTARIA on its hull.
 
 Gallo holds the drive with the senator on it. In the finale his penthouse computer holds a backup of the drive "plus a whole lot more", and the screen sends it to Cal. After the credits Cal opens the file and says "No. Fucking. Way." What he sees is never shown.
 
@@ -48,7 +48,7 @@ Gallo holds the drive with the senator on it. In the finale his penthouse comput
 | Cal's yacht talk | *Day Release* | Cal asks for yacht logs; Jason has Lucia photograph the Otaria's log for him | WIRED (LEAD: needs confirmations) |
 | The hard drive | Cal | The finale sends the backup of Gallo's files to Cal's computer; he opens one file after the credits | WIRED (LEAD: needs confirmations) |
 | The Otaria | The circle | The log names Dante Fresh, Camila Fuentes and Donatello Lambrini | LEAD |
-| The Otaria | Giorgio Gallo | Gallo's social account posts the Otaria; Mattia, who brings Jason and Lucia aboard, works for a rich boss | LEAD |
+| The Otaria | Giorgio Gallo | Gallo's social account posts the Otaria; Mattia, who brings Jason and Lucia aboard, works for Gallo (Raul says so in *Heavy Lifting*), and Gigi is asked after on board | LEAD |
 | Cal's file | The circle | Nothing on screen names the file | THEORY, see [Cal's file is the circle's archive](../theories/cals-file-is-the-circles-archive.md) |
 
 ### A second wire
