@@ -112,6 +112,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Robbin Rams (Fatal Incursion plane)](https://www.youtube.com/watch?v=2q3v4OmVDiQ)** (YouTube)
 - **[Robbin Rams (Bodies inside the 4 Horses monument)](https://www.youtube.com/watch?v=MoczVW7bLL4)** (YouTube)
 - **[JackStarGaming (UFO abduction and 3 snipers)](https://www.youtube.com/watch?v=h4zrdIu_MAc)** (YouTube)
+- **[Jetro (The Gliding Man)](https://www.youtube.com/watch?v=8KEDkjGP8vo)** (YouTube)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)

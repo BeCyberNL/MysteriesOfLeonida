@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: The gliding man's logbooks, page by page ([file](mysteries/ley-lines.md))
+
+Jetro's video walks through the fire-watch logbooks of Mount Kalaga, and we read every page in the game world: the whole June 7 to 16 story is now CONFIRMED and written out in [Firewatch Logbooks](trivia/notes-and-logs/firewatch-logbooks.md). Moreau's operator garbles on the radio, lights and smoke rise over Moreau, a storm brings voices, Stone Hills' D. Cortez draws a long-armed figure and is gone, Switchback's S. Frosh does not come back, and Katie Bates draws the gliding man on June 14 at 23:59 before writing his name over and over. On June 16 Moreau burns and the towers are told to evacuate. The names are Frosh, Herron and Majuelo on the pages, not Frost, Haron and Manuel. New LEADs from the video: a chime and a locked shed after reading all three books, the burnt tower's radio at about 22:15, and a ghost woman on a foggy Kalaga road who may be one of the missing.
+
 ## 2026-11-30: The sniper chain on film, Fielding's whole chart, and a meteorite tracker ([file](mysteries/sniper-chain.md))
 
 [The sniper chain](mysteries/sniper-chain.md) now plays out on a player's own clip. JackStarGaming filmed it as Lucia at night: on top of a car park near the Washington Hotel a paranoid man in a blue convertible is shot from the towers, and a UFO hovers over the roof and shoots away. Both are CONFIRMED, with the earlier account and clips. The nests he climbs are our three roofs, and the Internal Affairs nest, the one without a body, has a phone whose video shows its sniper locked by a red laser and shot (LEAD). Who the UFO takes is still open.

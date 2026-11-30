@@ -48,3 +48,4 @@ Sorted by usefulness (primary finders, active mystery hubs and verified video/gu
 | 42 | GTA6 Pocket (meteorites) | [gta6pocket.com](https://gta6pocket.com/en/meteorites/) | Guide | 31 of 36 spots after the GTABase map | 2026-11-26 | Aggregator |
 | 43 | TheClick (meteorite locations) | [theclick.gg](https://www.theclick.gg/gta-6-meteorite-locations/) | Guide | Meteorite spots, selling to Kenton Rees | 2026-11-25 | Aggregator |
 | 44 | Power Up Gaming (meteorite routes) | [powerupgaming.co.uk](https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/) | Guide | Night routes, underwater wrecks | 2026-11-23 | Aggregator |
+| 45 | Jetro (The Gliding Man) | [youtube.com](https://www.youtube.com/watch?v=8KEDkjGP8vo) | YouTube | The four fire-watch towers, the logbooks' timeline, the burnt tower's radio, the ghost on the Kalaga road | Nov 2026 | Primary (clip) |
