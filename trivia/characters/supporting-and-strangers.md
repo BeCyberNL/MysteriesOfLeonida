@@ -12,7 +12,7 @@
 - **Abraham Gonzalez, Andrés de León, Benedict Halifax:** High-society clients and officials.
 - **Donatello Lambrini, Gil Reynolds:** Known Leonida figures identified among the masked guests in the Evergreen film. Lambrini is an award-winning actor who runs a studio and is seen with very young partners; Reynolds runs the porn studio Booty Bang and keeps young with dolphin blood.
 - **Dante Fresh:** Mo Money Music; mansion parties called celebrity orgies and talk of his private tapes. Once named as a masked guest, now replaced by Morris (Dante appears unmasked).
-- **Morris:** The sixth masked guest, known only from game data (BROTHCARROT, Bars [SM0D]).
+- **Morris:** The sixth masked guest, known only from game data (BROTHCARROT, Bars [SM0D]). In the game he is an older man with a curly afro and a goatee; the man on the left of a Trex10nyson thumbnail fits him (THEORY, [The Four Horsemen](../../mysteries/four-horsemen.md)).
 - **Stefan Haggard:** Camper mentioned on bulletin boards livestreaming a myth hunt on peaks.
 - **Moses:** Side-quest contact for the `2727` Grayson garage Declasse Vamos job.
 - **Yasmani:** Fence in Little Cuba / Vice City who buys high-value jewellery.

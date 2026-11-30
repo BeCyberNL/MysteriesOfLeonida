@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: Morris has a face ([file](mysteries/four-horsemen.md))
+
+The sixth masked guest, Morris, was a name from game data only. The Leonida Anomalies Archive finds his look: an older man with a curly afro and a goatee, unlike any other older man in the story cast (CONFIRMED). The notebook's maintainer spotted a man who fits him on the left of a Trex10nyson thumbnail; that it is Morris stays a THEORY until someone shows him in a scene.
+
 ## 2026-11-30: The Vice Squad stash on the Shelby Hotel roof ([file](claims/other.md))
 
 Two players reached the same rooftop in Ocean Beach by different roads: u/npcompl33t from a map on the wall of the Lovebirds' shed, Postmode from the Vice Squad case in the Tequesta police lobby, whose plaque speaks of a mole caught in a rooftop arrest at the Shelby Hotel and of seized evidence that vanished. Behind the hotel's SHELBY sign a hidden panel holds $1,000 and an old photo of two Vice Squad cops, Reggie and Don. CONFIRMED: row 80 in [other claims](claims/other.md). The map's second marked building is still unsolved.
