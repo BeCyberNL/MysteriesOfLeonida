@@ -28,7 +28,7 @@ Six concrete domes stand in the shallow sea off Bobcat Key, and the WAiNK app lo
 
 ## 2026-11-30: The Deserted Home's safe ([file](claims/other.md))
 
-A vine-covered house by the swamp in Emerald Springs, logged by the WAiNK app as the Deserted Home, hides a locked safe: drop in through the roof. Guides give its code as 23554, painted on the outhouse roof behind the house, and the safe holds a gold Quinton Allen card. The house, the safe and the card are CONFIRMED (the game has the safe and the card); the code waits for a player's written account and stays a LEAD. Row 79 in [other claims](claims/other.md). By Postmode, the app's entry blames the Skunk Ape for most abandoned homes in Leonida ([The Skunk Ape](mysteries/skunk-ape.md)).
+A vine-covered house by the swamp in Emerald Springs, logged by the WAiNK app as the Deserted Home, hides a locked safe: drop in through the roof. Guides give its code as 23554, written on the outhouse roof behind the house, and the safe holds a gold Quinton Allen card. The house, the safe and the card are CONFIRMED (the game has the safe and the card); the code waits for a player's written account and stays a LEAD. Row 79 in [other claims](claims/other.md). By Postmode, the app's entry names seeing the Skunk Ape as the commonest reason people in Leonida leave their homes ([The Skunk Ape](mysteries/skunk-ape.md)).
 
 ## 2026-11-30: Wilson's grave and the Payne family ([file](mysteries/pop-culture-and-crossovers.md))
 
