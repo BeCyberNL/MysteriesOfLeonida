@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: A magazine for the very rich ([file](mysteries/four-horsemen.md))
+
+Vice UGC follows the man shot for his ferry ticket all the way to a secret society. New here: the game has *Endowed*, a magazine for the very rich, and the Open GTA 6 Map pins a copy by a Leaf Links megamansion (CONFIRMED); by Vice UGC it ties Andrew Node to young people's blood plasma (LEAD). The back of the ferry ticket shows a sun ringed by planets ([SERA](mysteries/sera.md), LEAD). Leads: a lasting cardio boost from the lightning at the green horse, and an orange beam in the tunnel under the Dalton globe. Vice UGC calls Zanda Burg a woman, where the notebook said a man (CONFLICTING).
+
 ## 2026-11-30: The Hollow Earth camp falls in ([file](mysteries/pop-culture-and-crossovers.md))
 
 Finds from the WhizL Discord community, checked in the game. Simon Senaviev's screenshot shows Andrew's camp slid into a flooded sinkhole, and the game builds that fallen camp, a scene at the sinkhole and Jason and Lucia's lines there (CONFIRMED). For the middle door of the alien dream, the game has two suns made for the UFO story, one of them a nuclear sun, and the planet room holds eight planets and an alien one ([The South Point bunker](mysteries/south-point-bunker.md)). Switchback's logbook adds two smoke bearings and a man barbecuing fourteen raccoons. WhizL now calls the whole hunt the Doomsday Mystery (THEORY). Leads: rings on a Dalton pool floor, a radio bench full of numbers on Mount Kalaga, postcards that may hold a safe code, yellow and purple meteorite smoke, and a doomsday podcast.

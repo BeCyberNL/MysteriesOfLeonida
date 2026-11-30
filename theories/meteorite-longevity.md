@@ -35,4 +35,5 @@ Add a row for or against, with your evidence.
 |---|---|---|---|
 | Robbin Rams | 2026-11-30 | For | The meteorites give eternal youth (([clip](https://www.youtube.com/watch?v=MoczVW7bLL4))) |
 | A Quiet After | 2026-11-29 | For | The meteorites are not a collectible but the ingredient, and Burg uses them somewhere nobody has found; the staff at the Sands of Time confiscate the residents' rocks ([clip](https://www.youtube.com/watch?v=pWIqey4dg5o)) |
+| Vice UGC | 2026-11-29 | For | Burg's quest for eternal life through meteorites sits beside the young people's blood plasma that *Endowed* sells to the rich; he sees one society behind both ([clip](https://www.youtube.com/watch?v=Ir0bVqtHiKk)) |
 | | | | |

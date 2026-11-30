@@ -158,6 +158,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[WhizL (airport murals, Dalton star room)](https://www.youtube.com/watch?v=xSNA5XDQxgs)** (YouTube)
 - **[Trex10nyson (conspiracies)](https://www.youtube.com/watch?v=bsF_6Th5yfQ)** (YouTube)
 - **[WhizL (The Doomsday Mystery)](https://www.youtube.com/watch?v=yedXvp-WXcQ)** (YouTube)
+- **[Vice UGC (the secret society)](https://www.youtube.com/watch?v=Ir0bVqtHiKk)** (YouTube)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)
