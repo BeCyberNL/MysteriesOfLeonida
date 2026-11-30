@@ -86,7 +86,7 @@ THEORY: *The Cowboy's Prayer is to Die Young* fuels debate over whether *Red Dea
 - The *RX-MEN* comic (CONFIRMED on the rack, 2026-11-30): are there other issues, and does Dr. Placebo's collectible card tie in?
 - The taped-off stilt house (CONFIRMED on Surfside Drive, 2026-11-30): is it tied to the hotel room at all?
 - The podcast guest (CONFIRMED, 2026-11-30: two more listeners): which episode of *Vice City True Stories* is it, when does it unlock, and does the podcast return to the Los Santos crew later? Wanted: a player's own recording.
-- The plastic-lined garage in Key Lento (LEAD): one guide puts it in a yellow beach house in western Key Lento, listed apart from the Surfside Drive house. Which street?
+- The plastic-lined garage in Key Lento (LEAD): one guide puts it in a yellow beach house in western Key Lento, listed apart from the Surfside Drive house. Which street? The Leonida Anomalies Archive found one garage in Key Lento fitted out this way in the game world (a chainsaw, cleavers, scalpels, saws, acid and chest freezers), under a beach house about 180 m east-south-east of the whale sculpture in the Wonder Whale Artists Garden. A fan map puts the gun nut's house ([other claims](../claims/other.md) row 71) at the same pair of beach houses, and one page says his garage is this one. Is it?
 - The *Undead Nightmare* painting (LEAD): which building on the Rialto Islands is it, by street or island name, and can a second player show the garage? Is anything else from that story in the room?
 
 ## World checks (Leonida Anomalies Archive)

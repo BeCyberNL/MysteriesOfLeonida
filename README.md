@@ -31,6 +31,7 @@ to its marker.
 | [President Russo's Bunkers & Project Rumba](mysteries/project-rumba.md) | Solved | A hidden conspiracy chain starting with Jose Bermudez in Downtown Vice City leads through two Cold War bunkers—on Sharktooth Island and in Big Pine—and culminates in an MKUltra-style conditioning sequence called Project Rumba. |
 | [South Point Airfield Alien Bunker (Subject NHI-01)](mysteries/south-point-bunker.md) | Solved | An alien abduction outside Port Gellhorn leads through a dream sequence to a hidden underground facility beneath South Point Airfield, where picking up Subject NHI-01 triggers the "NHI escape protocol" evacuation broadcast. |
 | [St. Lucia Lighthouse & The Ghost Ship](mysteries/ghost-ship.md) | Solved | On Little Hardin Island, two 1909 lighthouse keepers re-enact a fatal argument after midnight, leading players out into the fog to recover the glowing Cursed Knife and witness a spectral green ghost ship. |
+| [The HOA killer of Waning Sands](mysteries/hoa-killer.md) | Solved | A second serial killer lives on a quiet street in Waning Sands. At night four neighbours lie dead around their homes, each with a note about a rule they broke: the colour of a wall, an untidy garden, behaviour in the pool, noise. The notes lead to a garage with a board of the victims beside a list of rules, and to the woman who wrote them. Players call her Karen. Memeio was the first to post it, on 2026-11-28. |
 | [The Vice City Portal](mysteries/vice-city-portal.md) | Solved | An elaborate electrical-substation puzzle across Leonida opens a purple time-travel portal at T.H. Power Station Reactor 2, sending Jason back to a retro PS2-style recreation of the 2002 Malibu Club. |
 | [The flamingo spill](mysteries/flamingo-spill.md) | Solved | A freighter ran aground on Featherstone Island and spilled its cargo along the beach: shipping containers and hundreds of pink lawn flamingos. Players found that a few of them stand apart and are full of cocaine. The world agrees, and it has more flamingos like them. |
 <!-- MYSTERIES:END -->
@@ -116,6 +117,12 @@ This archive is built from community discoveries, clips and confirmations.
 - **[JackStarGaming (UFO abduction and 3 snipers)](https://www.youtube.com/watch?v=h4zrdIu_MAc)** (YouTube)
 - **[Jetro (The Gliding Man)](https://www.youtube.com/watch?v=8KEDkjGP8vo)** (YouTube)
 - **[Middle East Gamer](https://www.middleeastgamer.com/gta-6-mysteries-found-so-far/)** (News / guide)
+- **[Memeio (Secret killer)](https://www.youtube.com/watch?v=47nXeEbiHjQ)** (YouTube)
+- **[ZoneX (Serial killer Karen)](https://www.youtube.com/watch?v=vT2TqA6qLXM)** (YouTube)
+- **[Excellentadventure (1010 murals)](https://www.youtube.com/watch?v=xCbKwYXx0SE)** (YouTube)
+- **[Sorcerer Gaming (Pelican Valley Outpost)](https://www.youtube.com/watch?v=ukNQIar21dw)** (YouTube)
+- **[Schlayer](https://www.youtube.com/watch?v=iSJz-lmb7HQ)** (YouTube)
+- **[GTA experts (Weirdest neighbor)](https://www.youtube.com/watch?v=t7iFi9jVmSA)** (YouTube)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)
@@ -154,10 +161,11 @@ This archive is built from community discoveries, clips and confirmations.
 - **[GTA Culture (Pet Cemetery)](https://gtaculture.com/guides/gta-6-pet-cemetery-grayson)** (Guide)
 - **[ShowGamer](https://showgamer.com/en/guides/8396-gta-6-kak-proyti-proekt-rumba-reshit-vse-zagadki-i-poluchit-nagrady)** (Guide (Russian))
 - **[GTA Boom](https://www.gtaboom.com/gta-6-serial-killer-missing-tourists-walkthrough-42f9)** (Guide)
+- **[Game Rant (Karen serial killer)](https://gamerant.com/gta-6-serial-killer-karen-location/)** (Guide)
 
 ### Repository Contributors
-- NEXG3N
 - BeCyber
+- NEXG3N
 - ifBars
 <!-- CREDITS:END -->
 
