@@ -59,7 +59,7 @@ in a *Tested and rejected* list, so nobody spends a night on them again.
 - Plain sentences. Say what is there before saying what it means.
 - One claim, one grade. If a sentence mixes a fact and a reading, split it.
 - Dates as YYYY-MM-DD.
-- Put story spoilers in a `<details><summary>Spoiler: ...</summary> ... </details>` block.
+- Write story details plainly: readers have finished the story, so no spoiler folds.
 
 ## License of contributions
 

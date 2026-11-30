@@ -76,7 +76,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) first. The short version: **text only, n
   linked from here. Drawings you made yourself are fine as text (tables, Mermaid diagrams).
 - **Quote little.** A few words of in-game text to identify something, not whole notes, emails or dialogue.
 - **Credit people.** Say who found it. Name the Discord or the post if it came from somewhere else.
-- **No spoilers without a warning** for story missions: put them under a `<details>` block.
+- **Spoilers are fine**: readers have finished the story, so story details are written plainly, with no folds.
 
 ## What is where
 

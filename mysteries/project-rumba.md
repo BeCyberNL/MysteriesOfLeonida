@@ -37,17 +37,13 @@ The safe code is not written anywhere in the bunker; it is worked out. Sitting i
 
 Players have now walked the conditioning sequence to its end. After the second bunker is open, the other button on its door terminal opens a corridor to a chair facing a monitor. Sitting down drops Jason into a facility that loops: a reception with a clock, red telephones that ring, and a control room. Setting the reception clock switches the place between an intact version and a ruined one. The calls on the red phones give what the locks need: three batch numbers (9, 6 and 7) make the control-room keypad code `090607`, and a subject name with a file number makes the computer password `President Russo 0612`, typed with the space. On the computer the program offers two choices, one after the other: first find the source, then break the cycle.
 
-<details><summary>Spoiler: how the loop ends</summary>
+**How the loop ends**
 
 The loop breaks when the player takes a pistol from under a photo in the later version of the lab, goes back, and shoots former President Russo as he runs down a corridor, before he gets away. The player wakes with a lasting Focus increase, a new tattoo, and a pistol called the Brainwasher 1922 lying next to the television.
 
-</details>
-
-<details><summary>Spoiler: what one player found after the program (LEAD)</summary>
+**What one player found after the program (LEAD)**
 
 One guide writer carried on after waking up. By his account the dossier from the black site can be handed to Jose, who lies passed out on the couch in his Little Cuba apartment. Standing at night by the memorial plaque at the Lampedusa's pool, with the character who sat in the chair, blurs the screen and starts rumba music; watching the assassination clip on the phone there makes the character shoot a man in the pool, which brings the police. Jose then waits at the Steel Drop on the coast of East Lummox County. While the two sit and talk, both tap the table, and the writer wonders whether the taps are a message; nobody has read one yet. One player's account so far.
-
-</details>
 
 ### What it might mean
 

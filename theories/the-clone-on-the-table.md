@@ -1,6 +1,6 @@
 # The man on the table is Zanda Burg's clone
 
-> Status: **THEORY** · Strength: **Strong** · Opened 2026-11-29 · Updated 2026-11-29 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md)
+> Status: **THEORY** · Strength: **Strong** · Opened 2026-11-29 · Updated 2026-11-30 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md)
 
 The man strapped to the table in the ritual room's film is a clone of Zanda Burg, made by Andrew Node and hurt in the club's longevity rite.
 
@@ -31,11 +31,9 @@ Added 2026-11-29, later: a terminal of a waste and sewage company on Gloriana Ke
 
 Added 2026-11-29, evening: the terminal's home is now known, and it joins the two ends of the story.
 
-<details><summary>Spoiler: Dr. Merle's mission</summary>
+**Dr. Merle's mission**
 
 The sewage works on Gloriana Key, where Dr. Merle's mission plays, has a basement with a flushing chamber and a laboratory corner. Its whiteboard lists real steps of DNA extraction and, circled in red, the code of the Frampton bunker. The mission ends in that bunker, and the scene that fills the pile has places for Dr. Merle, Jason, Lucia and one more corpse. So the game itself links a place where DNA is taken from sewage to the place where the bodies lie. What it still does not show is a copy being made, or Andrew Node's name on any of it. A stronger reading, still THEORY: if your own character steps into the chamber, the body on the pile is the original and you play on as the copy.
-
-</details>
 
 ## What would prove it
 
