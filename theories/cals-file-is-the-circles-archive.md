@@ -14,6 +14,7 @@ After the credits, Cal opens a file downloaded from Giorgio Gallo's computer and
 | Gallo calls the drive "just a taste" and says what is on his computer could start a world war | LEAD | Gallo's story missions |
 | In the finale, Lucia says Gallo's computer holds a backup of the drive "plus a whole lot more", and the office screen sends the download to Cal | LEAD | The finale (Brian's route) |
 | After the credits Cal opens the one available file. He says "What do we have here?", "Finally, here we go", then "No. Fucking. Way." The file's contents are never shown | LEAD | ScereBro PSNU ([clip](https://www.youtube.com/watch?v=4tKIGuvRwX4&t=26s)) |
+| In Chapter 1 Weazel News shows Fuentes defending the Gallo family over a 20-ton cocaine find; later she bargains with Gallo for the drive | LEAD | The Media Knights 2.0 ([TV at 1:27:54](https://www.youtube.com/watch?v=k5E_sQqW7FY&t=5274s)), Mrfastsnail2 ([clear audio at 32:44](https://www.youtube.com/watch?v=OzhHmVtSswk&t=1964s)) |
 | Fuentes and Gallo are both among the masked guests of the ritual room's film | See [The Four Horsemen](../mysteries/four-horsemen.md) | |
 
 ## The reasoning
