@@ -41,7 +41,7 @@ A thread that runs through the story missions, from the first Jason mission to t
 
 In the opening mission Cal tells Jason that rich and powerful people are recruited on yachts, and asks him to look for yacht logs. In *Day Release* Lucia's friend Mattia takes Jason and Lucia to a party on a yacht called the **Otaria**. Mattia talks about his boss: crazy, but good to him, and the reason Mattia wakes up in a penthouse. Someone on board asks whether Gigi is coming; Mattia says he is out of town. Later, in *Heavy Lifting*, Raul says Mattia worked for Giorgio Gallo, who calls himself Gigi. Jason spots the passenger log, and Lucia photographs it to send to Cal. Three of the names on its pages are Dante Fresh, Camila Fuentes and Donatello Lambrini. Giorgio Gallo's own social account posts a photo of a yacht with OTARIA on its hull.
 
-Gallo holds the drive with the senator on it. In the finale his penthouse computer holds a backup of the drive "plus a whole lot more", and the screen sends it to Cal. After the credits Cal opens the file and says "No. Fucking. Way." What he sees is never shown.
+Gallo holds the drive with the senator on it. In the finale his penthouse computer holds a backup of the drive "plus a whole lot more", and the screen sends it to CalZOne, which matches Cal's own social account, @Cal_zone. After the credits Cal opens the file and says "No. Fucking. Way." What he sees is never shown.
 
 | From | To | What ties them | Grade |
 |---|---|---|---|
