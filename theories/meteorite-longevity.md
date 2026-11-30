@@ -1,6 +1,6 @@
 # The circle stays young on meteorite
 
-> Status: **THEORY** · Strength: **Weak** · Opened 2026-11-29 · Updated 2026-11-29 · Mysteries: [The seal](../mysteries/the-seal.md), [The Four Horsemen](../mysteries/four-horsemen.md)
+> Status: **THEORY** · Strength: **Weak** · Opened 2026-11-29 · Updated 2026-11-30 · Mysteries: [The seal](../mysteries/the-seal.md), [The Four Horsemen](../mysteries/four-horsemen.md)
 
 Burg's longevity rite draws on the meteorite his stations comb the seabed for.
 

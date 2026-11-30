@@ -1,6 +1,6 @@
 # The fire-tower logbooks tell the UFO story
 
-> Status: **THEORY** · Strength: **Weak** · Opened 2026-11-29 · Updated 2026-11-29 · Mysteries: [The ley lines](../mysteries/ley-lines.md), [They Were Here](../mysteries/they-were-here.md)
+> Status: **THEORY** · Strength: **Weak** · Opened 2026-11-29 · Updated 2026-11-30 · Mysteries: [The ley lines](../mysteries/ley-lines.md), [They Were Here](../mysteries/they-were-here.md)
 
 The logbooks are the alien strand told as a lookout's diary, and "YOU GOT PUNKED" is Rockstar's wink.
 

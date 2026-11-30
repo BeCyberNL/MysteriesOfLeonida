@@ -1,6 +1,6 @@
 # St. Lucia Lighthouse & The Ghost Ship
 
-> **LA-22-G** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-29
+> **LA-22-G** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=ghost-ship)
 
 On Little Hardin Island, two 1909 lighthouse keepers re-enact a fatal argument after midnight, leading players out into the fog to recover the glowing Cursed Knife and witness a spectral green ghost ship.
 
@@ -35,6 +35,9 @@ A standalone maritime ghost story, distinct from the Tallaloko Knife in [The Fou
 | Report | Grade | From |
 |---|---|---|
 | Ghosts of Godfrey Asher and Frank Pudney appear 22:00–04:00; boating east at 01:00–01:30 yields the Cursed Knife and ghost ship. | CONFIRMED | GameSpot / Vice / Dexerto / YouTube |
+| The keepers' story: after a storm Godfrey Asher found a locked chest on the shore, grew obsessed with it and saw a ship at sea every night at 1:30; Frank meant to throw the chest back into the sea. Frank's blue logbook lies by the fireplace in the ruined house, and the wreck holds his remains with the Cursed Knife. | CONFIRMED (the chest and the 1:30 ship) | [Hold To Reset](https://holdtoreset.com/how-to-get-the-cursed-knife-and-find-the-ghost-ship-in-gta-6/) (updated 2026-11-28); [ViceCityDB](https://vicecitydb.org/secrets/st-lucia-lighthouse-ghost-ship), after Robbin Rams' clip ([clip](https://www.youtube.com/watch?v=62_yh7Ty0C0), 2026-11-21) |
+| Frank pushed Godfrey off in self-defence. | LEAD | ViceCityDB, after Robbin Rams' clip |
+| The times: the ghosts appear only after midnight (against 22:00 above); the ship shows at about 1:30, north-east from the top of the lighthouse, tiny and gone in seconds, so bring binoculars. It comes back every night, from Chapter 1 on. | CONFLICTING (when the ghosts appear) | [Hold To Reset](https://holdtoreset.com/how-to-get-the-cursed-knife-and-find-the-ghost-ship-in-gta-6/) |
 
 ## Tested and rejected
 
@@ -42,7 +45,7 @@ A standalone maritime ghost story, distinct from the Tallaloko Knife in [The Fou
 
 ## Open questions
 
-- None; the encounter and reward are complete.
+- The encounter and the reward are complete. One small question: do the ghosts appear from 22:00 or only after midnight (CONFLICTING)? A clip with the clock on screen would settle it.
 
 ## World checks (Leonida Anomalies Archive)
 

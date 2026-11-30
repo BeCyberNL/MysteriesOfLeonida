@@ -1,6 +1,6 @@
 # SERA
 
-> **LA-03-S** · Status: **Open** · Opened 2026-11-29 · Updated 2026-11-29 · [Case file on the map](https://theleonidasecrets.com/#file=sera)
+> **LA-03-S** · Status: **Open** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=sera)
 
 Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the god of war. A van in Millport is painted with warnings about it, and a rocket's wreckage lies in the hills. A rumour of a SERA bunker on Dalton Island spread fast. We looked: it is not in anything we can read.
 
@@ -59,8 +59,8 @@ Two announcements in the game's text order an evacuation because an **NHI escape
 | Report | Grade | From |
 |---|---|---|
 | One of the artists of the sculptures across the street from the helipad is called Sarah: the plaques in the sculpture park name Sarah Sawyer as the artist of Demeter, Shoal and Obstructions. | CONFIRMED | The same post ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)); the plaques were read in the game world by the Leonida Anomalies Archive |
+| A van covered in 'Sera is real' propaganda stands outside a green house in Millport, off Chestnut Drive. It is a registered standout vehicle, the Truther Burrito (a '98 Declasse Burrito, number 15 of the Leonida Man set), locked and alarmed, owned by someone who distrusts SERA. | CONFIRMED | Community; [GTA Base](https://www.gtabase.com/gta-6/vehicles/truther-burrito); the [gta6info wiki](https://gta6info.com/wiki/Standout_Vehicles) (2026-11-29) |
 | Where to hear Cal's line about the citizens of SERA: the optional Chapter 1 drinking outing with Cal, *Ring the Bell!* (after Day Release). Accept the invitation and choose to drive him home; he says it on the drive, drunk, with his head out of the window. | LEAD | Bars ([gameplay at 6:07](https://www.youtube.com/watch?v=nPAxs1YZh54&t=367s)) |
-| A van covered in 'Sera is real' propaganda stands outside a green house in Millport. | LEAD | Community |
 | The back of the ferry ticket to and from Dalton Island shows the craft's light patterns. | LEAD | Community |
 | The back of the sign that welcomes you to the Dalton Island Helipad is written over by hand: it insists that SERA is real and adds "SERA controls us". Shown in a player's in-game screenshot. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)); one source |
 | The handwriting plays on that artist's name. | THEORY | The same post ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)) |

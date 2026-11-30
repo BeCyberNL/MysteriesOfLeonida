@@ -1,6 +1,6 @@
 # The glyphs are letters as much as digits
 
-> Status: **THEORY** · Strength: **Moderate** · Opened 2026-11-29 · Updated 2026-11-29 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md), [The ley lines](../mysteries/ley-lines.md)
+> Status: **THEORY** · Strength: **Moderate** · Opened 2026-11-29 · Updated 2026-11-30 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md), [The ley lines](../mysteries/ley-lines.md)
 
 The glyphs stand for letters as well as digits, and stacked glyphs spell words.
 

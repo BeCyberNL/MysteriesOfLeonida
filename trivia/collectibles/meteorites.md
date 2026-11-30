@@ -6,7 +6,7 @@ Glowing pieces of meteorite lie all over Leonida: on beaches and islands, in cav
 
 ## How many there are
 
-Nobody knows yet. The game's own collection names nine meteorites (and three types: Iron, Lunar and Martian). Guides count 21, 36 (the GTABase map) or "over 70"; Robbin Rams speaks of 303 for 100 %, of which the community has documented 144 to 150, and says they come back the next in-game day (LEAD). The game places the chunks while it runs, so no file we can read lists their spots: only players can. The one meteorite the game places where we can read it is the one the woman at the Sands of Time holds.
+Nobody knows yet. GTA Base's map now lists 144 (2026-11-30), close to Robbin Rams' 144 to 150; Game Checklists lists 139 (2026-11-29); a commenter says the game's own count is 130 (unverified). All LEAD. The game's own collection names nine meteorites (and three types: Iron, Lunar and Martian). Guides count 21, 36 (the GTABase map) or "over 70"; Robbin Rams speaks of 303 for 100 %, of which the community has documented 144 to 150, and says they come back the next in-game day (LEAD). The game places the chunks while it runs, so no file we can read lists their spots: only players can. The one meteorite the game places where we can read it is the one the woman at the Sands of Time holds.
 
 ## Reported spots
 
@@ -18,7 +18,8 @@ Grades follow [CONTRIBUTING.md](../../CONTRIBUTING.md). A spot shown in a player
 | 3 | Facility 1 (underwater, west of Milezero Air Station) | In the safe (code 80085) | 1 | CONFIRMED | — | Robbin Rams ([clip](https://www.youtube.com/shorts/6genKyw4uX0)); GTA6Ops; GTA6 Pocket; confirmed in play by the notebook's maintainer (2026-11-30): the code is in the email on the station's computer |
 | 2 | Sands of Time, Waning Sands | The desk in the downstairs office, past the pool table | 1 | LEAD | The home (319, 4433) | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
 | 4 | Facility 1 | On the seabed near the station: a large meteorite set piece; whether a chunk can be taken there is open | 1 | LEAD | The set piece lies there in the world | [The seal](../../mysteries/the-seal.md) |
-| 5 | Mount Kalaga National Park | Smoking crater at a wrecked campsite, halfway up the trail | 1 | LEAD | — | GTA6Ops (GTA6Bugs and Enzo's captures), TheClick, GTA6 Pocket, Power Up Gaming |
+| 5 | Mount Kalaga National Park | Smoking crater at a wrecked campsite, halfway up the trail: Hillside Campsite, south-west of Dawson Dam (TheClick, ShowGamer, gtavibes, GTA6BUGS) | 1 | LEAD | — | GTA6Ops (GTA6Bugs and Enzo's captures), TheClick, GTA6 Pocket, Power Up Gaming |
+
 | 6 | Killtelligence Provisions (Kalaga peak) | In the rocks below the tower to the south-east | 1 | LEAD | — | TheClick, GTA6 Pocket, The Big Lead |
 | 7 | East Lummox County | On a log on the tiny island just north of the M of the county name on the map | 1 | LEAD | — | TheClick, GTA6 Pocket, The Big Lead |
 | 8 | Belville | Under the bed in the garage of the UFO house, north edge of the town centre | 1 | LEAD | — | GTA6Ops (PC Gamer's visit), TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
@@ -44,8 +45,20 @@ Grades follow [CONTRIBUTING.md](../../CONTRIBUTING.md). A spot shown in a player
 | 28 | Underwater, south-east of the helicopter | Inside a sunken ship, in through a hole in its side | 1 | LEAD | A sunken ship you can enter, 40 to 60 m down (-1350, -6200) | The Big Lead, Power Up Gaming |
 | 29 | Underwater, east of Kenton's | In the chassis of a crashed plane | 1 | LEAD | A WW2 plane 18 m down (-1102, -5463) or a small plane 38 m down (-776, -6590): which one is open | The Big Lead, Power Up Gaming |
 | 30 | Underwater, east of Kenton's | Under a crashed yacht, almost due east and twice as far as the island | 1 | LEAD | Perhaps the shipwreck 28 m down (-494, -5278): open | The Big Lead, Power Up Gaming |
+| 31 | Burg station 2 (underwater, east of Little Hardin Island) | Inside the station | 1 | LEAD | The station stands there ([The Four Horsemen](../../mysteries/four-horsemen.md), World checks) | [Push Square](https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures) (Sammy Barker, 2026-11-24, work in progress) |
+| 32 | Burg station 3 (underwater, west of Wild Hog Point) | On the counter beside the action figures | 1 | LEAD | The station stands there | Push Square |
+| 33 | Burg station 4 (underwater, north of Milezero Air Station) | On the table | 1 | LEAD | The station stands there | Push Square |
+| 34 | Burg station 5 (underwater, east of Key Lento) | On the counter beside the computer | 1 | LEAD | The station stands there | Push Square; [Game Rant](https://gamerant.com/gta-6-underwater-meteorite-research-facility-locations-code/) and [gamer.org](https://www.gamer.org/gta-6-underwater-meteorite-burg-facility-locations-safe-code/) place the five stations |
 
 That is 41 chunks so far. Guides also name loose search areas without a spot: the trenches near Capri, the sunken research lab east of Little Hardin Island, the Keys south and east of Key Lento (under fallen trees, coastal stones and driftwood), Dudz Island and Watson Bay.
+
+### Areas other trackers list
+
+Not yet checked spot by spot (LEAD): [Game Checklists](https://game-checklists.com/gta6/meteorites-checklist/) (2026-11-29) counts chunks in Bonanza (6), Moreau (4), around Grayson (5), the Mount Kalaga reservoir, pond, waterfall and lookout (11), the Crude Islands (3), the Riquezas Keys (4), Capri (2), the Belpoint Strait shipwrecks (7), north-east of Belpoint (4), the Shoeless Keys (2), Little Hardin Island (3), Corsair Key, Southwind, Millport (2), the Waning Sands pool, the North Leonard water mill (2), Richard Barebone State Park, the Kraken sculpture on Gloriana Key, the underwater hotel south-west of Key Lento, the Emerald Springs lake, west of Draper Island and the Nehrling River. [GTADB](https://gtadb.net/articles/gta-6-meteorites-locations-guide/) (2026-11-23) adds a red lookout chair, the BASE-jump launch and a railway bridge on Kalaga, a rock by the Grayson Cairns scan point, the C0-B8 impact hollow, an overturned rowboat at Hyde Island, the Featherstone summit and spots around Millport. [Duuro](https://duuro.net/blog/gta-6-meteorite-locations) puts one in a sunken plane east of a small island off Corsair Key, which may be the crashed plane of spot 29.
+
+### What they are worth
+
+Money and nothing else, as far as anyone has found: the 100 % checklist has no line for them (CONFIRMED: [HowToVideoGame](https://howtovideogame.com/gta-6-meteorites/), 2026-11-24, partly own play, and [TheClick](https://www.theclick.gg/how-to-sell-meteorites-in-gta-6/), Game Checklists), no trophy is known, and selling them does not count toward Kenton's treasure sets. They sell at pawn shops, to Kenton at Island Dreams Boat Charters, and on the LifeInvader marketplace; no price per chunk is published. Whether Kenton buys them only in Chapter 1 is CONFLICTING ([TheClick's crash-site page](https://www.theclick.gg/gta-6-meteorite-crash-site/) against the other guides).
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Six secrets nobody has found yet
 
-> Status: **Open** · Opened 2026-11-29 · Updated 2026-11-29
+> **LA-06-X** · Status: **Open** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=unfound-secrets)
 
 The game sorts its hidden content into families: discoverables, puzzles, secrets, collectibles and drug trips. Almost every piece has a place we can point to. Six do not. The game decides where they happen while it runs, so no check of the world can show the spot: only players can find them. This file lists the six as hunting targets. Each one exists in the game; where it is and what starts it is not known.
 
@@ -50,7 +50,10 @@ THEORY: the lobster shack man is a witness to the meteor shower, or tells you wh
 
 | Report | Grade | From |
 |---|---|---|
-| Six pieces of hidden content exist in the game with no place a check of the world can show: four secrets and two puzzles. | LEAD | Leonida Anomalies Archive, 2026-11-29 |
+| Six pieces of hidden content exist in the game with no place a check of the world can show: four secrets and two puzzles. | CONFIRMED (they exist) | Leonida Anomalies Archive, 2026-11-29 |
+| A candidate for the vehicle puzzle and the car reveal: in mid-Chapter 3 the artist 1010 posts a collab with Grotti: five secret marks around Vice City make a larger mural. Photograph all five with the phone camera (a scan does not count) and a clue sends you to Southside Storage at the south tip of Salton, beside a towing yard. Code `1010`: the shutter opens on a short scene of a custom '95 Grotti Cheetah, and the one-car garage is yours. Missable: the post can vanish later in the story. | CONFIRMED (the hunt: the game's text has the 1010xGROTTI posts and the name Southside Storage; two guides) / THEORY (that it is the Salton puzzle) | [Beebom](https://beebom.com/gta-6-1010-mural-locations/) (Ishan Adhikary, 2026-11-28, own screenshot); [Leonida Hub](https://leonidahub.org/en/news/gta-6-1010-murals-all-5-locations-the-garage-code-and-the-free-grotti-cheetah-you-can-miss-it) (2026-11-27, compiled); [AllThings.how](https://allthings.how/gta-6-secret-easter-egg-cars/) (2026-11-26) |
+| A second chimney candidate: in Waning Sands, at the back of a building under its chimney, you can overhear a conversation inside (a second spot is by the lift in a clinic); nothing of what is said is reported. Caution: the game groups the chimney secret with the Bonanza barn door, in Lummox County, and Waning Sands is in Leonard County. | LEAD (the event) / THEORY (that it is the secret) | [GTA Wiki](https://gta.wiki/w/Random_Events_in_GTA_VI) (event list, 2026-11-22) |
+| The chimney: the only chimney find so far is a collectible card (President Quinn, Red, in the America's Hero set) on the chimney of an abandoned house on Vine Street in western Hamlet. Cards are their own family, so it is probably not this secret. In the hills just south of Bonanza a barn split in half hangs off a landslide; a card lies on its workbench. It may be the secret barn door. | THEORY | [Fextralife](https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations) (2026-11-23) |
 
 ## Tested and rejected
 
@@ -63,7 +66,7 @@ THEORY: the lobster shack man is a witness to the meteor shower, or tells you wh
 - The lobster shack man: where is it, and what triggers it? Does the meteor shower come first?
 - The secret with no scene: where is it, and what is it?
 - The car reveal: where is it, and what triggers it?
-- The vehicle puzzle: what triggers it? Its place is now known (Salton, see World checks). Wanted: a player who sees it happen there.
+- The vehicle puzzle: what triggers it? Its place is known (Salton, see World checks). The 1010 mural garage at Southside Storage in Salton fits (THEORY): is the storage block the motel block's work yard? Wanted: a player who opens the garage and compares the spot.
 - Wanted for each: a clip or a screenshot with the place, the time of day, the chapter and the character.
 
 ## World checks (Leonida Anomalies Archive)

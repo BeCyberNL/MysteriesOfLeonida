@@ -11,25 +11,27 @@ to its marker.
 <!-- MYSTERIES:START -->
 | Mystery | Status | In short |
 |---|---|---|
-| [The sniper chain](mysteries/sniper-chain.md) | Open | Three sniper nests sit on rooftops beside the beach in Washington Beach, one for each of three agencies: the FIB, the IAA and Internal Affairs. Two of them hold a dead sniper. The chain plays out in front of the player: at night a paranoid man in a car on top of a car park is shot from the towers, and a UFO hovers over the roof and shoots away. The nests, the bodies, the photos, the rifles, the shot and the UFO are now on players' own clips. Who shot whom, and who the UFO takes, are still open. |
 | [Do the threads connect?](mysteries/threads.md) | Open | Every file in this archive seems to touch the others. We sorted each link by how it was found: wired together in the world itself, sharing only a theme, or tested and cut. |
+| [Is Mandy a serial killer?](mysteries/mandy.md) | Open | Mandy rents a house on Peach Palm Drive in Key Lento, close to Jason's, from Brian. You meet her early in the story, when Jason fixes her blocked sink and pulls out something that looks like a human finger, which she snatches away. Players who went back found tools for cutting and cleaning in her car, a fresh hole the size of a body behind the house, and a bedroom she keeps locked. Is she a killer, or is the game only teasing? |
+| [Messages in bottles](mysteries/messages-in-bottles.md) | Open | Six bottles wash up on six islands of the Shoeless Keys, north-west of Key Lento. Each holds a note signed YCP, from a man trapped inside a sunken boat somewhere between Vice City and Cuba. The notes are a story with a last clue, and nobody has found the boat. |
 | [SERA](mysteries/sera.md) | Open | Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the god of war. A van in Millport is painted with warnings about it, and a rocket's wreckage lies in the hills. A rumour of a SERA bunker on Dalton Island spread fast. We looked: it is not in anything we can read. |
 | [Six secrets nobody has found yet](mysteries/unfound-secrets.md) | Open | The game sorts its hidden content into families: discoverables, puzzles, secrets, collectibles and drug trips. Almost every piece has a place we can point to. Six do not. The game decides where they happen while it runs, so no check of the world can show the spot: only players can find them. This file lists the six as hunting targets. Each one exists in the game; where it is and what starts it is not known. |
 | [The ley lines](mysteries/ley-lines.md) | Open | An account that posts as #RealLeonida shares a hand-drawn map: ley lines under Mount Kalaga and Lake Tallaloko, where visitors from space are said to charge their ships. We laid the map over Leonida. Its lines meet at the lake beside Evergreen, one crossing sits on the bell of dread, and the riddle itself is posted in the comments. |
+| [The sniper chain](mysteries/sniper-chain.md) | Open | Three sniper nests sit on rooftops beside the beach in Washington Beach, one for each of three agencies: the FIB, the IAA and Internal Affairs. Two of them hold a dead sniper. The chain plays out in front of the player: at night a paranoid man in a car on top of a car park is shot from the towers, and a UFO hovers over the roof and shoots away. The nests, the bodies, the photos, the rifles, the shot and the UFO are now on players' own clips. Who shot whom, and who the UFO takes, are still open. |
 | [The Wild Hog Point Mural](mysteries/wild-hog-point.md) | Open | Inside an old radar dome at Wild Hog Point near Port Gellhorn sits a dense wall mural—*"Aliens are closer than you think"*—surrounded by a golden eye, moon phases, numbers and a sittable chair in the centre of the room. |
 | [They Were Here](mysteries/they-were-here.md) | Open | A disc three hundred and eighty metres wide hangs a hundred and fifty metres over the Grassrivers, hidden until something switches it on. Across the state: craters, lights in the sky, and clothes left lying where people stood. |
-| [The Four Horsemen](mysteries/four-horsemen.md) | Partly solved | Four horses in four metals stand on a monument above Manifest Canyon. A riddle names their colours. Each line points to a place, each place hides a glyph, and the glyphs open a door at Lake Tallaloko. |
-| [The seal](mysteries/the-seal.md) | Partly solved | A chain players are walking step by step: an underwater station marked with a large 1, symbols hidden under toys, a psychic in Grayson, an occult seal, and a Crosstown stairwell that goes dark and writes LIES on its walls. Every place in this file stands in the world. What waits at the end is not known yet. |
-| [Port Gellhorn's Missing Tourists & Serial Killer Chain](mysteries/port-gellhorn-killings.md) | Partly solved | Missing-person posters around Port Gellhorn and a hidden night-time crawlspace north of Mo Watkins kick off dark serial-killer investigation chains across Leonida's backwaters. |
 | [Tenebrae Lux (JoySystem Minigame)](mysteries/tenebrae-lux.md) | Partly solved | Unlocked during the *Feng Shui* mission on Jason's JoySystem console, *Tenebrae Lux* is a black-and-white walking-simulator puzzle game hiding 11 notes, randomized bunker phone codes, shadow creatures and a fourth-wall-breaking narrator. |
+| [The Four Horsemen](mysteries/four-horsemen.md) | Partly solved | Four horses in four metals stand on a monument above Manifest Canyon. A riddle names their colours. Each line points to a place, each place hides a glyph, and the glyphs open a door at Lake Tallaloko. |
 | [The Frampton Island Bunker & Buried Bunkers](mysteries/frampton-bunker.md) | Partly solved | A bunker on Frampton Island north-east of Lummox County opens with keypad code `3612`, while community mappers continue searching northern Lummox County for rumoured buried facilities with no active keypads yet. |
+| [The seal](mysteries/the-seal.md) | Partly solved | A chain players are walking step by step: an underwater station marked with a large 1, symbols hidden under toys, a psychic in Grayson, an occult seal, and a Crosstown stairwell that goes dark and writes LIES on its walls. Every place in this file stands in the world. What waits at the end is not known yet. |
 | [The Skunk Ape (Mr. Mangrove)](mysteries/skunk-ape.md) | Partly solved | Flyers near gun stores and the Grassrivers point to Leonida's regional cryptid—the Skunk Ape ("Mr. Mangrove")—alongside bulletin-board clues about a streamer hunting San Andreas-style myths on the peaks. |
-| [Leonida Crossovers & Pop-Culture Easter Eggs](mysteries/pop-culture-and-crossovers.md) | Solved | Confirmed standalone homage locations and universe-crossover items across Leonida, from *Dexter* and *Red Dead Redemption 2* to Rockstar's own past titles. |
-| [President Russo's Bunkers & Project Rumba](mysteries/project-rumba.md) | Solved | A hidden conspiracy chain starting with Jose Bermudez in Downtown Vice City leads through two Cold War bunkers—on Sharktooth Island and in Big Pine—and culminates in an MKUltra-style conditioning sequence called Project Rumba. |
-| [The Vice City Portal](mysteries/vice-city-portal.md) | Solved | An elaborate electrical-substation puzzle across Leonida opens a purple time-travel portal at T.H. Power Station Reactor 2, sending Jason back to a retro PS2-style recreation of the 2002 Malibu Club. |
 | [Hyde Island Survival Trap](mysteries/hyde-island.md) | Solved | Landing on Hyde Island north of Lummox County (or triggering a mainland couch-loading ambush) leaves the player tranquilized, fitted with an explosive collar, and hunted through a *Hard Target* / *Manhunt* survival game. |
+| [Leonida Crossovers & Pop-Culture Easter Eggs](mysteries/pop-culture-and-crossovers.md) | Solved | Confirmed standalone homage locations and universe-crossover items across Leonida, from *Dexter* and *Red Dead Redemption 2* to Rockstar's own past titles. |
+| [Port Gellhorn's Missing Tourists & Serial Killer Chain](mysteries/port-gellhorn-killings.md) | Solved | Missing-person posters around Port Gellhorn and a hidden night-time crawlspace north of Mo Watkins kick off dark serial-killer investigation chains across Leonida's backwaters. |
+| [President Russo's Bunkers & Project Rumba](mysteries/project-rumba.md) | Solved | A hidden conspiracy chain starting with Jose Bermudez in Downtown Vice City leads through two Cold War bunkers—on Sharktooth Island and in Big Pine—and culminates in an MKUltra-style conditioning sequence called Project Rumba. |
 | [South Point Airfield Alien Bunker (Subject NHI-01)](mysteries/south-point-bunker.md) | Solved | An alien abduction outside Port Gellhorn leads through a dream sequence to a hidden underground facility beneath South Point Airfield, where picking up Subject NHI-01 triggers the "NHI escape protocol" evacuation broadcast. |
 | [St. Lucia Lighthouse & The Ghost Ship](mysteries/ghost-ship.md) | Solved | On Little Hardin Island, two 1909 lighthouse keepers re-enact a fatal argument after midnight, leading players out into the fog to recover the glowing Cursed Knife and witness a spectral green ghost ship. |
+| [The Vice City Portal](mysteries/vice-city-portal.md) | Solved | An elaborate electrical-substation puzzle across Leonida opens a purple time-travel portal at T.H. Power Station Reactor 2, sending Jason back to a retro PS2-style recreation of the 2002 Malibu Club. |
 | [The flamingo spill](mysteries/flamingo-spill.md) | Solved | A freighter ran aground on Featherstone Island and spilled its cargo along the beach: shipping containers and hundreds of pink lawn flamingos. Players found that a few of them stand apart and are full of cocaine. The world agrees, and it has more flamingos like them. |
 <!-- MYSTERIES:END -->
 
@@ -113,6 +115,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Robbin Rams (Bodies inside the 4 Horses monument)](https://www.youtube.com/watch?v=MoczVW7bLL4)** (YouTube)
 - **[JackStarGaming (UFO abduction and 3 snipers)](https://www.youtube.com/watch?v=h4zrdIu_MAc)** (YouTube)
 - **[Jetro (The Gliding Man)](https://www.youtube.com/watch?v=8KEDkjGP8vo)** (YouTube)
+- **[Middle East Gamer](https://www.middleeastgamer.com/gta-6-mysteries-found-so-far/)** (News / guide)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)
@@ -141,10 +144,20 @@ This archive is built from community discoveries, clips and confirmations.
 - **[GTA6 Pocket (meteorites)](https://gta6pocket.com/en/meteorites/)** (Guide)
 - **[TheClick (meteorite locations)](https://www.theclick.gg/gta-6-meteorite-locations/)** (Guide)
 - **[Power Up Gaming (meteorite routes)](https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/)** (Guide)
+- **[Hold To Reset (guides)](https://holdtoreset.com/)** (Guide)
+- **[Push Square (walkthroughs)](https://www.pushsquare.com/guides/gta-6-ufo-walkthrough)** (Guide)
+- **[VGC (walkthroughs)](https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/)** (Guide)
+- **[GameSpot (guides)](https://www.gamespot.com/articles/all-noflusher-tags-in-gta-6/)** (Guide)
+- **[GTA Base (strangers and vehicles)](https://www.gtabase.com/gta-6/strangers/scarlet-sun)** (Database)
+- **[HeistAtlas (database)](https://heistatlas.com/en/database/secrets/)** (Database)
+- **[GTA6Bugs (easter eggs)](https://gta6bugs.com/)** (Aggregator)
+- **[GTA Culture (Pet Cemetery)](https://gtaculture.com/guides/gta-6-pet-cemetery-grayson)** (Guide)
+- **[ShowGamer](https://showgamer.com/en/guides/8396-gta-6-kak-proyti-proekt-rumba-reshit-vse-zagadki-i-poluchit-nagrady)** (Guide (Russian))
+- **[GTA Boom](https://www.gtaboom.com/gta-6-serial-killer-missing-tourists-walkthrough-42f9)** (Guide)
 
 ### Repository Contributors
-- BeCyber
 - NEXG3N
+- BeCyber
 - ifBars
 <!-- CREDITS:END -->
 

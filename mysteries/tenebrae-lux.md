@@ -1,6 +1,6 @@
 # Tenebrae Lux (JoySystem Minigame)
 
-> **LA-29-T** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-11-29
+> **LA-29-T** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=tenebrae-lux)
 
 Unlocked during the *Feng Shui* mission on Jason's JoySystem console, *Tenebrae Lux* is a black-and-white walking-simulator puzzle game hiding 11 notes, randomized bunker phone codes, shadow creatures and a fourth-wall-breaking narrator.
 
@@ -35,7 +35,11 @@ THEORY: Some `r/GTA6unmoderated` hunters suspect *Tenebrae Lux*'s calendar/lunar
 | Report | Grade | From |
 |---|---|---|
 | *Tenebrae Lux* is unlocked via *Feng Shui* on the JoySystem; bunker phone codes are randomized per player. | CONFIRMED | GameSpot / Kotaku / Aftermath / r/GTA6 |
+| The notes lead to a second ending. There are eleven: nine appear per run among seventeen spots (four spots always hold one), the tenth comes from the moon-phase calendar puzzle on the bunker phone, and the eleventh shows on the bridge once you hold nine. Dial the notes' digits on the bunker phone, first in the order of the Notes menu and then in the order of the Tree of Life, and walk through the door at the end of the pier by the shipping container. Behind it is a dark cabin with a desk, monitors and a laptop running Tenebrae Lux. The completion list ticks off the end and the door. | CONFIRMED | [Game Rant](https://gamerant.com/gta-6-tenebrae-lux-note-locations-secret-ending/) (William Parks, 2026-11-21); [Push Square](https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions) (Stephen Tailby, 2026-11-23, own images); [Output Lag](https://outputlag.com/guides/gta-6-tenebrae-lux/) (Steven Mills, after Rantsycancy's video); [GTA6Bugs](https://gta6bugs.com/easter-eggs/tenebrae-lux-secret-ending); [tenebraelux.org](https://tenebraelux.org/secret-ending/) |
+| The second run has to be finished in twenty minutes or less, and the pier door stays locked until you have seen the normal ending. | LEAD | [Game Rant](https://gamerant.com/gta-6-tenebrae-lux-note-locations-secret-ending/) (William Parks, 2026-11-21) and [Push Square](https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions) (Stephen Tailby, 2026-11-23, own images) (the time); GTA6Bugs (the lock) |
 | An in-game social post by the game's maker, Johannes Zuch, shows a lighthouse picture with a slogan that asks why people keep asking about multiple endings and not about "multiple beginnings", signed Tenebrae Lux. Shared as a screenshot on 2026-11-29; u/ForsakenNumber447 reads it as an advert for the game in the game. One player's screenshot so far; the game's text names Zuch and holds such a post, which supports the lead but does not replace a second player. | LEAD | [r/GTAVIMystery](https://www.reddit.com/r/GTAVIMystery/comments/1y7v67f/interesting_snapmatic_ab_endings_and_beginnings/) |
+| The cabin behind the pier door is the one Johannes Zuch shut himself away in. | THEORY | Players on r/GTA, relayed by [tenebraelux.org](https://tenebraelux.org/secret-ending/) |
+| A symbol in the game may be Epsilon's E. | THEORY | A thread on r/GTAVIMystery ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y1vdqq/)), listed by GTA6Bugs; not read |
 | Shadow creatures and possible links between *Tenebrae Lux* calendars and Dalton Island/Tallaloko. | THEORY | r/GTA6unmoderated |
 | The post hints at secret openings: the main game's own opening can play out in more than one way, and the slogan points at that. | THEORY | u/emergency-defecation and a second commenter ([profile](https://www.reddit.com/user/PM_ME_YOUR_QUEST_PLZ)), on [r/GTAVIMystery](https://www.reddit.com/r/GTAVIMystery/comments/1y7v67f/interesting_snapmatic_ab_endings_and_beginnings/) |
 
@@ -45,7 +49,7 @@ THEORY: Some `r/GTA6unmoderated` hunters suspect *Tenebrae Lux*'s calendar/lunar
 
 ## Open questions
 
-- Do the shadow creatures or 11 notes unlock an extra ending?
+- ~~Do the shadow creatures or 11 notes unlock an extra ending?~~ Answered (CONFIRMED, 2026-11-30): the eleven notes and the pier door give a second ending. No source mentions the shadow creatures in it: are they part of anything?
 - Is there any real link between *Tenebrae Lux* and Dalton Island / Tallaloko?
 - The "multiple beginnings" post (LEAD: one screenshot; wanted, a second player's own screenshot of it): is it only an advert, or does *Tenebrae Lux* itself start in more than one way? Has anyone seen a second opening?
 

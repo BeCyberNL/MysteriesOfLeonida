@@ -1,6 +1,6 @@
 # Do the threads connect?
 
-> **LA-00-T** · Status: **Open** · Opened 2026-11-27 · Updated 2026-11-29 · [Case file on the map](https://theleonidasecrets.com/#file=threads)
+> **LA-00-T** · Status: **Open** · Opened 2026-11-27 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=threads)
 
 Every file in this archive seems to touch the others. We sorted each link by how it was found: wired together in the world itself, sharing only a theme, or tested and cut.
 
@@ -41,14 +41,15 @@ A thread that runs through the story missions, from the first Jason mission to t
 
 In the opening mission Cal tells Jason that rich and powerful people are recruited on yachts, and asks him to look for yacht logs. In *Day Release* Lucia's friend Mattia takes Jason and Lucia to a party on a yacht called the **Otaria**. Mattia talks about his boss: crazy, but good to him, and the reason Mattia wakes up in a penthouse. Someone on board asks whether Gigi is coming; Mattia says he is out of town. Later, in *Heavy Lifting*, Raul says Mattia worked for Giorgio Gallo, who calls himself Gigi. Jason spots the passenger log, and Lucia photographs it to send to Cal. Three of the names on its pages are Dante Fresh, Camila Fuentes and Donatello Lambrini. Giorgio Gallo's own social account posts a photo of a yacht with OTARIA on its hull.
 
-Gallo holds the drive with the senator on it. In the finale his penthouse computer holds a backup of the drive "plus a whole lot more", and the screen sends it to CalZOne, which matches Cal's own social account, @Cal_zone. After the credits Cal opens the file and says "No. Fucking. Way." What he sees is never shown.
+Gallo holds the drive with the senator on it. In the finale his penthouse computer holds a backup of the drive "plus a whole lot more", and the screen sends it to CalZOne, which matches the name of Cal's own social account. After the credits Cal opens the file and says "No. Fucking. Way." What he sees is never shown.
 
 The same evening on the yacht, a guest mentions Dante booking a floor at a hotel. Mattia takes Jason and Lucia on to a hotel party, where they jump from a balcony into the pool. Later Lucia texts Jason that it was a Dante Fresh party, as a news article shows. Back in Chapter 1, Jason's TV at his Key Lento house can show Weazel News asking whether Gallo's shipping company should answer for 20 tons of cocaine found aboard one of its ships. Senator Fuentes calls the Gallo family "friends of Leonida" and objects to the fleet being impounded, long before the story shows what Gallo holds over her.
 
 | From | To | What ties them | Grade |
 |---|---|---|---|
-| Cal's yacht talk | *Day Release* | Cal asks for yacht logs; Jason has Lucia photograph the Otaria's log for him | WIRED (LEAD: needs confirmations) |
-| The hard drive | Cal | The finale sends the backup of Gallo's files to Cal's computer; he opens one file after the credits | WIRED (LEAD: needs confirmations) |
+| Cal's yacht talk | *Day Release* | Cal asks for yacht logs; in the mission Lucia has an optional objective to photograph the passenger log for Cal (a second walkthrough lists it: [ShowGamer](https://showgamer.com/en/guides/7908-prohozhdenie-gta-6-missiya-odnodnevnyy-otpusk-yahta-gonki-i-klub), 2026-11-19) | WIRED |
+| The hard drive | Cal | <details><summary>Spoiler: after the credits</summary>Cal, on his dock in the Keys, decrypts files from Gallo's office computer; only a folder window and a progress bar show. The scene plays after the bridge endings only. How the files reach him is told two ways: the finale's screen sends them to CalZOne, or his own device copied them during the raid ([GTA Scoop](https://gtascoop.com/guides/gta-6-cal-post-credits-scene-explained/), own playthrough, 2026-11-26; [GTA Base](https://www.gtabase.com/gta-6/articles/gta-6-endings-explained); [GameTruth](https://www.gametruth.com/guides/gta-6-ending-explained/))</details> | WIRED (CONFLICTING: how the files reach him) |
+| Cal | The NoFlushers | Cal is the one who sends you to the NoFlusher tags: by one guide he invites you to their group chat when you scan the first tag; by others his Chapter 3 text points you to the tags and the moderator invites you after ten | LEAD (CONFLICTING: who invites you) |
 | The yacht | Dante Fresh | A guest mentions Dante's hotel booking; Mattia takes Jason and Lucia on to a hotel party, which Lucia later learns from the news was Dante's | LEAD |
 | The senator | Giorgio Gallo, in public | In Chapter 1, Weazel News on Jason's TV: Fuentes calls the Gallos "friends of Leonida" and opposes impounding their fleet after 20 tons of cocaine is found. Try after *Day Release*, before *Clear Skies*; the exact requirement is open | LEAD |
 | The Otaria | The circle | The log names Dante Fresh, Camila Fuentes and Donatello Lambrini | LEAD |

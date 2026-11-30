@@ -1,6 +1,6 @@
 # They Were Here
 
-> **LA-69-U** · Status: **Open** · Opened 2026-11-26 · Updated 2026-11-27 · [Case file on the map](https://theleonidasecrets.com/#file=they-were-here)
+> **LA-69-U** · Status: **Open** · Opened 2026-11-26 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=they-were-here)
 
 A disc three hundred and eighty metres wide hangs a hundred and fifty metres over the Grassrivers, hidden until something switches it on. Across the state: craters, lights in the sky, and clothes left lying where people stood.
 
@@ -51,6 +51,8 @@ There is no jetpack.
 | Report | Grade | From |
 |---|---|---|
 | The 2 am abduction near Port Gellhorn gives code 2134 for South Point Airfield. Taking Subject NHI-01 brings the escape protocol, an ambush and a rescuing craft. | CONFIRMED | RetroBroker / GameSpot (guides); see [South Point bunker](south-point-bunker.md) |
+| At the Port Gellhorn abduction a trail of the woman's clothes runs from her abandoned car into the woods to the spot where she was taken; Focus picks them out. | CONFIRMED | [Push Square](https://www.pushsquare.com/guides/gta-6-ufo-walkthrough) (Robert Ramsey); [Aftermath](https://aftermath.site/alien-abduction-gta-6-cows/) (Nicole Carpenter, 2026-11-25); [GTA Base](https://www.gtabase.com/gta-6/strangers/ufo-abduction); [Vice](https://www.vice.com/en/article/gta-6-alien-abduction-location/) (Brent Koepp, 2026-11-29); [VGC](https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/) (Dave Aubrey, 2026-11-22) |
+| The clothes left at the concrete bases with a pole, in Big Pine and in Manifest Canyon come from the same kind of abduction. | THEORY | Our reading of the trail above; nobody has reported those spots yet |
 
 ## Tested and rejected
 
@@ -61,7 +63,7 @@ There is no jetpack.
 Theories about this file: [The fire-tower logbooks tell the UFO story](../theories/the-gliding-man.md).
 
 - What switches the hidden craft over the Grassrivers on?
-- Who are the people whose clothes lie where they stood?
+- Who are the people whose clothes lie where they stood? At Port Gellhorn the trail is the abducted woman's (CONFIRMED); the other spots have no report yet.
 - Does the bunker under South Point tie to Facility 1?
 
 ## World checks (Leonida Anomalies Archive)

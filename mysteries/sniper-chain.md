@@ -1,6 +1,6 @@
 # The sniper chain
 
-> Status: **Open** · Opened 2026-11-29 · Updated 2026-11-30
+> **LA-33-W** · Status: **Open** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=sniper-chain)
 
 Three sniper nests sit on rooftops beside the beach in Washington Beach, one for each of three agencies: the FIB, the IAA and Internal Affairs. Two of them hold a dead sniper. The chain plays out in front of the player: at night a paranoid man in a car on top of a car park is shot from the towers, and a UFO hovers over the roof and shoots away. The nests, the bodies, the photos, the rifles, the shot and the UFO are now on players' own clips. Who shot whom, and who the UFO takes, are still open.
 
@@ -58,7 +58,9 @@ THEORY: the man shot first may be the same man as in an older report in [SERA](s
 | The phone at the Internal Affairs nest holds a video the sniper recorded: he aims across the city, a red laser sight locks onto him, and a shot kills him. The nest also has a bloodstain and a folding chair. | LEAD | JackStarGaming ([clip](https://www.youtube.com/watch?v=h4zrdIu_MAc)) |
 | The buildings, by the names on the map: Wash Haus (FIB), the Aichi building (IAA) and Crimson Palms Condominiums (Internal Affairs). The rifles show as weapon variants 14, 13 and 12 of 127. | LEAD | JackStarGaming ([clip](https://www.youtube.com/watch?v=h4zrdIu_MAc)) |
 | The man's car holds revolver ammo, cocaine and $3,600. | LEAD | JackStarGaming ([clip](https://www.youtube.com/watch?v=h4zrdIu_MAc)) |
+| Guides name the event the Sniped Drug Runner and tie the Internal Affairs rifle to it. That fits the cocaine and the cash in the man's car better than a SERA man; nothing names SERA. | LEAD | [ShowGamer](https://showgamer.com/en/guides/8385-vse-snayperskie-vintovki-v-gta-6-gde-nayti-i-kak-poluchit-besplatno) (Andrey Pavlenko, 2026-11-26); a MetaForge listing (snippet only) |
 | The three rifles only appear on the roofs after a related mission. The mission is not named, and players in the comments ask which one it is. | LEAD | [GTA Base](https://www.gtabase.com/gta-6/weapons/internal-affairs-ff-sr) |
+| Where the Internal Affairs rifle lies is worded two ways: on the tallest building on Northside Avenue, at the north-west edge of its helipad roof, or on a skyscraper to the left of the Crimson Palms BASE jump. | CONFLICTING | [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-get-fairview-ff-sr-in-gta-6/) (2026-11-27), GTA Base and ShowGamer; [Beebom](https://beebom.com/gta-6-legendary-weapons/) (2026-11-24) |
 | Who the UFO takes: a clip is titled as a UFO abducting an FIB sniper (its description gives a late-night event in Ocean Beach as the trigger), while the account above names the Internal Affairs woman. | CONFLICTING | Lootward ([clip](https://www.youtube.com/watch?v=9Iu4nu7aD8A), 2026-11-29); the commenter above |
 | The photos at each nest show that sniper's target. | THEORY | Players on r/GTAVIMystery |
 

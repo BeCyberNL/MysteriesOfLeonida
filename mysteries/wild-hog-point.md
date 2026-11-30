@@ -1,6 +1,6 @@
 # The Wild Hog Point Mural
 
-> **LA-24-W** · Status: **Open** · Opened 2026-11-29 · Updated 2026-11-29
+> **LA-24-W** · Status: **Open** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=wild-hog-point)
 
 Inside an old radar dome at Wild Hog Point near Port Gellhorn sits a dense wall mural—*"Aliens are closer than you think"*—surrounded by a golden eye, moon phases, numbers and a sittable chair in the centre of the room.
 
@@ -35,7 +35,10 @@ THEORY: The `FM/MF/TM` markings may point to radio frequencies or time windows, 
 | Report | Grade | From |
 |---|---|---|
 | Mural elements (`93`, `E.T.`, `FM/MF/TM`, moon phase, golden eye, sittable chair, dead birds) confirmed inside the Wild Hog Point radome. | CONFIRMED | r/GTAVIMystery / YouTube |
+| Tested without result: a visit at 17:00, several moon phases and weathers, and sitting in the chair as Jason and as Lucia (no difference). No reward is known. Squatters in the building below turn hostile, so use the outside stairs. The mural also has a triangle beside a square. | LEAD (tested, nothing) | [GTA6BUGS](https://gta6bugs.com/easter-eggs/wild-hog-point-alien-mural) (2026-11-27), after Postmode's video and the first report on r/GTAVIMystery; no tester named |
+| The dome is a landmark for the scanning app; one guide puts the scan spot on top of the dome, another at the base. | LEAD | GameSpot's list of landmarks (snippet only); IGN; gta6.house |
 | `FM/MF/TM` refers to a radio frequency or time code to trigger while sitting in the chair as Jason. | THEORY | r/GTAVIMystery |
+| One of the five Burg research stations lies on the seabed west of Wild Hog Point (station 3). The tie to the mural is nearness only. | THEORY | Game Rant, gamer.org and Push Square place the station; see [the meteorites](../trivia/collectibles/meteorites.md) |
 
 ## Tested and rejected
 
@@ -43,7 +46,7 @@ THEORY: The `FM/MF/TM` markings may point to radio frequencies or time windows, 
 
 ## Open questions
 
-- Does sitting in the centre chair at a specific moon phase or time (e.g. as Jason) trigger an event?
+- Does sitting in the centre chair at a specific moon phase or time trigger an event? Tested so far without result: 17:00, several moon phases and weathers, Jason and Lucia (LEAD). Wanted: a tester's own clip, with the time and the phase.
 - What do `93` and `FM/MF/TM` refer to?
 
 ## World checks (Leonida Anomalies Archive)
