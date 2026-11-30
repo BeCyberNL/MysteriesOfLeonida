@@ -211,6 +211,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Vice (Black Eagle warehouse)](https://www.vice.com/en/article/black-eagle-warehouse-gta-6-safe-code/)** (Guide)
 - **[TheGamer (Jason and Mandy)](https://www.thegamer.com/gta-6-mandy-jason-history-theory/)** (Article)
 - **[MapMaster (community map)](https://mapmaster.io/games/grand-theft-auto-6/guides/Random%20Event)** (Map)
+- **[A Quiet After (the meteorite explained)](https://www.youtube.com/watch?v=pWIqey4dg5o)** (YouTube)
 
 ### Repository Contributors
 - BeCyber

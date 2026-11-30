@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: Burg's stations and the Sands of Time staff ([file](mysteries/four-horsemen.md))
+
+A Quiet After's meteorite explainer gathers what the guides say about Burg's five underwater stations: a longevity firm whose real subject is Burg, staff who must not touch the rock that only he may put into his body, and an email that tells them to watch a video called the Bio Insurgency Symposium, which nobody has found. The chats between the stations end with Facility One unanswered, and its objective never ends. At the Sands of Time the caretaker's laptop lists rock confiscation ([The ley lines](mysteries/ley-lines.md)). All LEADs; none of it is in the game's readable text.
+
 ## 2026-11-30: Morris has a face ([file](mysteries/four-horsemen.md))
 
 The sixth masked guest, Morris, was a name from game data only. The Leonida Anomalies Archive finds his look: an older man with a curly afro and a goatee, unlike any other older man in the story cast (CONFIRMED). The notebook's maintainer spotted a man who fits him on the left of a Trex10nyson thumbnail; that it is Morris stays a THEORY until someone shows him in a scene.
