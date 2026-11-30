@@ -2,6 +2,22 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: Wilson's grave and the Payne family ([file](mysteries/pop-culture-and-crossovers.md))
+
+Two players found graves from films and games in the big cemetery in Bluegrass, north of Hamlet. u/Formal_Boss8093 found a headstone for Wilson with a volleyball in front of it (2026-11-26), the ball from *Cast Away*, and u/Complete_Ad_2270 a grave for Genesis Payne in the same row (2026-11-27), read as a nod to *Max Payne*. Dynasty's clip shows both, and more Payne graves. The Leonida Anomalies Archive found the ball in the game world: of the game's outdoor volleyballs, only one lies among graves, two metres from a headstone in that cemetery. Both are CONFIRMED in [Crossovers](mysteries/pop-culture-and-crossovers.md). An Addams family grave, a dog that mourns its owner and a castaway's raft at the edge of the map are LEADs.
+
+## 2026-11-30: The Capri pentagram wears your partner's face ([file](claims/other.md))
+
+Postmode played the Capri pentagram as both leads. As Jason, Lucia's voice calls him upstairs, but it is not her: his friend Cal attacks him, and the body that rises shifts between Lucia and Cal. As Lucia the roles flip: a possessed Jason grabs her, and her mother, Mia Caminos, taunts her where Cal would be. Fire still ends it. There is one finder so far, so it is a LEAD: row 73 in [other claims](claims/other.md). The warehouse itself is row 16.
+
+## 2026-11-30: A newspaper dress and a ski mask of banknotes ([file](mysteries/pop-culture-and-crossovers.md))
+
+Postmode's clips of Aline's Thrift Store in La Perle show two nods. A mini dress in newspaper print copies the Dior dress Carrie Bradshaw wore in *Sex and the City*, and a ski mask is printed with the game's $100 notes, whose presidents come from *Red Dead Redemption 2*. Cosmic Book News found the dress too. The game's text has the shop and the clothes by name, so they are CONFIRMED; what they copy is a THEORY. In [Crossovers](mysteries/pop-culture-and-crossovers.md).
+
+## 2026-11-30: A keyboard that plays old GTA themes ([file](mysteries/pop-culture-and-crossovers.md))
+
+In a home recording studio on Vespucci Island, behind a side door past a garage, a keyboard has a Demo button. Each press plays the next of three tunes: the GTA IV theme, the opening of *Vice City* and the Mr. Whoopee ice-cream van jingle. xGarbett posted it first, on 2026-11-23; a player on r/GTA6, GamerHour's guide and Dynasty's clip of 2026-11-28 agree, so it is CONFIRMED in [Crossovers](mysteries/pop-culture-and-crossovers.md). Which house it is could not be pinned in our checks of the game world.
+
 ## 2026-11-30: Two new wires between the mysteries, and where to look next ([file](mysteries/threads.md))
 
 The Leonida Anomalies Archive tested 32 possible links between the files of [Do the threads connect?](mysteries/threads.md) against the game world. Two new lines hold end to end. Milk: one account in Leonida's feed says aliens take cattle for their milk, and the game keeps dairy cows and milk below ground in the alien bunker under South Point, beside tapes that say the same. The haze in the mine: the ley lines' ghost crossing marks a haze that pushes visitors away, and the game stages it at the bottom of the mine where the chain of Port Gellhorn's missing tourists ends. Smaller wires: the spy boat's note and the Sharktooth photo share the twenty-first of November; D-207's birds graffiti turns up in one other building, a gas station office beside the South Point bunker; the flamingo spill's burning container stands on the drug island of Belpoint. Eleven ideas failed and are listed as cut, among them Mandy as the kill room's owner and any tie between the three alien places. The file now ends its write-up with nine places a player can check in an evening, ranked by what each would settle.

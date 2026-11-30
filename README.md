@@ -125,6 +125,10 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Schlayer](https://www.youtube.com/watch?v=iSJz-lmb7HQ)** (YouTube)
 - **[GTA experts (Weirdest neighbor)](https://www.youtube.com/watch?v=t7iFi9jVmSA)** (YouTube)
 - **[Postmode (Sands of Time secret encounter)](https://www.youtube.com/watch?v=IecMzKRAIrE)** (YouTube)
+- **[Dynasty (Hidden cemetery secrets)](https://www.youtube.com/watch?v=PrmR767ngqQ)** (YouTube)
+- **[Postmode (Pentagram as Lucia)](https://www.youtube.com/watch?v=x7fiBZAtFaU)** (YouTube)
+- **[Postmode (Aline's Thrift)](https://www.youtube.com/watch?v=aXOQbbZVCb4)** (YouTube)
+- **[Dynasty (Studio keyboard)](https://www.youtube.com/watch?v=SV2y9pYBxRE)** (YouTube)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)
