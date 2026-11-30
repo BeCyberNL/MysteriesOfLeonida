@@ -5,7 +5,7 @@
 | Report | Grade | From |
 |---|---|---|
 | Poppers Convenience Store is in Watson Bay; Marcus Fielding's email maps symbols in order Gold $\rightarrow$ Dalton Bronze $\rightarrow$ Bell $\rightarrow$ Green Horse (`7304`). | CONFIRMED | [GTA Boom](https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af) |
-| Facility 1 safe (`80085`) holds a meteorite tied to a beach encounter granting a stamina boost. | CONFIRMED | [Robbin Rams](https://www.youtube.com/shorts/6genKyw4uX0) |
+| Facility 1 safe (`80085`) holds a meteorite tied to a beach encounter granting a stamina boost. | CONFIRMED | [Bouncing Ball Clips](https://www.youtube.com/shorts/6genKyw4uX0) |
 
 ## Confirmations
 

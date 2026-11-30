@@ -15,7 +15,7 @@ Grades follow [CONTRIBUTING.md](../../CONTRIBUTING.md). A spot shown in a player
 | # | Area | Spot | Chunks | Grade | Checked landmark | Sources |
 |---|---|---|---|---|---|---|
 | 1 | Vinewood Beach (Sands of Time) | Held by a woman on the beach under the home's parasols | 1 | CONFIRMED | The woman and the meteorite (445, 4547) | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); the game's lines |
-| 3 | Facility 1 (underwater, west of Milezero Air Station) | In the safe (code 80085) | 1 | CONFIRMED | — | Robbin Rams ([clip](https://www.youtube.com/shorts/6genKyw4uX0)); GTA6Ops; GTA6 Pocket; confirmed in play by the notebook's maintainer (2026-11-30): the code is in the email on the station's computer |
+| 3 | Facility 1 (underwater, west of Milezero Air Station) | In the safe (code 80085) | 1 | CONFIRMED | — | Bouncing Ball Clips ([clip](https://www.youtube.com/shorts/6genKyw4uX0)); GTA6Ops; GTA6 Pocket; confirmed in play by the notebook's maintainer (2026-11-30): the code is in the email on the station's computer |
 | 2 | Sands of Time, Waning Sands | The desk in the downstairs office, past the pool table | 1 | LEAD | The home (319, 4433) | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
 | 4 | Facility 1 | On the seabed near the station: a large meteorite set piece; whether a chunk can be taken there is open | 1 | LEAD | The set piece lies there in the world | [The seal](../../mysteries/the-seal.md) |
 | 5 | Mount Kalaga National Park | Smoking crater at a wrecked campsite, halfway up the trail: Hillside Campsite, south-west of Dawson Dam (TheClick, ShowGamer, gtavibes, GTA6BUGS) | 1 | LEAD | — | GTA6Ops (GTA6Bugs and Enzo's captures), TheClick, GTA6 Pocket, Power Up Gaming |
@@ -62,6 +62,7 @@ Money and nothing else, as far as anyone has found: the 100 % checklist has no l
 
 ## Open questions
 
+- Spot 1, the woman at the Sands of Time, is also one of the game's hidden secrets: the one it calls the beach lady ([Six hidden secrets](../../mysteries/unfound-secrets.md)). Is the rock she gives you an ordinary chunk you can sell? And does a second rock ever lie in the pond by the home?
 - How many chunks are there, and do they really come back the next in-game day?
 - Which wrecks are the guides' crashed plane and crashed yacht?
 - Where exactly is each island spot? A clip or a screenshot with the map open settles one.

@@ -81,6 +81,51 @@ One hand marked three buildings far apart: a shop in Grayson, a stairwell in Cro
 
 Places: The seal shop ([map](https://theleonidasecrets.com/#r=place%3Aseal-office)), The stairwell that goes dark ([map](https://theleonidasecrets.com/#r=place%3Aseal-stairwell)), D-207 ([map](https://theleonidasecrets.com/#r=place%3Aseal-island))
 
+### A fourth wire: milk
+
+One account in Leonida's feed, #RealLeonida, posts the hand-drawn map of the ley lines, and the riddle of the Four Horsemen sits word for word in its comments. The account has four more posts. Two say that President Russo dealt with the aliens and was killed for it, by the grays and not by Cuba. One says that aliens mutilate cattle every night across Leonida, because they need milk.
+
+<details><summary>Spoiler: what the bunker under South Point keeps</summary>The game agrees about the milk. The tapes in the bunker under South Point Airfield speak of the creature's taste for raw cow's milk, and say it would explain the cattle abductions in the state. Below ground, less than thirty metres from the tape recorder, the game sets out eight dairy cows and four canisters of milk. Nowhere else does the game keep cows below ground. The craft over the Grassrivers holds a vessel for milk too.</details>
+
+| From | To | What ties them | Grade |
+|---|---|---|---|
+| The #RealLeonida cattle post | The bunker under South Point | Milk. The post says the aliens take cattle for it. <details><summary>Spoiler: the bunker</summary>The bunker's tapes say the creature craves cow's milk, and the game keeps eight dairy cows and four canisters of milk down there, near the tapes (checked in the game world; no player has reported the cows yet)</details> | WIRED |
+| The #RealLeonida cattle post | The craft over the Grassrivers | The craft holds a vessel for milk | WIRED |
+| The ley-line map | The Russo assassination | One account posts both: the map whose comments carry the riddle, and two posts that blame aliens for the president's death. No line joins the riddle to Russo | WIRED (one account in the feed, not the world) |
+| The #RealLeonida swamp post | The Skunk Ape | Creatures older than Leonida live in the swamps and do not want to be found. The post names no creature | ECHO |
+
+The three wired lines still do not meet in the world. This is as near as they come: one account that posts about two of them.
+
+Places: Where the lines meet ([map](https://theleonidasecrets.com/#r=place%3Aley-hub))
+
+### A fifth wire: the haze in the mine
+
+The ley lines' ghost crossing lies six hundred metres west of the bell of dread. It was marked for a ghostly haze that gathers there and pushes visitors away. A spot on the map lands this close to one of the drawing's crossings about one time in twenty-five, so the crossing alone says little. The haze says more, because it is not the lines' doing.
+
+<details><summary>Spoiler: whose haze it is</summary>The game stages the haze at the bottom of the abandoned mine by Kalaga Reservoir, north of Dawson Dam, within a few metres of where the chain of [Port Gellhorn's missing tourists](port-gellhorn-killings.md) plays its last scenes: the pit where the killer, Alvan West, dies. Players say that days later his ghost pulls them over the edge. Rita, the psychic in Grayson, has a reading that fits: a spirit full of hate beneath the earth, and a warning not to go back to that place.</details>
+
+| From | To | What ties them | Grade |
+|---|---|---|---|
+| The ley lines' ghost crossing | Port Gellhorn's missing tourists | The haze stands at the bottom of the chain's mine, within a few metres of its last scenes | WIRED |
+| Rita's readings | The mine of the missing tourists | A reading about a hateful spirit beneath the earth, and a place not to go back to | LEAD (the line is in the game; which deed calls it is our reading) |
+
+Places: The ghost crossing ([map](https://theleonidasecrets.com/#r=place%3Aley-ghost)), Rita's tarot house ([map](https://theleonidasecrets.com/#r=place%3Aseal-tarot))
+
+### Smaller wires
+
+| From | To | What ties them | Grade |
+|---|---|---|---|
+| The note on the spy boat | The Sharktooth photo | The same date. The note sets a meeting by the Lampedusa's pool, where Russo was assassinated, at 11:15 on the twenty-first of November, with a rumba band. The photo of men at the Sharktooth bunker is dated the twenty-first of November, 1965. The note gives no year | WIRED |
+| D-207 | A gas station office in the Grassrivers | The same birds graffiti, and no third building shows it. The office stands about 300 m west of the bunker under South Point Airfield. Its room is built like D-207's, so the game could dress it the same way, with candles, a skull and flamingos, but by default only the graffiti shows | WIRED (in the world) / LEAD (no player has reported the office) |
+| The Sands of Time | A meteorite strike on its roof | The woman on the beach says she found her rock on the home's roof. The game can switch the roof to a struck state: rubble and scrap on the roof, and a meteorite in a pond 80 m away, between the home and the beach. Which state players see is not known. The residents' rocks may be pieces of it (THEORY) | WIRED |
+| The flamingo spill | [The drug island of Belpoint](drug-island.md) | The burning container of flamingos stands on Belpoint, the island the game calls the drug island. Cocaine flamingos stand at the container and around the dead men's retreat, on the pier and on top of the lighthouse, and the survivor says a container of cocaine came | WIRED (the flamingos on both) / THEORY (that his container is this one) |
+| The drug island of Belpoint | A dead parachutist on Mount Kalaga | The game files the parachutist with the island's bodies, and his scene borrows the pose of the body on the lighthouse. Nothing says why | WIRED (filed together) / UNKNOWN (why) |
+| Rita's readings | The clones, the aliens, the Skunk Ape, Project Rumba | Her paid readings follow what the player has done, and four of them fit these files: running water and a lot of twins; milk, and a contact made; swamp muck and pollen, and a creature who is not what he seems; something that got inside your head down there, and a warning about the pool | LEAD (the lines are in the game; which deed calls which reading is our matching) |
+| The NoFlushers | Project Remus | A NoFlushers post says Node is buying up the waste plants. The Remus screen counts replacements across three treatment plants and names no owner | LEAD |
+| The Sharktooth photo | The conditioning room at Big Pine | The game's text has the program's file number, 0612, and three more lone numbers of four digits that look like the wrong answers offered beside it. One of them is 1121 | THEORY (that it is the date) |
+
+Places: D-207 ([map](https://theleonidasecrets.com/#r=place%3Aseal-island)), The Sharktooth bunker ([map](https://theleonidasecrets.com/#r=place%3Arumba-sharktooth)), The black site ([map](https://theleonidasecrets.com/#r=place%3Arumba-bigpine))
+
 ### Echoes
 
 These share a theme with the Four Horsemen, and with each other. We found no mark, object, name or place in common.
@@ -95,14 +140,34 @@ These share a theme with the Four Horsemen, and with each other. We found no mar
 | SERA | The Four Horsemen | SERA backwards is ARES, father of the riddle's four emblems; two of them name the moons of Mars | ECHO |
 | Facility 1 | The craft over the Grassrivers | The station's back room is drawn full of aliens and a domed craft | ECHO |
 | The ritual room | Andrew Node's clones | A circle that wants to stay young, a rite that needs pain, and a billionaire accused of making copies of people | ECHO |
+| The ritual room | The Capri pentagram, a psychic's house in Key Lento | All three cards on the cabin's table also lie on show in these two buildings, and the pair the tomb shares is on show in five buildings in all; dozens more rooms keep the cards hidden until the game lays them out. They are the game's tarot spread, laid out wherever one is wanted, a psychic's table among them: they mark a kind of room, not one hand. At Capri a laid-out body gets up again; in the film, players say, the stabbed man does too | ECHO |
+| The HOA killer | Port Gellhorn's missing tourists | Two serial killers, each with a trail of bodies and a lair at the end. Not one object the game sets up for one chain is used in the other, and they lie several kilometres apart | ECHO |
+| The Hyde Island hunt | The Frampton bunker | Neighbouring islands in the Moreau River, about a kilometre apart: on one people are hunted, on the other bodies lie in a pile. Nothing else is shared | ECHO |
+| The Sands of Time | Facility 1 | A meteorite and a promise of youth at each: a resident who feels young again, and Burg's email about living forever (known from screenshots). Different rocks, and nothing else in common | ECHO |
+| The Chiliad '62 photo | The talk of Mount Chiliad | Aliens, eggs and a camper on Mount Chiliad, overheard in bars and pinned to boards. All of it points out of Leonida, to San Andreas, and the game's text names the mountain once, in a survivalist's memory | ECHO |
+| The drug island of Belpoint | The yacht wire | A yacht comes to the island and the men cut its man open; the story's own yacht, the Otaria, carries the circle. Nothing names the island's yacht | ECHO |
 
 ### The pattern
 
 Leonida keeps telling one story: powerful people doing terrible things in private, on camera, and paying to keep it quiet. The cult in the cabin, the hard drive, the billionaire's cameras, the president's assassin. They are variations on one theme.
 
-Three lines are wired: the monument, the room, the film and the drive; the president who shook a visitor's hand on a mountain; and the seal that runs from a Grayson shop to a Crosstown stairwell. They do not touch each other. The rest echo them.
+Five lines are wired: the monument, the room, the film and the drive; the president who shook a visitor's hand on a mountain; the seal that runs from a Grayson shop to a Crosstown stairwell; the milk that the aliens' believers and the bunker's tapes both talk about; and the haze in the mine where the tourists' killer died. They do not touch each other in the world. One voice in the feed, #RealLeonida, posts about two of them. The rest echo them.
 
 And Leonida knows how this looks. Its feeds are full of people certain that everything is connected.
+
+### Where to look next
+
+The checks above point at places a player can settle in an evening. They are ranked by how much each one would settle.
+
+1. The gas station office in the Grassrivers, about 300 m west of the bunker at South Point Airfield and 400 m south-west of Skeeter's bar. Go in and photograph the walls. If D-207's birds graffiti is there, the seal's island has a twin on the mainland, beside the alien bunker. It would settle the D-207 row above, and part of the question in [the seal](the-seal.md) about D-207.
+2. The bottom of the mine north of Dawson Dam. <details><summary>Spoiler: when to go</summary>After the ending of the missing tourists chain that leads into the mine, wait a few days and go back to the pit where the killer died. Record the haze, the push, the hour and the chapter, then ask Rita in Grayson for a reading.</details> It would show in play that the ley lines' ghost crossing is the killer's ghost.
+3. The note on the spy boat in the Permit Keys and the photos in the Sharktooth safe. Screenshot the note and the dated photo at full size. Does the note give a year? It would settle the date the two share, and whether the twenty-first is the day Russo died.
+4. Rita in Grayson, after Big Pine. Finish the conditioning program under the Big Pine hatch, then pay Rita for a reading. <details><summary>Spoiler: the second visit</summary>Then follow the trail after the program to the Lampedusa's pool, and pay her again.</details> Her pool warning comes in two forms, a before and an after. A clip of both would tie the psychic to [Project Rumba](project-rumba.md).
+5. The lab under South Point Airfield. <details><summary>Spoiler: what to look for</summary>On the way to Subject NHI-01, look for dairy cows and canisters of milk kept below ground, near the tape recorder.</details> It would put the milk of the #RealLeonida post in a player's own clip.
+6. The old television on Hyde Island. Before the container opens, screenshot the masked man on the screen, and set his mask beside the hare masks of the Evergreen film. Nothing ties the hunt to the circle yet; a mask would.
+7. The riddle's places, at night. A meteorite chunk is reported in the ruined bell tower by Lake Tallaloko, just below the bell, and another on top of the monument. Look for chunks at the founders' obelisk and at Big Entrance too. Four of four would join the meteorites to the riddle ([The circle stays young on meteorite](../theories/meteorite-longevity.md)); none would weaken it.
+8. The pond at the Sands of Time, between the retirement home and the beach. Look for the rock in it at night, when meteorites glow, and listen to the residents at their fire. It would settle whether the residents' rocks are meteorites.
+9. The half-sunk yacht off Belpoint. Read its name and open its safe; the guides disagree on the code. If it is the yacht the survivor of the drug island talks about, it may say who the flayed man was, and whether the island touches the yacht wire ([The drug island of Belpoint](drug-island.md)).
 
 ## Community reports
 
@@ -121,15 +186,35 @@ Ideas we tested against the world. Each one failed.
 - The security monitor that flips between camera angles shows generic pictures, shared by shops all over Leonida.
 - The bonfire in the film matches no fire place on the map.
 - There is no SERA bunker on Dalton Island: no name, object, room or switch for one in anything we can read.
+- Mandy's house is not the kill room dressed like Dexter's: the two are about 1.2 km apart.
+- The HOA killer and Port Gellhorn's killer share nothing in the world: none of the objects either chain sets up turns up in the other.
+- Facility 1, the Wild Hog Point dome and the bunker under South Point share no drawing and no object beyond common furniture. Nothing in the world joins the three alien places.
+- The dead birds outside the Wild Hog Point dome do not tie it to D-207's birds: the birds graffiti shows in two buildings only, D-207 and a gas station office in the Grassrivers.
+- The Frampton bunker is not one of Russo's: the recorder the game puts in his two bunkers, and in the Little Cuba flat where his chain starts, is not there. Its keypad is a common one.
+- The injector pen in the party cabin is a common one, placed in more than four hundred spots. It ties the film neither to the lab at the radar base nor to SERA Serum.
+- Andrew Node is tied neither to the Hyde Island hunt nor to Mutandis: none of the more than a hundred lines that name Node mentions the hunt, natural selection or Mutandis, and none of Mutandis' 42 lines names Node.
+- The Hollow Earth camp's Andrew shares a first name with Andrew Node and nothing else: no Hollow Earth line names Node or clones.
+- Nothing in the game's text ties the C0-B8 rocket to SERA: no line names the flight, and SERA has two lines in all.
+- No Bilgeco container stands at the Salton warehouse that keeps drug flamingos: the nearest is almost 600 m away.
+- The cabin Evergreen and the Evergreen Mall in Waning Sands share a word and nothing else: the game's text uses it for the mall, and once for a heartthrob.
+- The burning container on Belpoint is not one of Gallo's: the three containers with Bilgeco's mark lie in the Featherstone wreck, none on Belpoint. Gallo's cocaine scandal does not reach the drug island through it.
 
 ## Open questions
 
 Theories about this file: [José Bermúdez was made into Russo's killer at Big Pine](../theories/bermudez-the-conditioned-killer.md).
 
-- Do the three wired lines (the riddle and the film, the Russo assassination, the seal) meet anywhere?
+- Do the wired lines (the riddle and the film, the Russo assassination, the seal, the milk, the haze in the mine) meet anywhere in the world?
 - Is the man on the table Zanda Burg's clone?
 - Is Dr. Merle replaced by a clone after his sewage plant mission? The game's text has posts that say so (CONFIRMED that the lines exist); see [The Frampton Island bunker](frampton-bunker.md).
 - Does Project Remus tie the cloning story to Frampton? A sewage company's terminal at the Gloriana Key sewage works counts replacements and lists a treatment plant called Frampton, and a whiteboard in the basement of the works carries the code players use on the Frampton bunker (LEAD: both are in the game world, no player has reported them yet); see [The Frampton Island bunker](frampton-bunker.md).
+- Does the gas station office in the Grassrivers, near South Point Airfield, show D-207's birds graffiti in play? Does anything switch on the candles, the skull and the flamingos there? Wanted: a screenshot of its walls.
+- Is the haze at the bottom of the missing tourists' mine the killer's ghost, and does it show only after the chain is done?
+- Is the twenty-first of November the day Russo died? The note on the spy boat and the Sharktooth photo share the date. Is 1121 on the conditioning computer the same date?
+- Does Rita's warning about the pool follow the conditioning room at Big Pine?
+- Does the masked man on the Hyde Island television wear one of the circle's hare masks?
+- Has anyone seen the dairy cows in the bunker under South Point Airfield?
+- Is #RealLeonida the link between the riddle and the Russo assassination, or one more voice certain that everything is connected?
+- Whose yacht came to the drug island of Belpoint, and is the flayed man the man from it? See [The drug island of Belpoint](drug-island.md).
 
 ## World checks (Leonida Anomalies Archive)
 
@@ -138,6 +223,13 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | Every WIRED link | Each rests on a mark, object or name found in both places; the checks sit in the files it links | CONFIRMED |
+| One account | #RealLeonida has five posts in the game's text: the ley-line map, two that blame aliens for Russo's death, one on cattle and milk, one on the swamps | CONFIRMED |
+| The milk | <details><summary>Spoiler: the bunker</summary>The scene in the bunker under South Point keeps eight dairy cows and four canisters of milk below ground, the cows 26 to 29 m from its tape recorder; no other cows in the game are set below ground. The tapes' line on cattle abductions is in the game's text</details> | CONFIRMED |
+| The haze | The ghostly haze, a scene that pushes the player, stands at the bottom of the mine by Kalaga Reservoir, within 5 m of five points of the last scenes of the missing tourists chain (none within 5 m of a point 300 m away), and about 80 m from the drawing's crossing. Random points come that close to one of the drawing's 25 crossings about one time in twenty-five | CONFIRMED |
+| The birds graffiti | Shown by default in two buildings only: D-207 and a gas station office in the Grassrivers about 300 m west of the South Point bunker. The same room stands in a third building with none of it showing | CONFIRMED |
+| The roof and the pond | The Sands of Time's roof has two states the game can switch between: whole, or struck, with rubble and scrap on it and a meteorite in a pond 80 m from the home and 100 m from the woman who holds one. Which one is the default could not be read | CONFIRMED (the two states) / UNKNOWN (the default) |
+| The cards | The cabin's three cards lie on show together in three buildings: Evergreen, the Capri pentagram warehouse and a psychic's house in Key Lento. The tomb's pair is on show in five, the Idler tomb and the office above the gas station in Watson Bay among them | CONFIRMED |
+| The rejected links | Mandy's house and the kill room are 1.2 km apart. No object is shared by the two killers' chains. Russo's bunker recorder stands in three places, all in his chain. The cabin's injector pen is placed 428 times. No line joins Node to Mutandis or to the hunt, and no line names the C0-B8 flight | CONFIRMED |
 
 ## Confirmations
 

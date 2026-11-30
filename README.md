@@ -15,12 +15,13 @@ to its marker.
 | [Is Mandy a serial killer?](mysteries/mandy.md) | Open | Mandy rents a house on Peach Palm Drive in Key Lento, close to Jason's, from Brian. You meet her early in the story, when Jason fixes her blocked sink and pulls out something that looks like a human finger, which she snatches away. Players who went back found tools for cutting and cleaning in her car, a fresh hole the size of a body behind the house, and a bedroom she keeps locked. Is she a killer, or is the game only teasing? |
 | [Messages in bottles](mysteries/messages-in-bottles.md) | Open | Six bottles wash up on six islands of the Shoeless Keys, north-west of Key Lento. Each holds a note signed YCP, from a man trapped inside a sunken boat somewhere between Vice City and Cuba. The notes are a story with a last clue, and nobody has found the boat. |
 | [SERA](mysteries/sera.md) | Open | Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the god of war. A van in Millport is painted with warnings about it, and a rocket's wreckage lies in the hills. A rumour of a SERA bunker on Dalton Island spread fast. We looked: it is not in anything we can read. |
-| [Six secrets nobody has found yet](mysteries/unfound-secrets.md) | Open | The game sorts its hidden content into families: discoverables, puzzles, secrets, collectibles and drug trips. Almost every piece has a place we can point to. Six do not. The game decides where they happen while it runs, so no check of the world can show the spot: only players can find them. This file lists the six as hunting targets. Each one exists in the game; where it is and what starts it is not known. |
 | [The ley lines](mysteries/ley-lines.md) | Open | An account that posts as #RealLeonida shares a hand-drawn map: ley lines under Mount Kalaga and Lake Tallaloko, where visitors from space are said to charge their ships. We laid the map over Leonida. Its lines meet at the lake beside Evergreen, one crossing sits on the bell of dread, and the riddle itself is posted in the comments. |
 | [The sniper chain](mysteries/sniper-chain.md) | Open | Three sniper nests sit on rooftops beside the beach in Washington Beach, one for each of three agencies: the FIB, the IAA and Internal Affairs. Two of them hold a dead sniper. The chain plays out in front of the player: at night a paranoid man in a car on top of a car park is shot from the towers, and a UFO hovers over the roof and shoots away. The nests, the bodies, the photos, the rifles, the shot and the UFO are now on players' own clips. Who shot whom, and who the UFO takes, are still open. |
 | [The Wild Hog Point Mural](mysteries/wild-hog-point.md) | Open | Inside an old radar dome at Wild Hog Point near Port Gellhorn sits a dense wall mural—*"Aliens are closer than you think"*—surrounded by a golden eye, moon phases, numbers and a sittable chair in the centre of the room. |
 | [They Were Here](mysteries/they-were-here.md) | Open | A disc three hundred and eighty metres wide hangs a hundred and fifty metres over the Grassrivers, hidden until something switches it on. Across the state: craters, lights in the sky, and clothes left lying where people stood. |
+| [Six hidden secrets: four found, two to go](mysteries/unfound-secrets.md) | Partly solved | The game sorts its hidden content into families: discoverables, puzzles, secrets, collectibles and drug trips. Almost every piece has a place we can point to. Six did not, because the game decides where they happen while it runs. Four of them now match finds players had made: the 1010 mural garage, the meteorite woman at the Sands of Time, the fireplace of the Leonida Lovebirds' cabin, and the last man alive on Belpoint. Two are still waiting, and only players can find them: a car that rolls out of a shipping container, and what looks like a dead cow. |
 | [Tenebrae Lux (JoySystem Minigame)](mysteries/tenebrae-lux.md) | Partly solved | Unlocked during the *Feng Shui* mission on Jason's JoySystem console, *Tenebrae Lux* is a black-and-white walking-simulator puzzle game hiding 11 notes, randomized bunker phone codes, shadow creatures and a fourth-wall-breaking narrator. |
+| [The drug island of Belpoint](mysteries/drug-island.md) | Partly solved | Belpoint, a long island west of Capri off the coast of Mariana County, held a retreat for men who wanted to grind: business, fitness and networking, with no women and no parties. It ended in murder. A party stage stands in front of a green screen among bodies, a burned body lies by a wrecked buggy, and flamingos burn on the beach. One guest is still alive, talking to himself in a fishing cabin on the northern tip. Players call him Max Manhours. In his telling, a container of cocaine came, then a yacht, and they killed each other. The game's own name for the place is the drug island. The earliest report we found is Game Rant's guide of 2026-11-21. The survivor is also the lobster shack man, one of the secrets this notebook listed as unfound. |
 | [The Four Horsemen](mysteries/four-horsemen.md) | Partly solved | Four horses in four metals stand on a monument above Manifest Canyon. A riddle names their colours. Each line points to a place, each place hides a glyph, and the glyphs open a door at Lake Tallaloko. |
 | [The Frampton Island Bunker & Buried Bunkers](mysteries/frampton-bunker.md) | Partly solved | A bunker on Frampton Island north-east of Lummox County opens with keypad code `3612`, while community mappers continue searching northern Lummox County for rumoured buried facilities with no active keypads yet. |
 | [The seal](mysteries/the-seal.md) | Partly solved | A chain players are walking step by step: an underwater station marked with a large 1, symbols hidden under toys, a psychic in Grayson, an occult seal, and a Crosstown stairwell that goes dark and writes LIES on its walls. Every place in this file stands in the world. What waits at the end is not known yet. |
@@ -31,9 +32,9 @@ to its marker.
 | [President Russo's Bunkers & Project Rumba](mysteries/project-rumba.md) | Solved | A hidden conspiracy chain starting with Jose Bermudez in Downtown Vice City leads through two Cold War bunkers—on Sharktooth Island and in Big Pine—and culminates in an MKUltra-style conditioning sequence called Project Rumba. |
 | [South Point Airfield Alien Bunker (Subject NHI-01)](mysteries/south-point-bunker.md) | Solved | An alien abduction outside Port Gellhorn leads through a dream sequence to a hidden underground facility beneath South Point Airfield, where picking up Subject NHI-01 triggers the "NHI escape protocol" evacuation broadcast. |
 | [St. Lucia Lighthouse & The Ghost Ship](mysteries/ghost-ship.md) | Solved | On Little Hardin Island, two 1909 lighthouse keepers re-enact a fatal argument after midnight, leading players out into the fog to recover the glowing Cursed Knife and witness a spectral green ghost ship. |
+| [The flamingo spill](mysteries/flamingo-spill.md) | Solved | A freighter ran aground on Featherstone Island and spilled its cargo along the beach: shipping containers and hundreds of pink lawn flamingos. Players found that a few of them stand apart and are full of cocaine. The world agrees, and it has more flamingos like them. |
 | [The HOA killer of Waning Sands](mysteries/hoa-killer.md) | Solved | A second serial killer lives on a quiet street in Waning Sands. At night four neighbours lie dead around their homes, each with a note about a rule they broke: the colour of a wall, an untidy garden, behaviour in the pool, noise. The notes lead to a garage with a board of the victims beside a list of rules, and to the woman who wrote them. Players call her Karen. Memeio was the first to post it, on 2026-11-28. |
 | [The Vice City Portal](mysteries/vice-city-portal.md) | Solved | An elaborate electrical-substation puzzle across Leonida opens a purple time-travel portal at T.H. Power Station Reactor 2, sending Jason back to a retro PS2-style recreation of the 2002 Malibu Club. |
-| [The flamingo spill](mysteries/flamingo-spill.md) | Solved | A freighter ran aground on Featherstone Island and spilled its cargo along the beach: shipping containers and hundreds of pink lawn flamingos. Players found that a few of them stand apart and are full of cocaine. The world agrees, and it has more flamingos like them. |
 <!-- MYSTERIES:END -->
 
 Reading order and one-line summaries: [mysteries/INDEX.md](mysteries/INDEX.md). Places, monuments, characters and in-game texts: [trivia/README.md](trivia/README.md). What changed lately:
@@ -103,11 +104,11 @@ This archive is built from community discoveries, clips and confirmations.
 - **[r/GTAVIMystery (Mystery Megathread)](https://www.reddit.com/r/GTAVIMystery/comments/1y0f403/gta_vi_mystery_megathread/)** (Reddit)
 - **[r/GTA6 (Launch & Mystery Threads)](https://www.reddit.com/r/GTAVISecrets/comments/1y05xbn/launch_megathread_early_gta_vi_easter_eggs_map/)** (Reddit)
 - **[r/GTA6unmoderated](https://www.reddit.com/r/GTA6unmoderated/comments/1y8254a/ai_slop_summarizing_my_findings/)** (Reddit)
-- **[Robbin Rams (Meteorite / Facility 1)](https://www.youtube.com/shorts/6genKyw4uX0)** (YouTube)
-- **[Robbin Rams (Haunted Cane Field)](https://www.youtube.com/shorts/GRfxqmfRLEM)** (YouTube)
-- **[Robbin Rams (Domestobot)](https://www.youtube.com/shorts/pALEVQ3a4YY)** (YouTube)
-- **[Robbin Rams (*TLOU* Mushroom Spot)](https://www.youtube.com/shorts/NvtM1vxIRaQ)** (YouTube)
-- **[Robbin Rams (Leonida Lovebirds)](https://www.youtube.com/shorts/XPHVvOLtkyk)** (YouTube)
+- **[Bouncing Ball Clips (Meteorite / Facility 1)](https://www.youtube.com/shorts/6genKyw4uX0)** (YouTube)
+- **[GTA 6 Unleashed (Haunted Cane Field)](https://www.youtube.com/shorts/GRfxqmfRLEM)** (YouTube)
+- **[Vec~Nico (Domestobot)](https://www.youtube.com/shorts/pALEVQ3a4YY)** (YouTube)
+- **[WillRush Gaming (*TLOU* Mushroom Spot)](https://www.youtube.com/shorts/NvtM1vxIRaQ)** (YouTube)
+- **[Tech Translated (Leonida Lovebirds)](https://www.youtube.com/shorts/XPHVvOLtkyk)** (YouTube)
 - **[WhizL (Monument of Leonidan Supremacy)](https://www.youtube.com/shorts/-i3ALLkaV2Q)** (YouTube)
 - **[WhizL (Ghost Ship & Cursed Knife)](https://www.youtube.com/shorts/o4Vi6YLPgJo)** (YouTube)
 - **[MysteriesOfLeonida (GitHub)](https://github.com/BeCyberNL/MysteriesOfLeonida)** (GitHub)
@@ -123,6 +124,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Sorcerer Gaming (Pelican Valley Outpost)](https://www.youtube.com/watch?v=ukNQIar21dw)** (YouTube)
 - **[Schlayer](https://www.youtube.com/watch?v=iSJz-lmb7HQ)** (YouTube)
 - **[GTA experts (Weirdest neighbor)](https://www.youtube.com/watch?v=t7iFi9jVmSA)** (YouTube)
+- **[Postmode (Sands of Time secret encounter)](https://www.youtube.com/watch?v=IecMzKRAIrE)** (YouTube)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)
@@ -162,6 +164,11 @@ This archive is built from community discoveries, clips and confirmations.
 - **[ShowGamer](https://showgamer.com/en/guides/8396-gta-6-kak-proyti-proekt-rumba-reshit-vse-zagadki-i-poluchit-nagrady)** (Guide (Russian))
 - **[GTA Boom](https://www.gtaboom.com/gta-6-serial-killer-missing-tourists-walkthrough-42f9)** (Guide)
 - **[Game Rant (Karen serial killer)](https://gamerant.com/gta-6-serial-killer-karen-location/)** (Guide)
+- **[GTA Wiki (Trailers for Grand Theft Auto VI)](https://gta.wiki/w/Grand_Theft_Auto_VI/Trailers)** (Wiki)
+- **[Output Lag (UFO guide)](https://outputlag.com/guides/gta-6-ufo-location/)** (Guide)
+- **[Game Rant (Max Manhours)](https://gamerant.com/gta-6-how-find-max-manhours-belpoint-island-mystery/)** (Guide)
+- **[ShowGamer (Belpoint)](https://showgamer.com/en/guides/8122-gde-nayti-maksa-menhauersa-v-gta-6-tayna-ostrova-belpoynt)** (Guide)
+- **[TheGamer (Bonnie & Clyde easter egg)](https://www.thegamer.com/grand-theft-auto-6-bonnie-clyde-easter-egg-walkthrough/)** (Guide)
 
 ### Repository Contributors
 - BeCyber

@@ -90,6 +90,7 @@ Places: The burnt tower ([map](https://theleonidasecrets.com/#r=place%3Aburnt-to
 |---|---|---|
 | The lines lead to the cabin, and two lines cross at the black bell. | CONFIRMED | Community |
 | A woman on the beach by the Sands of Time holds a meteorite to her chest. She found the rock on the roof, has felt like a new woman since, calls it her lucky charm, and says the retirement village gave her a new lease on life. She stands under the home's parasols. | CONFIRMED | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); the game has her lines (checked by the Leonida Anomalies Archive) |
+| The woman with the meteorite is one of the game's hidden secrets, the one it calls "beach lady" ([Six hidden secrets](unfound-secrets.md)). The secret's scene has her offer you the rock from a lounger under a parasol, and has a part where she falls asleep. The game can also show one section of the home's roof broken and covered in rubble, and a rock about a metre across in a pond 75 m away. | CONFIRMED (that she is the secret) / LEAD (her falling asleep, the broken roof and the rock in the pond) | Leonida Anomalies Archive (2026-11-30); Postmode ([video](https://www.youtube.com/watch?v=IecMzKRAIrE), seen 2026-11-30) |
 | The logbooks' whole story, June 7 to 16: Moreau's operator garbles on the radio, lights and smoke over Moreau, music on the radio, a storm with voices, Stone Hills' D. Cortez draws a long-armed figure and is gone, Switchback's S. Frosh leaves and does not come back, K. Bates sees and draws the gliding man on June 14 at 23:59, and on June 16 the tower burns and the towers are told to evacuate. Full timeline: [Firewatch Logbooks](../trivia/notes-and-logs/firewatch-logbooks.md). | CONFIRMED | Jetro ([video](https://www.youtube.com/watch?v=8KEDkjGP8vo)); every page read in the game world by the Leonida Anomalies Archive |
 | The old gold mine is probably the MacAlister mine (our reading: both are the old mine at Moreau). A tunnel under the MacAlister mine holds a blood trail up the wall to a ledge, where a player who flew a drone up found bones and a mattress ([other claims](../claims/other.md), row 59). | CONFIRMED (the trail) / LEAD (the ledge) | GAMINGbible (own run, 2026-11-21); ViceCityDB; HeistAtlas |
 | Where ley lines cross, things happen. The other crossings are worth a visit. | LEAD | Community |
@@ -115,7 +116,7 @@ Theories about this file: [The glyphs are letters as much as digits](../theories
 - Does the burnt tower tie to the Four Horsemen at all?
 - What do the other crossings of the lines mark?
 - Who are Joan and Karl at the Sands of Time, and can their rocks be seen or taken? Wanted: a player's clip of the fire and of either resident.
-- The meteor shower on the slopes of Mount Kalaga: the game groups it with a secret nobody has found, a scene called "lobster shack man" ([Six secrets nobody has found yet](unfound-secrets.md), LEAD). Does the shower lead to him?
+- The meteor shower on the slopes of Mount Kalaga: not tied to the lobster shack man after all. The spot that seemed to link them is a dead parachutist 210 m from the shower, filed with the bodies on Belpoint island ([The drug island of Belpoint](drug-island.md)). The lobster shack man is found there. What starts the shower is still open.
 
 ## World checks (Leonida Anomalies Archive)
 

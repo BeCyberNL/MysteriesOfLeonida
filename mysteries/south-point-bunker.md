@@ -73,6 +73,7 @@ This solves where the game's "NHI escape protocol" evacuation announcements play
 - Where does the man who wants to be abducted stand? Three guides say a dirt road in south Kelly County, one player Lake Tallaloko (CONFLICTING): perhaps he moves between spots, as one guide says. Does his floating-lady reply need the Port Gellhorn abduction first?
 - Can players enter the craft where it hangs over the Grassrivers, north-west of the Mill Station Radar Base, or do they only see its rooms in the dream? Its nests of eggs fit what the abducted woman says afterwards.
 - ~~What is the orb in which Jason or Lucia saw the bunker?~~ Answered (CONFIRMED, 2026-11-30): the Earth in the dream's planet room, which shows the building. Still open: do the tapes' cattle abductions show anywhere in the world? (A cow that whispers for help is a LEAD.)
+- The tapes' cattle abductions do show in the world: two guides put a room of cow skeletons, with a bottle of milk on the table, in the lab ([Push Square](https://www.pushsquare.com/guides/gta-6-ufo-walkthrough), Robert Ramsey; [Output Lag](https://outputlag.com/guides/gta-6-ufo-location/), Steven Mills, updated 2026-11-26), and the Leonida Anomalies Archive finds eight cows placed underground there for the UFO quest, and a cow that is only bones made for the UFO story (CONFIRMED). Still open: is it tied to the secret nobody has found that holds a pose for a cow lying on the ground ([Six hidden secrets](unfound-secrets.md))?
 
 ## World checks (Leonida Anomalies Archive)
 

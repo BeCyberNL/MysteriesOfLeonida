@@ -2,7 +2,7 @@
 
 | # | Claim | Grade | Where in game (area, landmark) | Conditions (chapter, time, weather, character) | Source URL | Author | Date | Timestamp |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Facility 1 safe (`80085`) holds a meteorite tied to a beach encounter granting stamina boost | CONFIRMED | Open sea, Facility 1 | Scuba gear | [YouTube](https://www.youtube.com/shorts/6genKyw4uX0) | Robbin Rams | Nov 2026 | Video |
+| 1 | Facility 1 safe (`80085`) holds a meteorite tied to a beach encounter granting stamina boost | CONFIRMED | Open sea, Facility 1 | Scuba gear | [YouTube](https://www.youtube.com/shorts/6genKyw4uX0) | Bouncing Ball Clips | Nov 2026 | Video |
 | 2 | Facility 1 safe uses `80085` for the meteorite | CONFIRMED | Open sea, Facility 1 | Scuba gear | [IntoIndieGames](https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-secret-ritual-room-tallaloko-knife-landmark-symbols-easter-egg/) | IntoIndieGames | Nov 2026 | Guide |
 | 3 | Poppers Convenience Store is in Watson Bay; back-room PC holds Marcus Fielding's email | CONFIRMED | Watson Bay, Poppers | Any | [GTA Boom](https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af) | GTA Boom | Nov 2026 | Guide |
 | 4 | Poppers email symbol order is Gold $\rightarrow$ Dalton Bronze $\rightarrow$ Bell $\rightarrow$ Green Horse (`7304`) | CONFIRMED | Watson Bay, Poppers | Any | [Reddit](https://www.reddit.com/r/GTA6unmoderated/comments/1y5v0i5/the_symbols_aliens_the_knife_and_talalloko_resort/) | Reddit | Nov 2026 | Thread |

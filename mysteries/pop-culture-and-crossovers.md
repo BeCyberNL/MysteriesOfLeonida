@@ -77,7 +77,7 @@ THEORY: *The Cowboy's Prayer is to Die Young* fuels debate over whether *Red Dea
 
 - The Hollow Earth stand (CONFIRMED, and Andrew with it, 2026-11-30): how does it end, with an excavator brought to him or with the sinkhole players find in Chapter 2 (CONFLICTING)? What do Lucia and Jason say there?
 - The listed homages in the write-up are confirmed in-world. The film car on Vespucci Island is answered (CONFIRMED, 2026-11-29): a second player shows it, and the game calls it a '97 Penumbra FF. Open: is it always in that garage?
-- The Leonida Lovebirds' shed in Bonanza: the game has a secret barn door at Bonanza with a scrap of a book, grouped with a secret at a chimney that nobody has found ([Six secrets nobody has found yet](unfound-secrets.md), LEAD). Is the shed that barn door, and where is the chimney?
+- ~~The Leonida Lovebirds' shed in Bonanza: is it the game's secret barn door, and where is the chimney it is grouped with?~~ Answered (CONFIRMED, 2026-11-30): the shed is that barn door, and the chimney is the fireplace of the couple's cabin north of Moreau, which holds Martha's 1922 Pistol ([Six hidden secrets](unfound-secrets.md)).
 - ~~The egg on the radio mast: is the tower the Bluegrass Radio Mast?~~ Answered (CONFIRMED, 2026-11-30): it stands in Bluegrass, just north of Hamlet; the name comes from the GTA Wiki.
 - The Belville garage (CONFIRMED): can someone post the notes one by one, so the wording does not rest on one news site? Does the man himself ever appear, and do Jason and Lucia say anything inside?
 - The Mount Chiliad talk (CONFIRMED, 2026-11-30: three players heard it): is the bar Tiki Touchdown in Key Lento, as one of them says, and what are the exact words? A clip with the subtitles on would settle it.

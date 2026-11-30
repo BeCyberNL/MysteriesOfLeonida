@@ -53,7 +53,7 @@ THEORY: the finger, the tools and the hole make her a killer who disposes of bod
 ## Open questions
 
 - What is in the locked bedroom, and does it ever open?
-- Is the finger a finger? Does the game ever say?
+- Is the finger a finger? The game's only human body part of this kind is a thumb, set up by a mission in Key Lento (LEAD). Does the game ever say?
 - Does she hurt anyone on screen, or is the hole ever filled?
 - <details><summary>Spoiler: the end of Chapter 1</summary>What happens when Lucia meets her, and where do her invitations lead?</details>
 - Does the picture on her wall quote Leonora Johnson? Wanted: a screenshot.
@@ -66,7 +66,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | Mandy's lines | The game's text has an objective to follow Mandy and one to return to her house; lines in which she is told she is taking it to another level and that framing a picture of the couple is stalking; a call in which she says someone is in her house; a line about bringing the police to her house; and a fail message that she died | CONFIRMED (the lines) |
-| The finger | No line in the readable text names a finger or the sink | NOT CONFIRMED (in text) |
+| The finger | No line in the readable text names a finger or the sink. The game has one human thumb, placed once in the world, in Key Lento, where a mission sets it up. That it is what comes out of Mandy's sink is our reading | NOT CONFIRMED (in text) / LEAD (a thumb) |
 
 ## Confirmations
 
