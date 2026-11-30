@@ -59,7 +59,7 @@ Every place in the riddle carries a second, smaller glyph beside its symbol. The
 
 Both monuments carry a glyph on every pedestal. Read in the order of the verse they give 6834 and 7548. Those are decoys. Only the glyph beside each line's own symbol counts. Read that way, the four places spell 7304.
 
-The digit for the hooked glyph at the bell tower is our prediction. The other three come from the community's key.
+The digit for the hooked glyph at the bell tower began as our prediction. Fielding's chart has since given it as A and 0, and 7304 opens the door, so all four digits are borne out (CONFIRMED, see Fielding's chart below).
 
 ### Fielding's chart
 
