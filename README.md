@@ -139,6 +139,23 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Postmode (Bobcat Key Experimental Home)](https://www.youtube.com/watch?v=SuLFBMOHmuk)** (YouTube)
 - **[Postmode (Deserted Home)](https://www.youtube.com/watch?v=ydNq8b23W1Y)** (YouTube)
 - **[GosuNoob (Deserted Home safe code)](https://www.youtube.com/watch?v=93EzPz7itQw)** (YouTube)
+- **[u/npcompl33t (Shelby Hotel stash)](https://www.reddit.com/r/GTAVIMystery/comments/1y8ss7h/)** (Reddit)
+- **[Postmode (Vice Squad stash)](https://www.youtube.com/watch?v=bHEMVPa5l6c)** (YouTube)
+- **[Postmode (Jason's father)](https://www.youtube.com/watch?v=hLzI5LMOEsE)** (YouTube)
+- **[Postmode (Dr. Merle in the stall)](https://www.youtube.com/watch?v=iK8_QUbQKGU)** (YouTube)
+- **[u/DieErdnuss565 (Dolores)](https://www.reddit.com/r/GTA6/comments/1y1x5tn/)** (Reddit)
+- **[GamesRadar+ (the husband in the swing)](https://www.gamesradar.com/games/grand-theft-auto/i-rescued-a-hogtied-old-man-from-bdsm-hell-in-gta-6-and-all-i-got-was-usd3-000/)** (Article)
+- **[xGarbett (the stranger in the scope)](https://www.youtube.com/watch?v=atF0pK0yuEQ)** (YouTube)
+- **[u/Schranklutscher1 (the python)](https://www.reddit.com/r/GTAVI/comments/1y0uw8u/)** (Reddit)
+- **[u/derechtedev (the UFO watcher)](https://www.reddit.com/r/GTA6/comments/1y7xsjp/)** (Reddit)
+- **[gameranx (secret locations)](https://www.youtube.com/watch?v=as4GFUWe9cs)** (YouTube)
+- **[Middle East Gamer (the Leviathan)](https://www.middleeastgamer.com/gta-6-leviathan-location/)** (Article)
+- **[Robbin Rams (the Kraken)](https://www.youtube.com/watch?v=D2nOcgWsG1k)** (YouTube)
+- **[u/Always1610 (the haunted car)](https://www.reddit.com/r/GTA6unmoderated/comments/1y53i4i/)** (Reddit)
+- **[u/Taamell (the haunted car)](https://www.reddit.com/r/GTA6/comments/1y8m5hq/)** (Reddit)
+- **[u/Camman1 (the ferry ticket)](https://www.reddit.com/r/GTAVIMystery/comments/1y7p5be/)** (Reddit)
+- **[u/Ok-Moose-6306 (the fire towers)](https://www.reddit.com/r/GTAVIMystery/comments/1y8wrq0/)** (Reddit)
+- **[WhizL (airport murals, Dalton star room)](https://www.youtube.com/watch?v=xSNA5XDQxgs)** (YouTube)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)
@@ -189,6 +206,10 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Gamer Guides (Messi card)](https://www.gamerguides.com/grand-theft-auto-vi/guide/exploration/easter-eggs/theres-a-messi-topps-easter-egg-in-gta-vi)** (Guide)
 - **[Marco Eagle (Cape Romano Dome Homes)](https://www.yahoo.com/entertainment/articles/gone-not-forgotten-cape-romano-235829474.html)** (Press)
 - **[Game8 (Deserted Home safe)](https://game8.co/games/GTA-6/archives/640588)** (Guide)
+- **[Push Square (Key Lento secrets)](https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough)** (Guide)
+- **[Vice (Black Eagle warehouse)](https://www.vice.com/en/article/black-eagle-warehouse-gta-6-safe-code/)** (Guide)
+- **[TheGamer (Jason and Mandy)](https://www.thegamer.com/gta-6-mandy-jason-history-theory/)** (Article)
+- **[MapMaster (community map)](https://mapmaster.io/games/grand-theft-auto-6/guides/Random%20Event)** (Map)
 
 ### Repository Contributors
 - BeCyber

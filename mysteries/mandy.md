@@ -37,6 +37,8 @@ THEORY: the finger, the tools and the hole make her a killer who disposes of bod
 | In free roam the boot of her car holds a cleaver, bleach, duct tape, wire, cord, shears and acid. | CONFIRMED | Fextralife; [ViceCityDB](https://vicecitydb.org/secrets/mandy-dark-secret) |
 | Behind the house is a freshly dug, body-sized hole next to tubs of acid. | CONFIRMED | Dexerto; ViceCityDB |
 | One bedroom stays locked; trying the door gets a line asking why you are still there. | CONFIRMED | Fextralife; ViceCityDB |
+| In one of Lucia's flashbacks at a meditation spot she remembers Jason telling her that he and a woman hooked up once, barely, a long time ago, and that she need not worry. He names no one. IGN reads it as Mandy, because the talk comes after Lucia's release, when she lived near Mandy. The line is in the game. | CONFIRMED (the line) / THEORY (that it is Mandy) | IGN found it ([article](https://www.ign.com/articles/it-turns-out-jason-might-have-a-history-with-mandy-in-gta-6-after-all), not readable from here), read through [TheGamer](https://www.thegamer.com/gta-6-mandy-jason-history-theory/) (James Lucas, 2026-11-27) and [Eurogamer](https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue) (2026-11-28) |
+| <details><summary>Spoiler: the end of Chapter 1</summary>Mandy gives the police a statement that makes more of her and Jason than there was, and says she wanted to set his house on fire many times but loved him too much to. Jason's house burns down at the end of Chapter 1. A clip shows Lucia finding out about Mandy.</details> | CONFIRMED (the line) / LEAD (that it is her statement) / THEORY (a tie to the fire) | TheGamer and Eurogamer, as above; Lanzino on X ([post](https://x.com/Lanziino/status/2125365296890273815), 2026-11-24, a clip; the post read, the video not viewed). The game has the line about the house |
 | First found by Tara Bull on X, 2026-11-19; confirmed by IGN, Fextralife and u/CodeVeronica27. | LEAD | ViceCityDB's credits (the posts themselves not read) |
 | She is sometimes seen mopping at night. | LEAD | One guide |
 | She sends invitations later, and at the end of Chapter 1 Lucia can be brought face to face with her. | LEAD | MrBossFTW ([clip](https://www.youtube.com/watch?v=_C_aI_OSaaY), 2026-11-24, description read); Player7 ([clip](https://www.youtube.com/watch?v=PxfJduZDcLg), 2026-11-23; follow-ups on her invitations: [one](https://www.youtube.com/watch?v=vK47HqMZ9eQ), [two](https://www.youtube.com/watch?v=QL116IBs-zM); titles only) |
@@ -58,6 +60,7 @@ THEORY: the finger, the tools and the hole make her a killer who disposes of bod
 - <details><summary>Spoiler: the end of Chapter 1</summary>What happens when Lucia meets her, and where do her invitations lead?</details>
 - Does the picture on her wall quote Leonora Johnson? Wanted: a screenshot.
 - Is the kill-room garage in western Key Lento hers?
+- Is the woman in Jason's flashback Mandy, and does anything tie her to the fire that burns his house?
 
 ## World checks (Leonida Anomalies Archive)
 
@@ -66,6 +69,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | Mandy's lines | The game's text has an objective to follow Mandy and one to return to her house; lines in which she is told she is taking it to another level and that framing a picture of the couple is stalking; a call in which she says someone is in her house; a line about bringing the police to her house; and a fail message that she died | CONFIRMED (the lines) |
+| Jason and Mandy's past | The game's text has a line that he and a woman hooked up once, barely, a long time ago, and a woman's line that she wanted to set his house on fire many times but loved him too much. Neither line names who speaks or of whom | CONFIRMED (the lines) |
 | The finger | No line in the readable text names a finger or the sink. The game has one human thumb, placed once in the world, in Key Lento, where a mission sets it up. That it is what comes out of Mandy's sink is our reading | NOT CONFIRMED (in text) / LEAD (a thumb) |
 
 ## Confirmations

@@ -2,6 +2,46 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-11-30: The Vice Squad stash on the Shelby Hotel roof ([file](claims/other.md))
+
+Two players reached the same rooftop in Ocean Beach by different roads: u/npcompl33t from a map on the wall of the Lovebirds' shed, Postmode from the Vice Squad case in the Tequesta police lobby, whose plaque speaks of a mole caught in a rooftop arrest at the Shelby Hotel and of seized evidence that vanished. Behind the hotel's SHELBY sign a hidden panel holds $1,000 and an old photo of two Vice Squad cops, Reggie and Don. CONFIRMED: row 80 in [other claims](claims/other.md). The map's second marked building is still unsolved.
+
+## 2026-11-30: The Leviathan and the Kraken are real ([file](claims/other.md))
+
+The seabed skeleton players call the Leviathan is CONFIRMED: several players' clips, a writer's own dive, and the Leonida Anomalies Archive found a giant sea creature's skeleton off the west side of Bobcat Key and a sea-monster sign in Southwind (row 48). The Kraken south-east of Gloriana Key is CONFIRMED too, and the game settles what it is: a giant octopus sculpture, with two more like it nearby (row 35).
+
+## 2026-11-30: The haunted car burns ([file](claims/other.md))
+
+The ghost woman of the night roads (row 40) stays with the car you met her in. Players have now filmed what the game's text promised: she comes back in the back seat or out of the trunk, the parked car's lights come on by themselves, and in the end the car catches fire, after which it is free of her. CONFIRMED from several players' posts and clips.
+
+## 2026-11-30: Dolores lived ([file](claims/other.md))
+
+After Chapter 1, go back to Jason's house in Key Lento: his pet snake lies in a nest under the back stairs, with eggs. Two players' screenshots, and the game sets the nest there. CONFIRMED: row 81 in [other claims](claims/other.md).
+
+## 2026-11-30: Jason's father and Carcer Correctional ([file](mysteries/pop-culture-and-crossovers.md))
+
+In a night car chat Jason tells Lucia about his father, Jackie, whom he visited on family days at Carcer Correctional, the prison of Manhunt's Carcer City. Postmode found it and the lines are in the game: CONFIRMED in [Crossovers](mysteries/pop-culture-and-crossovers.md), with a Free Willy ending, a Hackers screen, more The Last of Us and Fabien LaRouche from GTA V.
+
+## 2026-11-30: Jason and Mandy ([file](mysteries/mandy.md))
+
+A flashback has Jason admit he and a woman hooked up once, long ago. The line is in the game; IGN reads it as Mandy, and that stays a THEORY. A second line, from the end of Chapter 1, is in the file under a spoiler.
+
+## 2026-11-30: The fire-tower chime is confirmed ([file](mysteries/ley-lines.md))
+
+At least four more players report the chime after the third logbook and the shed that locks itself under a KEEP OUT sign: CONFIRMED. A player's own clip now shows the phone and the bicycle on Mount Kalaga (CONFIRMED). New: a shot TV that shows Mount Kalaga in red, and a Snapmatic user, GanymedeGil, under every #RealLeonida post.
+
+## 2026-11-30: Dr. Merle in the stall ([file](mysteries/frampton-bunker.md))
+
+After The Final Flush, Dr. Merle steps out of a stall in the Nine1Nine bathroom: two players' clips show it now, so it is CONFIRMED. Who the third body in the bunker is stays CONFLICTING.
+
+## 2026-11-30: The ferry-ticket man, found again ([file](claims/sera.md))
+
+The vagrant who is shot by a sniper and leaves a Dalton Island ferry ticket has a working post again, by u/Camman1, with steps and a second player: CONFIRMED in the [SERA claims](claims/sera.md). Where he appears is still unknown.
+
+## 2026-11-30: Smaller finds from the week ([file](claims/other.md))
+
+New in [other claims](claims/other.md): the husband in the swing near Port Gellhorn (row 82), the stranger who looks back up the scope (row 83), the python and the influencer (row 84), the man who watches for UFOs (row 85), mutant crocodiles (row 86) and the Black Eagle warehouse codes (row 87). Also: Kyle McKittrick met again (row 30), a ship's map for Cool Dog (row 17), writing on the Dumpster Lawyer's pistol (row 75), the Deep Roots memorial confirmed (row 65), WhizL's airport murals ([The Four Horsemen](mysteries/four-horsemen.md)), a cow level in the UFO dream ([The South Point bunker](mysteries/south-point-bunker.md)) and a body in the cracked globe ([Four Horsemen claims](claims/four-horsemen.md)).
+
 ## 2026-11-30: Tigers in the garages of a Peacock Bay mansion ([file](claims/other.md))
 
 A mansion in Vice City keeps Bengal tigers behind its garage doors: open one and a tiger comes out, and the owners set them on intruders. Dynasty shows it, and Game Rant meets the same house as the last stop of the Sahara Driver encounter, where the owner lets the tigers out if you taunt him. The Leonida Anomalies Archive found three tigers at the garage doors of a mansion in Peacock Bay, set there as part of that parcel run, so the two are one place. CONFIRMED: row 74 in [other claims](claims/other.md). How many tigers there are, and whether some are white, stay LEADs.
