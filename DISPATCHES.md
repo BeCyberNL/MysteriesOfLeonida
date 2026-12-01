@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-01: The WhizL channel, read from the start ([file](claims/other.md))
+
+We read the WhizL Discord's game channel from its first message and took out what the notebook did not have yet: 28 rows in [other claims](claims/other.md), rows 107 to 134, none checked against the game's text yet. Leads: an alien left in the cryo station comes back for you; a Chinese spy who watches Camila and Jason; a hotel guest who says every agency answers to "GRIA"; Tallaloko's street lamps that sing and reset; what hangs in each Tallaloko cabin; a horror game on an in-game console; an Oval Office built in the sky; the Project Eggplant wall map in the Russo bunkers; a sealed bunker at the Waning Sands motocross park; more symbol pyramids; golden-ratio rings in a rooftop pool; Yasmani's linked cameras; the doomsday podcast renamed "Countdown to Lockdown"; Camila's episode of *Vice City True Stories*; Big Entrance named SERA_BUNKER in the game files; a telescope aimed at Dalton Island. Readings, graded THEORY: Innis B. Gray spells "Binary Sign", the monument's 1982 and the planets in Virgo, and the horses in GTA V's colours.
+
 ## 2026-12-01: A library of Leonida ([file](trivia/library/README.md))
 
 New shelf: [The Library](trivia/library/README.md). Every character, brand, weapon, vehicle, business, animal, activity and song that the fan library gta6.house lists, by name, with our own short label and a link to its entry. The Leonida Anomalies Archive checked each name against the game's files: 1,194 of 1,685 are in the game's text or its vehicle list (CONFIRMED); the rest stay a LEAD, since gta6.house writes its library with AI. Also from it: an Ancient Bracelet in the second Burg station, and a second code for the first station's safe, 880585, where play opened it with 80085 ([Meteorite chunks](trivia/collectibles/meteorites.md)).
