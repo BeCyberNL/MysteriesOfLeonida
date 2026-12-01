@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-01: What the ritual room shares ([file](mysteries/four-horsemen.md))
+
+The Leonida Anomalies Archive traced every model in the Evergreen ritual room to the rest of Leonida. Only the banner is the room's own. The tarot cards lead to three psychics' houses, in Key Lento, Watson Bay and Capri, and to the tomb altar at Bluegrass. The Doomsday Clock that WhizL saw is a board game, "Who'll Get To Midnight First?", stocked in other houses too (CONFIRMED). The rest is ordinary furnishing.
+
 ## 2026-12-01: The clubhouse spells its name ([file](mysteries/four-horsemen.md))
 
 The Leonida Anomalies Archive traced every building in the game that carries the glyph carvings. One was missing from the notebook: the clubhouse at the Lake Tallaloko resort, with a hexagon with legs and a circle with a curl side by side, the key's T and C, the initials of the Tallaloko Clubhouse as players read its sign. That makes four buildings whose carvings spell their own initials ([The glyphs are letters](theories/glyphs-are-letters.md)). The same banner glyphs sit on a restaurant building at the resort and on the art museum on Dalton Island, and nowhere else (CONFIRMED).
