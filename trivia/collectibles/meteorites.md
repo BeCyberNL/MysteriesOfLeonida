@@ -1,6 +1,6 @@
 # Meteorite chunks
 
-> Status: **Open** · Opened 2026-11-30 · Updated 2026-11-30 · Mysteries: [The ley lines](../../mysteries/ley-lines.md), [The seal](../../mysteries/the-seal.md) · Theory: [The circle stays young on meteorite](../../theories/meteorite-longevity.md)
+> Status: **Open** · Opened 2026-11-30 · Updated 2026-12-01 · Mysteries: [The ley lines](../../mysteries/ley-lines.md), [The seal](../../mysteries/the-seal.md) · Theory: [The circle stays young on meteorite](../../theories/meteorite-longevity.md)
 
 Glowing pieces of meteorite lie all over Leonida: on beaches and islands, in caves, in safes and inside wrecks on the seabed. Pick them up with the prompt "Take Meteorite" and sell them at a pawn shop (Collectible Items) or to Kenton Rees, the treasure hunter in Key Lento. They glow, so they are easiest to see at night. This page tracks every spot players have reported, so the whole map can be covered.
 
@@ -41,7 +41,7 @@ Grades follow [CONTRIBUTING.md](../../CONTRIBUTING.md). A spot shown in a player
 | 24 | Gellhorn Raceway, Port Gellhorn | The beach by the beached whale, a pink glow in the sand before the grass | 1 | LEAD | The beached whale (-7221, 1466) | GTA6Ops (Vice Keys' clip); Postmode ([clip](https://www.youtube.com/watch?v=7lCCZB39adY), description: a meteorite among what the whale spills); Clipr ([clip](https://www.youtube.com/watch?v=aontawomR3U), description); see [other claims](../../claims/other.md) row 77 |
 | 25 | On top of the Monument of Leonidan Supremacy | Beside the two bodies and a parachute | 1 | LEAD | — | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)) |
 | 26 | Underwater, off Abismo Key | In the front of the Fatal Incursion plane, 26 m down | 1 | LEAD | The plane (-3301, -7970) | Robbin Rams ([clip](https://www.youtube.com/watch?v=2q3v4OmVDiQ)) |
-| 27 | Underwater, east of Kenton's in Key Lento | Under a crashed helicopter | 1 | LEAD | A crashed helicopter 14 m down (-1472, -5977) | The Big Lead, Power Up Gaming |
+| 27 | Underwater, east of Kenton's in Key Lento | By a crashed rescue helicopter | 1 | LEAD | A crashed rescue helicopter 14 m down (-1472, -5977), with a skeleton on a stretcher at the surface above it ([other claims](../../claims/other.md), row 98) | The Big Lead, Power Up Gaming; Robbin Rams ([clip](https://www.youtube.com/watch?v=PT5ZHsoaprE&t=94)) |
 | 28 | Underwater, south-east of the helicopter | Inside a sunken ship, in through a hole in its side | 1 | LEAD | A sunken ship you can enter, 40 to 60 m down (-1350, -6200) | The Big Lead, Power Up Gaming |
 | 29 | Underwater, east of Kenton's | In the chassis of a crashed plane | 1 | LEAD | A WW2 plane 18 m down (-1102, -5463) or a small plane 38 m down (-776, -6590): which one is open | The Big Lead, Power Up Gaming |
 | 30 | Underwater, east of Kenton's | Under a crashed yacht, almost due east and twice as far as the island | 1 | LEAD | Perhaps the shipwreck 28 m down (-494, -5278): open | The Big Lead, Power Up Gaming |

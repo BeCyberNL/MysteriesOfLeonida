@@ -159,6 +159,17 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Trex10nyson (conspiracies)](https://www.youtube.com/watch?v=bsF_6Th5yfQ)** (YouTube)
 - **[WhizL (The Doomsday Mystery)](https://www.youtube.com/watch?v=yedXvp-WXcQ)** (YouTube)
 - **[Vice UGC (the secret society)](https://www.youtube.com/watch?v=Ir0bVqtHiKk)** (YouTube)
+- **[Robbin Rams (the rescue stretcher)](https://www.youtube.com/watch?v=PT5ZHsoaprE)** (YouTube)
+- **[Renoboyz (Martha and Lyle)](https://www.youtube.com/watch?v=LDAglBfgBPs)** (YouTube)
+- **[xGarbett (the zorb ball)](https://www.youtube.com/watch?v=vzcCnrp8Xbk)** (YouTube)
+- **[YUMITO (the turtles)](https://www.youtube.com/watch?v=zmoOh9tfKbA)** (YouTube)
+- **[Monolithic (the watchtowers)](https://www.youtube.com/watch?v=aJunW0QDuJo)** (YouTube)
+- **[u/Zestyclose_Spray_832 (the blood river)](https://www.reddit.com/user/Zestyclose_Spray_832/)** (Reddit)
+- **[u/ksharkman45 (the Key Lento sea chart)](https://www.reddit.com/r/GTAVIMystery/comments/1y8n7cj/)** (Reddit)
+- **[u/Unlucky-Interest5690 (the Time Jackers alphabet)](https://www.reddit.com/r/GTAVIMystery/comments/1y8m2gx/)** (Reddit)
+- **[u/Kewlture (animal sacrifices)](https://www.reddit.com/r/GTAVIMystery/comments/1y8utxc/)** (Reddit)
+- **[u/RaiKyoto94 (the Miami Circle)](https://www.reddit.com/r/GTAVIMystery/comments/1y8uo3w/)** (Reddit)
+- **[u/p5ychedelics (the number cubes)](https://www.reddit.com/r/GTAVIMystery/comments/1y8n6fr/)** (Reddit)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)
@@ -215,6 +226,9 @@ This archive is built from community discoveries, clips and confirmations.
 - **[MapMaster (community map)](https://mapmaster.io/games/grand-theft-auto-6/guides/Random%20Event)** (Map)
 - **[A Quiet After (the meteorite explained)](https://www.youtube.com/watch?v=pWIqey4dg5o)** (YouTube)
 - **[Leonida Secrets (separate fan 3D map)](https://github.com/ruchira-edirisinghe/leonida-secrets)** (Map)
+- **[Tio Bit (the Florida Joker)](https://www.youtube.com/watch?v=ISjnf1T10D4)** (YouTube)
+- **[IGN (the Hyde Island hunt)](https://www.youtube.com/watch?v=nVkw6F1jPeg)** (YouTube)
+- **[gameranx (top 20 secrets)](https://www.youtube.com/watch?v=Qcs8zj9NPlA)** (YouTube)
 
 ### Repository Contributors
 - BeCyber

@@ -13,6 +13,7 @@ The glyphs stand for letters as well as digits, and stacked glyphs spell words.
 | The resort clubhouse carries T and C side by side, the initials of the Tallaloko Clubhouse as players read its sign | CONFIRMED (the glyphs) / LEAD (the name) | The world (checked by the Leonida Anomalies Archive, 2026-12-01) |
 | The ritual banner and the Tallaloko Knife carry the same four glyphs in the same order | CONFIRMED | The world |
 | The word citizens is painted on the SERA van in Millport, and a man called Cal speaks of the citizens of SERA | CONFIRMED | The game's text |
+| The Time Jackers alphabet, which players decoded from an in-game TV ad, is another script: blocky letters, not the carved circle glyphs, so it cannot read the carvings | CONFIRMED (the difference) | The Leonida Anomalies Archive (2026-12-01); [other claims](../claims/other.md), row 103 |
 | Fielding's chart pairs each glyph with a letter and a digit (A/0 to J/9) | LEAD | Players' screenshots |
 | With the community's key the four glyphs read C T Z N; the Z is a guess | LEAD | [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) on r/GTAVIMystery |
 | Woodland Whisper carries W and W | CONFLICTING | A players' screenshot shows two glyphs alike; in the world we read two different ones |

@@ -2,6 +2,18 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-01: The hand on Gallo's tower points at a courthouse ([file](claims/other.md))
+
+A pointing hand stands on top of Giorgio Gallo's tower in Tequesta Retreat. The Leonida Anomalies Archive found two copies of it: the tower's own points due north, and a second, which a story mission puts in its place, points north-north-west, almost straight at the J.C. Anglin United States Courthouse in Crosstown, 1.8 km away. In the courthouse lobby stands a tower of number cubes (CONFIRMED). As the game builds it, the numbers are on the front only and the top cube is plain. Whether the base reads VI and XI or XL is open, and so is what the numbers mean; the escape of the Anglin brothers from Alcatraz on 11 June 1962 is a THEORY (row 106).
+
+## 2026-12-01: Blood in the Grassrivers ([file](claims/other.md))
+
+A player saw a river run blood-red on the way back to Vice City (LEAD). The game does have blood-red water, and on its own map of water colour it shows up in one place: a strip of the Grassrivers at a hunters' camp where dead sharks cover the water (CONFIRMED; that it is his river is a THEORY, row 101). About a kilometre away, the game places a sacrifice site with an alligator, candles and an altar, which a commenter came upon at night, and a line in the game has Jason's old buddy holding a permit for animal sacrifices (both CONFIRMED, row 104).
+
+## 2026-12-01: A rescue that went down, a ball in the woods, and more ([file](claims/other.md))
+
+Robbin Rams found a skeleton strapped to a rescue stretcher floating above a sunken rescue helicopter with its crew still aboard, east of Key Lento; it is the wreck of meteorite spot 27 (CONFIRMED, row 98). xGarbett rolls a giant zorb ball down a creek by the Kalaga River (CONFIRMED, row 99). Vice City has its own Miami Circle by the river mouth in Tequesta, without the warrior statue on the bridge (row 105). Also: the remains in the Lovebirds' shed have been seen ([Six hidden secrets](mysteries/unfound-secrets.md)); the Hyde Island dog is Caesar ([Hyde Island](mysteries/hyde-island.md)); the airport's horse murals are on screenshots ([The Four Horsemen](mysteries/four-horsemen.md)); pineapples lie with the bones in the MacAlister mine (row 59); the Time Jackers alphabet is a script of its own (row 103). The Florida Joker's credit stays a LEAD (row 100).
+
 ## 2026-12-01: What the ritual room shares ([file](mysteries/four-horsemen.md))
 
 The Leonida Anomalies Archive traced every model in the Evergreen ritual room to the rest of Leonida. Only the banner is the room's own. The tarot cards lead to three psychics' houses, in Key Lento, Watson Bay and Capri, and to the tomb altar at Bluegrass. The Doomsday Clock that WhizL saw is a board game, "Who'll Get To Midnight First?", stocked in other houses too (CONFIRMED). The rest is ordinary furnishing.

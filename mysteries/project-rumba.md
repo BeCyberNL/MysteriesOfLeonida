@@ -1,6 +1,6 @@
 # President Russo's Bunkers & Project Rumba
 
-> **LA-09-R** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=project-rumba)
+> **LA-09-R** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-01 · [Case file on the map](https://theleonidasecrets.com/#file=project-rumba)
 
 A hidden conspiracy chain starting with Jose Bermudez in Downtown Vice City leads through two Cold War bunkers—on Sharktooth Island and in Big Pine—and culminates in an MKUltra-style conditioning sequence called Project Rumba.
 
@@ -61,6 +61,7 @@ THEORY: Project Rumba ties President Russo's 1965 assassination to an MKUltra-st
 | The conditioning computer has a third choice, to open your eyes, which comes before the other two. One guide lists it; the other guide names only two choices and calls the first by another name. Two more guides confirm three choices: open your eyes comes first and turns on the cameras, find the source opens the lab, and break the cycle comes last, after you have the pistol, in the fifth loop. A pistol, the Duke 1922, can also be taken from a weapon case in the ruined lab (LEAD, [The Click](https://www.theclick.gg/gta-6-brainwashing-puzzle/)). | CONFIRMED | [GTA Base](https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing); against it [Hold To Reset](https://holdtoreset.com/gta-6-brainwashed-guide/); [ShowGamer](https://showgamer.com/en/guides/8396-gta-6-kak-proyti-proekt-rumba-reshit-vse-zagadki-i-poluchit-nagrady) (2026-11-26); [Checkpoint Magazine](https://checkpointmag.com/en/guias/gta-6-project-rumba-lavagem-cerebral-matar-presidente-russo) (citing GameSpot) |
 | After the program the trail goes on: the dossier to Jose in his apartment, a scene at the Lampedusa's pool at night with rumba music, then a meeting with Jose at the Steel Drop in East Lummox County where both men tap the table. Details behind the spoiler fold in the write-up. | LEAD | [Hold To Reset](https://holdtoreset.com/gta-6-brainwashed-guide/) (enricofairme, own run, updated 2026-11-28) |
 | The plaques at the Lampedusa say the IAA covered up the assassination with agents dressed as a rumba band. | LEAD | [Hold To Reset](https://holdtoreset.com/gta-6-presidents-bunkers-guide/); the game's text has handlers insisting on Rumba musicians (see World checks) |
+| The tank you keep at the end is a Rhino. | CONFLICTING (the name) | gameranx ([clip](https://www.youtube.com/watch?v=Qcs8zj9NPlA&t=1649), a summary read); the guides call it the Hauners Ridgway (see Places) |
 
 ## Tested and rejected
 
@@ -100,6 +101,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The radio message | The game's text has a spoken line with the digits 5297 and a question about being told the protocol. The figures 2341 and 2975 are not in the readable text | CONFIRMED (the line) |
 | Rumba in the program | Lines in the game's text say the subjects must be Rumba musicians, that they now react violently to rumba played very loud and to pictures of a man built like the target, and that playing rumba to threats is part of the program | CONFIRMED (the lines) |
 | The dossier | An item called Old Dossier exists, and a prompt to give a dossier | CONFIRMED (the names) |
+| The tank's name | The game's readable text names a Rhino Tank and has no Ridgway; Hauners appears only as the maker of a rocket launcher. Which name the bunker's tank carries on screen is not readable | CONFLICTING (the name) |
 | The note on the spy boat | The pistol found with it, the Assassin Nipper .38, exists as an item. The note's words and the name of the agent are not in the game's readable text | NOT CONFIRMED (the note) |
 | The Steel Drop | The name exists in the game's text; the meeting with Jose and the tapping are not readable there | NOT CONFIRMED (the scene) |
 | Keypad `090607` | The digits are not in the game's readable text; keypad codes usually are not | NOT CONFIRMED |

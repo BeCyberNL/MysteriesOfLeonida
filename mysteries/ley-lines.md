@@ -1,6 +1,6 @@
 # The ley lines
 
-> **LA-07-L** · Status: **Open** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=ley-lines)
+> **LA-07-L** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-01 · [Case file on the map](https://theleonidasecrets.com/#file=ley-lines)
 
 An account that posts as #RealLeonida shares a hand-drawn map: ley lines under Mount Kalaga and Lake Tallaloko, where visitors from space are said to charge their ships. We laid the map over Leonida. Its lines meet at the lake beside Evergreen, one crossing sits on the bell of dread, and the riddle itself is posted in the comments.
 
@@ -106,6 +106,9 @@ Places: The burnt tower ([map](https://theleonidasecrets.com/#r=place%3Aburnt-to
 | On Snapmatic a user called GanymedeGil comments under every post of the #RealLeonida account, except a map of Lake Tallaloko, under which another comment speaks of four colours, like the message on Andrew Node's computer. One of his comments mentions the Great Red Spot (Ganymede is a moon of Jupiter), and another player sees him under Cal's posts too. That he is Gil Reynolds ([a theory about Gil](../theories/gil-reynolds-shot-the-film.md)) is a commenter's reading. | LEAD (the account and its comments) / THEORY (that he is Gil Reynolds) | u/aenthegreat ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y8x7p7/), 2026-11-30, six of their own screenshots, not viewed), with u/alexxerth and u/reillyqyote in the comments. The game's text has a comment about partying in the middle of the Great Red Spot |
 | Inside the Sands of Time, a meteorite lies on a desk in an office, and the caretaker's laptop has a to-do list with rooftop noises, bleach, a mystery stain and rock confiscation. Its emails thank someone for confiscating a rock, ask everyone to keep quiet about it, and say the residents are getting hostile. It fits the residents who quarrel over their rocks at the fire. | LEAD | A Quiet After ([clip](https://www.youtube.com/watch?v=pWIqey4dg5o), 2026-11-29, a compilation of others' gameplay; transcript read); not in the game's readable text |
 | A bench of radios in a Mount Kalaga watchtower shows numbers: 52.542 on one set, 16.02 on a handset, 12.220.050, 9270 and 12025 on others, a pitch of 0284, and one box reads Error : Locked. | LEAD | Simon Senaviev in the WhizL Discord community (2026-11-30, own screenshot); the numbers sit on screens that our checks cannot read. In the same chat JSmxke117 speaks of a code to a safe in the same trailer ([other claims](../claims/other.md), row 97) |
+| The man in the phone's video by the bicycle grumbles that only crazy people come out here, then, as glowing lights fill the sky, screams a name, Caleb, and says he is sorry. | LEAD | Monolithic ([clip](https://www.youtube.com/watch?v=aJunW0QDuJo), a summary read, video not viewed); the words are not in the game's readable text |
+| In the Stone Hills shed, a yellow toolbox on the generator gives a large stack of cash. | LEAD | Monolithic ([clip](https://www.youtube.com/watch?v=aJunW0QDuJo), a summary read, video not viewed) |
+| At night inside the burnt tower you hear radio static, metallic creaking and distant, echoing screams. | LEAD (the creaking and the screams) | Monolithic ([clip](https://www.youtube.com/watch?v=aJunW0QDuJo), a summary read, video not viewed); the static is already reported |
 | The symbols on the stones are letters written on top of each other, and together they spell a word. | THEORY | Community |
 
 ## Tested and rejected
