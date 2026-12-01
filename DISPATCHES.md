@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-01: The clubhouse spells its name ([file](mysteries/four-horsemen.md))
+
+The Leonida Anomalies Archive traced every building in the game that carries the glyph carvings. One was missing from the notebook: the clubhouse at the Lake Tallaloko resort, with a hexagon with legs and a circle with a curl side by side, the key's T and C, the initials of the Tallaloko Clubhouse as players read its sign. That makes four buildings whose carvings spell their own initials ([The glyphs are letters](theories/glyphs-are-letters.md)). The same banner glyphs sit on a restaurant building at the resort and on the art museum on Dalton Island, and nowhere else (CONFIRMED).
+
 ## 2026-11-30: A magazine for the very rich ([file](mysteries/four-horsemen.md))
 
 Vice UGC follows the man shot for his ferry ticket all the way to a secret society. New here: the game has *Endowed*, a magazine for the very rich, and the Open GTA 6 Map pins a copy by a Leaf Links megamansion (CONFIRMED); by Vice UGC it ties Andrew Node to young people's blood plasma (LEAD). The back of the ferry ticket shows a sun ringed by planets ([SERA](mysteries/sera.md), LEAD). Leads: a lasting cardio boost from the lightning at the green horse, and an orange beam in the tunnel under the Dalton globe. Vice UGC calls Zanda Burg a woman, where the notebook said a man (CONFLICTING).

@@ -1,6 +1,6 @@
 # The glyphs are letters as much as digits
 
-> Status: **THEORY** · Strength: **Moderate** · Opened 2026-11-29 · Updated 2026-11-30 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md), [The ley lines](../mysteries/ley-lines.md)
+> Status: **THEORY** · Strength: **Moderate** · Opened 2026-11-29 · Updated 2026-12-01 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md), [The ley lines](../mysteries/ley-lines.md)
 
 The glyphs stand for letters as well as digits, and stacked glyphs spell words.
 
@@ -10,6 +10,7 @@ The glyphs stand for letters as well as digits, and stacked glyphs spell words.
 |---|---|---|
 | The bell tower's stones show several glyphs drawn on top of each other | CONFIRMED | The world |
 | Three cabins at Lake Tallaloko carry their initials in the community's key: L and V at Lake View, F at Forest Fern, C at Creaking Pine | CONFIRMED | A community map; every carving read in the world ([The Four Horsemen](../mysteries/four-horsemen.md)) |
+| The resort clubhouse carries T and C side by side, the initials of the Tallaloko Clubhouse as players read its sign | CONFIRMED (the glyphs) / LEAD (the name) | The world (checked by the Leonida Anomalies Archive, 2026-12-01) |
 | The ritual banner and the Tallaloko Knife carry the same four glyphs in the same order | CONFIRMED | The world |
 | The word citizens is painted on the SERA van in Millport, and a man called Cal speaks of the citizens of SERA | CONFIRMED | The game's text |
 | Fielding's chart pairs each glyph with a letter and a digit (A/0 to J/9) | LEAD | Players' screenshots |
@@ -23,7 +24,7 @@ The glyphs stand for letters as well as digits, and stacked glyphs spell words.
 
 A chart that gives each glyph a letter invites words; the stones stack glyphs as if spelling.
 
-The cabins show the alphabet at work, in part: three of them carry glyphs that are their own initials in the key (L and V, F, C), which is hard to get by chance. One cabin is contested and two show no carving, so the initials rule is not proven (corrected 2026-11-29). The one row that reads as a word is the four glyphs shared by the banner and the knife. Read with the key they give C T Z N, and the nearest word is citizens, which the game already uses for SERA's people. The weak point is the Z: no cabin initial checks it, and the key's own makers call it a guess.
+The cabins show the alphabet at work, in part: three of them carry glyphs that are their own initials in the key (L and V, F, C), and so does the resort clubhouse (T and C, found 2026-12-01), which is hard to get by chance. One cabin is contested and two show no carving, so the initials rule is not proven (corrected 2026-11-29). The one row that reads as a word is the four glyphs shared by the banner and the knife. Read with the key they give C T Z N, and the nearest word is citizens, which the game already uses for SERA's people. The weak point is the Z: no cabin initial checks it, and the key's own makers call it a guess.
 
 ## What would prove it
 
