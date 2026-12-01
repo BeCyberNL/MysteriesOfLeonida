@@ -1,6 +1,6 @@
 # Do the threads connect?
 
-> **LA-00-T** · Status: **Open** · Opened 2026-11-27 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=threads)
+> **LA-00-T** · Status: **Open** · Opened 2026-11-27 · Updated 2026-12-01 · [Case file on the map](https://theleonidasecrets.com/#file=threads)
 
 Every file in this archive seems to touch the others. We sorted each link by how it was found: wired together in the world itself, sharing only a theme, or tested and cut.
 
@@ -147,6 +147,31 @@ These share a theme with the Four Horsemen, and with each other. We found no mar
 | The Chiliad '62 photo | The talk of Mount Chiliad | Aliens, eggs and a camper on Mount Chiliad, overheard in bars and pinned to boards. All of it points out of Leonida, to San Andreas, and the game's text names the mountain once, in a survivalist's memory | ECHO |
 | The drug island of Belpoint | The yacht wire | A yacht comes to the island and the men cut its man open; the story's own yacht, the Otaria, carries the circle. Nothing names the island's yacht | ECHO |
 
+### New lines from the WhizL channel (2026-12-01)
+
+We read the WhizL Discord's game channel from its first message and set what it reports beside everything in this archive. The rows it gave are in [other claims](../claims/other.md), rows 107 to 134. Most lines below rest on one player's report, so few of them are more than a LEAD yet.
+
+The strongest new line is a pattern of lights. Two men in Leonida are shot from a distance, and both carry the craft's lights on paper. The man who drops the Dalton ferry ticket is shot in daylight from a glass tower, and the back of his ticket shows a hand-drawn sun ringed by planets ([SERA](sera.md)); one player reads it as the UFO's light pattern. The first man the snipers on Washington Beach go after holds a note with rings that a second player matches to the craft's lights ([other claims](../claims/other.md), row 128). If both drawings are the craft's pattern, the snipers and the ticket's killer are silencing the same secret.
+
+The second is a map in Russo's own bunkers. A wall map there, Project Eggplant, carries red and blue lines, and a typed document is said to give Eggplant as another name for Project Rumba (row 117). A player reads one circle on it as the place where the alien is kept. If that circle is the bunker under South Point Airfield, the Russo wire and the aliens meet inside the world for the first time, and not only in #RealLeonida's posts.
+
+| From | To | What ties them | Grade |
+|---|---|---|---|
+| The Dalton ferry ticket | [The sniper chain](sniper-chain.md) | Two men shot from afar, each carrying rings read as the craft's light pattern: the ticket's back and the first target's note (rows 128 and the ticket row in SERA) | LEAD (both drawings exist by players' photos) / THEORY (that both are the craft's pattern) |
+| [Project Rumba](project-rumba.md) | [The South Point bunker](south-point-bunker.md) | The Project Eggplant map hangs in Russo's bunkers; a circle on it is read as the alien's prison, and a document is said to name Eggplant as Rumba (row 117) | LEAD (map and document) / THEORY (the circle) |
+| The hollow-earth man | [The sniper chain](sniper-chain.md) | He says the IAA and the other agencies all answer to "GRIA" (row 111); the three sniper nests are the FIB's, the IAA's and Internal Affairs' | LEAD (the line is not yet checked in the game's text) |
+| [Camila Fuentes](../trivia/characters/camila-fuentes.md) | Epsilon | Her episode of *Vice City True Stories* says she was briefly in Epsilon, with Cruz as guru (row 123); a self-aware man's shelf holds a Kifflom-style book (row 109) | LEAD (the episode) / ECHO (the book) |
+| Camila Fuentes | The Russo assassination | Cuba. Her family fled Cuba and President Quintana (row 123); #RealLeonida says Russo was killed by the grays, not by Cuba. A player reads the man behind her in the Oval Office scene as Russo, which the dates rule out: Russo died in '65 | ECHO |
+| The Chinese spy | The spy boat in the Permit Keys | A spy watching Camila and Jason (row 108), and a derelict spy vessel whose note names the president | ECHO |
+| Yasmani's shop | Evergreen and Andrew Node | The same box above his fridge as under the projector, and a shop feed said to show the four cameras from Node's garage (row 121) | LEAD (the box) / likely CUT (the cameras: see the generic monitor below) |
+| The Tallaloko lamps | Birds and crows | The lamps sound like crows when shot (row 112); a dead crow lay by the bell on one player's first visit and never again; the airport mural has a crow, and the D-207 birds graffiti stands in two buildings | ECHO |
+| Virgo | The monument, the bunker, the lamps | The monument's plaque gives 1982, when Mars stood by Spica in Virgo (row 133); the dream's blue star is read as a pulsar in Virgo; the Tallaloko lamps are read as Virgo (row 112). Our own check found Leonida's sky is not a map of the real one ([The Four Horsemen](four-horsemen.md)) | ECHO / THEORY |
+| Mars | SERA and the pyramids | SERA is ARES backwards and Olympus Mons is on Dalton; a video reads the pyramids' ciphers as a Mars year and a Mars day (row 119) | ECHO |
+| Hollow Earth | The sea floor | A "THE EARTH IS HOLLOW" billboard stands at the Devil's Den dive spot (row 130); players report lights and a base on the sea floor to the west (row 131) and caves with coloured guide ropes | ECHO |
+| Horse figures | Giorgio Gallo | Small horses stand beside the symbol pyramids in shops and offices (row 119), gold horses in every Tallaloko cabin (row 114) and horses in Gallo's office (row 129). His file calls his stallion the only horse statue in a private building; these are figures, not statues, but they are everywhere the circle's symbols are | ECHO |
+
+Two reports run into what this archive already tested. The SERA_BUNKER name for the Big Entrance plaque (row 124) is now CONFLICTING: one player reads it in the game files, and our own search found no such name. Yasmani's camera link (row 121) may be the shops' generic security monitor, which this file already cut.
+
 ### The pattern
 
 Leonida keeps telling one story: powerful people doing terrible things in private, on camera, and paying to keep it quiet. The cult in the cabin, the hard drive, the billionaire's cameras, the president's assassin. They are variations on one theme.
@@ -215,6 +240,10 @@ Theories about this file: [José Bermúdez was made into Russo's killer at Big P
 - Has anyone seen the dairy cows in the bunker under South Point Airfield?
 - Is #RealLeonida the link between the riddle and the Russo assassination, or one more voice certain that everything is connected?
 - Whose yacht came to the drug island of Belpoint, and is the flayed man the man from it? See [The drug island of Belpoint](drug-island.md).
+- Are the rings on the Dalton ferry ticket and on the sniper target's note the same drawing, and are they the craft's lights? Wanted: both at full size, side by side with a clip of the craft.
+- Where is the circle on the Project Eggplant map, and is it the bunker under South Point Airfield? Wanted: a full photo of the map and the document that names Eggplant as Rumba.
+- Does the hollow-earth man in the Sapphire Hotel really say GRIA, and does the name appear anywhere else, at a sniper nest or a bunker?
+- Does Camila's episode of *Vice City True Stories* say she was in Epsilon? Wanted: the episode's name and the minute.
 
 ## World checks (Leonida Anomalies Archive)
 

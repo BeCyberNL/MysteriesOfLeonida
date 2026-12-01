@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-01: Two men shot for the same lights ([file](mysteries/threads.md))
+
+We set the WhizL channel's finds beside the whole archive and drew the lines in [Do the threads connect?](mysteries/threads.md). Two men are shot from afar, and both carry rings read as the craft's lights: the man with the Dalton ferry ticket and the snipers' first target (LEAD / THEORY). A wall map in Russo's bunkers, Project Eggplant, may mark the alien's prison; if its circle is South Point, the Russo wire meets the aliens in the world (LEAD / THEORY). The hollow-earth man's GRIA reaches the sniper chain's agencies, and Camila's podcast puts her in Epsilon (LEAD). Echoes: Cuba between Camila and Russo, crows, Virgo, Mars, a hollow earth under the sea, and horse figures wherever the symbols are. Two reports meet our own tests: the SERA_BUNKER name is now CONFLICTING, and Yasmani's cameras may be the generic shop monitor we already cut.
+
 ## 2026-12-01: The WhizL channel, read from the start ([file](claims/other.md))
 
 We read the WhizL Discord's game channel from its first message and took out what the notebook did not have yet: 28 rows in [other claims](claims/other.md), rows 107 to 134, none checked against the game's text yet. Leads: an alien left in the cryo station comes back for you; a Chinese spy who watches Camila and Jason; a hotel guest who says every agency answers to "GRIA"; Tallaloko's street lamps that sing and reset; what hangs in each Tallaloko cabin; a horror game on an in-game console; an Oval Office built in the sky; the Project Eggplant wall map in the Russo bunkers; a sealed bunker at the Waning Sands motocross park; more symbol pyramids; golden-ratio rings in a rooftop pool; Yasmani's linked cameras; the doomsday podcast renamed "Countdown to Lockdown"; Camila's episode of *Vice City True Stories*; Big Entrance named SERA_BUNKER in the game files; a telescope aimed at Dalton Island. Readings, graded THEORY: Innis B. Gray spells "Binary Sign", the monument's 1982 and the planets in Virgo, and the horses in GTA V's colours.
