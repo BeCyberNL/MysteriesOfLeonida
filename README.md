@@ -229,6 +229,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Tio Bit (the Florida Joker)](https://www.youtube.com/watch?v=ISjnf1T10D4)** (YouTube)
 - **[IGN (the Hyde Island hunt)](https://www.youtube.com/watch?v=nVkw6F1jPeg)** (YouTube)
 - **[gameranx (top 20 secrets)](https://www.youtube.com/watch?v=Qcs8zj9NPlA)** (YouTube)
+- **[gta6.house (the library)](https://gta6.house/library)** (Database)
 
 ### Repository Contributors
 - BeCyber

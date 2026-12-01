@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-01: A library of Leonida ([file](trivia/library/README.md))
+
+New shelf: [The Library](trivia/library/README.md). Every character, brand, weapon, vehicle, business, animal, activity and song that the fan library gta6.house lists, by name, with our own short label and a link to its entry. The Leonida Anomalies Archive checked each name against the game's files: 1,194 of 1,685 are in the game's text or its vehicle list (CONFIRMED); the rest stay a LEAD, since gta6.house writes its library with AI. Also from it: an Ancient Bracelet in the second Burg station, and a second code for the first station's safe, 880585, where play opened it with 80085 ([Meteorite chunks](trivia/collectibles/meteorites.md)).
+
 ## 2026-12-01: The hand on Gallo's tower points at a courthouse ([file](claims/other.md))
 
 A pointing hand stands on top of Giorgio Gallo's tower in Tequesta Retreat. The Leonida Anomalies Archive found two copies of it: the tower's own points due north, and a second, which a story mission puts in its place, points north-north-west, almost straight at the J.C. Anglin United States Courthouse in Crosstown, 1.8 km away. In the courthouse lobby stands a tower of number cubes (CONFIRMED). As the game builds it, the numbers are on the front only and the top cube is plain. Whether the base reads VI and XI or XL is open, and so is what the numbers mean; the escape of the Anglin brothers from Alcatraz on 11 June 1962 is a THEORY (row 106).
