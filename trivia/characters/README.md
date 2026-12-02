@@ -328,7 +328,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Wyman | Runs Wyman's World Auto Salvage and the Thrillbilly Mud Club; Jason and Lucia meet him working on his car ("Met a guy out there, workin' on his car. Wyman.") | — |
 | Yago Jimenez | A car man whom Jason and Lucia help with modifications ("Car's looking good, Yago."); the game's text calls him Yago | — |
 | Yasmani Cabrera | Shop owner with CCTV screens in his office; players tie him to the circle (LEAD) | — |
-| Yolanda | Story or world character | — |
+| Yolanda | An inmate who shares a prison dormitory with Lucia, seen doing a crossword ("Yolanda, what time is it?") | — |
 | Yvonne | Leader of the Dodos Rising eco activists, whom players call Mother Dodo; the Dodos send Jason or Lucia to her ("Yvonne is really counting on us, Chosen-Baby-Dodo-Lucia") | — |
 | Zach | A named character in the game's files | [Port Gellhorn's Missing Tourists & Serial Killer Chain](../../mysteries/port-gellhorn-killings.md) |
 | Zeek | A named character in the game's files | — |
