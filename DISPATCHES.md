@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: Is Shoal a chessboard? ([file](mysteries/four-horsemen.md))
+
+Read as chess squares, the three numbers of the riddle give h3, a4, g8, d4, h5 and e8. On their own they link nothing: no knight moves, and the board in Evergreen is a prop found in many houses (tested and rejected). But laid on an 8 by 8 board, the 16 stars of Shoal, the constellation on Dalton Island, cover five of those six squares, which random star patterns do about once in fifty tries ([The Four Horsemen](mysteries/four-horsemen.md), THEORY). Only h3 is empty.
+
 ## 2026-12-02: Where the drive went ([file](theories/cals-file-is-the-circles-archive.md))
 
 The hard drive's route through the story, seven hands from Locker 17 to a bench at Panos Plaza, is now in [Cal's file is the circle's archive](theories/cals-file-is-the-circles-archive.md), from [Mingo Atlas](https://www.youtube.com/watch?v=nVoM3ugtysQ). Most steps are lines in the game's text (CONFIRMED): the locker, Mendes's "evidence into custody", Andrea's "Delete my number", the senator's "wipe all copies". And Cal's "little guy" doing "the download, the deencryption, everything" backs the finale's screen as the way Cal gets Gallo's files.

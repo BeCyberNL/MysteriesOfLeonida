@@ -280,6 +280,8 @@ The restaurant. No scene is staged at the resort restaurant. The people placed t
 
 Shoal and Demeter. No open water lies within a hundred and fifty metres of either piece, and nothing there waits for the night. The only water near the drawing is the shallow pool between its two walls.
 
+The chessboard. An idea put to us on 2026-12-02: split the three numbers into a letter and a digit by Fielding's chart and read them as chess squares. 7304 becomes h3 and a4, 6834 g8 and d4, 7548 h5 and e8, and all six fall on the board. That alone means little: the letter is only the digit renamed, so a pair lands on the board whenever its first digit is 0 to 7 and its second 1 to 8, and all six do so by chance about once in fourteen tries. No two of the six squares are a knight's move apart. The chessboard in Evergreen does not help either: its position, the Danvers opening, shares only h5, and the same board with its pieces fixed stands in many houses in Leonida. The squares themselves link nothing. But see the World checks: laid over Shoal, they fit.
+
 The sky. Leonida's night sky has a Milky Way and two fields of stars, but they are not a map of the real sky. The stars are thinnest exactly where the Milky Way runs, which real stars never are. As far as we can read, there is no Pegasus up there to line up with.
 
 Two players now say otherwise: they pick out real constellations by name (Community reports, CONFLICTING). The game draws its stars one by one rather than from a painted picture, and the list of those stars is not readable to us, so this check may have looked at the wrong layer. Treat the sky as open, not rejected.
@@ -317,6 +319,7 @@ Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../
 - Ria Cosmosa's twelve horoscope posts talk of answers in the skies and of all being revealed soon ([trivia](../trivia/notes-and-logs/ria-cosmosa-horoscopes.md)). Do they point at the star and planet clues here, or are they only a joke? (THEORY)
 - Where is the Bio Insurgency Symposium video that Burg tells his staff to watch, and what do its comments say? Nothing by that name is in the game's readable text.
 - Is Zanda Burg a man or a woman? The clips disagree, and the game's readable text does not say.
+- Is Shoal a chessboard? Laid on an 8 by 8 board, its stars cover five of the six squares read from the three numbers (see World checks). Which way the board is meant to lie, and whether a missing star at h3 or the empty fifth part of the fountain says something, is open.
 
 Background on the island itself: [Dalton Island and the real Fisher Island](../trivia/places/dalton-island-and-fisher-island.md).
 
@@ -350,6 +353,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The masked guests | Camila Fuentes, Donatello Lambrini and Morris are characters with faces of their own; Gil Reynolds and Andrew Node are named in the game's text; Morris and Dante Fresh are two different men. The hare masks themselves are not readable to us | PARTLY CONFIRMED |
 | A keypad near the monument | A lone keypad on a farm building at the foot of the hill, about 300 m south of the monument. Untested with 6834 | LEAD |
 | The club's chat | Not in the game's readable text (drawn on screen or built by scripts); known from players' screenshots | LEAD |
+| Shoal as a chessboard | Shoal's 16 stars, read from the slab's model and snapped to an 8 by 8 board (the board fitted to the stars, all eight ways of turning and mirroring it tried), fill 15 squares. One way, and its mirror on the diagonal, puts stars on a4, d4, e8, g8 and h5: five of the six squares read from 7304, 6834 and 7548; only h3 is empty. Random star patterns treated the same way reach five about once in fifty tries (2 %); Shoal against random sets of six squares, also with five on the edge like these, about once in sixty (1.5 to 1.8 %). The fit holds when the board is moved or widened a little. Against it: the chess reading is one of several ways to split the numbers, and two targets were tried (the Danvers position fits no better than chance) | THEORY (a striking fit, not a proof) |
 | Loose chess pieces | The giant garden sets in Tequesta, on Vespucci Island and in Bayside, the table sets and the flea-market pieces carry no colour we can read, so no position can be read from them | NOT CONFIRMED (as a clue) |
 | The beeps at the monument | No line in the game's readable text mentions the beeps or Morse code, so the pattern cannot be read from here; it has to be recorded at the monument | NOT CONFIRMED (in text) |
 | Burg and Fielding's emails | Not in the readable text either: Zanda Burg, Burg Industries and Marcus Fielding have no lines | NOT CONFIRMED (in text) |
