@@ -98,6 +98,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Apex | Side-quest character | — |
 | Arnold | Contact, fence or trader | — |
 | Artim | A named character in the game's files | — |
+| Aunt Tee | An old woman in the game's text; she calls for Raymond to take her to the bathroom | — |
 | Bailey | A named character in the game's files | — |
 | Beefslap | Side-quest character | — |
 | Beelzebub | Enemy or boss | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |

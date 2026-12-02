@@ -187,7 +187,11 @@ GROUP_WORDS = ("Gang or group", "Bende of groep", "Gang ou groupe")
 
 # Named character models the library list lacks: (name, {lang: what} or None for the plain line)
 MODELS = [
- ("Ali", None), ("Annabelle", None), ("Artim", None), ("Bailey", None), ("Benedict Halifax", None), ("Bledar", None),
+ ("Ali", None), ("Annabelle", None),
+ ("Aunt Tee", {
+   "en": "An old woman in the game's text; she calls for Raymond to take her to the bathroom",
+   "nl": "Een oude vrouw in de tekst van de game; ze roept Raymond om haar naar de wc te brengen",
+   "fr": "Une vieille femme dans le texte du jeu ; elle appelle Raymond pour qu'il l'emmène aux toilettes"}), ("Artim", None), ("Bailey", None), ("Benedict Halifax", None), ("Bledar", None),
  ("Boobie Ike", None), ("Briana", None), ("Bush", None), ("Castro", None), ("Cerise", None), ("César Navarro", None),
  ("Chester", None), ("Danny", None), ("Darianna", None), ("DJ Tipdollaz", None), ("Dook", None), ("Doug", None),
  ("Dr. Ray D'Angelo", None), ("Dylan Mac", None), ("Emelda", None), ("Erjon", None), ("Fabi", {
