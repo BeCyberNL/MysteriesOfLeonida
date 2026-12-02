@@ -234,6 +234,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Nasty Dimez (Baelux and Roxy Rashad) | A named character in the game's files | — |
 | Nevaeh | On a collectible card | — |
 | Nicole | Crime or crew character | [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md), [They Were Here](../../mysteries/they-were-here.md) |
+| Niko Bellic | From GTA IV: an older, grey-haired Niko turns up late in the story, while Jason and Lucia work with Giorgio Gallo; the game greets him as "Niko Bellic, my brother" (in the credits: The Hitman) | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
 | Noah | Crime or crew character | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md) |
 | Omar Dawoud | A named character in the game's files | — |
 | Papa Audacity | Side-quest character | — |

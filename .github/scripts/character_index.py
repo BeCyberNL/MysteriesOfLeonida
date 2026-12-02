@@ -219,7 +219,10 @@ MODELS = [
    "en": "Five characters named after Cellerica in the files", "nl": "Vijf personages die in de bestanden naar Cellerica zijn genoemd", "fr": "Cinq personnages nommés d'après Cellerica dans les fichiers"}),
  ("The Tallaloko party guests (BU, DJ BD, DJ SJ, KB, SK, SR)", {
    "en": "Known only by initials; DJ BD may be the DJ B Jamz players found at a Tallaloko house", "nl": "Alleen bekend bij initialen; DJ BD is mogelijk de DJ B Jamz die spelers vonden bij een huis in Tallaloko", "fr": "Connus seulement par leurs initiales ; DJ BD est peut-être le DJ B Jamz que des joueurs ont trouvé dans une maison de Tallaloko"}),
- ("DJ SJ's manager", None), ("Donatello Lambrini's assistant", None), ("The hitman", None), ("The hotel widow", None),
+ ("DJ SJ's manager", None), ("Donatello Lambrini's assistant", None), ("Niko Bellic", {
+   "en": "From GTA IV: an older, grey-haired Niko turns up late in the story, while Jason and Lucia work with Giorgio Gallo; the game greets him as \"Niko Bellic, my brother\" (in the credits: The Hitman)",
+   "nl": "Uit GTA IV: een oudere, grijze Niko duikt laat in het verhaal op, terwijl Jason en Lucia met Giorgio Gallo werken; de game begroet hem als \"Niko Bellic, my brother\" (in de aftiteling: The Hitman)",
+   "fr": "Venu de GTA IV : un Niko plus âgé, aux cheveux gris, apparaît tard dans l'histoire, quand Jason et Lucia travaillent avec Giorgio Gallo ; le jeu le salue d'un « Niko Bellic, my brother » (au générique : The Hitman)"}), ("The hotel widow", None),
  ("The statewide attorney", None), ("The Mr. Mangrove hunter", None), ("Pisswasser Nein", None), ("Vypertec", None),
 ]
 
