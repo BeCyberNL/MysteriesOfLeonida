@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: Not Cal: Gil Reynolds on the yacht ([file](mysteries/four-horsemen.md))
+
+A correction. The man in the red shirt and aviators on the film's yacht is most likely Gil Reynolds, as Ivy in the WhizL Discord community saw, not Cal. Gil's wardrobe has the aviators, a short-sleeved Cuban shirt and, unlike Cal's, the gold chain and bracelet the man wears (CONFIRMED, the wardrobe; LEAD, that it is Gil). So the porn entrepreneur among the masked guests parties unmasked on the yacht, as Gallo does ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: Cal on the yacht? ([file](mysteries/four-horsemen.md))
 
 In the projector film's yacht shot, the man in the red patterned shirt and aviators is not Giorgio Gallo but someone we had not named. Cal Hampton's wardrobe in the game has aviators and three short-sleeved Cuban shirts, and Cal's face is as round as his (CONFIRMED, the wardrobe; LEAD, that it is Cal). If so, the friend who tells Jason that the rich are recruited on yachts was on the circle's yacht himself ([The Four Horsemen](mysteries/four-horsemen.md)).

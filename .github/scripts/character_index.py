@@ -51,9 +51,9 @@ C = [
   "nl": ("Bekroonde acteur", "Gemaskerde gast; in het logboek van de Otaria"),
   "fr": ("Acteur primé", "Invité masqué ; dans le registre de l'Otaria")}),
  (0, "Gil Reynolds", "gil-reynolds.md", r"\bGil Reynolds\b|\bReynolds\b|\bGanymedeGil\b", {
-  "en": ("Porn entrepreneur, Booty Bang", "Masked guest; may have shot the film"),
-  "nl": ("Porno-ondernemer, Booty Bang", "Gemaskerde gast; heeft de film misschien gedraaid"),
-  "fr": ("Entrepreneur du porno, Booty Bang", "Invité masqué ; a peut-être tourné le film")}),
+  "en": ("Porn entrepreneur, Booty Bang", "Masked guest; may have shot the film; likely the man in the red shirt on the film's yacht (LEAD)"),
+  "nl": ("Porno-ondernemer, Booty Bang", "Gemaskerde gast; heeft de film misschien gedraaid; waarschijnlijk de man in het rode hemd op het jacht in de film (LEAD)"),
+  "fr": ("Entrepreneur du porno, Booty Bang", "Invité masqué ; a peut-être tourné le film ; sans doute l'homme à la chemise rouge sur le yacht du film (LEAD)")}),
  (0, "Zanda Burg", "zanda-burg.md", r"\bBurg\b", {
   "en": ("CEO of Burg Industries", "Facility 1 and the meteorites; asks Node for another copy of himself"),
   "nl": ("CEO van Burg Industries", "Facility 1 en de meteorieten; vraagt Node om nog een kopie van zichzelf"),
@@ -83,9 +83,9 @@ C = [
   "nl": ("Hoofdpersoon", "Fotografeert het logboek van de Otaria voor Cal; een plek voor haar lichaam in de bunker op Frampton"),
   "fr": ("Protagoniste", "Photographie le registre de l'Otaria pour Cal ; une place pour son corps dans le bunker de Frampton")}),
  (1, "Cal Hampton", "cal-hampton.md", r"\bCal\b|\bCal's\b", {
-  "en": ("Jason's conspiracy-minded friend", "Asks for yacht logs; opens the hard drive at the end; talks of SERA's citizens; maybe the man in the red shirt on the film's yacht (LEAD)"),
-  "nl": ("Jasons vriend met complottheorieën", "Vraagt om jachtlogboeken; opent aan het eind de harde schijf; heeft het over de burgers van SERA; misschien de man in het rode hemd op het jacht in de film (LEAD)"),
-  "fr": ("L'ami complotiste de Jason", "Demande les registres des yachts ; ouvre le disque dur à la fin ; parle des citoyens de SERA ; peut-être l'homme à la chemise rouge sur le yacht du film (LEAD)")}),
+  "en": ("Jason's conspiracy-minded friend", "Asks for yacht logs; opens the hard drive at the end; talks of SERA's citizens"),
+  "nl": ("Jasons vriend met complottheorieën", "Vraagt om jachtlogboeken; opent aan het eind de harde schijf; heeft het over de burgers van SERA"),
+  "fr": ("L'ami complotiste de Jason", "Demande les registres des yachts ; ouvre le disque dur à la fin ; parle des citoyens de SERA")}),
  (1, "Raul Bautista", "raul-bautista.md", r"\bRaul\b", {
   "en": ("Heist planner on a houseboat", "Says Mattia worked for Gallo; his houseboat is the Otaria's twin"),
   "nl": ("Overvalplanner op een woonboot", "Zegt dat Mattia voor Gallo werkte; zijn woonboot is de tweeling van de Otaria"),
