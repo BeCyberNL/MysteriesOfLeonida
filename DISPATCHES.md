@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: The sign is on Creaking Pine ([file](mysteries/four-horsemen.md))
+
+A review of [The Four Horsemen](mysteries/four-horsemen.md) asked questions our own records could answer. The bold sign cut from the Dalton drawing is on Creaking Pine, the cabin with the fishing gear and the horse falling from a column. The circle crossed by two strokes is carved on Woodland Whisper, so it is most likely a W, not a K (THEORY). The missing five at Rialto is the arrow on the bronze pedestal, and 7548 holds. Still unread: the two glyph circles on the amphitheater's pillars.
+
 ## 2026-12-02: Is Shoal a chessboard? ([file](mysteries/four-horsemen.md))
 
 Read as chess squares, the three numbers of the riddle give h3, a4, g8, d4, h5 and e8. On their own they link nothing: no knight moves, and the board in Evergreen is a prop found in many houses (tested and rejected). But laid on an 8 by 8 board, the 16 stars of Shoal, the constellation on Dalton Island, cover five of those six squares, which random star patterns do about once in fifty tries ([The Four Horsemen](mysteries/four-horsemen.md), THEORY). Only h3 is empty.
