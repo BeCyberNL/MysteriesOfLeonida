@@ -147,10 +147,10 @@ Everyone else the game's files name, with what little is known so far. Most have
 | DJ Pretzel | Radio or podcast voice | — |
 | DJ SJ's manager | A named character in the game's files | — |
 | DJ Tipdollaz | A named character in the game's files | — |
-| Dobbs | Story or world character | — |
+| Dobbs | A diver whom Jason has to rescue when he is hurt underwater ("Dobbs is bleeding, look!", "Rescue Dobbs") | — |
 | Dolores | Jason's pet corn snake; she survives the fire at his Key Lento house and nests under the back stairs ("Headin' out... feed Dolores") | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Domestobot | Easter egg or cameo | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Vice-Dale County & Vice City](../../trivia/places/vice-dale-county.md) |
-| Don Antonio de Ramos | In books, comics, TV or games | — |
+| Don Antonio de Ramos | The lord of the lands in the in-game telenovela Destiny Spread Your Wings ("I am Don Antonio de Ramos, lord of these lands"), father of José Luis de Ramos | — |
 | Don Percival | A billionaire named once in the game ("Don Percival is a shady fuckin' dude", said about Spec Ops work); in GTA V he runs Merryweather Security. Not seen in the projector film | [Every billionaire is in the film](../../theories/every-billionaire-is-in-the-film.md) |
 | Donatello Lambrini's assistant | A named character in the game's files | — |
 | Donnie | Crime or crew character | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
