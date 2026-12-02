@@ -77,6 +77,8 @@ One hand marked three buildings far apart: a shop in Grayson, a stairwell in Cro
 |---|---|---|---|
 | The Grayson shop | The Crosstown stairwell | The same seal, which appears nowhere else | WIRED |
 | The Grayson shop | The D-207 island | The same wall of drawn eyes, found in only three buildings | WIRED |
+| The Grayson houses | The Marbelle block | The game's files use the seal, the star sigil, the planetary sigil and BE SWALLOWED / FALL on these buildings only: the seal shop, the house with the same eyes, the houses with the star and the planet sigils, and the Crosstown hotel of the dark stairwell | WIRED (in the files) |
+| The realtor's five houses | The occult houses of Grayson | The notepad in the seal shop lists five Grayson houses whose viewings went wrong (pentagrams, wailing, blood from the taps, dead animals, a fire). Three marked houses now stand besides the shop: the house with the same eyes and the two sigil houses ([The seal](the-seal.md)) | LEAD |
 | Facility 1 | The D-207 island | Seven hundred metres of water apart; players start the chain at the station | ECHO |
 
 Places: The seal shop ([map](https://theleonidasecrets.com/#r=place%3Aseal-office)), The stairwell that goes dark ([map](https://theleonidasecrets.com/#r=place%3Aseal-stairwell)), D-207 ([map](https://theleonidasecrets.com/#r=place%3Aseal-island))
@@ -135,6 +137,8 @@ The prison opening points at him. The new counselor, Stefanie Gates, reads from 
 | The hard drive | Kordell's crew | Karim is the man to crack the drive, but only once Jason and Lucia help him "get even with his old buddy Kordell". Kordell and Raul "used to work together", Kordell later turns on Raul ("Kordell's got Raul, I think they're hijacking the fuckin' plane"), and Kordell cuts Raina from his crew, which lets Lucia in | WIRED |
 | Rita's readings | The clones, the aliens, the Skunk Ape, Project Rumba | Her paid readings follow what the player has done, and four of them fit these files: running water and a lot of twins; milk, and a contact made; swamp muck and pollen, and a creature who is not what he seems; something that got inside your head down there, and a warning about the pool | LEAD (the lines are in the game; which deed calls which reading is our matching) |
 | The NoFlushers | Project Remus | A NoFlushers post says Node is buying up the waste plants. The Remus screen counts replacements across three treatment plants and names no owner | LEAD |
+| The Leonida Lovebirds' map | The Vice Squad stash | The red route on the map in the Lovebirds' shed ends with an X on the roof of the Shelby Hotel, where two Vice Squad cops hid cash and a photo behind the sign ([other claims](../claims/other.md), row 80). Why an outlaw couple and two cops share a roof is not known | LEAD |
+| The UFO seeker's spot | The burnt tower | 470 m apart. The game can switch the seeker's spot to a crater beside a wrecked camp; the logbooks saw crazy lights in the sky over the tower, and a van is said to be abducted near it ([other claims](../claims/other.md), row 140) | LEAD |
 | The Sharktooth photo | The conditioning room at Big Pine | The game's text has the program's file number, 0612, and three more lone numbers of four digits that look like the wrong answers offered beside it. One of them is 1121 | THEORY (that it is the date) |
 
 Places: D-207 ([map](https://theleonidasecrets.com/#r=place%3Aseal-island)), The Sharktooth bunker ([map](https://theleonidasecrets.com/#r=place%3Arumba-sharktooth)), The black site ([map](https://theleonidasecrets.com/#r=place%3Arumba-bigpine))
@@ -160,6 +164,7 @@ These share a theme with the Four Horsemen, and with each other. We found no mar
 | The Chiliad '62 photo | The talk of Mount Chiliad | Aliens, eggs and a camper on Mount Chiliad, overheard in bars and pinned to boards. All of it points out of Leonida, to San Andreas, and the game's text names the mountain once, in a survivalist's memory | ECHO |
 | The drug island of Belpoint | The yacht wire | A yacht comes to the island and the men cut its man open; the story's own yacht, the Otaria, carries the circle. Nothing names the island's yacht | ECHO |
 | Tommy's name | The clones and Rita's twins | Someone asks Lucia "why did you name Tommy the Aramaic word for twin?"; Rita reads "a lot of twins", and Node is accused of copying people. Nothing in the world joins them | ECHO |
+| The planetary sigil | Yolanda's crossword, SERA, the ferry ticket | Planets: Saturn, Mercury and the Moon on the Grayson sigil; Venus, Mars and Uranus as Lucia's crossword answers; SERA read as ARES; a sun ringed by planets on the ferry ticket. Nothing in the world joins them | ECHO |
 
 ### New lines from the WhizL channel (2026-12-01)
 
@@ -238,6 +243,7 @@ Ideas we tested against the world. Each one failed.
 - No Bilgeco container stands at the Salton warehouse that keeps drug flamingos: the nearest is almost 600 m away.
 - The cabin Evergreen and the Evergreen Mall in Waning Sands share a word and nothing else: the game's text uses it for the mall, and once for a heartthrob.
 - The burning container on Belpoint is not one of Gallo's: the three containers with Bilgeco's mark lie in the Featherstone wreck, none on Belpoint. Gallo's cocaine scandal does not reach the drug island through it.
+- The graffiti TAKE YOUR LEAVE / BE BANISHED / CAST OUT THY!, with a hand and a triangle that hold an eye, is not the seal-maker's: the game uses it on 229 buildings across Leonida.
 
 ## Open questions
 
