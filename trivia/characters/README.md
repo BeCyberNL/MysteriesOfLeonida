@@ -134,12 +134,12 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Counselor Gates | Contact, fence or trader | — |
 | Cyrus | On a collectible card | — |
 | César Navarro | Animal | — |
-| D-Man | Story or world character | — |
+| D-Man | A man in a naval aviator's uniform whom a mission says to handle ("Deal with D-Man") | — |
 | Daisy | On a collectible card | — |
 | Danny | A named character in the game's files | — |
 | Dardan | A bald, bearded enforcer in the game's text, who escorts people where they are told to go ("Just listen to Dardan") | — |
 | Darianna | A named character in the game's files | — |
-| Dartanyon Pearson | On a collectible card | — |
+| Dartanyon Pearson | Wide receiver, number 84, for the Liberty City Wrath on a collectible card; a social post mentions buying his jersey | — |
 | Dave Norton | The FIB agent from GTA V; players report a voice role in GTA VI, but his name is not in the game's readable text, and where he is heard is not known yet | — |
 | Davy | Known to players as The Joker: purple hair and a tattooed face, seen in a police mugshot on the news | — |
 | Delord Nathan Alford | A defensive end, number 50, for the Manatees on a collectible football card | — |
