@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-03: Gallo's yacht ([file](mysteries/four-horsemen.md))
+
+The emperor and Venus busts of Gallo's tower stand in only one other place: a yacht, with the same ornament and even the same hair wax as his penthouse (CONFIRMED, the busts). It is the yacht of Gallo's party storyline, and the projector film has shots on a yacht (THEORY) ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-03: Venus and Mars in Gallo's tower ([file](mysteries/four-horsemen.md))
 
 Giorgio Gallo's penthouse is full of statues: about 105 emperor busts and heads, about 33 heads in the style of Venus, and 63 warrior statues of the Mars type, around the REVELARE fresco (CONFIRMED, the statues). In myth Venus and Mars are the parents of the four emblem figures, and the Caesars claimed descent from both (THEORY) ([The Four Horsemen](mysteries/four-horsemen.md)).
