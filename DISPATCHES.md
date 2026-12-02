@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-03: The Latin plaque, found ([file](mysteries/four-horsemen.md))
+
+WhizL photographed the Latin plaque: a gold bar reading "Et Mirabuntur Inhabitantes Mortalem Terram", laid across a triangular pool in the triangular room of the Dalton art museum. The line is Revelation 17:8 in the Latin Bible with "mortalem" added: the inhabitants of the earth marvel at the beast "that was, and is not, and yet is" (CONFIRMED, the verse). Revelation is also the book of the Four Horsemen ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-03: The pyramid is everywhere ([file](mysteries/four-horsemen.md))
 
 A player found the cult's golden pyramid in Andy's house, and the game bears it out: the house where Cellerica's recruiter stands in her delivery job has one, and so does the party cabin at Lake View (CONFIRMED). But the pyramid is a stock ornament the game places in 113 spots, most of them ordinary homes and shops, so where it stands proves little on its own ([The Four Horsemen](mysteries/four-horsemen.md)).
