@@ -279,10 +279,11 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Rob the car salesman | A named character in the game's files | — |
 | Rocco | Animal | — |
 | Rocky Chavez | A named character in the game's files | — |
+| Rolo Cristóbal | An old party man in a cravat ("Señor Cristobal! Now the party can start!"); in a Spanish line he pleads "you can't kill Rolo Cristóbal" | — |
 | Ronny | Random encounter | — |
 | Rosebud | One of the Dodos Rising eco activists (players call her Dodo Rosebud) | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
 | Rosella Gallo | Shares the Gallo name with Giorgio | — |
-| Roxy | One of the two Nasty Dimez, with Bae-Luxe; Roxy's W-10 SMG is named after her | — |
+| Roxy | One of the two Nasty Dimez, with Bae-Luxe; Roxy's W-10 SMG is named after her. Players give her full name as Roxy Rashad, which is not in the game's text | — |
 | Royce Jones | Contact, fence or trader | — |
 | Sahara Driver | Random encounter | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Sandy | A named character in the game's files | — |

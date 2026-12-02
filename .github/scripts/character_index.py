@@ -274,9 +274,9 @@ MODELS = [
    "nl": "Een van de twee Nasty Dimez, met Roxy",
    "fr": "L'une des deux Nasty Dimez, avec Roxy"}),
  ("Roxy", {
-   "en": "One of the two Nasty Dimez, with Bae-Luxe; Roxy's W-10 SMG is named after her",
-   "nl": "Een van de twee Nasty Dimez, met Bae-Luxe; Roxy's W-10 SMG is naar haar genoemd",
-   "fr": "L'une des deux Nasty Dimez, avec Bae-Luxe ; le Roxy's W-10 SMG porte son nom"}), ("Nate Bozer", {
+   "en": "One of the two Nasty Dimez, with Bae-Luxe; Roxy's W-10 SMG is named after her. Players give her full name as Roxy Rashad, which is not in the game's text",
+   "nl": "Een van de twee Nasty Dimez, met Bae-Luxe; Roxy's W-10 SMG is naar haar genoemd. Spelers noemen haar volledige naam Roxy Rashad, die niet in de tekst van de game staat",
+   "fr": "L'une des deux Nasty Dimez, avec Bae-Luxe ; le Roxy's W-10 SMG porte son nom. Les joueurs lui donnent le nom complet de Roxy Rashad, absent du texte du jeu"}), ("Nate Bozer", {
    "en": "Named with Francisco Delgado as \"the other two\" in a Spanish line of the game's text",
    "nl": "Samen met Francisco Delgado genoemd als \"the other two\" in een Spaanse regel in de tekst van de game",
    "fr": "Cité avec Francisco Delgado comme « the other two » dans une réplique en espagnol du texte du jeu"}),
@@ -297,6 +297,10 @@ MODELS = [
    "en": "Of Leonida Auto World, who has Jason and Lucia bring him the cars he wants for his showroom (\"Show them Leonida is Randy Kozlov's territory\")",
    "nl": "Van Leonida Auto World, die Jason en Lucia de auto's laat brengen die hij voor zijn showroom wil (\"Show them Leonida is Randy Kozlov's territory\")",
    "fr": "De Leonida Auto World, qui fait apporter à Jason et Lucia les voitures qu'il veut pour son showroom (« Show them Leonida is Randy Kozlov's territory »)"}),
+ ("Rolo Cristóbal", {
+   "en": "An old party man in a cravat (\"Señor Cristobal! Now the party can start!\"); in a Spanish line he pleads \"you can't kill Rolo Cristóbal\"",
+   "nl": "Een oudere feestganger met een sjaaltje (\"Señor Cristobal! Now the party can start!\"); in een Spaanse regel smeekt hij \"you can't kill Rolo Cristóbal\"",
+   "fr": "Un vieux fêtard en foulard (« Señor Cristobal! Now the party can start! ») ; dans une réplique en espagnol il supplie « you can't kill Rolo Cristóbal »"}),
  ("Rob the car salesman", None), ("Rocky Chavez", None),
  ("Rosella Gallo", {
    "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),
