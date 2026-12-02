@@ -1,4 +1,4 @@
-"""Build the character index: trivia/characters/INDEX.md.
+"""Build the character index at the end of trivia/characters/README.md.
 
 Each character gets a row: who they are, how they tie to the others, their profile page, and every file of the
 notebook that mentions them (found by name, so the index stays current: run this after each write-up).
@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 LANG = sys.argv[1] if len(sys.argv) > 1 else "en"
 BASE = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT
-OUT = BASE / "trivia/characters/INDEX.md"
+OUT = BASE / "trivia/characters/README.md"   # the index replaces everything from its own heading down
 SCAN = ["mysteries", "theories", "claims", "trivia/characters", "trivia/places", "trivia/monuments", "trivia/collectibles"]
 
 T = {
@@ -148,9 +148,9 @@ for d in SCAN:
         files.append(p)
 text = {p: p.read_text(encoding="utf-8") for p in files}
 
-out = [f"# {T['title']}", "", T["intro"], ""]
+out = [f"## {T['title']}", "", T["intro"], ""]
 for g, gname in enumerate(T["groups"]):
-    out += [f"## {gname}", "", "| " + " | ".join(T["cols"]) + " |", "|---|---|---|---|"]
+    out += [f"### {gname}", "", "| " + " | ".join(T["cols"]) + " |", "|---|---|---|---|"]
     for grp, name, page, pat, words in C:
         if grp != g:
             continue
@@ -242,7 +242,7 @@ for name, what in MODELS:
 MATCH = {"The Cellerica girls (Cassie, Jenna, Lauren, Megan, Natalie)": "Cellerica", "The Tallaloko party guests (BU, DJ BD, DJ SJ, KB, SK, SR)": "DJ B Jamz"}
 others.sort(key=lambda t: re.sub(r"^(the|de|le|la|les)\s+", "", t[0].lower()))
 
-out += [f"## {O['head']}", "", O["intro"], "", "| " + " | ".join(O["cols"]) + " |", "|---|---|---|"]
+out += [f"### {O['head']}", "", O["intro"], "", "| " + " | ".join(O["cols"]) + " |", "|---|---|---|"]
 for name, what in others:
     core = MATCH.get(name) or re.sub(r"^(The|De|Le|La)\s+", "", re.sub(r"\s*\(.*\)$", "", name))
     rx = re.compile(r"\b" + re.escape(core) + r"\b") if len(core) > 3 else None
@@ -256,5 +256,10 @@ for name, what in others:
         links.append(T["more"].format(n=len(hits) - 3))
     out.append(f"| {name} | {what} | {', '.join(links) or T['none']} |")
 out.append("")
-OUT.write_text("\n".join(out), encoding="utf-8")
+raw = OUT.read_text(encoding="utf-8").replace("\r\n", "\n").split("\n")
+head = f"## {T['title']}"
+keep = raw[:raw.index(head)] if head in raw else raw + [""]
+while keep and keep[-1] == "":
+    keep.pop()
+OUT.write_text("\n".join(keep + [""] + out), encoding="utf-8")
 print(OUT, sum(1 for c in C), "characters")
