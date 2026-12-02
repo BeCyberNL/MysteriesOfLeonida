@@ -1,6 +1,6 @@
 # The Skunk Ape (Mr. Mangrove)
 
-> **LA-25-A** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=skunk-ape)
+> **LA-25-A** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-02 · [Case file on the map](https://theleonidasecrets.com/#file=skunk-ape)
 
 Flyers near gun stores and the Grassrivers point to Leonida's regional cryptid—the Skunk Ape ("Mr. Mangrove")—alongside bulletin-board clues about a streamer hunting San Andreas-style myths on the peaks.
 
@@ -73,6 +73,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The frog section | The game's text has an objective to eat a fly, a prompt to hold and release a button for a hop, a one-word fail message for a dead frog, and a voice that says to look for the bodies, eat the flies, and that "we are the swamp" | CONFIRMED |
 | After the first sighting | The game's text has Jason and Lucia talking it over: arms, legs and a lot of hair, a question about what they are breathing, and neither knowing how they got back to the car. It matches the mist and the blackout the guides describe | CONFIRMED (the lines) |
 | The two cabins | An abandoned cabin in Pelican Valley has a dead hunter's camp set beside it. About 320 m to the south-south-east, by a wall, lie paint tins, spray cans and a brush. The words on the wall would be a picture, which our checks cannot read, and the phone's video is not in the readable text | CONFIRMED (the camp; the paint) / NOT CONFIRMED (the words; the video) |
+| FOILED's Skunk Ape | The conspiracy magazine *FOILED* has the Skunk Ape on its cover, on a pyramid under UFOs, and a card that gives it 7 feet or more, the Grassrivers, "glowing eyes + stench" and a realness of 10. Its letters page has a man who says the Skunk Ape got his wife pregnant | CONFIRMED |
 
 ## Confirmations
 

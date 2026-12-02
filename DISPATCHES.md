@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: What the magazines say ([file](mysteries/project-rumba.md))
+
+Two more readable magazines, read page by page. *FOILED*, the conspiracy magazine, gives the game's official story of Russo's death: Cuban agents posing as a rumba band at the Lampedusa hotel, on the morning of November 21, in the pool ([Project Rumba](mysteries/project-rumba.md)). It also mourns a sub-editor who went down a mine in search of the Hollow Earth ([threads](mysteries/threads.md)), keeps a reporter on Mount Chiliad and puts the Skunk Ape on its cover ([Skunk Ape](mysteries/skunk-ape.md)). *11:59* is the preppers' magazine, stuck at one minute to midnight ([The Four Horsemen](mysteries/four-horsemen.md)). All CONFIRMED.
+
 ## 2026-12-02: A magazine for the 1% of the 1% ([file](mysteries/four-horsemen.md))
 
 We read *Endowed*, Issue 27, page by page from the game's own textures. Among its talking points for the very rich: Tallaloko, "the perfect place to plan world-changing events with like-minded creatives", and a super yacht whose parties are all blindfolded. The CEO of Sahara bets against the survival of complex society. And a Roman fresco, REVELARE, missing since 1995 and said to belong to an elusive Vice City billionaire, hangs in Giorgio Gallo's tower, beside his penthouse ([The Four Horsemen](mysteries/four-horsemen.md), CONFIRMED).

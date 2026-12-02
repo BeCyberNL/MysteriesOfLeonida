@@ -1,6 +1,6 @@
 # President Russo's Bunkers & Project Rumba
 
-> **LA-09-R** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-01 · [Case file on the map](https://theleonidasecrets.com/#file=project-rumba)
+> **LA-09-R** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-02 · [Case file on the map](https://theleonidasecrets.com/#file=project-rumba)
 
 A hidden conspiracy chain starting with Jose Bermudez in Downtown Vice City leads through two Cold War bunkers—on Sharktooth Island and in Big Pine—and culminates in an MKUltra-style conditioning sequence called Project Rumba.
 
@@ -101,6 +101,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The radio message | The game's text has a spoken line with the digits 5297 and a question about being told the protocol. The figures 2341 and 2975 are not in the readable text | CONFIRMED (the line) |
 | Rumba in the program | Lines in the game's text say the subjects must be Rumba musicians, that they now react violently to rumba played very loud and to pictures of a man built like the target, and that playing rumba to threats is part of the program | CONFIRMED (the lines) |
 | The dossier | An item called Old Dossier exists, and a prompt to give a dossier | CONFIRMED (the names) |
+| The official story, in FOILED | The conspiracy magazine *FOILED*, a readable prop, has a spread in which an AI "solves" Russo's assassination. It gives the official story as the game tells it: "a trio of Cuban intelligence agents posing as a rumba band infiltrated the Lampedusa hotel" and shot President Joe S. Russo, on "the morning of November 21", after he went into the hotel's swimming pool. Its frames come from "the iconic Zandford film", and it circles a blue inflatable ring in the pool | CONFIRMED |
 | The tank's name | The game's readable text names a Rhino Tank and has no Ridgway; Hauners appears only as the maker of a rocket launcher. Which name the bunker's tank carries on screen is not readable | CONFLICTING (the name) |
 | The note on the spy boat | The pistol found with it, the Assassin Nipper .38, exists as an item. The note's words and the name of the agent are not in the game's readable text | NOT CONFIRMED (the note) |
 | The Steel Drop | The name exists in the game's text; the meeting with Jose and the tapping are not readable there | NOT CONFIRMED (the scene) |

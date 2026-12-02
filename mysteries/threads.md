@@ -260,6 +260,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The roof and the pond | The Sands of Time's roof has two states the game can switch between: whole, or struck, with rubble and scrap on it and a meteorite in a pond 80 m from the home and 100 m from the woman who holds one. Which one is the default could not be read | CONFIRMED (the two states) / UNKNOWN (the default) |
 | The cards | The cabin's three cards lie on show together in three buildings: Evergreen, the Capri pentagram warehouse and a psychic's house in Key Lento. The tomb's pair is on show in five, the Idler tomb and the office above the gas station in Watson Bay among them | CONFIRMED |
 | The rejected links | Mandy's house and the kill room are 1.2 km apart. No object is shared by the two killers' chains. Russo's bunker recorder stands in three places, all in his chain. The cabin's injector pen is placed 428 times. No line joins Node to Mutandis or to the hunt, and no line names the C0-B8 flight | CONFIRMED |
+| A Hollow Earth down a mine | The conspiracy magazine *FOILED* is dedicated to its sub-editor Gavin Lombard, who lowered himself "down a hole at the bottom of a mine in search of the Hollow Earth" a year ago and has not been heard from since. The magazine also keeps a reporter on the summit of Mount Chiliad, livestreaming "San Andreas's greatest unsolved mystery" for 2,190 hours | CONFIRMED (the magazine) / ECHO (the mine and the Hollow Earth) |
 
 ## Confirmations
 
