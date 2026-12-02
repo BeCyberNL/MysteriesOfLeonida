@@ -135,6 +135,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | D-Man | Story or world character | — |
 | Daisy | On a collectible card | — |
 | Danny | A named character in the game's files | — |
+| Dardan | A bald, bearded enforcer in the game's text, who escorts people where they are told to go ("Just listen to Dardan") | — |
 | Darianna | A named character in the game's files | — |
 | Dartanyon Pearson | On a collectible card | — |
 | Dave | Story or world character | [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md), [The Vice City Portal](../../mysteries/vice-city-portal.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), and 1 more |
