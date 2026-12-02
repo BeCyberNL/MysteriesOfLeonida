@@ -190,6 +190,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | The Hunter | Enemy or boss | — |
 | Iris | A named character in the game's files | — |
 | Isabella | A named character in the game's files | — |
+| Jack Howitzer | An action-movie star from earlier GTA games, only named in this one ("Everybody thinks they're Jack fuckin' Howitzer", "Why do you look like a Jack Howitzer movie?") | — |
 | Jackson Strap | Side-quest character | — |
 | Jada Watts | A named character in the game's files | — |
 | Janet | Side-quest character | — |

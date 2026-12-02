@@ -224,7 +224,11 @@ MODELS = [
  ("Dook", None), ("Doug", None),
  ("Dr. Ray D'Angelo", None), ("Dylan Mac", None), ("Emelda", None), ("Erjon", None), ("Fabi", {
    "en": "Kat's friend at Mattia's yacht party", "nl": "Vriendin van Kat op het jachtfeest van Mattia", "fr": "Amie de Kat à la fête de Mattia sur le yacht"}),
- ("Fabien Larouche", None), ("Gustavo Herrera", None), ("Iris", None), ("Isabella", None), ("Jada Watts", None), ("Jasir", None),
+ ("Fabien Larouche", None), ("Gustavo Herrera", None), ("Iris", None), ("Isabella", None), ("Jack Howitzer", {
+   "en": "An action-movie star from earlier GTA games, only named in this one (\"Everybody thinks they're Jack fuckin' Howitzer\", \"Why do you look like a Jack Howitzer movie?\")",
+   "nl": "Een actiefilmster uit eerdere GTA-games, in deze game alleen genoemd (\"Everybody thinks they're Jack fuckin' Howitzer\", \"Why do you look like a Jack Howitzer movie?\")",
+   "fr": "Une star de films d'action des GTA précédents, seulement citée dans celui-ci (« Everybody thinks they're Jack fuckin' Howitzer », « Why do you look like a Jack Howitzer movie? »)"}),
+ ("Jada Watts", None), ("Jasir", None),
  ("Jaylah", None), ("Justin Tipman", None), ("Kai", None), ("Kent Paul", {
    "en": "Shares his name with Kent Paul of GTA: Vice City", "nl": "Deelt zijn naam met Kent Paul uit GTA: Vice City", "fr": "Porte le nom de Kent Paul de GTA: Vice City"}),
  ("Kenton Rees", {
