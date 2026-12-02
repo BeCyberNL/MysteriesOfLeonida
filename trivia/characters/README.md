@@ -139,6 +139,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Darianna | A named character in the game's files | — |
 | Dartanyon Pearson | On a collectible card | — |
 | Dave | Story or world character | [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md), [The Vice City Portal](../../mysteries/vice-city-portal.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), and 1 more |
+| Davy | Known to players as The Joker: purple hair and a tattooed face, seen in a police mugshot on the news | — |
 | Delord Nathan Alford | In books, comics, TV or games | — |
 | Demon | Enemy or boss | — |
 | DJ Pretzel | Radio or podcast voice | — |
@@ -190,6 +191,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Janet | Side-quest character | — |
 | Jasir | A named character in the game's files | — |
 | Jaylah | A named character in the game's files | — |
+| Jeff | One of the Dodos Rising eco activists (players call him Dodo Jeff); the game's text has lines to him ("Aren't you supposed to be zen?") | — |
 | Jimmy De Santa | From earlier GTA games | — |
 | Joey | Contact, fence or trader | — |
 | Johannes Zuch | In books, comics, TV or games | [Tenebrae Lux (JoySystem Minigame)](../../mysteries/tenebrae-lux.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
@@ -237,7 +239,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Nevaeh | On a collectible card | — |
 | Nicole | Crime or crew character | [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md), [They Were Here](../../mysteries/they-were-here.md) |
 | Niko Bellic | From GTA IV: an older, grey-haired Niko turns up late in the story, while Jason and Lucia work with Giorgio Gallo; the game greets him as "Niko Bellic, my brother" (in the credits: The Hitman) | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
-| Noah | Crime or crew character | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md) |
+| Noah | One of the Dodos Rising eco activists ("Dodo Noah has fallen", the game's text) | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md) |
 | Omar Dawoud | A named character in the game's files | — |
 | Papa Audacity | Side-quest character | — |
 | Paul | Random encounter | [The Vice City Portal](../../mysteries/vice-city-portal.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
@@ -262,7 +264,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Rocco | Animal | — |
 | Rocky Chavez | A named character in the game's files | — |
 | Ronny | Random encounter | — |
-| Rosebud | Story or world character | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
+| Rosebud | One of the Dodos Rising eco activists (players call her Dodo Rosebud) | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
 | Rosella Gallo | Shares the Gallo name with Giorgio | — |
 | Roxy | One of the two Nasty Dimez, with Bae-Luxe; Roxy's W-10 SMG is named after her | — |
 | Royce Jones | Contact, fence or trader | — |
@@ -305,5 +307,6 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Yago Jimenez | Story or world character | — |
 | Yasmani Cabrera | Shop owner with CCTV screens in his office; players tie him to the circle (LEAD) | — |
 | Yolanda | Story or world character | — |
+| Yuler | One of the Dodos Rising eco activists, as players name him (Dodo Yuler); the name is not in the game's readable text | — |
 | Zach | A named character in the game's files | [Port Gellhorn's Missing Tourists & Serial Killer Chain](../../mysteries/port-gellhorn-killings.md) |
 | Zeek | A named character in the game's files | — |

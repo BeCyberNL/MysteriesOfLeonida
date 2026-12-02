@@ -197,7 +197,19 @@ MODELS = [
    "en": "A bald, bearded enforcer in the game's text, who escorts people where they are told to go (\"Just listen to Dardan\")",
    "nl": "Een kale, bebaarde handhaver in de tekst van de game, die mensen begeleidt waar ze naartoe moeten (\"Just listen to Dardan\")",
    "fr": "Un homme de main chauve et barbu dans le texte du jeu, qui escorte les gens là où on leur dit d'aller (« Just listen to Dardan »)"}),
- ("Darianna", None), ("DJ Tipdollaz", None), ("Dook", None), ("Doug", None),
+ ("Darianna", None), ("DJ Tipdollaz", None), ("Davy", {
+   "en": "Known to players as The Joker: purple hair and a tattooed face, seen in a police mugshot on the news",
+   "nl": "Bij spelers bekend als The Joker: paars haar en een getatoeëerd gezicht, te zien op een politiefoto in het nieuws",
+   "fr": "Connu des joueurs sous le nom de The Joker : cheveux violets et visage tatoué, vu sur une photo d'identité judiciaire aux informations"}),
+ ("Jeff", {
+   "en": "One of the Dodos Rising eco activists (players call him Dodo Jeff); the game's text has lines to him (\"Aren't you supposed to be zen?\")",
+   "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen hem Dodo Jeff); de tekst van de game spreekt hem aan (\"Aren't you supposed to be zen?\")",
+   "fr": "L'un des militants écologistes de Dodos Rising (les joueurs l'appellent Dodo Jeff) ; le texte du jeu s'adresse à lui (« Aren't you supposed to be zen? »)"}),
+ ("Yuler", {
+   "en": "One of the Dodos Rising eco activists, as players name him (Dodo Yuler); the name is not in the game's readable text",
+   "nl": "Een van de milieuactivisten van Dodos Rising, zoals spelers hem noemen (Dodo Yuler); de naam staat niet in de leesbare tekst van de game",
+   "fr": "L'un des militants écologistes de Dodos Rising, selon le nom que lui donnent les joueurs (Dodo Yuler) ; le nom n'est pas dans le texte lisible du jeu"}),
+ ("Dook", None), ("Doug", None),
  ("Dr. Ray D'Angelo", None), ("Dylan Mac", None), ("Emelda", None), ("Erjon", None), ("Fabi", {
    "en": "Kat's friend at Mattia's yacht party", "nl": "Vriendin van Kat op het jachtfeest van Mattia", "fr": "Amie de Kat à la fête de Mattia sur le yacht"}),
  ("Fabien Larouche", None), ("Gustavo Herrera", None), ("Iris", None), ("Isabella", None), ("Jada Watts", None), ("Jasir", None),
@@ -241,6 +253,15 @@ MODELS = [
  ("The statewide attorney", None), ("The Mr. Mangrove hunter", None), ("Pisswasser Nein", None), ("Vypertec", None),
 ]
 
+# Better descriptions for characters the library list already has (overrides its "What" column)
+LIB_WHAT = {
+ "noah": {"en": "One of the Dodos Rising eco activists (\"Dodo Noah has fallen\", the game's text)",
+          "nl": "Een van de milieuactivisten van Dodos Rising (\"Dodo Noah has fallen\", tekst van de game)",
+          "fr": "L'un des militants écologistes de Dodos Rising (« Dodo Noah has fallen », texte du jeu)"},
+ "rosebud": {"en": "One of the Dodos Rising eco activists (players call her Dodo Rosebud)",
+             "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen haar Dodo Rosebud)",
+             "fr": "L'une des militantes écologistes de Dodos Rising (les joueurs l'appellent Dodo Rosebud)"},
+}
 lib = (BASE / "trivia/library/characters.md").read_text(encoding="utf-8").splitlines()
 main_names = {n.lower() for _, n, _, _, _ in C}
 skip = {"andrew node", "dr. merle", "martha & lyle", "frank", "godfrey", "max manhours bro", "alvan west", "mr. mangrove",
@@ -254,7 +275,7 @@ for line in lib:
     name = re.sub(r"\s*\(\[[^]]*\]\([^)]*\)\)", "", cells[0]).strip()
     if name.lower() in main_names or name.lower() in skip:
         continue
-    others.append((name, cells[1]))
+    others.append((name, LIB_WHAT.get(name.lower(), {}).get(LANG, cells[1])))
 by_name = {n.lower(): i for i, (n, _) in enumerate(others)}
 for name, what in MODELS:
     first = name.split()[0].lower()
