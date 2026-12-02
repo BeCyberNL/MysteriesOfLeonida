@@ -293,6 +293,10 @@ MODELS = [
    "en": "In Kordell's crew (\"The black guy, that's Kordell. The woman is Raina Koleva\"); the crew says she only cares about herself",
    "nl": "In de crew van Kordell (\"The black guy, that's Kordell. The woman is Raina Koleva\"); de crew zegt dat ze alleen aan zichzelf denkt",
    "fr": "Dans l'équipe de Kordell (« The black guy, that's Kordell. The woman is Raina Koleva ») ; l'équipe dit qu'elle ne pense qu'à elle"}),
+ ("Randy Kozlov", {
+   "en": "Of Leonida Auto World, who has Jason and Lucia bring him the cars he wants for his showroom (\"Show them Leonida is Randy Kozlov's territory\")",
+   "nl": "Van Leonida Auto World, die Jason en Lucia de auto's laat brengen die hij voor zijn showroom wil (\"Show them Leonida is Randy Kozlov's territory\")",
+   "fr": "De Leonida Auto World, qui fait apporter à Jason et Lucia les voitures qu'il veut pour son showroom (« Show them Leonida is Randy Kozlov's territory »)"}),
  ("Rob the car salesman", None), ("Rocky Chavez", None),
  ("Rosella Gallo", {
    "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),
