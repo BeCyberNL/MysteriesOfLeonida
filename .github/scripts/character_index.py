@@ -213,6 +213,10 @@ MODELS = [
    "en": "A billionaire named once in the game (\"Don Percival is a shady fuckin' dude\", said about Spec Ops work); in GTA V he runs Merryweather Security. Not seen in the projector film",
    "nl": "Een miljardair die één keer in de game wordt genoemd (\"Don Percival is a shady fuckin' dude\", over Spec Ops-werk); in GTA V leidt hij Merryweather Security. Niet te zien in de projectorfilm",
    "fr": "Un milliardaire cité une fois dans le jeu (« Don Percival is a shady fuckin' dude », à propos d'un travail de Spec Ops) ; dans GTA V, il dirige Merryweather Security. Absent du film du projecteur"}),
+ ("Dr. Bill", {
+   "en": "A doctor in the game's text who is carried in a car trunk in one mission (\"Get Dr. Bill out of the trunk\"); players give his full name as William Howard",
+   "nl": "Een dokter in de tekst van de game die in een missie in een kofferbak wordt vervoerd (\"Get Dr. Bill out of the trunk\"); spelers noemen zijn volledige naam William Howard",
+   "fr": "Un médecin dans le texte du jeu, transporté dans un coffre de voiture lors d'une mission (« Get Dr. Bill out of the trunk ») ; les joueurs lui donnent le nom complet de William Howard"}),
  ("Dook", None), ("Doug", None),
  ("Dr. Ray D'Angelo", None), ("Dylan Mac", None), ("Emelda", None), ("Erjon", None), ("Fabi", {
    "en": "Kat's friend at Mattia's yacht party", "nl": "Vriendin van Kat op het jachtfeest van Mattia", "fr": "Amie de Kat à la fête de Mattia sur le yacht"}),
