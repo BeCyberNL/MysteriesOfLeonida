@@ -1,6 +1,6 @@
 # The hunt follows the Book of Revelation
 
-> Status: **THEORY** · Strength: **Moderate** · Opened 2026-12-03 · Updated 2026-12-03 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md)
+> Status: **THEORY** · Strength: **Moderate** · Opened 2026-12-02 · Updated 2026-12-02 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md)
 
 The Four Horsemen hunt is built on the Book of Revelation: not only the four horses, but the beast, the lightning, the falling stars and the end of the world around them.
 
@@ -35,4 +35,4 @@ Add a row for or against, with your evidence.
 
 | Who | Date | For / against | Evidence (link to your own clip or a source) |
 |---|---|---|---|
-| The notebook's maintainer | 2026-12-03 | For | The Latin plaque is Revelation 17:8; there may be more links to Revelation |
+| The notebook's maintainer | 2026-12-02 | For | The Latin plaque is Revelation 17:8; there may be more links to Revelation |

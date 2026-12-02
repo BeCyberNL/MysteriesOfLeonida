@@ -2,31 +2,31 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
-## 2026-12-03: Gallo's yacht ([file](mysteries/four-horsemen.md))
+## 2026-12-02: Gallo's yacht ([file](mysteries/four-horsemen.md))
 
 The emperor and Venus busts of Gallo's tower stand in only one other place: a yacht, with the same ornament and even the same hair wax as his penthouse (CONFIRMED, the busts). It is the yacht of Gallo's party storyline, and the projector film has shots on a yacht (THEORY) ([The Four Horsemen](mysteries/four-horsemen.md)).
 
-## 2026-12-03: Venus and Mars in Gallo's tower ([file](mysteries/four-horsemen.md))
+## 2026-12-02: Venus and Mars in Gallo's tower ([file](mysteries/four-horsemen.md))
 
 Giorgio Gallo's penthouse is full of statues: about 105 emperor busts and heads, about 33 heads in the style of Venus, and 63 warrior statues of the Mars type, around the REVELARE fresco (CONFIRMED, the statues). In myth Venus and Mars are the parents of the four emblem figures, and the Caesars claimed descent from both (THEORY) ([The Four Horsemen](mysteries/four-horsemen.md)).
 
-## 2026-12-03: New theory: the hunt follows the Book of Revelation ([theory](theories/the-book-of-revelation.md))
+## 2026-12-02: New theory: the hunt follows the Book of Revelation ([theory](theories/the-book-of-revelation.md))
 
 The Latin plaque is Revelation 17:8, and more of the hunt fits the same book: Revelation's pale horse is green in Greek and carries Death, the riddle's green horse is "feared by all", and the beast of the plaque's verse has a cult in the game that swears by "the Seven". Against it, the emblems come from Greek myth (Moderate) ([The hunt follows the Book of Revelation](theories/the-book-of-revelation.md)).
 
-## 2026-12-03: The Latin plaque, found ([file](mysteries/four-horsemen.md))
+## 2026-12-02: The Latin plaque, found ([file](mysteries/four-horsemen.md))
 
 WhizL photographed the Latin plaque: a gold bar reading "Et Mirabuntur Inhabitantes Mortalem Terram", laid across a triangular pool in the triangular room of the Dalton art museum. The line is Revelation 17:8 in the Latin Bible with "mortalem" added: the inhabitants of the earth marvel at the beast "that was, and is not, and yet is" (CONFIRMED, the verse). Revelation is also the book of the Four Horsemen ([The Four Horsemen](mysteries/four-horsemen.md)).
 
-## 2026-12-03: The pyramid is everywhere ([file](mysteries/four-horsemen.md))
+## 2026-12-02: The pyramid is everywhere ([file](mysteries/four-horsemen.md))
 
 A player found the cult's golden pyramid in Andy's house, and the game bears it out: the house where Cellerica's recruiter stands in her delivery job has one, and so does the party cabin at Lake View (CONFIRMED). But the pyramid is a stock ornament the game places in 113 spots, most of them ordinary homes and shops, so where it stands proves little on its own ([The Four Horsemen](mysteries/four-horsemen.md)).
 
-## 2026-12-03: The floor ring spells the four names ([file](mysteries/four-horsemen.md))
+## 2026-12-02: The floor ring spells the four names ([file](mysteries/four-horsemen.md))
 
 A community decode reads the glyph runs of Evergreen's floor ring as EROS, DEIMOS, HARMONIA and PHOBOS, and the ring as the game draws it bears that out: every letter Fielding's chart already gives sits where these words need it (CONFIRMED). That fixes six letters past J: M, O, S, R, N and P. Hung point down, the banner's C and T are the clubhouse's carved initials and its N is the ring's, so only its Z is still a guess ([The Four Horsemen](mysteries/four-horsemen.md)).
 
-## 2026-12-03: What the hard drive holds ([file](mysteries/four-horsemen.md))
+## 2026-12-02: What the hard drive holds ([file](mysteries/four-horsemen.md))
 
 The game's own videos show the hard drive on Giorgio Gallo's computer, under his gold GG monogram: nine folders, a Data.Doc file and a transfer of 7,476 files. No film is named among them, so whether the projector film is on the drive stays open ([The Four Horsemen](mysteries/four-horsemen.md)).
 
