@@ -261,6 +261,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Perla | On a collectible card | — |
 | Pete Galecki | Contact, fence or trader | — |
 | Petra Navarro | A named character in the game's files | — |
+| Phil | Owner of Phil's Ammu-Nation ("We got more guns than the law allows!", its Snapmatic); a Phil Jr. is mentioned too | [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md) |
 | Pilot Pete | Contact, fence or trader | [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Pisswasser Nein | A named character in the game's files | — |
 | PlanetLeonidaMan | Online or phone contact | — |

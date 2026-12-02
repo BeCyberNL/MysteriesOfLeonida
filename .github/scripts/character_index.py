@@ -281,7 +281,11 @@ MODELS = [
    "nl": "Samen met Francisco Delgado genoemd als \"the other two\" in een Spaanse regel in de tekst van de game",
    "fr": "Cité avec Francisco Delgado comme « the other two » dans une réplique en espagnol du texte du jeu"}),
  ("Omar Dawoud", None),
- ("Pete Galecki", None), ("Petra Navarro", None), ("Pooch", None), ("Rob the car salesman", None), ("Rocky Chavez", None),
+ ("Pete Galecki", None), ("Petra Navarro", None), ("Phil", {
+   "en": "Owner of Phil's Ammu-Nation (\"We got more guns than the law allows!\", its Snapmatic); a Phil Jr. is mentioned too",
+   "nl": "Eigenaar van Phil's Ammu-Nation (\"We got more guns than the law allows!\", op Snapmatic); er wordt ook een Phil Jr. genoemd",
+   "fr": "Propriétaire de Phil's Ammu-Nation (« We got more guns than the law allows! », sur Snapmatic) ; un Phil Jr. est aussi mentionné"}),
+ ("Pooch", None), ("Rob the car salesman", None), ("Rocky Chavez", None),
  ("Rosella Gallo", {
    "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),
  ("Sandy", None), ("Shanese", None), ("Sparky", None), ("Stefanie", None), ("Tyrone Russo", {
