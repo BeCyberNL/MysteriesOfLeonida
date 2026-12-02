@@ -157,7 +157,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Doug | A named character in the game's files | — |
 | Dr. Bill | A doctor in the game's text who is carried in a car trunk in one mission ("Get Dr. Bill out of the trunk"); players give his full name as William Howard | — |
 | Dr. Nita | Radio or podcast voice | — |
-| Dr. Placebo | In books, comics, TV or games | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
+| Dr. Placebo | The pill-headed villain on the cover of the RX-MEN comic from ED Comics, an X-Men parody; he also has collectible versions (Pink, Blue, Orange, Light Blue) | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
 | Dr. Ray D'Angelo | A named character in the game's files | — |
 | Dre'Quan Priest | Family, friend or neighbour | — |
 | Drunk Jimmy | Random encounter | — |
