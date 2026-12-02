@@ -99,6 +99,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Arnold | Contact, fence or trader | — |
 | Artim | A named character in the game's files | — |
 | Aunt Tee | An old woman in the game's text; she calls for Raymond to take her to the bathroom | — |
+| Bae-Luxe | One of the two Nasty Dimez, with Roxy | — |
 | Bailey | A named character in the game's files | — |
 | Beefslap | Side-quest character | — |
 | Beelzebub | Enemy or boss | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
@@ -232,7 +233,6 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Monty | Crime or crew character | — |
 | Moses | Contact, fence or trader | [Claims — The Seal](../../claims/the-seal.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), and 2 more |
 | The Mr. Mangrove hunter | A named character in the game's files | — |
-| Nasty Dimez (Baelux and Roxy Rashad) | A named character in the game's files | — |
 | Nevaeh | On a collectible card | — |
 | Nicole | Crime or crew character | [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md), [They Were Here](../../mysteries/they-were-here.md) |
 | Niko Bellic | From GTA IV: an older, grey-haired Niko turns up late in the story, while Jason and Lucia work with Giorgio Gallo; the game greets him as "Niko Bellic, my brother" (in the credits: The Hitman) | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
@@ -263,6 +263,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Ronny | Random encounter | — |
 | Rosebud | Story or world character | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
 | Rosella Gallo | Shares the Gallo name with Giorgio | — |
+| Roxy | One of the two Nasty Dimez, with Bae-Luxe; Roxy's W-10 SMG is named after her | — |
 | Royce Jones | Contact, fence or trader | — |
 | Sahara Driver | Random encounter | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Sandy | A named character in the game's files | — |

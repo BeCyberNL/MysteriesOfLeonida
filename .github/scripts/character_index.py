@@ -210,7 +210,14 @@ MODELS = [
  ("Lucia's father", {
    "en": "Lucia's father", "nl": "De vader van Lucia", "fr": "Le père de Lucia"}),
  ("Mam Matthews", None), ("Manuel", None), ("Marco", None), ("Mario the Dancer", None), ("Marv Carpenter", None),
- ("Mendez", None), ("Mona Lisa", None), ("Nasty Dimez (Baelux and Roxy Rashad)", None), ("Omar Dawoud", None),
+ ("Mendez", None), ("Mona Lisa", None), ("Bae-Luxe", {
+   "en": "One of the two Nasty Dimez, with Roxy",
+   "nl": "Een van de twee Nasty Dimez, met Roxy",
+   "fr": "L'une des deux Nasty Dimez, avec Roxy"}),
+ ("Roxy", {
+   "en": "One of the two Nasty Dimez, with Bae-Luxe; Roxy's W-10 SMG is named after her",
+   "nl": "Een van de twee Nasty Dimez, met Bae-Luxe; Roxy's W-10 SMG is naar haar genoemd",
+   "fr": "L'une des deux Nasty Dimez, avec Bae-Luxe ; le Roxy's W-10 SMG porte son nom"}), ("Omar Dawoud", None),
  ("Pete Galecki", None), ("Petra Navarro", None), ("Pooch", None), ("Rob the car salesman", None), ("Rocky Chavez", None),
  ("Rosella Gallo", {
    "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),
