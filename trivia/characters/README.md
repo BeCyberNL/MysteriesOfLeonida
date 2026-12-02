@@ -297,10 +297,12 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Shirley | Family, friend or neighbour | — |
 | Si-Woo Choo | In books, comics, TV or games | — |
 | Side Effect | In books, comics, TV or games | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
+| Solomon Richards | The Vinewood film producer from GTA V; his name is not in GTA VI's text, and the picture is from GTA V | — |
 | Sparky | A named character in the game's files | — |
+| Spirit | A crew member who takes the getaway car to draw the police away ("Spirit's gonna take your ride and keep the pigs on his tail so we can get away") | — |
 | Stacey | Random encounter | — |
 | The statewide attorney | A named character in the game's files | — |
-| Stefanie | A named character in the game's files | — |
+| Stefanie Gates | A new counselor ("Stefanie Gates. Transferred over from county."); she greets her client with "I'm Stefanie. Do you know why you're here?" | — |
 | Steve | Story or world character | — |
 | Steve the Serpent | Family, friend or neighbour | — |
 | Sweat Juicy | Side-quest character | — |

@@ -309,10 +309,21 @@ MODELS = [
    "en": "A police officer; the game's text names her Fitzroy (\"Keep an eye on that piece of shit, Fitzroy.\"), and players give her first name as Sarah",
    "nl": "Een politieagente; de tekst van de game noemt haar Fitzroy (\"Keep an eye on that piece of shit, Fitzroy.\"), en spelers geven haar de voornaam Sarah",
    "fr": "Une policière ; le texte du jeu l'appelle Fitzroy (« Keep an eye on that piece of shit, Fitzroy. »), et les joueurs lui donnent le prénom Sarah"}),
+ ("Solomon Richards", {
+   "en": "The Vinewood film producer from GTA V; his name is not in GTA VI's text, and the picture is from GTA V",
+   "nl": "De filmproducent uit Vinewood in GTA V; zijn naam staat niet in de tekst van GTA VI, en de afbeelding komt uit GTA V",
+   "fr": "Le producteur de cinéma de Vinewood dans GTA V ; son nom n'est pas dans le texte de GTA VI, et l'image vient de GTA V"}),
+ ("Spirit", {
+   "en": "A crew member who takes the getaway car to draw the police away (\"Spirit's gonna take your ride and keep the pigs on his tail so we can get away\")",
+   "nl": "Een crewlid dat met de vluchtauto de politie weglokt (\"Spirit's gonna take your ride and keep the pigs on his tail so we can get away\")",
+   "fr": "Un membre de l'équipe qui prend la voiture pour attirer la police ailleurs (« Spirit's gonna take your ride and keep the pigs on his tail so we can get away »)"}),
  ("Rob the car salesman", None), ("Rocky Chavez", None),
  ("Rosella Gallo", {
    "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),
- ("Sandy", None), ("Shanese", None), ("Sparky", None), ("Stefanie", None), ("Tyrone Russo", {
+ ("Sandy", None), ("Shanese", None), ("Sparky", None), ("Stefanie Gates", {
+   "en": "A new counselor (\"Stefanie Gates. Transferred over from county.\"); she greets her client with \"I'm Stefanie. Do you know why you're here?\"",
+   "nl": "Een nieuwe begeleidster (\"Stefanie Gates. Transferred over from county.\"); ze begroet haar cliënt met \"I'm Stefanie. Do you know why you're here?\"",
+   "fr": "Une nouvelle conseillère (« Stefanie Gates. Transferred over from county. ») ; elle accueille sa cliente par « I'm Stefanie. Do you know why you're here? »"}), ("Tyrone Russo", {
    "en": "Shares the Russo name with the president", "nl": "Deelt de naam Russo met de president", "fr": "Porte le nom Russo, comme le président"}),
  ("Valentina", None), ("Vicki", None), ("Viper", None), ("Wyman", None), ("Yago Jimenez", None), ("Yasmani Cabrera", {
    "en": "Shop owner with CCTV screens in his office; players tie him to the circle (LEAD)", "nl": "Winkeleigenaar met camerabeelden in zijn kantoor; spelers koppelen hem aan de kring (LEAD)", "fr": "Commerçant aux écrans de vidéosurveillance dans son bureau ; des joueurs le relient au cercle (LEAD)"}),
