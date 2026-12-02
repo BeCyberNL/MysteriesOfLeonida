@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: Is every billionaire in the film? ([file](theories/every-billionaire-is-in-the-film.md))
+
+A new theory: every billionaire in Leonida appears in the ritual room's projector film. Node and Gallo are among the six masked guests. Sahara's CEO, Cherrise Ricco, from the magazine *Endowed*, looks like a woman on the steps of the Tallaloko Clubhouse in the film. Zanda Burg and Don Percival are not found yet ([Every billionaire is in the film](theories/every-billionaire-is-in-the-film.md), THEORY, weak).
+
 ## 2026-12-02: What the magazines say ([file](mysteries/project-rumba.md))
 
 Two more readable magazines, read page by page. *FOILED*, the conspiracy magazine, gives the game's official story of Russo's death: Cuban agents posing as a rumba band at the Lampedusa hotel, on the morning of November 21, in the pool ([Project Rumba](mysteries/project-rumba.md)). It also mourns a sub-editor who went down a mine in search of the Hollow Earth ([threads](mysteries/threads.md)), keeps a reporter on Mount Chiliad and puts the Skunk Ape on its cover ([Skunk Ape](mysteries/skunk-ape.md)). *11:59* is the preppers' magazine, stuck at one minute to midnight ([The Four Horsemen](mysteries/four-horsemen.md)). All CONFIRMED.
