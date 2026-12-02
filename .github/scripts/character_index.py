@@ -51,9 +51,9 @@ C = [
   "nl": ("Bekroonde acteur", "Gemaskerde gast; in het logboek van de Otaria"),
   "fr": ("Acteur primé", "Invité masqué ; dans le registre de l'Otaria")}),
  (0, "Gil Reynolds", "gil-reynolds.md", r"\bGil Reynolds\b|\bReynolds\b|\bGanymedeGil\b", {
-  "en": ("Porn entrepreneur, Booty Bang", "Masked guest; may have shot the film; likely the man in the red shirt on the film's yacht (LEAD)"),
-  "nl": ("Porno-ondernemer, Booty Bang", "Gemaskerde gast; heeft de film misschien gedraaid; waarschijnlijk de man in het rode hemd op het jacht in de film (LEAD)"),
-  "fr": ("Entrepreneur du porno, Booty Bang", "Invité masqué ; a peut-être tourné le film ; sans doute l'homme à la chemise rouge sur le yacht du film (LEAD)")}),
+  "en": ("Porn entrepreneur, Booty Bang", "Masked guest; may have shot the film; the man in the red shirt on the film's yacht"),
+  "nl": ("Porno-ondernemer, Booty Bang", "Gemaskerde gast; heeft de film misschien gedraaid; de man in het rode hemd op het jacht in de film"),
+  "fr": ("Entrepreneur du porno, Booty Bang", "Invité masqué ; a peut-être tourné le film ; l'homme à la chemise rouge sur le yacht du film")}),
  (0, "Zanda Burg", "zanda-burg.md", r"\bBurg\b", {
   "en": ("CEO of Burg Industries", "Facility 1 and the meteorites; asks Node for another copy of himself"),
   "nl": ("CEO van Burg Industries", "Facility 1 en de meteorieten; vraagt Node om nog een kopie van zichzelf"),

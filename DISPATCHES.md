@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: Gil Reynolds on the yacht, confirmed ([file](mysteries/four-horsemen.md))
+
+[PowerPyx](https://www.powerpyx.com/gta-6-gil-reynolds-character/)'s picture of Gil Reynolds at his villa pool shows the man from the film's yacht: the same aviators, swept-back hair, round face and gold chain bracelet. With his wardrobe, that makes it CONFIRMED: the porn entrepreneur among the masked guests parties unmasked on the circle's yacht ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: Not Cal: Gil Reynolds on the yacht ([file](mysteries/four-horsemen.md))
 
 A correction. The man in the red shirt and aviators on the film's yacht is most likely Gil Reynolds, as Ivy in the WhizL Discord community saw, not Cal. Gil's wardrobe has the aviators, a short-sleeved Cuban shirt and, unlike Cal's, the gold chain and bracelet the man wears (CONFIRMED, the wardrobe; LEAD, that it is Gil). So the porn entrepreneur among the masked guests parties unmasked on the yacht, as Gallo does ([The Four Horsemen](mysteries/four-horsemen.md)).
