@@ -317,6 +317,18 @@ MODELS = [
    "en": "A crew member who takes the getaway car to draw the police away (\"Spirit's gonna take your ride and keep the pigs on his tail so we can get away\")",
    "nl": "Een crewlid dat met de vluchtauto de politie weglokt (\"Spirit's gonna take your ride and keep the pigs on his tail so we can get away\")",
    "fr": "Un membre de l'équipe qui prend la voiture pour attirer la police ailleurs (« Spirit's gonna take your ride and keep the pigs on his tail so we can get away »)"}),
+ ("Tomás Caminos", {
+   "en": "Lucia's little boy (\"Got a kid. Tomás, is it?\"; \"it's our little boy's name\"); players give his full name as Tomás Caminos",
+   "nl": "Het zoontje van Lucia (\"Got a kid. Tomás, is it?\"; \"it's our little boy's name\"); spelers noemen zijn volledige naam Tomás Caminos",
+   "fr": "Le petit garçon de Lucia (« Got a kid. Tomás, is it? » ; « it's our little boy's name ») ; les joueurs lui donnent le nom complet de Tomás Caminos"}),
+ ("Tootsie", {
+   "en": "A pet cow with her own social account (#QueenTootsie #KawaiiCow); someone says goodbye to her (\"Guess this is goodbye, Tootsie.\")",
+   "nl": "Een koe met een eigen social-media-account (#QueenTootsie #KawaiiCow); iemand neemt afscheid van haar (\"Guess this is goodbye, Tootsie.\")",
+   "fr": "Une vache avec son propre compte social (#QueenTootsie #KawaiiCow) ; quelqu'un lui dit adieu (« Guess this is goodbye, Tootsie. »)"}),
+ ("Tyrone Ewing", {
+   "en": "A contact who buys what Jason and Lucia bring him (\"Tyrone's spot. Imperial Plaza, La Perle.\"); Tyrone's W-10 SMG is named after him. Players give his surname as Ewing, which is not in the game's text",
+   "nl": "Een contact die opkoopt wat Jason en Lucia brengen (\"Tyrone's spot. Imperial Plaza, La Perle.\"); Tyrone's W-10 SMG is naar hem genoemd. Spelers noemen hem Ewing, een achternaam die niet in de tekst van de game staat",
+   "fr": "Un contact qui rachète ce que Jason et Lucia lui apportent (« Tyrone's spot. Imperial Plaza, La Perle. ») ; le Tyrone's W-10 SMG porte son nom. Les joueurs lui donnent le nom de Ewing, absent du texte du jeu"}),
  ("Rob the car salesman", None), ("Rocky Chavez", None),
  ("Rosella Gallo", {
    "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),
@@ -325,7 +337,10 @@ MODELS = [
    "nl": "Een nieuwe begeleidster (\"Stefanie Gates. Transferred over from county.\"); ze begroet haar cliënt met \"I'm Stefanie. Do you know why you're here?\"",
    "fr": "Une nouvelle conseillère (« Stefanie Gates. Transferred over from county. ») ; elle accueille sa cliente par « I'm Stefanie. Do you know why you're here? »"}), ("Tyrone Russo", {
    "en": "Shares the Russo name with the president", "nl": "Deelt de naam Russo met de president", "fr": "Porte le nom Russo, comme le président"}),
- ("Valentina", None), ("Vicki", None), ("Viper", None), ("Wyman", None), ("Yago Jimenez", None), ("Yasmani Cabrera", {
+ ("Valentina", None), ("Vicki", None), ("Viper", None), ("Wyman", None), ("Yago Jimenez", {
+   "en": "A car man whom Jason and Lucia help with modifications (\"Car's looking good, Yago.\"); the game's text calls him Yago",
+   "nl": "Een automan die Jason en Lucia helpen met aanpassingen (\"Car's looking good, Yago.\"); de tekst van de game noemt hem Yago",
+   "fr": "Un passionné d'autos que Jason et Lucia aident à modifier sa voiture (« Car's looking good, Yago. ») ; le texte du jeu l'appelle Yago"}), ("Yasmani Cabrera", {
    "en": "Shop owner with CCTV screens in his office; players tie him to the circle (LEAD)", "nl": "Winkeleigenaar met camerabeelden in zijn kantoor; spelers koppelen hem aan de kring (LEAD)", "fr": "Commerçant aux écrans de vidéosurveillance dans son bureau ; des joueurs le relient au cercle (LEAD)"}),
  ("Yvonne", {
    "en": "Leader of the Dodos Rising eco activists, whom players call Mother Dodo; the Dodos send Jason or Lucia to her (\"Yvonne is really counting on us, Chosen-Baby-Dodo-Lucia\")",
@@ -372,6 +387,10 @@ LIB_WHAT = {
  "papa audacity": {"en": "A masked man in a racing suit who hands out jobs; the police do not know who he is, and the \"grindset bros\" follow him (the game's text)",
                    "nl": "Een gemaskerde man in racepak die klussen uitdeelt; de politie weet niet wie hij is, en de \"grindset bros\" volgen hem (tekst van de game)",
                    "fr": "Un homme masqué en combinaison de course qui confie des missions ; la police ignore qui il est, et les « grindset bros » le suivent (texte du jeu)"},
+ "wyman": {
+   "en": "Runs Wyman's World Auto Salvage and the Thrillbilly Mud Club; Jason and Lucia meet him working on his car (\"Met a guy out there, workin' on his car. Wyman.\")",
+   "nl": "Runt Wyman's World Auto Salvage en de Thrillbilly Mud Club; Jason en Lucia ontmoeten hem terwijl hij aan zijn auto sleutelt (\"Met a guy out there, workin' on his car. Wyman.\")",
+   "fr": "Tient Wyman's World Auto Salvage et le Thrillbilly Mud Club ; Jason et Lucia le rencontrent en train de bricoler sa voiture (« Met a guy out there, workin' on his car. Wyman. »)"},
  "rosebud": {"en": "One of the Dodos Rising eco activists (players call her Dodo Rosebud)",
              "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen haar Dodo Rosebud)",
              "fr": "L'une des militantes écologistes de Dodos Rising (les joueurs l'appellent Dodo Rosebud)"},

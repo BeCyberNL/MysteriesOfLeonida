@@ -308,10 +308,12 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Sweat Juicy | Side-quest character | — |
 | The Tallaloko party guests (BU, DJ BD, DJ SJ, KB, SK, SR) | Known only by initials; DJ BD may be the DJ B Jamz players found at a Tallaloko house | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Todd | Story or world character | — |
-| Tomás | Family, friend or neighbour | — |
+| Tomás Caminos | Lucia's little boy ("Got a kid. Tomás, is it?"; "it's our little boy's name"); players give his full name as Tomás Caminos | — |
+| Tootsie | A pet cow with her own social account (#QueenTootsie #KawaiiCow); someone says goodbye to her ("Guess this is goodbye, Tootsie.") | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Tracy | On a collectible card | — |
 | Trevor | From earlier GTA games | — |
 | Tyler | One of the Dodos Rising eco activists (players call him Dodo Tyler); Lucia meets him ("You must be Tyler") | — |
+| Tyrone Ewing | A contact who buys what Jason and Lucia bring him ("Tyrone's spot. Imperial Plaza, La Perle."); Tyrone's W-10 SMG is named after him. Players give his surname as Ewing, which is not in the game's text | — |
 | Tyrone Russo | Shares the Russo name with the president | — |
 | UFO | Easter egg or cameo | — |
 | Valentina | From earlier GTA games | [Cal's file is the circle's archive](../../theories/cals-file-is-the-circles-archive.md) |
@@ -324,8 +326,8 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Wendy | Side-quest character | — |
 | Wilson | Story or world character | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Wokester | Easter egg or cameo | — |
-| Wyman | Random encounter | — |
-| Yago Jimenez | Story or world character | — |
+| Wyman | Runs Wyman's World Auto Salvage and the Thrillbilly Mud Club; Jason and Lucia meet him working on his car ("Met a guy out there, workin' on his car. Wyman.") | — |
+| Yago Jimenez | A car man whom Jason and Lucia help with modifications ("Car's looking good, Yago."); the game's text calls him Yago | — |
 | Yasmani Cabrera | Shop owner with CCTV screens in his office; players tie him to the circle (LEAD) | — |
 | Yolanda | Story or world character | — |
 | Yvonne | Leader of the Dodos Rising eco activists, whom players call Mother Dodo; the Dodos send Jason or Lucia to her ("Yvonne is really counting on us, Chosen-Baby-Dodo-Lucia") | — |
