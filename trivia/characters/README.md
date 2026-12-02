@@ -267,6 +267,8 @@ Everyone else the game's files name, with what little is known so far. Most have
 | PlanetLeonidaMan | Online or phone contact | — |
 | Pooch | A named character in the game's files | — |
 | Pretender | Enemy or boss | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
+| Rafa de León Navarro | A boy whom Jason and Lucia rescue ("Remember Rafa? The kid we're supposed to save?"); players give his full name as Rafa de León Navarro | — |
+| Raina Koleva | In Kordell's crew ("The black guy, that's Kordell. The woman is Raina Koleva"); the crew says she only cares about herself | — |
 | Randy | Contact, fence or trader | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Raph | Family, friend or neighbour | — |
 | Ratface | Easter egg or cameo | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |

@@ -285,7 +285,15 @@ MODELS = [
    "en": "Owner of Phil's Ammu-Nation (\"We got more guns than the law allows!\", its Snapmatic); a Phil Jr. is mentioned too",
    "nl": "Eigenaar van Phil's Ammu-Nation (\"We got more guns than the law allows!\", op Snapmatic); er wordt ook een Phil Jr. genoemd",
    "fr": "Propriétaire de Phil's Ammu-Nation (« We got more guns than the law allows! », sur Snapmatic) ; un Phil Jr. est aussi mentionné"}),
- ("Pooch", None), ("Rob the car salesman", None), ("Rocky Chavez", None),
+ ("Pooch", None), ("Rafa de León Navarro", {
+   "en": "A boy whom Jason and Lucia rescue (\"Remember Rafa? The kid we're supposed to save?\"); players give his full name as Rafa de León Navarro",
+   "nl": "Een jongen die Jason en Lucia redden (\"Remember Rafa? The kid we're supposed to save?\"); spelers noemen zijn volledige naam Rafa de León Navarro",
+   "fr": "Un garçon que Jason et Lucia sauvent (« Remember Rafa? The kid we're supposed to save? ») ; les joueurs lui donnent le nom complet de Rafa de León Navarro"}),
+ ("Raina Koleva", {
+   "en": "In Kordell's crew (\"The black guy, that's Kordell. The woman is Raina Koleva\"); the crew says she only cares about herself",
+   "nl": "In de crew van Kordell (\"The black guy, that's Kordell. The woman is Raina Koleva\"); de crew zegt dat ze alleen aan zichzelf denkt",
+   "fr": "Dans l'équipe de Kordell (« The black guy, that's Kordell. The woman is Raina Koleva ») ; l'équipe dit qu'elle ne pense qu'à elle"}),
+ ("Rob the car salesman", None), ("Rocky Chavez", None),
  ("Rosella Gallo", {
    "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),
  ("Sandy", None), ("Shanese", None), ("Sparky", None), ("Stefanie", None), ("Tyrone Russo", {
