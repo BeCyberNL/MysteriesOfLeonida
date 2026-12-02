@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: No cutscene behind the film; Cellerica's CEO reveal ([file](mysteries/four-horsemen.md))
+
+No cutscene, mission or scene in the game's files belongs to the projector film: it is a finished video, stored apart with region-cut adult scenes. Looking for cutscenes outside the main story led to Cellerica, the wellness company the game itself calls a cult. Its storyline has a cutscene called the CEO reveal, where Lucia meets the real Cecilia Richardson, who has her own face, wardrobe and mansion, and whose objectives include "Take out Cecilia" (CONFIRMED). Its pyramid neighbour and the word "manifest" are the only ties to the horsemen (THEORY) ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: A correction: TAL is the club's talent ([file](mysteries/four-horsemen.md))
 
 The nine heads called TAL are not Tallaloko's: the game puts them in Boobie Ike's club missions, among his music crew. The character called Cerise sits in a club meeting with Boobie Ike too, so she is a music-scene character, not obviously the CEO of Sahara. The man on the table's likeness to the TAL head BM may be chance ([The Four Horsemen](mysteries/four-horsemen.md)).
