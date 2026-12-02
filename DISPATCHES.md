@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: Four more checks: the knife, the metal doors, the meteorite, the compass codes ([file](mysteries/four-horsemen.md))
+
+The game's text names the Tallaloko Knife but gives it no use, and no door is named for any of the four metals. Meteorites are collectibles sold to a buyer; no line sends one to Burg or the globe. Read round the monuments by compass instead of verse order, the pedestals give 4368 or 4863 in Manifest Canyon and 8547 or 8745 at the Rialto obelisk: codes to try at the Lake View safe or the farm keypad ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: The rabbit mask is in exactly six wardrobes ([file](mysteries/four-horsemen.md))
 
 The game's own wardrobes settle the masked guests: the rabbit mask is in exactly six, those of Andrew Node, Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds and Dante Fresh, whose wardrobe wears the head named Morris (CONFIRMED). Node's model is an old white man with round glasses and a fedora, like the film's old man in the straw hat (THEORY). A correction: the TAL head BM is Big Mike, a club owner who does appear in missions, and his head is a Black man's, so his likeness to the white man on the table is chance. Also checked: the Bobcat keypad is a stock prop, and *Endowed*'s yacht and painting are not in the game's data ([The Four Horsemen](mysteries/four-horsemen.md)).
