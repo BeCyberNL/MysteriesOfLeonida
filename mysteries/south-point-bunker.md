@@ -100,6 +100,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The two suns | The game has two suns made for the UFO story, and one of them is built as a nuclear sun. That fits a calm body and a deadly one behind the middle door; which door shows which could not be told from our checks | CONFIRMED (two suns) |
 | The planet room | The dream's planet room is built with eight planets and, apart from them, one alien planet, which fits the extra orb past the last planet. Which planet is which, and whether Pluto is among the eight, could not be read | CONFIRMED (eight planets and an alien one) |
 | The black sphere | Beside the planet models and the alien planet, the dream's orrery has a sphere of its own made black. Like the others it is placed by script, so where it hangs and why it takes no light could not be read | CONFIRMED (a black sphere in the orrery) |
+| The monitor | The game's own video for the bunker is a patient monitor: oxygen 95 to 97 percent, a pulse of 70 to 74, breathing 18, blood pressure 120 over 80, and a body temperature of 34 to 36 °F, close to freezing. Whatever lies there is alive and very cold | CONFIRMED (the readings) |
 | The keypad code | None of `2134`, `2314`, `2341` or `2143` appears in the game's readable text, so the text cannot settle which is right. That fits a code the game makes up per save | NOT CONFIRMED |
 
 ## Confirmations

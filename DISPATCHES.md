@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: Cecilia Richardson is a face filter ([file](mysteries/four-horsemen.md))
+
+We read the game's own story videos. One shows Cecilia Richardson's vlog in editing software: the CEO's face glitches into a different woman in front of a green screen, so the Cecilia of the videos is a filter and the "real" Cecilia of the CEO reveal is the woman behind it (CONFIRMED). In Gallo's penthouse storyline a news clip has Senator Camila Fuentes drop her support for a key bill, the payoff of the hard drive (THEORY). Dr. Merle's clone chamber sits at the county sewer department, and the South Point bunker's monitor shows something alive at 34 to 36 °F ([The Four Horsemen](mysteries/four-horsemen.md), [South Point Airfield Alien Bunker](mysteries/south-point-bunker.md)).
+
 ## 2026-12-02: Four more checks: the knife, the metal doors, the meteorite, the compass codes ([file](mysteries/four-horsemen.md))
 
 The game's text names the Tallaloko Knife but gives it no use, and no door is named for any of the four metals. Meteorites are collectibles sold to a buyer; no line sends one to Burg or the globe. Read round the monuments by compass instead of verse order, the pedestals give 4368 or 4863 in Manifest Canyon and 8547 or 8745 at the Rialto obelisk: codes to try at the Lake View safe or the farm keypad ([The Four Horsemen](mysteries/four-horsemen.md)).
