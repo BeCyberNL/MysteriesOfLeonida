@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: Cal on the yacht? ([file](mysteries/four-horsemen.md))
+
+In the projector film's yacht shot, the man in the red patterned shirt and aviators is not Giorgio Gallo but someone we had not named. Cal Hampton's wardrobe in the game has aviators and three short-sleeved Cuban shirts, and Cal's face is as round as his (CONFIRMED, the wardrobe; LEAD, that it is Cal). If so, the friend who tells Jason that the rich are recruited on yachts was on the circle's yacht himself ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: Every named character ([file](trivia/characters/README.md))
 
 The [character index](trivia/characters/README.md) now also lists everyone else the game's files name, about 220 characters, with what little is known so far and where this notebook mentions them. A few stand out: Rosella Gallo, Tyrone Russo and Lorena Caminos share a name with the story's families, Kent Paul shares his with the man from GTA: Vice City, and six Tallaloko party guests are known only by initials.
