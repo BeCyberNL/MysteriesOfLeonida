@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-03: What the hard drive holds ([file](mysteries/four-horsemen.md))
+
+The game's own videos show the hard drive on Giorgio Gallo's computer, under his gold GG monogram: nine folders, a Data.Doc file and a transfer of 7,476 files. No film is named among them, so whether the projector film is on the drive stays open ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: A correction: Gallo's rabbit mask is likely, not certain ([file](mysteries/four-horsemen.md))
 
 Whose a wardrobe is, the game's files say outright only when the head inside is named; otherwise we place it by the files' order. Around the wardrobe we gave to Giorgio Gallo that order is visibly shifted, so the rabbit mask in it is likely his, not certain (LEAD). Camila Fuentes, Donatello Lambrini and Gil Reynolds stay certain, and Andrew Node and the Morris head hold up ([The Four Horsemen](mysteries/four-horsemen.md)).

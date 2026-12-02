@@ -1,6 +1,6 @@
 # The Four Horsemen
 
-> **LA-04-H** · Status: **Partly solved** · Opened 2026-11-24 · Updated 2026-12-02 · [Case file on the map](https://theleonidasecrets.com/#file=four-horsemen)
+> **LA-04-H** · Status: **Partly solved** · Opened 2026-11-24 · Updated 2026-12-03 · [Case file on the map](https://theleonidasecrets.com/#file=four-horsemen)
 
 Four horses in four metals stand on a monument above Manifest Canyon. A riddle names their colours. Each line points to a place, each place hides a glyph, and the glyphs open a door at Lake Tallaloko.
 
@@ -296,7 +296,7 @@ Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../
 
 - Who is the man on the table?
 - Who ate the meal at Evergreen, and was it him?
-- Is the film among the files on the hard drive? The part that is decrypted holds other footage, and the rest stays locked (LEAD, 2026-11-30).
+- Is the film among the files on the hard drive? The part that is decrypted holds other footage, and the rest stays locked (LEAD, 2026-11-30). The game's own screens show the drive's folders and a transfer of 7,476 files, but no film by name (World checks).
 - What does the sign on the cabin wall say, and why does it show only there?
 - What does the narrow, empty fifth part of the fountain mean? Measured: it spans 57 degrees against 76 for the others and is centred on 23 degrees, north-north-east of the fountain. Inside its wedge lie only a mud-angel imprint, 440 m out, and the last step of the spy bunker chain, 760 m out, and neither lies on its centre line. So it points at nothing we can find (World checks, Leonida Anomalies Archive, 2026-11-27).
 - Does the constellation on Dalton Island, Shoal, ask you to stand somewhere?
@@ -370,6 +370,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | Where the meteorite goes | The game has four kinds of meteorite (Meteorite, Iron, Lunar and Martian) and an objective "Take Meteorite". Guides sell them at pawn shops or to Kenton Rees in Key Lento, and a buyer in the game has lines about them. No line sends a meteorite to Burg or to the globe | CONFIRMED (a collectible to sell) / NOT CONFIRMED (a link to Burg) |
 | The senator's news clip | A news clip the game plays in Giorgio Gallo's penthouse storyline, where the hard drive with dirt on a billionaire and a senator turns up, reads "Camila Fuentes changes tune": the senator withdraws her support for a key bill. The same storyline's screens show the drive's files under Gallo's gold monogram. Read together, the blackmail works | CONFIRMED (the clip, the monogram) / THEORY (that the drive turned her) |
 | Dr. Merle's chamber | Dr. Merle has a mission of his own. Its lines call a place "the actual site of the DNA recomposition", warn that he "has been replaced" by "a confirmed clone", and cry for the real Merle to break the cistern. Its screens belong to the Vice-Dale County Water and Sewer Department, and at that site the mission sinks a chamber of liquid with someone breathing inside. It starts at a bunker in the woods about a kilometre and a half north of the Tallaloko cabins. The NoFlushers' sewage-plant story is a mission in the game | CONFIRMED |
+| The hard drive's files | The game's own videos show the drive on Giorgio Gallo's computer, under a gold GG monogram: nine folders (Exports, Work Files, Tidy, Documents, HD, Music, Stuff, Users and Photos), a file called Data.Doc, and a transfer of 7,476 files. Cal's copy shows one file downloaded and opened, but not what it holds. No film is named, so whether the projector film is on the drive stays open | CONFIRMED (the screens) / UNKNOWN (the film) |
 | A keypad near the monument | A lone keypad on a farm building at the foot of the hill, about 300 m south of the monument. Untested with 6834 | LEAD |
 | The club's chat | Not in the game's readable text (drawn on screen or built by scripts); known from players' screenshots | LEAD |
 | Shoal as a chessboard | Shoal's 16 stars, read from the slab's model and snapped to an 8 by 8 board (the board fitted to the stars, all eight ways of turning and mirroring it tried), fill 15 squares. One way, and its mirror on the diagonal, puts stars on a4, d4, e8, g8 and h5: five of the six squares read from 7304, 6834 and 7548; only h3 is empty. Random star patterns treated the same way reach five about once in fifty tries (2 %); Shoal against random sets of six squares, also with five on the edge like these, about once in sixty (1.5 to 1.8 %). The fit holds when the board is moved or widened a little. Against it: the chess reading is one of several ways to split the numbers, and two targets were tried (the Danvers position fits no better than chance) | THEORY (a striking fit, not a proof) |
