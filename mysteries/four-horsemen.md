@@ -293,7 +293,7 @@ Places: The constellation ([map](https://theleonidasecrets.com/#r=place%3Ashoal)
 
 ## Open questions
 
-Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../theories/gallos-flamingos.md), [Gil Reynolds shot the film](../theories/gil-reynolds-shot-the-film.md), [Every billionaire is in the film](../theories/every-billionaire-is-in-the-film.md), [The glyphs are letters as much as digits](../theories/glyphs-are-letters.md), [The circle stays young on meteorite](../theories/meteorite-longevity.md), [SERA is ARES: the mystery points to Mars](../theories/sera-is-ares.md), [The man on the table is Zanda Burg's clone](../theories/the-clone-on-the-table.md), [6834 and 7548 open something nobody has found](../theories/the-pedestal-codes.md).
+Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../theories/gallos-flamingos.md), [Gil Reynolds shot the film](../theories/gil-reynolds-shot-the-film.md), [Every billionaire is in the film](../theories/every-billionaire-is-in-the-film.md), [The glyphs are letters as much as digits](../theories/glyphs-are-letters.md), [The circle stays young on meteorite](../theories/meteorite-longevity.md), [SERA is ARES: the mystery points to Mars](../theories/sera-is-ares.md), [The man on the table is Zanda Burg's clone](../theories/the-clone-on-the-table.md), [6834 and 7548 open something nobody has found](../theories/the-pedestal-codes.md), [The hunt follows the Book of Revelation](../theories/the-book-of-revelation.md).
 
 - Who is the man on the table?
 - Who ate the meal at Evergreen, and was it him?
