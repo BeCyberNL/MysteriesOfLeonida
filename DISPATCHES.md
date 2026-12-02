@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: The rabbit mask is in exactly six wardrobes ([file](mysteries/four-horsemen.md))
+
+The game's own wardrobes settle the masked guests: the rabbit mask is in exactly six, those of Andrew Node, Camila Fuentes, Giorgio Gallo, Donatello Lambrini, Gil Reynolds and Dante Fresh, whose wardrobe wears the head named Morris (CONFIRMED). Node's model is an old white man with round glasses and a fedora, like the film's old man in the straw hat (THEORY). A correction: the TAL head BM is Big Mike, a club owner who does appear in missions, and his head is a Black man's, so his likeness to the white man on the table is chance. Also checked: the Bobcat keypad is a stock prop, and *Endowed*'s yacht and painting are not in the game's data ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: No cutscene behind the film; Cellerica's CEO reveal ([file](mysteries/four-horsemen.md))
 
 No cutscene, mission or scene in the game's files belongs to the projector film: it is a finished video, stored apart with region-cut adult scenes. Looking for cutscenes outside the main story led to Cellerica, the wellness company the game itself calls a cult. Its storyline has a cutscene called the CEO reveal, where Lucia meets the real Cecilia Richardson, who has her own face, wardrobe and mansion, and whose objectives include "Take out Cecilia" (CONFIRMED). Its pyramid neighbour and the word "manifest" are the only ties to the horsemen (THEORY) ([The Four Horsemen](mysteries/four-horsemen.md)).

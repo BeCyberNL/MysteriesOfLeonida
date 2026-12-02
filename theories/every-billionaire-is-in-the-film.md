@@ -8,8 +8,8 @@ Every billionaire in Leonida appears in the ritual room's projector film, masked
 
 | Piece | Grade | Where |
 |---|---|---|
-| Andrew Node is "the tech billionaire" in the news, and he is one of the six masked guests | CONFIRMED (the title) / PARTLY CONFIRMED (the guest) | Game text; [The Four Horsemen](../mysteries/four-horsemen.md) |
-| Giorgio Gallo is the billionaire of the drive ("a billionaire and a senator"), keeps the REVELARE fresco the magazine *Endowed* gives to "an elusive Vice City-based billionaire", and is one of the six masked guests | CONFIRMED (the lines, the fresco) / PARTLY CONFIRMED (the guest) | Game text; World checks in The Four Horsemen |
+| Andrew Node is "the tech billionaire" in the news, and he is one of the six masked guests | CONFIRMED (the title; the guest: the rabbit mask is in his wardrobe) | Game text; [The Four Horsemen](../mysteries/four-horsemen.md) |
+| Giorgio Gallo is the billionaire of the drive ("a billionaire and a senator"), keeps the REVELARE fresco the magazine *Endowed* gives to "an elusive Vice City-based billionaire", and is one of the six masked guests | CONFIRMED (the lines, the fresco; the guest: the rabbit mask is in his wardrobe) | Game text; World checks in The Four Horsemen |
 | *Endowed* recommends Tallaloko as "the perfect place to plan world-changing events with like-minded creatives" | CONFIRMED | The magazine's own pages |
 | Three unmasked men at the pool, on the yacht and in the night selfie are not named yet | LEAD | The film's stills |
 | Sahara's CEO, Cherrise Ricco, pictured in *Endowed*, looks like the woman on the steps of the Tallaloko Clubhouse in the film, and perhaps like the woman lying face down on the rug in the ritual shot | THEORY | The notebook's maintainer, comparing the magazine page and the film (2026-12-02) |
