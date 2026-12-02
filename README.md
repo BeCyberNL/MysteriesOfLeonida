@@ -175,6 +175,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[A Quiet After (the Doomsday Mystery, explained)](https://www.youtube.com/watch?v=ShL9GNGlLXc)** (YouTube)
 - **[Mingo Atlas (Cal's file)](https://www.youtube.com/watch?v=nVoM3ugtysQ)** (YouTube)
 - **[WhizL (The Gliding Man, next step)](https://www.youtube.com/watch?v=y9t4rArsNUQ)** (YouTube)
+- **[Grand Theft Guides (Druthers State Bank)](https://www.youtube.com/watch?v=Oxf9Ul9NaVk)** (YouTube)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)
