@@ -34,7 +34,7 @@ Every character the fan library [gta6.house](https://gta6.house/library/characte
 | Bonnie and Clyde | Playable lead | LEAD | [gta6.house](https://gta6.house/library/characters/bonnie-and-clyde) |
 | Boobie Ike | Contact, fence or trader | LEAD | [gta6.house](https://gta6.house/library/characters/boobie-ike) |
 | Bret Vogel | Contact, fence or trader | CONFIRMED | [gta6.house](https://gta6.house/library/characters/bret) |
-| Brian Heder ([our page](../characters/brian-and-lori-heder.md)) | Crime or crew character | LEAD | [gta6.house](https://gta6.house/library/characters/brian-heder) |
+| Brian Heder ([our page](../characters/brian-heder.md)) | Crime or crew character | LEAD | [gta6.house](https://gta6.house/library/characters/brian-heder) |
 | Burim | Story or world character | CONFIRMED | [gta6.house](https://gta6.house/library/characters/burim) |
 | Burna | Story or world character | CONFIRMED | [gta6.house](https://gta6.house/library/characters/burna) |
 | Burned Man | Random encounter | LEAD | [gta6.house](https://gta6.house/library/characters/burned-man) |
@@ -161,7 +161,7 @@ Every character the fan library [gta6.house](https://gta6.house/library/characte
 | Linda | Story or world character | CONFIRMED | [gta6.house](https://gta6.house/library/characters/linda) |
 | Little Sam | Easter egg or cameo | CONFIRMED | [gta6.house](https://gta6.house/library/characters/sam) |
 | Lola Del Rio | From earlier GTA games | LEAD | [gta6.house](https://gta6.house/library/characters/lola-del-rio) |
-| Lori Heder ([our page](../characters/brian-and-lori-heder.md)) | Family, friend or neighbour | LEAD | [gta6.house](https://gta6.house/library/characters/lori) |
+| Lori Heder ([our page](../characters/lori-heder.md)) | Family, friend or neighbour | LEAD | [gta6.house](https://gta6.house/library/characters/lori) |
 | Lucia Caminos ([our page](../characters/lucia-caminos.md)) | Playable lead | CONFIRMED | [gta6.house](https://gta6.house/library/characters/lucia-caminos) |
 | Lucky | On a collectible card | CONFIRMED | [gta6.house](https://gta6.house/library/characters/lucky) |
 | M.R.I. | In books, comics, TV or games | LEAD | [gta6.house](https://gta6.house/library/characters/m-r-i) |

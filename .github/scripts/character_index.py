@@ -98,10 +98,14 @@ C = [
   "en": ("Jason's army buddy near Mount Kalaga", "Holds the animal-sacrifice permit; lives by Lake Tallaloko"),
   "nl": ("Legermaat van Jason bij Mount Kalaga", "Heeft de vergunning voor dierenoffers; woont bij Lake Tallaloko"),
   "fr": ("Camarade d'armée de Jason près du Mount Kalaga", "Détient le permis pour les sacrifices d'animaux ; vit près de Lake Tallaloko")}),
- (1, "Brian and Lori Heder", "brian-and-lori-heder.md", r"\bHeder\b|\bBrian\b", {
-  "en": ("Keys boatyard bosses", "Jason's first employers"),
-  "nl": ("Bazen van de scheepswerf in de Keys", "De eerste werkgevers van Jason"),
-  "fr": ("Patrons du chantier naval des Keys", "Les premiers employeurs de Jason")}),
+ (1, "Brian Heder", "brian-heder.md", r"\bBrian\b", {
+  "en": ("Keys boatyard boss and drug runner", "Jason's boss and one of his first employers; with Lori"),
+  "nl": ("Baas van de werf in de Keys en drugssmokkelaar", "De baas van Jason en een van zijn eerste werkgevers; met Lori"),
+  "fr": ("Patron du chantier naval des Keys et trafiquant", "Le patron de Jason et l'un de ses premiers employeurs ; avec Lori")}),
+ (1, "Lori Heder", "lori-heder.md", r"\bLori\b", {
+  "en": ("Works at the Keys boatyard", "Brian Heder's partner at the boat yard"),
+  "nl": ("Werkt op de werf in de Keys", "De partner van Brian Heder op de werf"),
+  "fr": ("Travaille au chantier naval des Keys", "La partenaire de Brian Heder au chantier naval")}),
  (2, "Rita the Psychic", "rita-the-psychic.md", r"\bRita\b", {
   "en": ("Tarot reader in Grayson", "Comments on your missions; beside the realtor's office of the seal"),
   "nl": ("Tarotlezer in Grayson", "Geeft commentaar op je missies; naast het makelaarskantoor van het zegel"),
@@ -249,6 +253,10 @@ MODELS = [
    "en": "Tommy Vercetti's partner in GTA: Vice City; no appearance or mention in GTA VI is known yet",
    "nl": "De partner van Tommy Vercetti in GTA: Vice City; een verschijning of vermelding in GTA VI is nog niet bekend",
    "fr": "Le partenaire de Tommy Vercetti dans GTA: Vice City ; aucune apparition ni mention dans GTA VI n'est encore connue"}),
+ ("Macca", {
+   "en": "Macca the Gator: a pink alligator mascot in sunglasses, on merchandise; players report small Macca figures hidden around the map",
+   "nl": "Macca the Gator: een roze alligatormascotte met zonnebril, op merchandise; spelers melden kleine Macca-beeldjes verstopt op de kaart",
+   "fr": "Macca the Gator : une mascotte d'alligator rose à lunettes de soleil, sur des produits dérivés ; des joueurs signalent de petites figurines de Macca cachées sur la carte"}),
  ("LaVaughn", None), ("Levi", None), ("Lorena Caminos", {
    "en": "Shares the Caminos name with Lucia", "nl": "Deelt de naam Caminos met Lucia", "fr": "Porte le nom Caminos, comme Lucia"}),
  ("Lucia's father", {
@@ -295,6 +303,9 @@ LIB_WHAT = {
  "kat": {"en": "Katerina Rosselli, Mattia's girlfriend, who was in prison with Lucia (\"Name's... Kat. Katerina Rosseli\")",
          "nl": "Katerina Rosselli, de vriendin van Mattia, die met Lucia in de gevangenis zat (\"Name's... Kat. Katerina Rosseli\")",
          "fr": "Katerina Rosselli, la petite amie de Mattia, qui était en prison avec Lucia (« Name's... Kat. Katerina Rosseli »)"},
+ "linda": {"en": "Linda Sykes (\"Sykes. Linda Sykes. S-Y-K-E-S\", the game's text)",
+           "nl": "Linda Sykes (\"Sykes. Linda Sykes. S-Y-K-E-S\", tekst van de game)",
+           "fr": "Linda Sykes (« Sykes. Linda Sykes. S-Y-K-E-S », texte du jeu)"},
  "rosebud": {"en": "One of the Dodos Rising eco activists (players call her Dodo Rosebud)",
              "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen haar Dodo Rosebud)",
              "fr": "L'une des militantes écologistes de Dodos Rising (les joueurs l'appellent Dodo Rosebud)"},

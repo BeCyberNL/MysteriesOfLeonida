@@ -6,7 +6,8 @@ Individual reference files for protagonists, supporting cast, elites and mystery
 |---|---|---|
 | Lucia Caminos | Protagonist | [lucia-caminos.md](lucia-caminos.md) |
 | Jason Duval | Protagonist | [jason-duval.md](jason-duval.md) |
-| Brian & Lori Heder | Keys boat-yard bosses | [brian-and-lori-heder.md](brian-and-lori-heder.md) |
+| Brian Heder | Keys boat-yard boss | [brian-heder.md](brian-heder.md) |
+| Lori Heder | Works at the boat yard with Brian | [lori-heder.md](lori-heder.md) |
 | Cal Hampton | Keys associate / SERA dialogue | [cal-hampton.md](cal-hampton.md) |
 | Camila Fuentes | State Senator / Evergreen film | [camila-fuentes.md](camila-fuentes.md) |
 | Giorgio Gallo | Bilgeco CEO / Tequesta tower | [giorgio-gallo.md](giorgio-gallo.md) |
@@ -55,12 +56,13 @@ Everyone who matters to the mysteries, how they tie to each other, and every fil
 
 | Character | Who | Ties | Mentioned in |
 |---|---|---|---|
-| [Jason Duval](jason-duval.md) | Protagonist | "JD" on the Tallaloko Knife; a body place in the Frampton bunker; Bret's army buddy | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Is Mandy a serial killer?](../../mysteries/mandy.md), [The Frampton Island Bunker & Buried Bunkers](../../mysteries/frampton-bunker.md), [Do the threads connect?](../../mysteries/threads.md), [Six hidden secrets: four found, two to go](../../mysteries/unfound-secrets.md), [Cal's file is the circle's archive](../../theories/cals-file-is-the-circles-archive.md), [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md), and 20 more |
+| [Jason Duval](jason-duval.md) | Protagonist | "JD" on the Tallaloko Knife; a body place in the Frampton bunker; Bret's army buddy | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Is Mandy a serial killer?](../../mysteries/mandy.md), [The Frampton Island Bunker & Buried Bunkers](../../mysteries/frampton-bunker.md), [Do the threads connect?](../../mysteries/threads.md), [Six hidden secrets: four found, two to go](../../mysteries/unfound-secrets.md), [Cal's file is the circle's archive](../../theories/cals-file-is-the-circles-archive.md), [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md), and 21 more |
 | [Lucia Caminos](lucia-caminos.md) | Protagonist | Photographs the Otaria's log for Cal; a body place in the Frampton bunker | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Do the threads connect?](../../mysteries/threads.md), [Is Mandy a serial killer?](../../mysteries/mandy.md), [Six hidden secrets: four found, two to go](../../mysteries/unfound-secrets.md), [Cal's file is the circle's archive](../../theories/cals-file-is-the-circles-archive.md), [St. Lucia Lighthouse & The Ghost Ship](../../mysteries/ghost-ship.md), [The Frampton Island Bunker & Buried Bunkers](../../mysteries/frampton-bunker.md), and 25 more |
 | [Cal Hampton](cal-hampton.md) | Jason's conspiracy-minded friend | Asks for yacht logs; opens the hard drive at the end; talks of SERA's citizens | [Cal's file is the circle's archive](../../theories/cals-file-is-the-circles-archive.md), [Do the threads connect?](../../mysteries/threads.md), [The Four Horsemen](../../mysteries/four-horsemen.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [SERA](../../mysteries/sera.md), [Theories](../../theories/README.md), [Donatello Lambrini](../../trivia/characters/donatello-lambrini.md), [Raul Bautista](../../trivia/characters/raul-bautista.md), and 2 more |
 | [Raul Bautista](raul-bautista.md) | Heist planner on a houseboat | Says Mattia worked for Gallo; his houseboat is the Otaria's twin | [The Four Horsemen](../../mysteries/four-horsemen.md), [Do the threads connect?](../../mysteries/threads.md), [Cal's file is the circle's archive](../../theories/cals-file-is-the-circles-archive.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Mattia Tauro](../../trivia/characters/mattia-tauro.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | [Bret Vogel](bret-vogel.md) | Jason's army buddy near Mount Kalaga | Holds the animal-sacrifice permit; lives by Lake Tallaloko | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
-| [Brian and Lori Heder](brian-and-lori-heder.md) | Keys boatyard bosses | Jason's first employers | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Is Mandy a serial killer?](../../mysteries/mandy.md), [Cal's file is the circle's archive](../../theories/cals-file-is-the-circles-archive.md), [Cal Hampton](../../trivia/characters/cal-hampton.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md), [The Mysteries](../../mysteries/INDEX.md), [Mariana County & Grassrivers](../../trivia/places/mariana-county.md) |
+| [Brian Heder](brian-heder.md) | Keys boatyard boss and drug runner | Jason's boss and one of his first employers; with Lori | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Lori Heder](../../trivia/characters/lori-heder.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Is Mandy a serial killer?](../../mysteries/mandy.md), [Cal's file is the circle's archive](../../theories/cals-file-is-the-circles-archive.md), [The Mysteries](../../mysteries/INDEX.md), [Cal Hampton](../../trivia/characters/cal-hampton.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md), and 1 more |
+| [Lori Heder](lori-heder.md) | Works at the Keys boatyard | Brian Heder's partner at the boat yard | [Brian Heder](../../trivia/characters/brian-heder.md) |
 
 ### Seers, believers and witnesses
 
@@ -221,11 +223,12 @@ Everyone else the game's files name, with what little is known so far. Most have
 | LaVaughn | A named character in the game's files | — |
 | Levi | A named character in the game's files | — |
 | Lex | Story or world character | — |
-| Linda | Story or world character | — |
+| Linda | Linda Sykes ("Sykes. Linda Sykes. S-Y-K-E-S", the game's text) | — |
 | Little Sam | Easter egg or cameo | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
 | Lorena Caminos | Shares the Caminos name with Lucia | — |
 | Lucia's father | Lucia's father | — |
 | Lucky | On a collectible card | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
+| Macca | Macca the Gator: a pink alligator mascot in sunglasses, on merchandise; players report small Macca figures hidden around the map | — |
 | Maleek Rivers | Story or world character | — |
 | Mam Matthews | A named character in the game's files | — |
 | Mandy | Family, friend or neighbour | [Is Mandy a serial killer?](../../mysteries/mandy.md), [The Mysteries](../../mysteries/INDEX.md), [Do the threads connect?](../../mysteries/threads.md), and 2 more |
