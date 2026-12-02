@@ -168,5 +168,93 @@ for g, gname in enumerate(T["groups"]):
         label = f"[{name}]({page})" if page and own.exists() else name   # names stay as the game spells them
         out.append(f"| {label} | {who} | {ties} | {', '.join(links) or T['none']} |")
     out.append("")
+# ------------------------------------------------------------------ other named characters
+# Every other character the game's files name: the library list's confirmed rows (its own "What" column, in the
+# page's language) and the named character models that list does not have. Groups and gangs are left out.
+O = {
+ "en": dict(head="Other named characters", intro="Everyone else the game's files name, with what little is known so far. Most have no part in a mystery yet; when one turns up in a file of this notebook, the last column shows it.",
+            cols=("Character", "What we know", "Mentioned in"), model="A named character in the game's files"),
+ "nl": dict(head="Andere personages met een naam", intro="Iedereen die de bestanden van de game verder bij naam noemen, met het weinige dat tot nu toe bekend is. De meesten spelen nog geen rol in een mysterie; duikt er een op in een bestand van dit notitieboek, dan toont de laatste kolom dat.",
+            cols=("Personage", "Wat we weten", "Genoemd in"), model="Een personage met een naam in de bestanden van de game"),
+ "fr": dict(head="Autres personnages nommés", intro="Tous les autres personnages que nomment les fichiers du jeu, avec le peu que l'on sait pour l'instant. La plupart n'ont encore aucun rôle dans un mystère ; quand l'un d'eux apparaît dans un fichier de ce carnet, la dernière colonne l'indique.",
+            cols=("Personnage", "Ce que l'on sait", "Mentionné dans"), model="Un personnage nommé dans les fichiers du jeu"),
+}[LANG]
+GROUP_WORDS = ("Gang or group", "Bende of groep", "Gang ou groupe")
+
+# Named character models the library list lacks: (name, {lang: what} or None for the plain line)
+MODELS = [
+ ("Ali", None), ("Annabelle", None), ("Artim", None), ("Bailey", None), ("Benedict Halifax", None), ("Bledar", None),
+ ("Boobie Ike", None), ("Briana", None), ("Bush", None), ("Castro", None), ("Cerise", None), ("César Navarro", None),
+ ("Chester", None), ("Danny", None), ("Darianna", None), ("DJ Tipdollaz", None), ("Dook", None), ("Doug", None),
+ ("Dr. Ray D'Angelo", None), ("Dylan Mac", None), ("Emelda", None), ("Erjon", None), ("Fabi", {
+   "en": "Kat's friend at Mattia's yacht party", "nl": "Vriendin van Kat op het jachtfeest van Mattia", "fr": "Amie de Kat à la fête de Mattia sur le yacht"}),
+ ("Fabien Larouche", None), ("Gustavo Herrera", None), ("Iris", None), ("Isabella", None), ("Jada Watts", None), ("Jasir", None),
+ ("Jaylah", None), ("Justin Tipman", None), ("Kai", None), ("Kent Paul", {
+   "en": "Shares his name with Kent Paul of GTA: Vice City", "nl": "Deelt zijn naam met Kent Paul uit GTA: Vice City", "fr": "Porte le nom de Kent Paul de GTA: Vice City"}),
+ ("Kenton Rees", {
+   "en": "Buyer of the Belpoint meteorite", "nl": "Koper van de meteoriet van Belpoint", "fr": "Acheteur de la météorite de Belpoint"}),
+ ("LaVaughn", None), ("Levi", None), ("Lorena Caminos", {
+   "en": "Shares the Caminos name with Lucia", "nl": "Deelt de naam Caminos met Lucia", "fr": "Porte le nom Caminos, comme Lucia"}),
+ ("Lucia's father", {
+   "en": "Lucia's father", "nl": "De vader van Lucia", "fr": "Le père de Lucia"}),
+ ("Mam Matthews", None), ("Manuel", None), ("Marco", None), ("Mario the Dancer", None), ("Marv Carpenter", None),
+ ("Mendez", None), ("Mona Lisa", None), ("Nasty Dimez (Baelux and Roxy Rashad)", None), ("Omar Dawoud", None),
+ ("Pete Galecki", None), ("Petra Navarro", None), ("Pooch", None), ("Rob the car salesman", None), ("Rocky Chavez", None),
+ ("Rosella Gallo", {
+   "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),
+ ("Sandy", None), ("Shanese", None), ("Sparky", None), ("Stefanie", None), ("Tyrone Russo", {
+   "en": "Shares the Russo name with the president", "nl": "Deelt de naam Russo met de president", "fr": "Porte le nom Russo, comme le président"}),
+ ("Valentina", None), ("Vicki", None), ("Viper", None), ("Wyman", None), ("Yago Jimenez", None), ("Yasmani Cabrera", {
+   "en": "Shop owner with CCTV screens in his office; players tie him to the circle (LEAD)", "nl": "Winkeleigenaar met camerabeelden in zijn kantoor; spelers koppelen hem aan de kring (LEAD)", "fr": "Commerçant aux écrans de vidéosurveillance dans son bureau ; des joueurs le relient au cercle (LEAD)"}),
+ ("Yolanda", None), ("Zach", None), ("Zeek", None),
+ ("The Cellerica girls (Cassie, Jenna, Lauren, Megan, Natalie)", {
+   "en": "Five characters named after Cellerica in the files", "nl": "Vijf personages die in de bestanden naar Cellerica zijn genoemd", "fr": "Cinq personnages nommés d'après Cellerica dans les fichiers"}),
+ ("The Tallaloko party guests (BU, DJ BD, DJ SJ, KB, SK, SR)", {
+   "en": "Known only by initials; DJ BD may be the DJ B Jamz players found at a Tallaloko house", "nl": "Alleen bekend bij initialen; DJ BD is mogelijk de DJ B Jamz die spelers vonden bij een huis in Tallaloko", "fr": "Connus seulement par leurs initiales ; DJ BD est peut-être le DJ B Jamz que des joueurs ont trouvé dans une maison de Tallaloko"}),
+ ("DJ SJ's manager", None), ("Donatello Lambrini's assistant", None), ("The hitman", None), ("The hotel widow", None),
+ ("The statewide attorney", None), ("The Mr. Mangrove hunter", None), ("Pisswasser Nein", None), ("Vypertec", None),
+]
+
+lib = (BASE / "trivia/library/characters.md").read_text(encoding="utf-8").splitlines()
+main_names = {n.lower() for _, n, _, _, _ in C}
+skip = {"andrew node", "dr. merle", "martha & lyle", "frank", "godfrey", "max manhours bro", "alvan west", "mr. mangrove",
+        "bret vogel", "mattia", "camila fuentes", "giorgio gallo", "jason duval", "lucia caminos", "cal hampton", "rita", "scarlet",
+        "donatello lambrini", "nancy", "andrew"}
+others = []
+for line in lib:
+    cells = [x.strip() for x in line.strip().strip("|").split("|")]
+    if len(cells) < 3 or not cells[2].startswith("CONFIRMED") or cells[1] in GROUP_WORDS:
+        continue
+    name = re.sub(r"\s*\(\[[^]]*\]\([^)]*\)\)", "", cells[0]).strip()
+    if name.lower() in main_names or name.lower() in skip:
+        continue
+    others.append((name, cells[1]))
+by_name = {n.lower(): i for i, (n, _) in enumerate(others)}
+for name, what in MODELS:
+    first = name.split()[0].lower()
+    if name.lower() in by_name:
+        continue
+    if first in by_name and " " in name and not name.startswith("The "):   # the library's "Kenton" is the model's Kenton Rees
+        i = by_name[first]
+        others[i] = (name, (what or {}).get(LANG) or others[i][1])
+        continue
+    others.append((name, (what or {}).get(LANG) or O["model"]))
+MATCH = {"The Cellerica girls (Cassie, Jenna, Lauren, Megan, Natalie)": "Cellerica", "The Tallaloko party guests (BU, DJ BD, DJ SJ, KB, SK, SR)": "DJ B Jamz"}
+others.sort(key=lambda t: re.sub(r"^(the|de|le|la|les)\s+", "", t[0].lower()))
+
+out += [f"## {O['head']}", "", O["intro"], "", "| " + " | ".join(O["cols"]) + " |", "|---|---|---|"]
+for name, what in others:
+    core = MATCH.get(name) or re.sub(r"^(The|De|Le|La)\s+", "", re.sub(r"\s*\(.*\)$", "", name))
+    rx = re.compile(r"\b" + re.escape(core) + r"\b") if len(core) > 3 else None
+    hits = sorted(((len(rx.findall(text[p])), p) for p in files if rx and rx.search(text[p])), key=lambda t: (-t[0], str(t[1]))) if rx else []
+    links = []
+    for _, fp in hits[:3]:
+        rel = fp.relative_to(ROOT)
+        shown = BASE / rel if (BASE / rel).exists() else fp
+        links.append(f"[{title_of(shown)}]({Path('../..', rel).as_posix()})")
+    if len(hits) > 3:
+        links.append(T["more"].format(n=len(hits) - 3))
+    out.append(f"| {name} | {what} | {', '.join(links) or T['none']} |")
+out.append("")
 OUT.write_text("\n".join(out), encoding="utf-8")
 print(OUT, sum(1 for c in C), "characters")

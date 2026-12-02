@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: Every named character ([file](trivia/characters/INDEX.md))
+
+The [character index](trivia/characters/INDEX.md) now also lists everyone else the game's files name, about 220 characters, with what little is known so far and where this notebook mentions them. A few stand out: Rosella Gallo, Tyrone Russo and Lorena Caminos share a name with the story's families, Kent Paul shares his with the man from GTA: Vice City, and six Tallaloko party guests are known only by initials.
+
 ## 2026-12-02: A character index ([file](trivia/characters/INDEX.md))
 
 On Ivy's suggestion the notebook has a [character index](trivia/characters/INDEX.md): everyone who matters to the mysteries, how they tie to each other, and every file that mentions them, rebuilt from the files at each write-up. Nine new profile pages join it: Dante Fresh, Donatello Lambrini, Gil Reynolds, Dr. Merle, Bret Vogel, Mattia Tauro, Raul Bautista, Scarlet Sun and Andrew the Hollow Earther.
