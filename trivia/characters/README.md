@@ -131,8 +131,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Cisco | Story or world character | — |
 | Cleo | On a collectible card | — |
 | Cool Dog | Animal | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
-| Counselor Gates | Contact, fence or trader | — |
-| Cyrus | On a collectible card | — |
+| Cyrus | A dancer on a Delights Dancers collectible card (Ladies Night: The Silk Diaries) | — |
 | César Navarro | Animal | — |
 | D-Man | A man in a naval aviator's uniform whom a mission says to handle ("Deal with D-Man") | — |
 | Daisy | On a collectible card | — |
@@ -302,7 +301,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Spirit | A crew member who takes the getaway car to draw the police away ("Spirit's gonna take your ride and keep the pigs on his tail so we can get away") | — |
 | Stacey | Random encounter | — |
 | The statewide attorney | A named character in the game's files | — |
-| Stefanie Gates | A new counselor ("Stefanie Gates. Transferred over from county."); she greets her client with "I'm Stefanie. Do you know why you're here?" | — |
+| Stefanie Gates | Counselor Gates, a new counselor ("Stefanie Gates. Transferred over from county."); she greets her client with "I'm Stefanie. Do you know why you're here?" | — |
 | Steve | Story or world character | — |
 | Steve the Serpent | Family, friend or neighbour | — |
 | Sweat Juicy | Side-quest character | — |

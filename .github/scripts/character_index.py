@@ -333,9 +333,9 @@ MODELS = [
  ("Rosella Gallo", {
    "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),
  ("Sandy", None), ("Shanese", None), ("Sparky", None), ("Stefanie Gates", {
-   "en": "A new counselor (\"Stefanie Gates. Transferred over from county.\"); she greets her client with \"I'm Stefanie. Do you know why you're here?\"",
-   "nl": "Een nieuwe begeleidster (\"Stefanie Gates. Transferred over from county.\"); ze begroet haar cliënt met \"I'm Stefanie. Do you know why you're here?\"",
-   "fr": "Une nouvelle conseillère (« Stefanie Gates. Transferred over from county. ») ; elle accueille sa cliente par « I'm Stefanie. Do you know why you're here? »"}), ("Tyrone Russo", {
+   "en": "Counselor Gates, a new counselor (\"Stefanie Gates. Transferred over from county.\"); she greets her client with \"I'm Stefanie. Do you know why you're here?\"",
+   "nl": "Counselor Gates, een nieuwe begeleidster (\"Stefanie Gates. Transferred over from county.\"); ze begroet haar cliënt met \"I'm Stefanie. Do you know why you're here?\"",
+   "fr": "Counselor Gates, une nouvelle conseillère (« Stefanie Gates. Transferred over from county. ») ; elle accueille sa cliente par « I'm Stefanie. Do you know why you're here? »"}), ("Tyrone Russo", {
    "en": "Shares the Russo name with the president", "nl": "Deelt de naam Russo met de president", "fr": "Porte le nom Russo, comme le président"}),
  ("Valentina", None), ("Vicki", None), ("Viper", None), ("Wyman", None), ("Yago Jimenez", {
    "en": "A car man whom Jason and Lucia help with modifications (\"Car's looking good, Yago.\"); the game's text calls him Yago",
@@ -409,6 +409,9 @@ LIB_WHAT = {
  "d-man": {"en": "A man in a naval aviator's uniform whom a mission says to handle (\"Deal with D-Man\")",
            "nl": "Een man in het uniform van een marinevlieger die je in een missie moet aanpakken (\"Deal with D-Man\")",
            "fr": "Un homme en uniforme d'aviateur de la marine dont une mission dit de s'occuper (« Deal with D-Man »)"},
+ "cyrus": {"en": "A dancer on a Delights Dancers collectible card (Ladies Night: The Silk Diaries)",
+           "nl": "Een danser op een verzamelkaart van de Delights Dancers (Ladies Night: The Silk Diaries)",
+           "fr": "Un danseur sur une carte à collectionner des Delights Dancers (Ladies Night: The Silk Diaries)"},
  "rosebud": {"en": "One of the Dodos Rising eco activists (players call her Dodo Rosebud)",
              "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen haar Dodo Rosebud)",
              "fr": "L'une des militantes écologistes de Dodos Rising (les joueurs l'appellent Dodo Rosebud)"},
@@ -417,7 +420,7 @@ lib = (BASE / "trivia/library/characters.md").read_text(encoding="utf-8").splitl
 main_names = {n.lower() for _, n, _, _, _ in C}
 skip = {"andrew node", "dr. merle", "martha & lyle", "frank", "godfrey", "max manhours bro", "alvan west",
         "bret vogel", "mattia", "camila fuentes", "giorgio gallo", "jason duval", "lucia caminos", "cal hampton", "rita", "scarlet",
-        "donatello lambrini", "nancy", "andrew"}
+        "donatello lambrini", "nancy", "andrew", "counselor gates"}
 others = []
 for line in lib:
     cells = [x.strip() for x in line.strip().strip("|").split("|")]
