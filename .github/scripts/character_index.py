@@ -306,13 +306,16 @@ LIB_WHAT = {
  "linda": {"en": "Linda Sykes (\"Sykes. Linda Sykes. S-Y-K-E-S\", the game's text)",
            "nl": "Linda Sykes (\"Sykes. Linda Sykes. S-Y-K-E-S\", tekst van de game)",
            "fr": "Linda Sykes (« Sykes. Linda Sykes. S-Y-K-E-S », texte du jeu)"},
+ "mr. mangrove": {"en": "The Skunk Ape, Leonida's swamp cryptid; see [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md)",
+                  "nl": "De Skunk Ape, het moerasmonster van Leonida; zie [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md)",
+                  "fr": "Le Skunk Ape, le cryptide des marais de Leonida ; voir [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md)"},
  "rosebud": {"en": "One of the Dodos Rising eco activists (players call her Dodo Rosebud)",
              "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen haar Dodo Rosebud)",
              "fr": "L'une des militantes écologistes de Dodos Rising (les joueurs l'appellent Dodo Rosebud)"},
 }
 lib = (BASE / "trivia/library/characters.md").read_text(encoding="utf-8").splitlines()
 main_names = {n.lower() for _, n, _, _, _ in C}
-skip = {"andrew node", "dr. merle", "martha & lyle", "frank", "godfrey", "max manhours bro", "alvan west", "mr. mangrove",
+skip = {"andrew node", "dr. merle", "martha & lyle", "frank", "godfrey", "max manhours bro", "alvan west",
         "bret vogel", "mattia", "camila fuentes", "giorgio gallo", "jason duval", "lucia caminos", "cal hampton", "rita", "scarlet",
         "donatello lambrini", "nancy", "andrew"}
 others = []

@@ -246,6 +246,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Mona Lisa | A named character in the game's files | — |
 | Monty | Crime or crew character | — |
 | Moses | Contact, fence or trader | [Claims — The Seal](../../claims/the-seal.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), and 2 more |
+| Mr. Mangrove | The Skunk Ape, Leonida's swamp cryptid; see [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md) | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md), [The Mysteries](../../mysteries/INDEX.md) |
 | The Mr. Mangrove hunter | A named character in the game's files | — |
 | Nevaeh | On a collectible card | — |
 | Nicole | Crime or crew character | [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md), [They Were Here](../../mysteries/they-were-here.md) |
