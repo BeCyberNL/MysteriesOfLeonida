@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: The circles, read ([file](mysteries/four-horsemen.md))
+
+We read the two big glyph circles on the amphitheater's pillars and the summoning circle on Evergreen's floor from the game's own textures. Each pillar circle is one figure, three glyphs of Fielding's chart drawn over each other: no new letters. The floor ring holds about 27 glyphs, six letters of the chart and four or five shapes that are not in it. Those shapes are where the missing letters must be, and a key for them is still wanted ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: The sign is on Creaking Pine ([file](mysteries/four-horsemen.md))
 
 A review of [The Four Horsemen](mysteries/four-horsemen.md) asked questions our own records could answer. The bold sign cut from the Dalton drawing is on Creaking Pine, the cabin with the fishing gear and the horse falling from a column. The circle crossed by two strokes is carved on Woodland Whisper, so it is most likely a W, not a K (THEORY). The missing five at Rialto is the arrow on the bronze pedestal, and 7548 holds. Still unread: the two glyph circles on the amphitheater's pillars.
