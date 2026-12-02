@@ -2,13 +2,13 @@
 
 > **LA-20-F** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=flamingo-spill)
 
-A freighter ran aground on Featherstone Island and spilled its cargo along the beach: shipping containers and hundreds of pink lawn flamingos. Players found that a few of them stand apart and are full of cocaine. The world agrees, and it has more flamingos like them.
+A freighter, the Meerwunder, ran aground on Featherstone Island and spilled its cargo along the beach: shipping containers and hundreds of pink lawn flamingos. Players found that a few of them stand apart and are full of cocaine. The world agrees, and it has more flamingos like them.
 
 ## Places
 
 | Place | Area | Grade | What is there | Map |
 |---|---|---|---|---|
-| The flamingo spill | Featherstone Island, Lummox County | CONFIRMED | A wrecked freighter, 64 containers and 444 pink lawn flamingos on the beach. A few of them hold cocaine. | [map](https://theleonidasecrets.com/#r=place%3Afl-spill) |
+| The flamingo spill | Featherstone Island, Lummox County | CONFIRMED | A wrecked freighter (the Meerwunder), 64 containers and 444 pink lawn flamingos on the beach. A few of them hold cocaine. | [map](https://theleonidasecrets.com/#r=place%3Afl-spill) |
 | A second wreck | Leonard County | CONFIRMED | A wreck on the shore with 72 lawn flamingos around it. | [map](https://theleonidasecrets.com/#r=place%3Afl-leonard) |
 | The burning container | Belpoint, Mariana County | CONFIRMED | A container of pink flamingos on fire, and its burnt-out remains. It is the only shipping container on the island of a men's retreat that ended in murder: see [The drug island of Belpoint](drug-island.md). | [map](https://theleonidasecrets.com/#r=place%3Afl-belpoint) |
 | The flamingo warehouse | Salton, Vice City | CONFIRMED | A warehouse that keeps drug flamingos. | [map](https://theleonidasecrets.com/#r=place%3Afl-salton) |

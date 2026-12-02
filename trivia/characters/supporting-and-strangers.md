@@ -7,7 +7,7 @@
 - **Raul Bautista:** Major heist planner and participant.
 - **Mia Caminos:** Lucia's mother, who pivots into real estate.
 - **Bret Vogel:** Army veteran friend of Jason's with a secluded cabin lodge near Mount Kalaga.
-- **Andy** *(Mallory Wu)*, **Billy** *(Spenser Granese)*, and **Dr. Merle:** Strangers & Freaks contacts.
+- **Andy** *(Mallory Wu)*, **Billy** *(Spenser Granese)*, and **Dr. Merle:** Strangers & Freaks contacts. Andy is also Cellerica's recruiter, and the cult's glyph pyramid stands in her house (see [The Four Horsemen](../../mysteries/four-horsemen.md)).
 - **Boobie Ike & Real Dimez:** Music/nightlife figures tied to *Only Raw Records*.
 - **Abraham Gonzalez, Andrés de León, Benedict Halifax:** High-society clients and officials.
 - **Donatello Lambrini, Gil Reynolds:** Known Leonida figures identified among the masked guests in the Evergreen film. Lambrini is an award-winning actor who runs a studio and is seen with very young partners; Reynolds runs the porn studio Booty Bang and keeps young with dolphin blood.

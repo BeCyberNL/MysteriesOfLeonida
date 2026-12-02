@@ -9,7 +9,7 @@ On Little Hardin Island, two 1909 lighthouse keepers re-enact a fatal argument a
 | Place | Area | Grade | What is there | Map |
 |---|---|---|---|---|
 | St. Lucia Lighthouse | Little Hardin Island, Leonard County | CONFIRMED | Between 22:00 and 04:00, ghosts of 1909 keepers Godfrey Asher and Frank Pudney appear at the top; an old photo sits at the base. | — |
-| Ruined keeper's house | Little Hardin Island, Leonard County | CONFIRMED | Holds the keeper's journal with clues pointing offshore. | — |
+| Ruined keeper's house | Little Hardin Island, Leonard County | CONFIRMED | Holds Frank Pudney's blue logbook with clues pointing offshore. | — |
 | Sunken wreck east of lighthouse | Offshore, Little Hardin Island | CONFIRMED | Between 01:00 and 01:30, fog stalls your boat engine above a glowing wreck holding the **Cursed Knife**. | — |
 
 ## Write-up

@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: A clean-up pass: names, links and grades ([file](mysteries/INDEX.md))
+
+We read the whole notebook again. Places and people now carry their game names where the files had only a description: Facility 1, Poppers Convenience Store, Benson Rentals, the Marbelle Hotel, Moreau Tower, the Meerwunder, the Max Manhours Executive Island Retreat, The Final Flush, CantCloneThis89, Alvan West, Bret Vogel and Cal Hampton. Spellings are made one (Belville, Milezero Air Station, Lummox, Bermúdez). New links join the files: the banner's CTZN and SERA's "citizens", 11.21 and the day Russo was shot, Dr. Merle's chamber and Project Remus, Virgo and Mars under Dalton. Stale grades move: the pedestal glyphs, the chart and the masked guests are CONFIRMED on the claims page too, Gil Reynolds is a confirmed guest, and Mandy's kill room is DEBUNKED.
+
 ## 2026-12-02: Gallo's yacht ([file](mysteries/four-horsemen.md))
 
 The emperor and Venus busts of Gallo's tower stand in only one other place: a yacht, with the same ornament and even the same hair wax as his penthouse (CONFIRMED, the busts). It is the yacht of Gallo's party storyline, and the projector film has shots on a yacht (THEORY) ([The Four Horsemen](mysteries/four-horsemen.md)).

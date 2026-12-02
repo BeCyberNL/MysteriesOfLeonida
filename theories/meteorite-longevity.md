@@ -14,6 +14,7 @@ Burg's longevity rite draws on the meteorite his stations comb the seabed for.
 | A Sands of Time resident found a meteorite on the roof and says it made her feel young; the home gave her a new lease on life | CONFIRMED | The world, the game's text and Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)) |
 | Burg Industries' stations comb the seabed for an ancient meteorite only Burg may touch | LEAD | Guides |
 | Emails tell of a billionaire in a midlife crisis who hunts meteorites, with a photo of him giving a thumbs-up with a knife in his chest | LEAD | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); not in the game's readable text |
+| Meteorites are collectibles sold at pawn shops or to Kenton Rees in Key Lento, and no line sends one to Burg | NOT CONFIRMED (a link to Burg) | [The Four Horsemen](../mysteries/four-horsemen.md) |
 
 ## The reasoning
 

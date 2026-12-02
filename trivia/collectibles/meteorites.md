@@ -37,7 +37,7 @@ Grades follow [CONTRIBUTING.md](../../CONTRIBUTING.md). A spot shown in a player
 | 20 | Leonida Bay | Under the lighthouse on the small island | 1 | LEAD | A lighthouse on a small island (-6054, -4908) | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
 | 21 | Key Lento (the guides' "Belpoint" pier) | Under the northern pier, next to a Santa statue | 1 | LEAD | Two Santa statues (-2803, -6142) and (-2761, -6149) | GTA6Ops, TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
 | 22 | Permit Keys | The beach about 30 m north of the Derelict Spy Vessel | 1 | LEAD | — | GTA6Ops, TheClick |
-| 23 | Lake Tallaloko ruined stone tower | The upper chamber, directly below the bell | 1 | LEAD | — | GTA6Ops (xGarbett's clip) |
+| 23 | Lake Tallaloko ruined stone tower | The upper chamber, directly below the bell (the Bell of Dread, Abandoned Amphitheater, Mount Kalaga Park) | 1 | LEAD | — | GTA6Ops (xGarbett's clip) |
 | 24 | Gellhorn Raceway, Port Gellhorn | The beach by the beached whale, a pink glow in the sand before the grass | 1 | LEAD | The beached whale (-7221, 1466) | GTA6Ops (Vice Keys' clip); Postmode ([clip](https://www.youtube.com/watch?v=7lCCZB39adY), description: a meteorite among what the whale spills); Clipr ([clip](https://www.youtube.com/watch?v=aontawomR3U), description); see [other claims](../../claims/other.md) row 77 |
 | 25 | On top of the Monument of Leonidan Supremacy | Beside the two bodies and a parachute | 1 | LEAD | — | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)) |
 | 26 | Underwater, off Abismo Key | In the front of the Fatal Incursion plane, 26 m down | 1 | LEAD | The plane (-3301, -7970) | Robbin Rams ([clip](https://www.youtube.com/watch?v=2q3v4OmVDiQ)) |

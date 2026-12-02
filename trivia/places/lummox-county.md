@@ -9,4 +9,4 @@
   - **Hyde Island:** Across the Moreau River; site of the explosive-collar survival trap.
   - **Frampton Island:** North-east of Lummox County with a bunker keypad (`3612`).
   - **Moreau & Bonanza:** North of Moreau holds the **Leonida Lovebirds** cabin; Bonanza (off Rockledge Rd) holds their abandoned shed.
-  - **East Lumis County:** Private farm with *The Last of Us* giant mushroom hiding spot and red barn monster truck.
+  - **East Lummox County:** Private farm with *The Last of Us* giant mushroom hiding spot and red barn monster truck.

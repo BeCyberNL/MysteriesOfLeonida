@@ -45,8 +45,8 @@ THEORY: the finger, the tools and the hole make her a killer who disposes of bod
 | A picture on her wall quotes Leonora Johnson, the murdered woman of the letter-scraps mystery in GTA V. | LEAD | One player's report |
 | The Vice Files lists "new evidence on Mandy" beside a kill room under a house in Key Lento. | LEAD | The Vice Files ([clip](https://www.youtube.com/watch?v=E813W2btTqQ), 2026-11-24, description read) |
 | An optional side job, "Mandy's Dark Secret", in which Lucia finds her kill room. No outlet or clip backs it, and the other guides find only the locked bedroom; it may be mixed up with the kill-room garage in Key Lento. | LEAD (unbacked) | Beebom |
-| Mandy's is the kill room in Key Lento dressed like *Dexter*'s ([Crossovers](pop-culture-and-crossovers.md)). | THEORY | Our reading: same town, a kill room, no owner named |
 | The man suspected in GTA V's Leonora Johnson murder was called Merle; Leonida has a Dr. Merle ([The Frampton Island bunker](frampton-bunker.md)). | THEORY | A reading passed on with the reports above |
+| Mandy's is the kill room in Key Lento dressed like *Dexter*'s ([Crossovers](pop-culture-and-crossovers.md)). Rejected in [Do the threads connect?](threads.md): the two places are 1.2 km apart. | DEBUNKED | Our reading: same town, a kill room, no owner named |
 
 ## Tested and rejected
 
@@ -59,7 +59,7 @@ THEORY: the finger, the tools and the hole make her a killer who disposes of bod
 - Does she hurt anyone on screen, or is the hole ever filled?
 - What happens when Lucia meets her, and where do her invitations lead?
 - Does the picture on her wall quote Leonora Johnson? Wanted: a screenshot.
-- Is the kill-room garage in western Key Lento hers?
+- Is the kill-room garage in western Key Lento hers? Rejected in [Do the threads connect?](threads.md): the two places are 1.2 km apart.
 - Is the woman in Jason's flashback Mandy, and does anything tie her to the fire that burns his house?
 
 ## World checks (Leonida Anomalies Archive)

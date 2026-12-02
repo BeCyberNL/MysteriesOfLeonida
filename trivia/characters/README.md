@@ -13,7 +13,7 @@ Individual reference files for protagonists, supporting cast, elites and mystery
 | Andrew Node | Billionaire / Evergreen film | [andrew-node.md](andrew-node.md) |
 | Zanda Burg | BURG Industries CEO / Facility 1 | [zanda-burg.md](zanda-burg.md) |
 | Marcus Fielding | Poppers email / cipher chart | [marcus-fielding.md](marcus-fielding.md) |
-| President Russo & Jose Bermudez | 1965 assassination / Project Rumba | [president-russo-and-bermudez.md](president-russo-and-bermudez.md) |
+| President Russo & Jose Bermúdez | 1965 assassination / Project Rumba | [president-russo-and-bermudez.md](president-russo-and-bermudez.md) |
 | Rita the Psychic | Grayson tarot reader | [rita-the-psychic.md](rita-the-psychic.md) |
 | A. Majuelo & P. Jermaine | Kalaga Tower firewatch | [firewatch-personnel.md](firewatch-personnel.md) |
 | Godfrey Asher & Frank Pudney | 1909 St. Lucia Lighthouse ghosts | [lighthouse-keepers.md](lighthouse-keepers.md) |

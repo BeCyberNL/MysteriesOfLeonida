@@ -15,7 +15,7 @@ The man strapped to the table in the ritual room's film is a clone of Zanda Burg
 | The Frampton Island bunker holds a pile of bodies | CONFIRMED | World check in [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
 | A sewage company's terminal on Gloriana Key runs a Project Remus that counts replacements, and failed ones, across three treatment plants, one of them called Frampton | LEAD | Read from an in-game screen by the Leonida Anomalies Archive; no player's report yet. See [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
 | The Gloriana Key sewage works has a basement with a flushing chamber and a whiteboard of DNA-extraction steps, and the Frampton bunker's code is circled on that board | LEAD | Seen in the game world by the Leonida Anomalies Archive; no player's report yet. See [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
-| The scene that fills the Frampton pile has places for Dr. Merle, Jason, Lucia and one more corpse | LEAD | The same check, behind a spoiler fold in [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
+| The scene that fills the Frampton pile has places for Dr. Merle, Jason, Lucia and one more corpse | LEAD | The same check, under "World checks" in [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
 | In the club's chat, Node asks Burg for a hit piece on the NoFlushers; Burg asks for a copy of himself, "same as before", that has no soul and must feel pain, for longevity | LEAD | A screenshot of the Tallaloko Lovers chat in [a post on r/GTAVIMystery](https://www.reddit.com/r/GTAVIMystery/comments/1y85nvt/the_replicas/); one source |
 | Node keeps a sheet of replicas, and the only ones put back among people with success are those whose original is marked D | LEAD | The same post; that D means dead is our reading |
 | The bodies there are near-naked men in briefs, as the man on the table is; the poster names three of them, one a double of Jason that takes no damage | LEAD | The same post |
@@ -44,6 +44,7 @@ The sewage works on Gloriana Key, where Dr. Merle's mission plays, has a basemen
 
 - The man on the table identified as someone else
 - The chat's wording turning out to be misread
+- Zanda Burg has no character model or line in the game's readable data, and clips disagree on whether Burg is a man or a woman
 
 ## Discussion
 

@@ -2,7 +2,7 @@
 
 > **LA-69-U** · Status: **Open** · Opened 2026-11-26 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=they-were-here)
 
-A disc three hundred and eighty metres wide hangs a hundred and fifty metres over the Grassrivers, hidden until something switches it on. Across the state: craters, lights in the sky, and clothes left lying where people stood.
+A disc three hundred and eighty metres wide hangs a hundred and fifty metres over the Grassrivers, above the Mill Station Radar Base, hidden until something switches it on. Across the state: craters, lights in the sky, and clothes left lying where people stood.
 
 ## Places
 
@@ -12,7 +12,7 @@ Thirty places across Leonida, plotted on the map: [open the case file](https://t
 
 ### The ship
 
-Over the Grassrivers, a hundred and fifty metres up, hangs a disc three hundred and eighty metres wide. By day there is nothing there. Something switches it on.
+Over the Grassrivers, above the Mill Station Radar Base, a hundred and fifty metres up, hangs a disc three hundred and eighty metres wide. By day there is nothing there. Something switches it on.
 
 Inside: corridors, six rooms, a hundred and seventeen eggs on their nests, eight planets, and a sun twenty-five metres across that burns blue. A door console. Canisters of milk.
 
@@ -20,7 +20,7 @@ The trail of the abductions ends inside it.
 
 ### Sightings
 
-A ring of light over a group of seven, at night, in the Grassrivers. Sparks over the open sea in the far north-west. A craft three hundred and fifty metres above the city. Two more over an underground complex in the south, where an alien is held.
+A ring of light over a group of seven, at night, in the Grassrivers. Sparks over the open sea in the far north-west. A craft three hundred and fifty metres above the city. Two more over an underground complex in the south, the bunker under South Point Airfield ([South Point Airfield Alien Bunker](south-point-bunker.md)), where an alien is held.
 
 West of Mount Kalaga, something came down burning. Fires spread across the ground. The only witnesses were two men with a bong.
 

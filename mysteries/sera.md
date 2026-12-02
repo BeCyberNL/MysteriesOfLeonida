@@ -8,7 +8,7 @@ Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the g
 
 | Place | Area | Grade | What is there | Map |
 |---|---|---|---|---|
-| Rocket debris | Featherstone Island, Lummox County | CONFIRMED | Pieces of a rocket that exploded after launch. | [map](https://theleonidasecrets.com/#r=place%3Asera-debris-1) |
+| Rocket debris | Featherstone Island, Lummox County | CONFIRMED | Pieces of a rocket, the C0-B8, that exploded after launch. | [map](https://theleonidasecrets.com/#r=place%3Asera-debris-1) |
 | Rocket debris | Featherstone Island, Lummox County | CONFIRMED | More of the same rocket, on the island's west side. | [map](https://theleonidasecrets.com/#r=place%3Asera-debris-2) |
 | Rocket debris | Featherstone Island, Lummox County | CONFIRMED | More of the same rocket, on the island's east side. | [map](https://theleonidasecrets.com/#r=place%3Asera-debris-3) |
 | The rocket's engine | Moreau, Lummox County | CONFIRMED | Charred rocket remains in the hills, a short walk from the old gold mine. | [map](https://theleonidasecrets.com/#r=place%3Asera-engine) |
@@ -18,7 +18,7 @@ Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the g
 
 ### The van
 
-Outside a green house off Chestnut Drive in southern Millport stands a van painted by someone who does not trust SERA. Its slogans tell you to research SERA, insist that SERA is real, warn that the citizens are watching and that your silence makes you complicit, point to Dalton Island for the truth, and say they are on Mars. Players call it the Truther van.
+Outside a green house off Chestnut Drive in southern Millport stands a van painted by someone who does not trust SERA. Its slogans tell you to research SERA, insist that SERA is real, warn that the citizens are watching and that your silence makes you complicit, point to Dalton Island for the truth, and say they are on Mars. The ritual banner and the Tallaloko Knife carry four glyphs read C T Z N, "citizen" without vowels (see [The Four Horsemen](four-horsemen.md)). It is the Truther Burrito (players call it the Truther van).
 
 ### What the world says about SERA
 

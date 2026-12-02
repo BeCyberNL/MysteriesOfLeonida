@@ -10,7 +10,7 @@ The ritual room's film was made by the circle's porn producer, Gil Reynolds.
 |---|---|---|
 | Gil Reynolds runs the porn studio Booty Bang | CONFIRMED | Game text (news) |
 | Dante Fresh's parties are filmed: talk of his private tapes and home movies | CONFIRMED | Game text |
-| Reynolds is named among the six masked guests | PARTLY CONFIRMED | Community, game data |
+| Reynolds is named among the six masked guests | CONFIRMED | Community, game data (the rabbit mask is in his wardrobe, see [The Four Horsemen](../mysteries/four-horsemen.md)) |
 
 ## The reasoning
 

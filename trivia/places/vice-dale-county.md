@@ -3,7 +3,7 @@
 - **Region:** South-east Leonida.
 - **Key Districts & Islands:**
   - **Crosstown:** Home to the abandoned 1940s **Marbelle Hotel** on NW 8th Street (near the highway, east of Pawn & Gun), where the stairwell goes dark and `955214` opens the ground-floor safe.
-  - **Downtown Vice City:** Location of the **Friends of Freedom** monument near Catalan Boulevard (Jose Bermudez / Russo bunker start).
+  - **Downtown Vice City:** Location of the **Friends of Freedom** monument near Catalan Boulevard (Jose Bermúdez / Russo bunker start).
   - **Little Cuba:** Salmon-coloured apartment on NW 4th Avenue (Russo investigation) and Yasmani's fence.
   - **Rialto Islands:** Location of the **Founders' Obelisk** with four metal statues.
   - **Salton:** Flamingo warehouse, Blanco Memorial (Salton Memorial Island), and **Levelheaded Machining Co.** on NW 17th St (near Logan's Machine Shop, Domestobot).

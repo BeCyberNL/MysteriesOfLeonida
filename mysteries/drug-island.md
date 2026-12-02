@@ -2,13 +2,13 @@
 
 > **LA-34-D** · Status: **Partly solved** · Opened 2026-11-30 · Updated 2026-11-30
 
-Belpoint, a long island west of Capri off the coast of Mariana County, held a retreat for men who wanted to grind: business, fitness and networking, with no women and no parties. It ended in murder. A party stage stands in front of a green screen among bodies, a burned body lies by a wrecked buggy, and flamingos burn on the beach. One guest is still alive, talking to himself in a fishing cabin on the northern tip. Players call him Max Manhours. In his telling, a container of cocaine came, then a yacht, and they killed each other. The game's own name for the place is the drug island. The earliest report we found is Game Rant's guide of 2026-11-21. The survivor is also the lobster shack man, one of the secrets this notebook listed as unfound.
+Belpoint, a long island west of Capri off the coast of Mariana County, held a retreat for men who wanted to grind: business, fitness and networking, with no women and no parties. It ended in murder. A party stage stands in front of a green screen among bodies, a burned body lies by a wrecked buggy, and flamingos burn on the beach. One guest (Max Manhours Bro, as the game labels him) is still alive, talking to himself in a fishing cabin on the northern tip. Players call him Max Manhours. In his telling, a container of cocaine came, then a yacht, and they killed each other. The game's own name for the place is the drug island. The earliest report we found is Game Rant's guide of 2026-11-21. The survivor is also the lobster shack man, one of the secrets this notebook listed as unfound.
 
 ## Places
 
 | Place | Area | Grade | What is there | Map |
 |---|---|---|---|---|
-| The retreat | Belpoint, Mariana County: the south-east end of the island, among the houses by the lighthouse | CONFIRMED | A party stage with turntables, speakers and stage lights in front of a green screen, cloth banners, a bar under gazebos, loungers, a beach gym, tents further north-east, 81 lawn flamingos and blood. Bodies lie around it. | — |
+| Max Manhours Executive Island Retreat | Belpoint, Mariana County: the south-east end of the island, among the houses by the lighthouse | CONFIRMED | A party stage with turntables, speakers and stage lights in front of a green screen, cloth banners, a bar under gazebos, loungers, a beach gym, tents further north-east, 81 lawn flamingos and blood. Bodies lie around it. | — |
 | The lighthouse | About 40 m north-east of the stage | CONFIRMED (the lighthouse) / LEAD (a body on it) | A lighthouse you can climb; a flamingo on top hides drugs. The game places a body high on it, about 17 m up, with blood on the ground below. | — |
 | The burnt-out buggy | About 20 m north of the stage | CONFIRMED (a burned body by a burning wreck) / LEAD (the ropes) | A wrecked vehicle on fire among scorched chairs. The body above it hangs on ropes tied about 8 m up; the game's own name for him is the flayed man. | — |
 | The pier | About 130 m east of the stage | CONFIRMED | More banners, a body with blood beside it, and cocaine flamingos. | — |

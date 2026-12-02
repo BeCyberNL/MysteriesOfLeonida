@@ -2,14 +2,14 @@
 
 > **LA-26-P** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=port-gellhorn-killings)
 
-Missing-person posters around Port Gellhorn and a hidden night-time crawlspace north of Mo Watkins kick off dark serial-killer investigation chains across Leonida's backwaters.
+Missing-person posters around Port Gellhorn and a hidden night-time crawlspace north of Mo Watkins kick off dark serial-killer investigation chains across Leonida's backwaters. The killer is Alvan West, and the chain can end in his mine north-north-west of Dawson Dam.
 
 ## Places
 
 | Place | Area | Grade | What is there | Map |
 |---|---|---|---|---|
 | Port Gellhorn motels | Port Gellhorn, Kelly County | CONFIRMED | Missing-person posters that start the Missing Tourists investigation. | — |
-| Hangar / garage north of Mo Watkins | North of Mo Watkins | LEAD | A tiny hole entered late at night reveals photographic evidence pointing to serial-killer sites across specific districts. | — |
+| The red hangar opposite Watkins Auto Parts | North of Mo Watkins | LEAD | A tiny hole entered late at night reveals photographic evidence pointing to serial-killer sites across specific districts. | — |
 
 ## Write-up
 

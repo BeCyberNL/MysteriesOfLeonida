@@ -2,7 +2,7 @@
 
 > **LA-13-S** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=the-seal)
 
-A chain players are walking step by step: an underwater station marked with a large 1, symbols hidden under toys, a psychic in Grayson, an occult seal, and a Crosstown stairwell that goes dark and writes LIES on its walls. Every place in this file stands in the world. What waits at the end is not known yet.
+A chain players are walking step by step: an underwater station marked with a large 1 (Facility 1), symbols hidden under toys, a psychic in Grayson, an occult seal, and a Crosstown stairwell that goes dark and writes LIES on its walls. Every place in this file stands in the world. What waits at the end is not known yet.
 
 ## Places
 
@@ -10,7 +10,7 @@ A chain players are walking step by step: an underwater station marked with a la
 |---|---|---|---|---|
 | Facility 1 | Open sea, south-west | CONFIRMED | The one station of five with an alien room, BURG INDUSTRIES and a large 1. A meteorite lies on the seabed beside it. | [map](https://theleonidasecrets.com/#r=place%3Aseal-facility) |
 | Rita's tarot house | Grayson, Lummox County | CONFIRMED | A psychic who can be visited five times. On the last visit her eyes flare red. | [map](https://theleonidasecrets.com/#r=place%3Aseal-tarot) |
-| The seal shop | Grayson, Lummox County | CONFIRMED | An abandoned realtor's office turned shrine, marked with the seal. The realtor's notepad lies on the desk. | [map](https://theleonidasecrets.com/#r=place%3Aseal-office) |
+| The seal shop | Grayson, Lummox County | CONFIRMED | An abandoned realtor's office, Benson Rentals (Benson Real Estate Office outside), turned shrine, marked with the seal. The realtor's notepad lies on the desk. | [map](https://theleonidasecrets.com/#r=place%3Aseal-office) |
 | A house with the same eyes | Grayson, Lummox County | CONFIRMED | The same drawn eyes and occult graffiti as the shop and the stairwell, without the seal. | [map](https://theleonidasecrets.com/#r=place%3Aseal-house) |
 | The stairwell that goes dark | Crosstown, Vice City | CONFIRMED | The abandoned Marbelle Hotel (NW 8th Street): LIES, BURN, GET OUT, the seal, and six digits (955214) that climb the stairs. Hidden until the game turns them on. | [map](https://theleonidasecrets.com/#r=place%3Aseal-stairwell) |
 | The pet cemetery | Grayson, Lummox County | CONFIRMED | A feral cat waits among the small graves. | [map](https://theleonidasecrets.com/#r=place%3Aseal-cemetery) |
@@ -23,7 +23,7 @@ A chain players are walking step by step: an underwater station marked with a la
 
 Five research stations sit on the seabed, each under a research buoy, each fitted out as a drug lab with a diving base. Only one is different.
 
-Its back room is covered in hand-drawn symbols: stick figures with round heads, alien heads and a domed craft. Over them hang the name BURG INDUSTRIES and a large 1 in an orange circle. A meteorite lies on the seabed twenty-four metres away, and the safe inside (code `80085`) holds a sellable meteorite tied to a beach encounter that grants a stamina boost. Players call it Facility 1.
+Its back room is covered in hand-drawn symbols: stick figures with round heads, alien heads and a domed craft. Over them hang the name BURG INDUSTRIES and a large 1 in an orange circle. A meteorite lies on the seabed twenty-four metres away, and the safe inside (code `80085`) holds a sellable meteorite tied to a beach encounter that grants a stamina boost (most likely the Sands of Time resident on Vinewood Beach, who holds a meteorite; LEAD). Players call it Facility 1.
 
 Places: Facility 1 ([map](https://theleonidasecrets.com/#r=place%3Aseal-facility))
 
@@ -45,7 +45,7 @@ Places: Rita's tarot house ([map](https://theleonidasecrets.com/#r=place%3Aseal-
 
 ### The seal
 
-Ninety metres west of the psychic stands an abandoned shop. On its walls and in the office inside is a seal: a ring of words around four robed figures above waves and spirals. The ring opens with 'mine eyes' and closes with 'your demise'.
+Ninety metres west of the psychic stands an abandoned shop, Benson Rentals (Benson Real Estate Office outside). On its walls and in the office inside is a seal: a ring of words around four robed figures above waves and spirals. The ring opens with 'mine eyes' and closes with 'your demise'.
 
 The seal appears in exactly three places in Leonida: this shop, the office inside it, and a stairwell in Crosstown.
 
@@ -53,7 +53,7 @@ Places: The seal shop ([map](https://theleonidasecrets.com/#r=place%3Aseal-offic
 
 ### The stairwell that goes dark
 
-In Crosstown, Vice City, an abandoned block keeps candles, a dartboard and drug gear on its upper floor. Its stairwell carries markings that stay hidden until the game turns them on. That is the change players see on the way up.
+In Crosstown, Vice City, an abandoned block, the Marbelle Hotel (NW 8th Street), keeps candles, a dartboard and drug gear on its upper floor. Its stairwell carries markings that stay hidden until the game turns them on. That is the change players see on the way up.
 
 LIES, under three arrows pointing up. BURN. NO MORE. GET OUT. Hex signs, an eye in a hand, and the seal.
 
