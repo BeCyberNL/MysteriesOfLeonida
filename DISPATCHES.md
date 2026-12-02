@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-03: The floor ring spells the four names ([file](mysteries/four-horsemen.md))
+
+A community decode reads the glyph runs of Evergreen's floor ring as EROS, DEIMOS, HARMONIA and PHOBOS, and the ring as the game draws it bears that out: every letter Fielding's chart already gives sits where these words need it (CONFIRMED). That fixes six letters past J: M, O, S, R, N and P. The banner's N is now borne out; its C, T and Z stay the community's reading ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-03: What the hard drive holds ([file](mysteries/four-horsemen.md))
 
 The game's own videos show the hard drive on Giorgio Gallo's computer, under his gold GG monogram: nine folders, a Data.Doc file and a transfer of 7,476 files. No film is named among them, so whether the projector film is on the drive stays open ([The Four Horsemen](mysteries/four-horsemen.md)).
