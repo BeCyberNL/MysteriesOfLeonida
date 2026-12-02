@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: The missing cat on the poster ([file](mysteries/the-seal.md))
+
+Two boards of lost-pet posters stand near the Grayson pet cemetery, and one of the nine missing pets is Dempster, a black cat with a white chest (CONFIRMED, the posters). The ghost cat that leads players to the cemetery is black too; whether the cat that comes back from the dead is Dempster is our THEORY. Players call it Gomez, a name the game's files do not have. A player on Discord gives the storyline in order, starting at a cat house; that first step is a LEAD ([The seal](mysteries/the-seal.md)).
+
 ## 2026-12-02: A clean-up pass: names, links and grades ([file](mysteries/INDEX.md))
 
 We read the whole notebook again. Places and people now carry their game names where the files had only a description: Facility 1, Poppers Convenience Store, Benson Rentals, the Marbelle Hotel, Moreau Tower, the Meerwunder, the Max Manhours Executive Island Retreat, The Final Flush, CantCloneThis89, Alvan West, Bret Vogel and Cal Hampton. Spellings are made one (Belville, Milezero Air Station, Lummox, Bermúdez). New links join the files: the banner's CTZN and SERA's "citizens", 11.21 and the day Russo was shot, Dr. Merle's chamber and Project Remus, Virgo and Mars under Dalton. Stale grades move: the pedestal glyphs, the chart and the masked guests are CONFIRMED on the claims page too, Gil Reynolds is a confirmed guest, and Mandy's kill room is DEBUNKED.
