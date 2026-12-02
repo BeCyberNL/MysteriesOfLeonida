@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: A correction: TAL is the club's talent ([file](mysteries/four-horsemen.md))
+
+The nine heads called TAL are not Tallaloko's: the game puts them in Boobie Ike's club missions, among his music crew. The character called Cerise sits in a club meeting with Boobie Ike too, so she is a music-scene character, not obviously the CEO of Sahara. The man on the table's likeness to the TAL head BM may be chance ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: Morris has Dante's face ([file](mysteries/four-horsemen.md))
 
 We measured the game's male story heads against each other. Dante Fresh's and Morris's are the same shape to a third of a millimetre, where every other pair differs by far more: Morris's face is Dante's, marked as older (CONFIRMED). Whether the story makes them one man stays open. The game also has a set of nine heads called TAL, each with its own skin; set beside the projector film, the man on the table looks most like the one called BM (THEORY) ([The Four Horsemen](mysteries/four-horsemen.md)).
