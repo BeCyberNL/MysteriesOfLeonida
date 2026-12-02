@@ -205,10 +205,6 @@ MODELS = [
    "en": "One of the Dodos Rising eco activists (players call him Dodo Jeff); the game's text has lines to him (\"Aren't you supposed to be zen?\")",
    "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen hem Dodo Jeff); de tekst van de game spreekt hem aan (\"Aren't you supposed to be zen?\")",
    "fr": "L'un des militants écologistes de Dodos Rising (les joueurs l'appellent Dodo Jeff) ; le texte du jeu s'adresse à lui (« Aren't you supposed to be zen? »)"}),
- ("Yuler", {
-   "en": "One of the Dodos Rising eco activists, as players name him (Dodo Yuler); the name is not in the game's readable text",
-   "nl": "Een van de milieuactivisten van Dodos Rising, zoals spelers hem noemen (Dodo Yuler); de naam staat niet in de leesbare tekst van de game",
-   "fr": "L'un des militants écologistes de Dodos Rising, selon le nom que lui donnent les joueurs (Dodo Yuler) ; le nom n'est pas dans le texte lisible du jeu"}),
  ("Dook", None), ("Doug", None),
  ("Dr. Ray D'Angelo", None), ("Dylan Mac", None), ("Emelda", None), ("Erjon", None), ("Fabi", {
    "en": "Kat's friend at Mattia's yacht party", "nl": "Vriendin van Kat op het jachtfeest van Mattia", "fr": "Amie de Kat à la fête de Mattia sur le yacht"}),
@@ -258,6 +254,9 @@ LIB_WHAT = {
  "noah": {"en": "One of the Dodos Rising eco activists (\"Dodo Noah has fallen\", the game's text)",
           "nl": "Een van de milieuactivisten van Dodos Rising (\"Dodo Noah has fallen\", tekst van de game)",
           "fr": "L'un des militants écologistes de Dodos Rising (« Dodo Noah has fallen », texte du jeu)"},
+ "tyler": {"en": "One of the Dodos Rising eco activists (players call him Dodo Tyler); Lucia meets him (\"You must be Tyler\")",
+           "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen hem Dodo Tyler); Lucia ontmoet hem (\"You must be Tyler\")",
+           "fr": "L'un des militants écologistes de Dodos Rising (les joueurs l'appellent Dodo Tyler) ; Lucia le rencontre (« You must be Tyler »)"},
  "rosebud": {"en": "One of the Dodos Rising eco activists (players call her Dodo Rosebud)",
              "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen haar Dodo Rosebud)",
              "fr": "L'une des militantes écologistes de Dodos Rising (les joueurs l'appellent Dodo Rosebud)"},

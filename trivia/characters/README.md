@@ -290,7 +290,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Tomás | Family, friend or neighbour | — |
 | Tracy | On a collectible card | — |
 | Trevor | From earlier GTA games | — |
-| Tyler | Story or world character | — |
+| Tyler | One of the Dodos Rising eco activists (players call him Dodo Tyler); Lucia meets him ("You must be Tyler") | — |
 | Tyrone Russo | Shares the Russo name with the president | — |
 | UFO | Easter egg or cameo | — |
 | Valentina | From earlier GTA games | [Cal's file is the circle's archive](../../theories/cals-file-is-the-circles-archive.md) |
@@ -307,6 +307,5 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Yago Jimenez | Story or world character | — |
 | Yasmani Cabrera | Shop owner with CCTV screens in his office; players tie him to the circle (LEAD) | — |
 | Yolanda | Story or world character | — |
-| Yuler | One of the Dodos Rising eco activists, as players name him (Dodo Yuler); the name is not in the game's readable text | — |
 | Zach | A named character in the game's files | [Port Gellhorn's Missing Tourists & Serial Killer Chain](../../mysteries/port-gellhorn-killings.md) |
 | Zeek | A named character in the game's files | — |
