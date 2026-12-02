@@ -5,6 +5,7 @@
 - **Background:** Raised in Liberty City; served time in the Leonida Penitentiary before getting a fresh start and partnering with Jason Duval.
 - **Son:** Tomás, called Tommy, one year old, raised by her Tía Lorena while she is in prison. Getting him back drives the story ([Do the threads connect?](../../mysteries/threads.md)).
 - **Mystery Notes:** Can claim the *Crowex Ambassador "Breakfast"* watch from the Marbelle Hotel safe (`955214`).
+- **Carved heart:** by the jetty of Jason's house in Key Lento (about −2355, −5510) a heart with "J + L" is carved into the wood, a model of its own in the game's files (LEAD: no player has shown it yet).
 
 ## The prison opening
 
