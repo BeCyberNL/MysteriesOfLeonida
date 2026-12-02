@@ -134,10 +134,10 @@ Every character the fan library [gta6.house](https://gta6.house/library/characte
 | Jax | In books, comics, TV or games | LEAD | [gta6.house](https://gta6.house/library/characters/jax) |
 | Jigsaw | Enemy or boss | LEAD | [gta6.house](https://gta6.house/library/characters/jigsaw) |
 | Jimmy De Santa | From earlier GTA games | CONFIRMED | [gta6.house](https://gta6.house/library/characters/jimmy-de-santa) |
-| Joe Russo ([our page](../characters/president-russo-and-bermudez.md)) | Family, friend or neighbour | LEAD | [gta6.house](https://gta6.house/library/characters/joe-russo) |
+| Joe Russo ([our page](../characters/president-russo.md)) | Family, friend or neighbour | LEAD | [gta6.house](https://gta6.house/library/characters/joe-russo) |
 | Joey | Contact, fence or trader | CONFIRMED | [gta6.house](https://gta6.house/library/characters/joey) |
 | Johannes Zuch | In books, comics, TV or games | CONFIRMED | [gta6.house](https://gta6.house/library/characters/johannes-zuch) |
-| Jose Bermúdez ([our page](../characters/president-russo-and-bermudez.md)) | Side-quest character | LEAD | [gta6.house](https://gta6.house/library/characters/jose-bermudez) |
+| Jose Bermúdez ([our page](../characters/jose-bermudez.md)) | Side-quest character | LEAD | [gta6.house](https://gta6.house/library/characters/jose-bermudez) |
 | Kamal | Side-quest character | CONFIRMED | [gta6.house](https://gta6.house/library/characters/kamal) |
 | Kandi | On a collectible card | CONFIRMED | [gta6.house](https://gta6.house/library/characters/kandi) |
 | Karen | Enemy or boss | CONFIRMED | [gta6.house](https://gta6.house/library/characters/karen) |

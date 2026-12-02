@@ -70,10 +70,14 @@ C = [
   "en": ("Kat's boyfriend, yacht party host", "Works for Gallo; takes Jason and Lucia onto the Otaria"),
   "nl": ("Vriendje van Kat, gastheer van jachtfeesten", "Werkt voor Gallo; neemt Jason en Lucia mee aan boord van de Otaria"),
   "fr": ("Petit ami de Kat, hôte de fêtes sur un yacht", "Travaille pour Gallo ; emmène Jason et Lucia à bord de l'Otaria")}),
- (0, "President Russo and José Bermúdez", "president-russo-and-bermudez.md", r"\bRusso\b|\bBerm[uú]dez\b", {
-  "en": ("The president shot in 1965, and the man behind Project Rumba", "The Russo bunkers; 11.21; Camila's Cuba"),
-  "nl": ("De in 1965 neergeschoten president, en de man achter Project Rumba", "De bunkers van Russo; 11.21; het Cuba van Camila"),
-  "fr": ("Le président abattu en 1965, et l'homme derrière Project Rumba", "Les bunkers de Russo ; 11.21 ; la Cuba de Camila")}),
+ (0, "President Joe S. Russo", "president-russo.md", r"\bRusso\b(?!'s Bunkers)", {
+  "en": ("The president shot in 1965", "The Russo bunkers; Project Rumba; 11.21; Camila's Cuba"),
+  "nl": ("De in 1965 neergeschoten president", "De bunkers van Russo; Project Rumba; 11.21; het Cuba van Camila"),
+  "fr": ("Le président abattu en 1965", "Les bunkers de Russo ; Project Rumba ; 11.21 ; la Cuba de Camila")}),
+ (0, "José Bermúdez", "jose-bermudez.md", r"\bBerm[uú]dez\b|\bTrogon\b", {
+  "en": ("Blamed for Russo's killing; Agent Trogon", "Confesses to the killing; the IAA's dossier names him Agent Trogon"),
+  "nl": ("Kreeg de schuld van de moord op Russo; Agent Trogon", "Bekent de moord; het dossier van de IAA noemt hem Agent Trogon"),
+  "fr": ("Accusé du meurtre de Russo ; l'agent Trogon", "Avoue le meurtre ; le dossier de l'IAA l'appelle l'agent Trogon")}),
  (1, "Jason Duval", "jason-duval.md", r"\bJason\b", {
   "en": ("Protagonist", "\"JD\" on the Tallaloko Knife; a body place in the Frampton bunker; Bret's army buddy"),
   "nl": ("Hoofdpersoon", "\"JD\" op het Tallaloko-mes; een plek voor zijn lichaam in de bunker op Frampton; legermaat van Bret"),
