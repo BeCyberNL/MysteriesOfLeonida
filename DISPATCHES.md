@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-03: The pyramid is everywhere ([file](mysteries/four-horsemen.md))
+
+A player found the cult's golden pyramid in Andy's house, and the game bears it out: the house where Cellerica's recruiter stands in her delivery job has one, and so does the party cabin at Lake View (CONFIRMED). But the pyramid is a stock ornament the game places in 113 spots, most of them ordinary homes and shops, so where it stands proves little on its own ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-03: The floor ring spells the four names ([file](mysteries/four-horsemen.md))
 
 A community decode reads the glyph runs of Evergreen's floor ring as EROS, DEIMOS, HARMONIA and PHOBOS, and the ring as the game draws it bears that out: every letter Fielding's chart already gives sits where these words need it (CONFIRMED). That fixes six letters past J: M, O, S, R, N and P. Hung point down, the banner's C and T are the clubhouse's carved initials and its N is the ring's, so only its Z is still a guess ([The Four Horsemen](mysteries/four-horsemen.md)).
