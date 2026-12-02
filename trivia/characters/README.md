@@ -140,7 +140,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Dardan | A bald, bearded enforcer in the game's text, who escorts people where they are told to go ("Just listen to Dardan") | — |
 | Darianna | A named character in the game's files | — |
 | Dartanyon Pearson | On a collectible card | — |
-| Dave | Story or world character | [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md), [The Vice City Portal](../../mysteries/vice-city-portal.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), and 1 more |
+| Dave Norton | The FIB agent from GTA V; players report a voice role in GTA VI, but his name is not in the game's readable text, and where he is heard is not known yet | — |
 | Davy | Known to players as The Joker: purple hair and a tattooed face, seen in a police mugshot on the news | — |
 | Delord Nathan Alford | In books, comics, TV or games | — |
 | Demon | Enemy or boss | — |
@@ -254,7 +254,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Niko Bellic | From GTA IV: an older, grey-haired Niko turns up late in the story, while Jason and Lucia work with Giorgio Gallo; the game greets him as "Niko Bellic, my brother" (in the credits: The Hitman) | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
 | Noah | One of the Dodos Rising eco activists ("Dodo Noah has fallen", the game's text) | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md) |
 | Omar Dawoud | A named character in the game's files | — |
-| Papa Audacity | Side-quest character | — |
+| Papa Audacity | A masked man in a racing suit who hands out jobs; the police do not know who he is, and the "grindset bros" follow him (the game's text) | — |
 | Paul | Random encounter | [The Vice City Portal](../../mysteries/vice-city-portal.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Peaches | Animal | — |
 | Peggy | Family, friend or neighbour | — |

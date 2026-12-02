@@ -225,6 +225,10 @@ MODELS = [
    "en": "A lawyer in a grey suit and bow tie who lives in a dumpster (also called Dumpster Man); the name is not in the game's readable text",
    "nl": "Een advocaat in grijs pak met vlinderdas die in een afvalcontainer woont (ook Dumpster Man genoemd); de naam staat niet in de leesbare tekst van de game",
    "fr": "Un avocat en costume gris et nœud papillon qui vit dans une benne à ordures (aussi appelé Dumpster Man) ; le nom n'est pas dans le texte lisible du jeu"}),
+ ("Dave Norton", {
+   "en": "The FIB agent from GTA V; players report a voice role in GTA VI, but his name is not in the game's readable text, and where he is heard is not known yet",
+   "nl": "De FIB-agent uit GTA V; spelers melden een stemrol in GTA VI, maar zijn naam staat niet in de leesbare tekst van de game, en waar hij te horen is, is nog niet bekend",
+   "fr": "L'agent du FIB de GTA V ; des joueurs signalent un rôle vocal dans GTA VI, mais son nom n'est pas dans le texte lisible du jeu, et l'endroit où on l'entend n'est pas encore connu"}),
  ("Dook", None), ("Doug", None),
  ("Dr. Ray D'Angelo", None), ("Dylan Mac", None), ("Emelda", None), ("Erjon", None), ("Fabi", {
    "en": "Kat's friend at Mattia's yacht party", "nl": "Vriendin van Kat op het jachtfeest van Mattia", "fr": "Amie de Kat à la fête de Mattia sur le yacht"}),
@@ -326,6 +330,9 @@ LIB_WHAT = {
  "nicole": {"en": "Nicole Park (\"Nicole Park, right?\", the game's text)",
             "nl": "Nicole Park (\"Nicole Park, right?\", tekst van de game)",
             "fr": "Nicole Park (« Nicole Park, right? », texte du jeu)"},
+ "papa audacity": {"en": "A masked man in a racing suit who hands out jobs; the police do not know who he is, and the \"grindset bros\" follow him (the game's text)",
+                   "nl": "Een gemaskerde man in racepak die klussen uitdeelt; de politie weet niet wie hij is, en de \"grindset bros\" volgen hem (tekst van de game)",
+                   "fr": "Un homme masqué en combinaison de course qui confie des missions ; la police ignore qui il est, et les « grindset bros » le suivent (texte du jeu)"},
  "rosebud": {"en": "One of the Dodos Rising eco activists (players call her Dodo Rosebud)",
              "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen haar Dodo Rosebud)",
              "fr": "L'une des militantes écologistes de Dodos Rising (les joueurs l'appellent Dodo Rosebud)"},
