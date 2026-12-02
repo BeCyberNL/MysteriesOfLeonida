@@ -4,7 +4,7 @@ What changed, newest first. Mirrors the dispatches on the map.
 
 ## 2026-12-02: The Otaria stays moored ([file](mysteries/four-horsemen.md))
 
-The yacht of *Day Release* is part of the map itself: its hull and its interior, with the busts and the party furniture, are placed off Vice City, and nothing in the map can switch them off (CONFIRMED, in the map files). Whether a mission script hides it after the party is for players to check: sail out there after *Day Release* and tell us ([The Four Horsemen](mysteries/four-horsemen.md)).
+The yacht of *Day Release* is part of the map itself: its hull and its interior, with the busts and the party furniture, are placed off Vice City, and nothing in the map can switch them off (CONFIRMED, in the map files). Rendered from the game's files, the lettering on its hull reads OTARIA. Whether a mission script hides it after the party is for players to check: sail out there after *Day Release* and tell us ([The Four Horsemen](mysteries/four-horsemen.md)).
 
 ## 2026-12-02: The missing cat on the poster ([file](mysteries/the-seal.md))
 
