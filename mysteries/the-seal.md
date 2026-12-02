@@ -12,10 +12,12 @@ A chain players are walking step by step: an underwater station marked with a la
 | Rita's tarot house | Grayson, Lummox County | CONFIRMED | A psychic who can be visited five times. On the last visit her eyes flare red. | [map](https://theleonidasecrets.com/#r=place%3Aseal-tarot) |
 | The seal shop | Grayson, Lummox County | CONFIRMED | An abandoned realtor's office, Benson Rentals (Benson Real Estate Office outside), turned shrine, marked with the seal. The realtor's notepad lies on the desk. | [map](https://theleonidasecrets.com/#r=place%3Aseal-office) |
 | A house with the same eyes | Grayson, Lummox County | CONFIRMED | The same drawn eyes and occult graffiti as the shop and the stairwell, without the seal. | [map](https://theleonidasecrets.com/#r=place%3Aseal-house) |
+| The house with the star sigil | Grayson, Lummox County | CONFIRMED | About 300 m north-east of the seal shop (−5419, 6945). A second sigil, a star of triangles with eyes and moons around a glyph cluster, is painted on its wooden ramp; the house's model carries the same graffiti set as the shop. | — |
 | The stairwell that goes dark | Crosstown, Vice City | CONFIRMED | The abandoned Marbelle Hotel (NW 8th Street): LIES, BURN, GET OUT, the seal, and six digits (955214) that climb the stairs. Hidden until the game turns them on. | [map](https://theleonidasecrets.com/#r=place%3Aseal-stairwell) |
 | The pet cemetery | Grayson, Lummox County | CONFIRMED | A feral cat waits among the small graves. | [map](https://theleonidasecrets.com/#r=place%3Aseal-cemetery) |
 | D-207 | Riquezas Keys, Mariana County | CONFIRMED | An abandoned office (Goose Key / Radome area) with the drawn eyes, the stairwell's graffiti, birds-are-watching slogans ("Don't disturb the birds", "Birds are a hoax"), a feathered skull, flamingo statues and cash. D-207 is stencilled on its walls. | [map](https://theleonidasecrets.com/#r=place%3Aseal-island) |
 | The hatch with a keypad | Big Pine, Grassrivers | CONFIRMED | A Cold War bunker hatch behind a sealed hangar (Project Rumba). Opened with 085355 (from OBSESS in President Russo's safe 2975 on Sharktooth Island), not 955214. Holds a Cold War 5.56 rifle and a Ridgway armoured vehicle. | [map](https://theleonidasecrets.com/#r=place%3Aseal-hatch) |
+| The house with the planet sigil | Grayson, Lummox County | LEAD | About 50 m east of the star-sigil house (−5380, 6976). Its model carries a third, planetary sigil, the seal itself and "BE SWALLOWED BY THE EARTH". Known from the game's files; no player has shown it yet. | — |
 
 ## Write-up
 
@@ -47,9 +49,15 @@ Places: Rita's tarot house ([map](https://theleonidasecrets.com/#r=place%3Aseal-
 
 Ninety metres west of the psychic stands an abandoned shop, Benson Rentals (Benson Real Estate Office outside). On its walls and in the office inside is a seal: a ring of words around four robed figures above waves and spirals. The ring opens with 'mine eyes' and closes with 'your demise'.
 
-The seal appears in exactly three places in Leonida: this shop, the office inside it, and a stairwell in Crosstown.
+Players have seen the seal in three places: this shop, the office inside it, and a stairwell in Crosstown. The game's textures put it on more buildings in Grayson: see below.
 
 Places: The seal shop ([map](https://theleonidasecrets.com/#r=place%3Aseal-office))
+
+### Two more houses in Grayson
+
+North-east of the shop, by the shore, two houses carry the same hand. On the wooden ramp of the first a player found a second sigil, painted in white with drips: a seven-pointed star of triangles, each holding an eye or a moon, around a cluster of glyphs, inside a ring of writing that is too worn to read in full ("DUST" can be made out at the bottom).
+
+The game's files show what else these buildings carry. The first house's model holds the whole graffiti set as textures: this star sigil, the seal with "MINE EYES ... YOUR DEMISE", a third, planetary sigil (Saturn, Mercury and the Moon on crossed lines), a hand with an eye, a triangle with an eye, and the words BE SWALLOWED BY THE EARTH, FALL, GET OUT, BURN, LIES, NO MORE, BURN TO DUST and TAKE YOUR LEAVE / BE BANISHED / CAST OUT THY!. The second house, fifty metres east, uses the planetary sigil, the seal and BE SWALLOWED. The seal shop uses the star sigil too, and the Crosstown stairwell's building shares the seal and BURN / LIES with them. A model that carries a texture does not prove where on the building it shows, so only the ramp's star sigil is confirmed in play.
 
 ### The stairwell that goes dark
 
@@ -127,6 +135,8 @@ Places: The hatch with a keypad ([map](https://theleonidasecrets.com/#r=place%3A
 
 Theories about this file: [The circle stays young on meteorite](../theories/meteorite-longevity.md), [The haunting followed the realtor from Grayson to Crosstown](../theories/the-haunting-followed-the-realtor.md).
 
+- What does the ring of the star sigil say? Wanted: a sharp, straight-on photo of the ramp in Grayson.
+- Where on the house east of it does the planetary sigil show, and is the seal painted on the house with the same eyes after all?
 - What are the eighteen toy symbols for, and which shop sells the toys?
 - ~~Which door in Grayson opens at the end of the seal chain?~~ Answered (CONFIRMED, 2026-11-30): the realtor's office itself, after the ghost-cat event. Still open: the exact step (CONFLICTING), and whether the rooftop note in Crosstown has any part in it.
 - ~~Is the realtor's office signed Benson Real Estate Office, and is the aura reader Scarlet Sun?~~ Answered (CONFIRMED, 2026-11-30): Benson Real Estate Office outside, Benson Rentals inside and on the minimap; the aura reader is Scarlet Sun.
