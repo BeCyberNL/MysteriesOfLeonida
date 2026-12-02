@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: The cat-litter raid, and the WhizL channel read again ([file](mysteries/the-seal.md))
+
+The cat house of the Gomez story is a random event in Grayson: agents raid a woman's house as a Kitty Litter drug lab, but she makes real cat litter and candles, and a crowd of cats runs out of her garage (CONFIRMED, the game's text has the raid). One player finished the cat chain the same night after it (LEAD) ([The seal](mysteries/the-seal.md)). We read the whole WhizL channel again and added twelve rows to [the other claims](claims/other.md): Rita bursting into flames, Grayson's burning houses, a "We Are Not Alone" graphic in Key Lento (CONFIRMED in the files), the alien rescue's bad ending (CONFIRMED in the files), the gnome trail, the staring deer and more.
+
 ## 2026-12-02: Raul's houseboat is the Otaria's twin ([file](mysteries/four-horsemen.md))
 
 Raul Bautista's houseboat at Ocean Beach Marina is the same yacht model as the Otaria, the *Day Release* party yacht, placed a second time in the world (CONFIRMED). The Otaria carries its name on the hull; for Raul's boat we found no name, in the models or in the game's text. If you have seen one on its hull, tell us ([The Four Horsemen](mysteries/four-horsemen.md)).
