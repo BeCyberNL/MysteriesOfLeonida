@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: Morris has Dante's face ([file](mysteries/four-horsemen.md))
+
+We measured the game's male story heads against each other. Dante Fresh's and Morris's are the same shape to a third of a millimetre, where every other pair differs by far more: Morris's face is Dante's, marked as older (CONFIRMED). Whether the story makes them one man stays open. The game also has a set of nine heads called TAL, each with its own skin; set beside the projector film, the man on the table looks most like the one called BM (THEORY) ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: Is every billionaire in the film? ([file](theories/every-billionaire-is-in-the-film.md))
 
 A new theory: every billionaire in Leonida appears in the ritual room's projector film. Node and Gallo are among the six masked guests. Sahara's CEO, Cherrise Ricco, from the magazine *Endowed*, looks like a woman on the steps of the Tallaloko Clubhouse in the film. Zanda Burg and Don Percival are not found yet ([Every billionaire is in the film](theories/every-billionaire-is-in-the-film.md), THEORY, weak).
