@@ -92,6 +92,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Alan | Side-quest character | — |
 | Ali | A named character in the game's files | — |
 | Alien | Easter egg or cameo | [The Mysteries](../../mysteries/INDEX.md), [SERA](../../mysteries/sera.md), [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md), and 1 more |
+| Andre Ye | A party host ("If you haven't been to a Andre Ye Party who even are you?") | — |
 | Andrea | Crime or crew character | [Cal's file is the circle's archive](../../theories/cals-file-is-the-circles-archive.md) |
 | Andres De Leon | Story or world character | — |
 | Andy | Side-quest character | [The Four Horsemen](../../mysteries/four-horsemen.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
@@ -106,9 +107,12 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Beefslap | Side-quest character | — |
 | Beelzebub | Enemy or boss | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Benedict Halifax | A named character in the game's files | [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
+| Bianca Celestino | A weather forecaster on Spanish-language news ("nuestra meteoróloga Bianca Celestino") | — |
+| Big Mike | Opens a new club on the river, Big Mike's on Westbrook Drive in Salton | [The Four Horsemen](../../mysteries/four-horsemen.md) |
 | Bikini Girl | Random encounter | — |
 | Billy | Story or world character | [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Bledar | A named character in the game's files | — |
+| Bodega the DJ | A DJ ("they call me Bodega the DJ") | — |
 | Boobie Ike | A named character in the game's files | [The Four Horsemen](../../mysteries/four-horsemen.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Briana | A named character in the game's files | — |
 | Burim | Story or world character | — |
@@ -135,6 +139,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | César Navarro | Animal | — |
 | D-Man | A man in a naval aviator's uniform whom a mission says to handle ("Deal with D-Man") | — |
 | Daisy | On a collectible card | — |
+| Danica Howard | The Statewide prosecutor ("I wanna speak to Statewide prosecutor Danica Howard!") | [Cal's file is the circle's archive](../../theories/cals-file-is-the-circles-archive.md) |
 | Danny | A named character in the game's files | — |
 | Dardan | A bald, bearded enforcer in the game's text, who escorts people where they are told to go ("Just listen to Dardan") | — |
 | Darianna | A named character in the game's files | — |
@@ -175,6 +180,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Fabi | Kat's friend at Mattia's yacht party | [The Four Horsemen](../../mysteries/four-horsemen.md) |
 | Fabien Larouche | A named character in the game's files | — |
 | Felipe | Crime or crew character | — |
+| Felix the Ten | Cecilia Richardson's bodyguard in Cellerica ("I am Felix, Cecilia's personal Ten.") | — |
 | Frankie | Enemy or boss | — |
 | Freddie | Radio or podcast voice | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Game Developer | Story or world character | — |
@@ -199,7 +205,9 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Jasir | A named character in the game's files | — |
 | Jaylah | A named character in the game's files | — |
 | Jeff | One of the Dodos Rising eco activists (players call him Dodo Jeff); the game's text has lines to him ("Aren't you supposed to be zen?") | — |
+| Jerry Turner | A Weazel News presenter ("This is Jerry Turner for Weazel News.") | — |
 | Jimmy De Santa | From earlier GTA games | — |
+| Joe Laurino | A man known from his commercials ("The Joe Laurino. You never seen the commercials?") | — |
 | Joey | Contact, fence or trader | — |
 | Johannes Zuch | In books, comics, TV or games | [Tenebrae Lux (JoySystem Minigame)](../../mysteries/tenebrae-lux.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Jumbo | An alligator in the game's text ("Oh, shit! No Jumbo! Bad Jumbo!") | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
@@ -213,6 +221,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | KD | A VIP at the club, a friend of Lucia's circle; the game warns that he "can get a little desperate" | — |
 | Kent Paul | Shares his name with Kent Paul of GTA: Vice City | [The Vice City Portal](../../mysteries/vice-city-portal.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Kenton Rees | Buyer of the Belpoint meteorite | [The Four Horsemen](../../mysteries/four-horsemen.md), [The circle stays young on meteorite](../../theories/meteorite-longevity.md), [Meteorite chunks](../../trivia/collectibles/meteorites.md) |
+| Kevin Kueh | One of the three "tips of the Trident", retired Navy ORCAs who made the Savage Mentality Mindset (an advert in the game's text) | — |
 | Kirk | Side-quest character | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md), [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md) |
 | Kodak Black | Radio or podcast voice | — |
 | Kordell Grant | Leads a crew with Raina Koleva; once worked with Raul ("They used to work together, Raul and Kordell") and later turns on him; Karim wants revenge on him | — |
@@ -220,10 +229,12 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Kyle McKittrick | Side-quest character | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Lance Vance | Tommy Vercetti's partner in GTA: Vice City; no appearance or mention in GTA VI is known yet | — |
 | LaVaughn | A named character in the game's files | — |
+| Leif Åland | A world-famous tennis superstar whose live interview gets interrupted | — |
 | Levi | A named character in the game's files | — |
 | Lex | Story or world character | — |
 | Linda | Linda Sykes ("Sykes. Linda Sykes. S-Y-K-E-S", the game's text) | — |
 | Little Sam | Easter egg or cameo | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
+| Liz Jackson | One of the three "tips of the Trident", retired Navy ORCAs who made the Savage Mentality Mindset (an advert in the game's text) | — |
 | Lorena Caminos | Lucia's Tía Lorena, who was given custody of Lucia's son Tommy ("the court will be giving custody of the child to her aunt") and sends Lucia pictures of him | — |
 | Lucia's father | Lucia's father | — |
 | Lucky | On a collectible card | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
@@ -231,11 +242,13 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Maleek Rivers | Story or world character | — |
 | Mam Matthews | A named character in the game's files | — |
 | Mandy | Family, friend or neighbour | [Is Mandy a serial killer?](../../mysteries/mandy.md), [The Mysteries](../../mysteries/INDEX.md), [Do the threads connect?](../../mysteries/threads.md), and 2 more |
+| Manny Muscles | A beach livestreamer who plays the hero ("Nothing keeps Manny Muscles from being the hero!") | — |
 | Manuel | A named character in the game's files | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Marco | A named character in the game's files | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Mario Rugama | On a collectible card | — |
 | Mario the Dancer | Mitico Mario, an exotic dancer famous for his outrageous shows (@MiticoMario on the game's social feed) | — |
 | Marisol | In books, comics, TV or games | — |
+| Marissa Tercio | A Weazel News presenter ("I'm Marissa Tercio, and this is Weazel News.") | — |
 | Marv Carpenter | A named character in the game's files | — |
 | Maryam | Contact, fence or trader | — |
 | Mendez | A named character in the game's files | — |
@@ -243,6 +256,8 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Mia Caminos | Family, friend or neighbour | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Mike Jimenez | Story or world character | — |
 | Mona Lisa | A named character in the game's files | — |
+| MonaLi$a | A star dancer at the Jack of Hearts ("MonaLi$a to the main stage"), with bronze, silver and gold collectible cards | — |
+| Monterossa | A "Major Cartel Money guy" whom Jason and Lucia go to meet; he deals with the Guardia Brothers | — |
 | Monty | Crime or crew character | — |
 | Moses | Moses "Mo" Watkins, who buys stolen vehicles ("take it to Moses Watkins", the game's text) | [Claims — The Seal](../../claims/the-seal.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), and 2 more |
 | Mr. Mangrove | The Skunk Ape, Leonida's swamp cryptid; see [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md) | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md), [The Mysteries](../../mysteries/INDEX.md) |
@@ -254,6 +269,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Noah | One of the Dodos Rising eco activists ("Dodo Noah has fallen", the game's text) | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md) |
 | Omar Dawoud | A named character in the game's files | — |
 | Papa Audacity | A masked man in a racing suit who hands out jobs; the police do not know who he is, and the "grindset bros" follow him (the game's text) | — |
+| Parole Officer Walsh | A parole officer in the credits as players list them; the game's text greets a "Mr. Walsh" | — |
 | Paul | Random encounter | [The Vice City Portal](../../mysteries/vice-city-portal.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Peaches | Animal | — |
 | Peggy | Family, friend or neighbour | — |
@@ -271,6 +287,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Randy Kozlov | Of Leonida Auto World, who has Jason and Lucia bring him the cars he wants for his showroom ("Show them Leonida is Randy Kozlov's territory") | — |
 | Raph | Family, friend or neighbour | — |
 | Ratface | Easter egg or cameo | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
+| Raymond | Runs the drug operation that Aldo Méndez's officers raid, as players describe it; the game's text has people looking for him | — |
 | Real Dimez | Story or world character | [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Rhonda | Animal | — |
 | Richard Bastion | Radio or podcast voice | — |
@@ -291,6 +308,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Sarah Fitzroy | A police officer; the game's text names her Fitzroy ("Keep an eye on that piece of shit, Fitzroy."), and players give her first name as Sarah | — |
 | Satan | Enemy or boss | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Sex Robot | Enemy or boss | — |
+| Sexyy Red | The rapper, appearing as herself ("Ladies, Sexyy Red is in this biatch!") | — |
 | Shanese | A named character in the game's files | — |
 | Shayna | Family, friend or neighbour | — |
 | Shirley | Family, friend or neighbour | — |
@@ -304,8 +322,10 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Stefanie Gates | Counselor Gates, a new counselor ("Stefanie Gates. Transferred over from county."); she greets her client with "I'm Stefanie. Do you know why you're here?" | [Do the threads connect?](../../mysteries/threads.md), [Lucia Caminos](../../trivia/characters/lucia-caminos.md) |
 | Steve | Story or world character | — |
 | Steve the Serpent | Family, friend or neighbour | — |
+| Stevie J | A DJ who plays the VYB reopening with the Real Dimez | — |
 | Sweat Juicy | Side-quest character | — |
 | The Tallaloko party guests (BU, DJ BD, DJ SJ, KB, SK, SR) | Known only by initials; DJ BD may be the DJ B Jamz players found at a Tallaloko house | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
+| Tip Dollaz | A DJ at the Jack of Hearts ("DJ Tip Dollaz gettin' this shit poppin' in Jack of Hearts") | — |
 | Todd | Story or world character | — |
 | Tomás Caminos | Lucia's son, called Tommy ("Tomás Caminos. One year old."); taken into care when she went to prison and raised by her Tía Lorena. Getting him back is why Jason and Lucia steal (see the threads page) | [Do the threads connect?](../../mysteries/threads.md) |
 | Tootsie | A pet cow with her own social account (#QueenTootsie #KawaiiCow); someone says goodbye to her ("Guess this is goodbye, Tootsie.") | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |

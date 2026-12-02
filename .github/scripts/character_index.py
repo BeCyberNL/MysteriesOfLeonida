@@ -331,6 +331,98 @@ MODELS = [
    "en": "A contact who buys what Jason and Lucia bring him (\"Tyrone's spot. Imperial Plaza, La Perle.\"); Tyrone's W-10 SMG is named after him. Players give his surname as Ewing, which is not in the game's text",
    "nl": "Een contact die opkoopt wat Jason en Lucia brengen (\"Tyrone's spot. Imperial Plaza, La Perle.\"); Tyrone's W-10 SMG is naar hem genoemd. Spelers noemen hem Ewing, een achternaam die niet in de tekst van de game staat",
    "fr": "Un contact qui rachète ce que Jason et Lucia lui apportent (« Tyrone's spot. Imperial Plaza, La Perle. ») ; le Tyrone's W-10 SMG porte son nom. Les joueurs lui donnent le nom de Ewing, absent du texte du jeu"}),
+ ("Kevin Kueh", {
+   "en": "One of the three \"tips of the Trident\", retired Navy ORCAs who made the Savage Mentality Mindset (an advert in the game's text)",
+   "nl": "Een van de drie \"tips of the Trident\", gepensioneerde Navy ORCAs die de Savage Mentality Mindset bedachten (een advertentie in de tekst van de game)",
+   "fr": "L'une des trois « tips of the Trident », d'anciens Navy ORCAs à l'origine du Savage Mentality Mindset (une publicité dans le texte du jeu)"}),
+ ("Vinny Capsik", {
+   "en": "One of the three \"tips of the Trident\", retired Navy ORCAs who made the Savage Mentality Mindset (an advert in the game's text)",
+   "nl": "Een van de drie \"tips of the Trident\", gepensioneerde Navy ORCAs die de Savage Mentality Mindset bedachten (een advertentie in de tekst van de game)",
+   "fr": "L'une des trois « tips of the Trident », d'anciens Navy ORCAs à l'origine du Savage Mentality Mindset (une publicité dans le texte du jeu)"}),
+ ("Liz Jackson", {
+   "en": "One of the three \"tips of the Trident\", retired Navy ORCAs who made the Savage Mentality Mindset (an advert in the game's text)",
+   "nl": "Een van de drie \"tips of the Trident\", gepensioneerde Navy ORCAs die de Savage Mentality Mindset bedachten (een advertentie in de tekst van de game)",
+   "fr": "L'une des trois « tips of the Trident », d'anciens Navy ORCAs à l'origine du Savage Mentality Mindset (une publicité dans le texte du jeu)"}),
+ ("Marissa Tercio", {
+   "en": "A Weazel News presenter (\"I'm Marissa Tercio, and this is Weazel News.\")",
+   "nl": "Presentatrice van Weazel News (\"I'm Marissa Tercio, and this is Weazel News.\")",
+   "fr": "Présentatrice de Weazel News (« I'm Marissa Tercio, and this is Weazel News. »)"}),
+ ("Jerry Turner", {
+   "en": "A Weazel News presenter (\"This is Jerry Turner for Weazel News.\")",
+   "nl": "Presentator van Weazel News (\"This is Jerry Turner for Weazel News.\")",
+   "fr": "Présentateur de Weazel News (« This is Jerry Turner for Weazel News. »)"}),
+ ("Danica Howard", {
+   "en": "The Statewide prosecutor (\"I wanna speak to Statewide prosecutor Danica Howard!\")",
+   "nl": "De Statewide-aanklager (\"I wanna speak to Statewide prosecutor Danica Howard!\")",
+   "fr": "La procureure de l'État (« I wanna speak to Statewide prosecutor Danica Howard! »)"}),
+ ("Monterossa", {
+   "en": "A \"Major Cartel Money guy\" whom Jason and Lucia go to meet; he deals with the Guardia Brothers",
+   "nl": "Een \"Major Cartel Money guy\" die Jason en Lucia gaan ontmoeten; hij doet zaken met de Guardia Brothers",
+   "fr": "Un « Major Cartel Money guy » que Jason et Lucia vont rencontrer ; il traite avec les Guardia Brothers"}),
+ ("Parole Officer Walsh", {
+   "en": "A parole officer in the credits as players list them; the game's text greets a \"Mr. Walsh\"",
+   "nl": "Een reclasseringsambtenaar in de aftiteling zoals spelers die opsommen; de tekst van de game begroet een \"Mr. Walsh\"",
+   "fr": "Un agent de probation au générique d'après la liste des joueurs ; le texte du jeu salue un « Mr. Walsh »"}),
+ ("Felix the Ten", {
+   "en": "Cecilia Richardson's bodyguard in Cellerica (\"I am Felix, Cecilia's personal Ten.\")",
+   "nl": "De lijfwacht van Cecilia Richardson bij Cellerica (\"I am Felix, Cecilia's personal Ten.\")",
+   "fr": "Le garde du corps de Cecilia Richardson chez Cellerica (« I am Felix, Cecilia's personal Ten. »)"}),
+ ("Maleek Rivers", {
+   "en": "The Manatees' star player and an Eris ambassador, in the news for bringing a tiger to his birthday party",
+   "nl": "De sterspeler van de Manatees en ambassadeur van Eris, in het nieuws omdat hij een tijger meenam naar zijn verjaardagsfeest",
+   "fr": "Le joueur vedette des Manatees et ambassadeur d'Eris, dans l'actualité pour avoir amené un tigre à sa fête d'anniversaire"}),
+ ("Joe Laurino", {
+   "en": "A man known from his commercials (\"The Joe Laurino. You never seen the commercials?\")",
+   "nl": "Een man die bekend is van zijn reclames (\"The Joe Laurino. You never seen the commercials?\")",
+   "fr": "Un homme connu pour ses publicités (« The Joe Laurino. You never seen the commercials? »)"}),
+ ("MonaLi$a", {
+   "en": "A star dancer at the Jack of Hearts (\"MonaLi$a to the main stage\"), with bronze, silver and gold collectible cards",
+   "nl": "Een sterdanseres in de Jack of Hearts (\"MonaLi$a to the main stage\"), met bronzen, zilveren en gouden verzamelkaarten",
+   "fr": "Une danseuse vedette du Jack of Hearts (« MonaLi$a to the main stage »), avec des cartes à collectionner bronze, argent et or"}),
+ ("Leif Åland", {
+   "en": "A world-famous tennis superstar whose live interview gets interrupted",
+   "nl": "Een wereldberoemde tennisster wiens live-interview wordt onderbroken",
+   "fr": "Une superstar mondiale du tennis dont l'interview en direct est interrompue"}),
+ ("Manny Muscles", {
+   "en": "A beach livestreamer who plays the hero (\"Nothing keeps Manny Muscles from being the hero!\")",
+   "nl": "Een strandlivestreamer die de held speelt (\"Nothing keeps Manny Muscles from being the hero!\")",
+   "fr": "Un streamer de plage qui joue les héros (« Nothing keeps Manny Muscles from being the hero! »)"}),
+ ("Big Mike", {
+   "en": "Opens a new club on the river, Big Mike's on Westbrook Drive in Salton",
+   "nl": "Opent een nieuwe club aan de rivier, Big Mike's aan Westbrook Drive in Salton",
+   "fr": "Ouvre un nouveau club au bord de la rivière, Big Mike's sur Westbrook Drive à Salton"}),
+ ("Andre Ye", {
+   "en": "A party host (\"If you haven't been to a Andre Ye Party who even are you?\")",
+   "nl": "Een feestganger met eigen feesten (\"If you haven't been to a Andre Ye Party who even are you?\")",
+   "fr": "Un organisateur de fêtes (« If you haven't been to a Andre Ye Party who even are you? »)"}),
+ ("Little Sam", {
+   "en": "A quiet man (\"That's Little Sam, he don't say much.\")",
+   "nl": "Een stille man (\"That's Little Sam, he don't say much.\")",
+   "fr": "Un homme discret (« That's Little Sam, he don't say much. »)"}),
+ ("Stevie J", {
+   "en": "A DJ who plays the VYB reopening with the Real Dimez",
+   "nl": "Een dj die met de Real Dimez optreedt bij de heropening van VYB",
+   "fr": "Un DJ qui joue à la réouverture du VYB avec les Real Dimez"}),
+ ("Tip Dollaz", {
+   "en": "A DJ at the Jack of Hearts (\"DJ Tip Dollaz gettin' this shit poppin' in Jack of Hearts\")",
+   "nl": "Een dj in de Jack of Hearts (\"DJ Tip Dollaz gettin' this shit poppin' in Jack of Hearts\")",
+   "fr": "Un DJ du Jack of Hearts (« DJ Tip Dollaz gettin' this shit poppin' in Jack of Hearts »)"}),
+ ("Bodega the DJ", {
+   "en": "A DJ (\"they call me Bodega the DJ\")",
+   "nl": "Een dj (\"they call me Bodega the DJ\")",
+   "fr": "Un DJ (« they call me Bodega the DJ »)"}),
+ ("Bianca Celestino", {
+   "en": "A weather forecaster on Spanish-language news (\"nuestra meteoróloga Bianca Celestino\")",
+   "nl": "Weervrouw bij het Spaanstalige nieuws (\"nuestra meteoróloga Bianca Celestino\")",
+   "fr": "Présentatrice météo des informations en espagnol (« nuestra meteoróloga Bianca Celestino »)"}),
+ ("Raymond", {
+   "en": "Runs the drug operation that Aldo Méndez's officers raid, as players describe it; the game's text has people looking for him",
+   "nl": "Leidt de drugsoperatie die de agenten van Aldo Méndez binnenvallen, zoals spelers het beschrijven; in de tekst van de game zoeken mensen naar hem",
+   "fr": "Dirige l'opération de drogue que les policiers d'Aldo Méndez démantèlent, selon les joueurs ; dans le texte du jeu, des gens le cherchent"}),
+ ("Sexyy Red", {
+   "en": "The rapper, appearing as herself (\"Ladies, Sexyy Red is in this biatch!\")",
+   "nl": "De rapper, als zichzelf (\"Ladies, Sexyy Red is in this biatch!\")",
+   "fr": "La rappeuse, dans son propre rôle (« Ladies, Sexyy Red is in this biatch! »)"}),
  ("Rob the car salesman", None), ("Rocky Chavez", None),
  ("Rosella Gallo", {
    "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),
