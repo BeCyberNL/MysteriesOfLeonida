@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: Epsilon is in the game, and a black sphere in the dream ([file](claims/other.md))
+
+The game's own text names the Epsilon Program for the first time: a social post calls it a cult, and the horror game on the in-game console is tagged as an Epsilon puzzle (CONFIRMED). In the WhizL channel players report an Epsilon building by the Russo monument, "JD" on the Tallaloko Knife's hilt, a misspelt "Jhobos" in the ritual circle and the Apocalypse Stallion, a black car whose name is in the game (other claims 136 to 150). From [Robbin Rams](https://www.youtube.com/watch?v=9ITHOvBC-SQ): the dream's planet room holds a black sphere that takes no light, and the game builds the orrery with a black sphere of its own (CONFIRMED, [South Point](mysteries/south-point-bunker.md)). His reading of Lake View's glyphs as A, L, R, V meets our own reading, which found only L and V of them (CONFLICTING).
+
 ## 2026-12-02: The first reports from visitors ([file](claims/other.md))
 
 Since yesterday the map has a Report a finding button, and the first reports are in. One visitor's screenshots show the board in the Belville garage from the San Andreas teaser: "It's a simulation", "Identical people", "Why can't I leave?" (CONFIRMED, [Crossovers](mysteries/pop-culture-and-crossovers.md)). Another shows the word SACRIFICE painted above the altar in the Capri warehouse (row 16). A third leads to Dante's house in Capri: of twelve mansions built to the same plan, only this one has a recording studio (CONFIRMED); that it is Dante's is a LEAD, and that he lures victims for the Tallaloko circle a THEORY (row 135). Thank you for sending them in.
