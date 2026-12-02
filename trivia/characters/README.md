@@ -301,7 +301,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Spirit | A crew member who takes the getaway car to draw the police away ("Spirit's gonna take your ride and keep the pigs on his tail so we can get away") | — |
 | Stacey | Random encounter | — |
 | The statewide attorney | A named character in the game's files | — |
-| Stefanie Gates | Counselor Gates, a new counselor ("Stefanie Gates. Transferred over from county."); she greets her client with "I'm Stefanie. Do you know why you're here?" | — |
+| Stefanie Gates | Counselor Gates, a new counselor ("Stefanie Gates. Transferred over from county."); she greets her client with "I'm Stefanie. Do you know why you're here?" | [Lucia Caminos](../../trivia/characters/lucia-caminos.md) |
 | Steve | Story or world character | — |
 | Steve the Serpent | Family, friend or neighbour | — |
 | Sweat Juicy | Side-quest character | — |
@@ -323,12 +323,12 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Viper | A named character in the game's files | — |
 | Vypertec | A named character in the game's files | — |
 | Wendy | Side-quest character | — |
-| Wilson | Story or world character | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
+| Wilson | Story or world character | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Lucia Caminos](../../trivia/characters/lucia-caminos.md) |
 | Wokester | Easter egg or cameo | — |
 | Wyman | Runs Wyman's World Auto Salvage and the Thrillbilly Mud Club; Jason and Lucia meet him working on his car ("Met a guy out there, workin' on his car. Wyman.") | — |
 | Yago Jimenez | A car man whom Jason and Lucia help with modifications ("Car's looking good, Yago."); the game's text calls him Yago | — |
 | Yasmani Cabrera | Shop owner with CCTV screens in his office; players tie him to the circle (LEAD) | — |
-| Yolanda | An inmate who shares a prison dormitory with Lucia, seen doing a crossword ("Yolanda, what time is it?") | — |
+| Yolanda | An inmate who shares a prison dormitory with Lucia in the opening; Lucia can help with her crossword (clue "Planet of love", five letters), see Lucia's page | [Lucia Caminos](../../trivia/characters/lucia-caminos.md) |
 | Yvonne | Leader of the Dodos Rising eco activists, whom players call Mother Dodo; the Dodos send Jason or Lucia to her ("Yvonne is really counting on us, Chosen-Baby-Dodo-Lucia") | — |
 | Zach | A named character in the game's files | [Port Gellhorn's Missing Tourists & Serial Killer Chain](../../mysteries/port-gellhorn-killings.md) |
 | Zeek | A named character in the game's files | — |
