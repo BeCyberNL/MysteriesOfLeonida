@@ -22,6 +22,22 @@ After the credits, Cal opens a file downloaded from Giorgio Gallo's computer and
 | The senator's clip shows a third man in a dark suit at the left edge, behind her, besides the man called Big Daddy | LEAD | Mingo Atlas, as above |
 | Fuentes and Gallo are both among the masked guests of the ritual room's film | See [The Four Horsemen](../mysteries/four-horsemen.md) | |
 
+## The drive's route
+
+The drive changes hands seven times before it leaves the story. The route is as [Mingo Atlas](https://www.youtube.com/watch?v=nVoM3ugtysQ) tells it (2026-12-02; summaries read, video not viewed); the quoted lines are in the game's text, checked by the Leonida Anomalies Archive (2026-12-02).
+
+| Step | Who has the drive | Line in the game | Grade |
+|---|---|---|---|
+| 1 | Gallo pays with it: Matia and Cap leave it in a locker, then Gallo changes his mind and sends Jason and Lucia | "Locker 17. Second floor." | CONFIRMED (the line) |
+| 2 | Jason and Lucia take it out; Captain Mendes and his men arrive at the visitor center | "Maybe we'll just take the evidence into custody." | CONFIRMED (the line) |
+| 3 | Cal cannot break it; Kareem pulls one clip of the senator and traces a signature, then dies after the airport job | "An IP address, in Panama." · "Couple of shell companies." | CONFIRMED (the lines) |
+| 5 | Andrea hands it back at the Aqua Stadium | "Okay. Aqua Stadium. Now. I won't wait long." · "Delete my number." | CONFIRMED (the lines) |
+| 6 | Gallo blackmails the senator with it | "Same deal as before, deliver the drive, wipe all copies, and I can get the committee to release your fleet." · "That was just a taste." | CONFIRMED (the lines) |
+| 4 | Raul sells it to the senator through Valentina and Abe; the sale goes wrong and Raul dies on a boat, while Andrea keeps the drive | — | LEAD |
+| 7 | Jason leaves it on a bench at Panos Plaza; a man in a navy suit takes it | — | LEAD (a scene, not text) |
+
+A copy stays in Gallo's penthouse, as the statewide prosecutor Danica Howard is said to mention, and "You still got copies, right?" is a line too. The files Cal opens do not come from this drive but from Gallo's office computer, and Cal's device does the work: "Little guy is gonna take care of the download, the deencryption, everything." (CONFIRMED, the line). That backs the finale's screen as the way the files reach him.
+
 ## The reasoning
 
 Cal spends the story chasing a club of the rich and powerful. The yacht log he asks for names three people who also turn up around the ritual room. The man whose yacht it is, or whose crew brings Jason and Lucia aboard, is Gallo, and Gallo keeps recordings to hold over people. When the story ends Cal has Gallo's whole store of them, and his reaction is the reaction of someone who was right all along. A player who has done Evergreen, the passenger log and the senator's drive can guess what he is looking at. A player who has not sees only a cliffhanger.

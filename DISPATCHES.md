@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: Where the drive went ([file](theories/cals-file-is-the-circles-archive.md))
+
+The hard drive's route through the story, seven hands from Locker 17 to a bench at Panos Plaza, is now in [Cal's file is the circle's archive](theories/cals-file-is-the-circles-archive.md), from [Mingo Atlas](https://www.youtube.com/watch?v=nVoM3ugtysQ). Most steps are lines in the game's text (CONFIRMED): the locker, Mendes's "evidence into custody", Andrea's "Delete my number", the senator's "wipe all copies". And Cal's "little guy" doing "the download, the deencryption, everything" backs the finale's screen as the way Cal gets Gallo's files.
+
 ## 2026-12-02: 7,476 files ([file](theories/cals-file-is-the-circles-archive.md))
 
 [Mingo Atlas](https://www.youtube.com/watch?v=nVoM3ugtysQ) counts the files Cal opens after the credits: 7,476, the same number that leaves Gallo's computer in the finale (LEAD). If the screens agree, the files reach Cal through the office screen, which settles a conflict in [Do the threads connect?](mysteries/threads.md). Gallo's "World War Three with just one boop", the Secretary of State on hold, the stalled State Department and the IP address in Panama are all lines in the game's text (CONFIRMED). Whether Cal asks "who" or "what" do we have here, the text has both.
