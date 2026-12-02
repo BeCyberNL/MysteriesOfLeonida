@@ -235,7 +235,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Manuel | A named character in the game's files | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Marco | A named character in the game's files | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Mario Rugama | On a collectible card | — |
-| Mario the Dancer | Story or world character | — |
+| Mario the Dancer | Mitico Mario, an exotic dancer famous for his outrageous shows (@MiticoMario on the game's social feed) | — |
 | Marisol | In books, comics, TV or games | — |
 | Marv Carpenter | A named character in the game's files | — |
 | Maryam | Contact, fence or trader | — |
@@ -245,11 +245,12 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Mike Jimenez | Story or world character | — |
 | Mona Lisa | A named character in the game's files | — |
 | Monty | Crime or crew character | — |
-| Moses | Contact, fence or trader | [Claims — The Seal](../../claims/the-seal.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), and 2 more |
+| Moses | Moses "Mo" Watkins, who buys stolen vehicles ("take it to Moses Watkins", the game's text) | [Claims — The Seal](../../claims/the-seal.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), and 2 more |
 | Mr. Mangrove | The Skunk Ape, Leonida's swamp cryptid; see [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md) | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md), [The Mysteries](../../mysteries/INDEX.md) |
 | The Mr. Mangrove hunter | A named character in the game's files | — |
+| Nate Bozer | Named with Francisco Delgado as "the other two" in a Spanish line of the game's text | — |
 | Nevaeh | On a collectible card | — |
-| Nicole | Crime or crew character | [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md), [They Were Here](../../mysteries/they-were-here.md) |
+| Nicole | Nicole Park ("Nicole Park, right?", the game's text) | [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md), [They Were Here](../../mysteries/they-were-here.md) |
 | Niko Bellic | From GTA IV: an older, grey-haired Niko turns up late in the story, while Jason and Lucia work with Giorgio Gallo; the game greets him as "Niko Bellic, my brother" (in the credits: The Hitman) | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
 | Noah | One of the Dodos Rising eco activists ("Dodo Noah has fallen", the game's text) | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md) |
 | Omar Dawoud | A named character in the game's files | — |

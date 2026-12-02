@@ -261,7 +261,10 @@ MODELS = [
    "en": "Shares the Caminos name with Lucia", "nl": "Deelt de naam Caminos met Lucia", "fr": "Porte le nom Caminos, comme Lucia"}),
  ("Lucia's father", {
    "en": "Lucia's father", "nl": "De vader van Lucia", "fr": "Le père de Lucia"}),
- ("Mam Matthews", None), ("Manuel", None), ("Marco", None), ("Mario the Dancer", None), ("Marv Carpenter", None),
+ ("Mam Matthews", None), ("Manuel", None), ("Marco", None), ("Mario the Dancer", {
+   "en": "Mitico Mario, an exotic dancer famous for his outrageous shows (@MiticoMario on the game's social feed)",
+   "nl": "Mitico Mario, een exotische danser die bekendstaat om zijn gewaagde shows (@MiticoMario op het sociale netwerk in de game)",
+   "fr": "Mitico Mario, un danseur exotique connu pour ses spectacles outranciers (@MiticoMario sur le réseau social du jeu)"}), ("Marv Carpenter", None),
  ("Mendez", None), ("Mona Lisa", None), ("Bae-Luxe", {
    "en": "One of the two Nasty Dimez, with Roxy",
    "nl": "Een van de twee Nasty Dimez, met Roxy",
@@ -269,7 +272,11 @@ MODELS = [
  ("Roxy", {
    "en": "One of the two Nasty Dimez, with Bae-Luxe; Roxy's W-10 SMG is named after her",
    "nl": "Een van de twee Nasty Dimez, met Bae-Luxe; Roxy's W-10 SMG is naar haar genoemd",
-   "fr": "L'une des deux Nasty Dimez, avec Bae-Luxe ; le Roxy's W-10 SMG porte son nom"}), ("Omar Dawoud", None),
+   "fr": "L'une des deux Nasty Dimez, avec Bae-Luxe ; le Roxy's W-10 SMG porte son nom"}), ("Nate Bozer", {
+   "en": "Named with Francisco Delgado as \"the other two\" in a Spanish line of the game's text",
+   "nl": "Samen met Francisco Delgado genoemd als \"the other two\" in een Spaanse regel in de tekst van de game",
+   "fr": "Cité avec Francisco Delgado comme « the other two » dans une réplique en espagnol du texte du jeu"}),
+ ("Omar Dawoud", None),
  ("Pete Galecki", None), ("Petra Navarro", None), ("Pooch", None), ("Rob the car salesman", None), ("Rocky Chavez", None),
  ("Rosella Gallo", {
    "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),
@@ -313,6 +320,12 @@ LIB_WHAT = {
  "mr. mangrove": {"en": "The Skunk Ape, Leonida's swamp cryptid; see [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md)",
                   "nl": "De Skunk Ape, het moerasmonster van Leonida; zie [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md)",
                   "fr": "Le Skunk Ape, le cryptide des marais de Leonida ; voir [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md)"},
+ "moses": {"en": "Moses \"Mo\" Watkins, who buys stolen vehicles (\"take it to Moses Watkins\", the game's text)",
+           "nl": "Moses \"Mo\" Watkins, die gestolen voertuigen opkoopt (\"take it to Moses Watkins\", tekst van de game)",
+           "fr": "Moses « Mo » Watkins, qui rachète les véhicules volés (« take it to Moses Watkins », texte du jeu)"},
+ "nicole": {"en": "Nicole Park (\"Nicole Park, right?\", the game's text)",
+            "nl": "Nicole Park (\"Nicole Park, right?\", tekst van de game)",
+            "fr": "Nicole Park (« Nicole Park, right? », texte du jeu)"},
  "rosebud": {"en": "One of the Dodos Rising eco activists (players call her Dodo Rosebud)",
              "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen haar Dodo Rosebud)",
              "fr": "L'une des militantes écologistes de Dodos Rising (les joueurs l'appellent Dodo Rosebud)"},
