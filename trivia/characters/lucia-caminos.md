@@ -3,6 +3,7 @@
 - **Role:** Co-protagonist.
 - **Voice Actor:** Manni L. Perez.
 - **Background:** Raised in Liberty City; served time in the Leonida Penitentiary before getting a fresh start and partnering with Jason Duval.
+- **Son:** Tomás, called Tommy, one year old, raised by her Tía Lorena while she is in prison. Getting him back drives the story ([Do the threads connect?](../../mysteries/threads.md)).
 - **Mystery Notes:** Can claim the *Crowex Ambassador "Breakfast"* watch from the Marbelle Hotel safe (`955214`).
 
 ## The prison opening

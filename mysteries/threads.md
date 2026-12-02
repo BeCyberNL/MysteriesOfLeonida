@@ -111,6 +111,18 @@ The game stages the haze at the bottom of the abandoned mine by Kalaga Reservoir
 
 Places: The ghost crossing ([map](https://theleonidasecrets.com/#r=place%3Aley-ghost)), Rita's tarot house ([map](https://theleonidasecrets.com/#r=place%3Aseal-tarot))
 
+### A sixth wire: Tommy
+
+The story's own reason runs under every job. Lucia has a son, Tomás, "Tomás Caminos. One year old.", whom she and Jason call Tommy. He was taken when she went to prison ("Yeah, we have the baby. I'm gonna need a CPS officer here right away.") and a court gave him to her aunt ("the court will be giving custody of the child to her aunt"): her Tía Lorena, with her uncle Diego. Jason has not met him ("I know you haven't met him yet").
+
+The prison opening points at him. The new counselor, Stefanie Gates, reads from Lucia's file "Says here you're hoping for custody, right?", and her supervised release ("Overcrowding. There's a new program. Girl's gon' be free.") is how Lucia gets out. From there every job is for him: "we're just doing what we gotta do to get Tommy back". They keep a "Tommy Fund", a BuckMe savings account, and talk of grabbing Tommy and running with their passports. The ending's lines close the loop: "Pick up Tomás", "Retrieved Tomás Pendant", "Bought the house, Tommy's straight".
+
+| From | To | What ties them | Grade |
+|---|---|---|---|
+| The prison opening | Tommy | Gates's file names Lucia's custody hope, and her release program lets Lucia out | WIRED |
+| Tommy | The heists | The money is saved for him in the Tommy Fund, and Jason and Lucia say the jobs are to get him back | WIRED |
+| Tommy | The place of voices ([other claims](../claims/other.md), row 42) | A voice there asks Lucia when she last saw Tommy; other guilt lines name him too, one to Jason about his father | WIRED (the lines) / LEAD (that all play in that place) |
+
 ### Smaller wires
 
 | From | To | What ties them | Grade |
@@ -120,6 +132,7 @@ Places: The ghost crossing ([map](https://theleonidasecrets.com/#r=place%3Aley-g
 | The Sands of Time | A meteorite strike on its roof | The woman on the beach says she found her rock on the home's roof. The game can switch the roof to a struck state: rubble and scrap on the roof, and a meteorite in a pond 80 m away, between the home and the beach. Which state players see is not known. The residents' rocks may be pieces of it (THEORY) | WIRED |
 | The flamingo spill | [The drug island of Belpoint](drug-island.md) | The burning container of flamingos stands on Belpoint, the island the game calls the drug island. Cocaine flamingos stand at the container and around the dead men's retreat, on the pier and on top of the lighthouse, and the survivor says a container of cocaine came | WIRED (the flamingos on both) / THEORY (that his container is this one) |
 | The drug island of Belpoint | A dead parachutist on Mount Kalaga | The game files the parachutist with the island's bodies, and his scene borrows the pose of the body on the lighthouse. Nothing says why | WIRED (filed together) / UNKNOWN (why) |
+| The hard drive | Kordell's crew | Karim is the man to crack the drive, but only once Jason and Lucia help him "get even with his old buddy Kordell". Kordell and Raul "used to work together", Kordell later turns on Raul ("Kordell's got Raul, I think they're hijacking the fuckin' plane"), and Kordell cuts Raina from his crew, which lets Lucia in | WIRED |
 | Rita's readings | The clones, the aliens, the Skunk Ape, Project Rumba | Her paid readings follow what the player has done, and four of them fit these files: running water and a lot of twins; milk, and a contact made; swamp muck and pollen, and a creature who is not what he seems; something that got inside your head down there, and a warning about the pool | LEAD (the lines are in the game; which deed calls which reading is our matching) |
 | The NoFlushers | Project Remus | A NoFlushers post says Node is buying up the waste plants. The Remus screen counts replacements across three treatment plants and names no owner | LEAD |
 | The Sharktooth photo | The conditioning room at Big Pine | The game's text has the program's file number, 0612, and three more lone numbers of four digits that look like the wrong answers offered beside it. One of them is 1121 | THEORY (that it is the date) |
@@ -146,6 +159,7 @@ These share a theme with the Four Horsemen, and with each other. We found no mar
 | The Sands of Time | Facility 1 | A meteorite and a promise of youth at each: a resident who feels young again, and Burg's email about living forever (known from screenshots). Different rocks, and nothing else in common | ECHO |
 | The Chiliad '62 photo | The talk of Mount Chiliad | Aliens, eggs and a camper on Mount Chiliad, overheard in bars and pinned to boards. All of it points out of Leonida, to San Andreas, and the game's text names the mountain once, in a survivalist's memory | ECHO |
 | The drug island of Belpoint | The yacht wire | A yacht comes to the island and the men cut its man open; the story's own yacht, the Otaria, carries the circle. Nothing names the island's yacht | ECHO |
+| Tommy's name | The clones and Rita's twins | Someone asks Lucia "why did you name Tommy the Aramaic word for twin?"; Rita reads "a lot of twins", and Node is accused of copying people. Nothing in the world joins them | ECHO |
 
 ### New lines from the WhizL channel (2026-12-01)
 

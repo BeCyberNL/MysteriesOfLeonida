@@ -262,7 +262,9 @@ MODELS = [
    "nl": "Macca the Gator: een roze alligatormascotte met zonnebril, op merchandise; spelers melden kleine Macca-beeldjes verstopt op de kaart",
    "fr": "Macca the Gator : une mascotte d'alligator rose à lunettes de soleil, sur des produits dérivés ; des joueurs signalent de petites figurines de Macca cachées sur la carte"}),
  ("LaVaughn", None), ("Levi", None), ("Lorena Caminos", {
-   "en": "Shares the Caminos name with Lucia", "nl": "Deelt de naam Caminos met Lucia", "fr": "Porte le nom Caminos, comme Lucia"}),
+   "en": "Lucia's Tía Lorena, who was given custody of Lucia's son Tommy (\"the court will be giving custody of the child to her aunt\") and sends Lucia pictures of him",
+   "nl": "Lucia's Tía Lorena, die de voogdij kreeg over Lucia's zoon Tommy (\"the court will be giving custody of the child to her aunt\") en Lucia foto's van hem stuurt",
+   "fr": "La Tía Lorena de Lucia, à qui la garde de son fils Tommy a été confiée (« the court will be giving custody of the child to her aunt ») et qui envoie à Lucia des photos de lui"}),
  ("Lucia's father", {
    "en": "Lucia's father", "nl": "De vader van Lucia", "fr": "Le père de Lucia"}),
  ("Mam Matthews", None), ("Manuel", None), ("Marco", None), ("Mario the Dancer", {
@@ -318,9 +320,9 @@ MODELS = [
    "nl": "Een crewlid dat met de vluchtauto de politie weglokt (\"Spirit's gonna take your ride and keep the pigs on his tail so we can get away\")",
    "fr": "Un membre de l'équipe qui prend la voiture pour attirer la police ailleurs (« Spirit's gonna take your ride and keep the pigs on his tail so we can get away »)"}),
  ("Tomás Caminos", {
-   "en": "Lucia's little boy (\"Got a kid. Tomás, is it?\"; \"it's our little boy's name\"); players give his full name as Tomás Caminos",
-   "nl": "Het zoontje van Lucia (\"Got a kid. Tomás, is it?\"; \"it's our little boy's name\"); spelers noemen zijn volledige naam Tomás Caminos",
-   "fr": "Le petit garçon de Lucia (« Got a kid. Tomás, is it? » ; « it's our little boy's name ») ; les joueurs lui donnent le nom complet de Tomás Caminos"}),
+   "en": "Lucia's son, called Tommy (\"Tomás Caminos. One year old.\"); taken into care when she went to prison and raised by her Tía Lorena. Getting him back is why Jason and Lucia steal (see the threads page)",
+   "nl": "Lucia's zoon, Tommy genoemd (\"Tomás Caminos. One year old.\"); uit huis geplaatst toen ze de gevangenis in ging en opgevoed door haar Tía Lorena. Hem terugkrijgen is waarom Jason en Lucia stelen (zie de pagina over de draden)",
+   "fr": "Le fils de Lucia, appelé Tommy (« Tomás Caminos. One year old. ») ; placé quand elle est allée en prison et élevé par sa Tía Lorena. Le récupérer est la raison pour laquelle Jason et Lucia volent (voir la page des fils)"}),
  ("Tootsie", {
    "en": "A pet cow with her own social account (#QueenTootsie #KawaiiCow); someone says goodbye to her (\"Guess this is goodbye, Tootsie.\")",
    "nl": "Een koe met een eigen social-media-account (#QueenTootsie #KawaiiCow); iemand neemt afscheid van haar (\"Guess this is goodbye, Tootsie.\")",
@@ -418,6 +420,12 @@ LIB_WHAT = {
  "yolanda": {"en": "An inmate who shares a prison dormitory with Lucia in the opening; Lucia can help with her crossword (clue \"Planet of love\", five letters), see Lucia's page",
              "nl": "Een gedetineerde die aan het begin van de game een slaapzaal deelt met Lucia; Lucia kan helpen met haar kruiswoordpuzzel (omschrijving \"Planet of love\", vijf letters), zie de pagina van Lucia",
              "fr": "Une détenue qui partage un dortoir de prison avec Lucia au début du jeu ; Lucia peut l'aider pour ses mots croisés (définition « Planet of love », cinq lettres), voir la page de Lucia"},
+ "karim": {"en": "The man who can crack the hard drive, once Jason and Lucia help him \"get even with his old buddy Kordell\"",
+           "nl": "De man die de harde schijf kan kraken, zodra Jason en Lucia hem helpen \"get even with his old buddy Kordell\"",
+           "fr": "L'homme qui peut craquer le disque dur, une fois que Jason et Lucia l'aident à « get even with his old buddy Kordell »"},
+ "kordell grant": {"en": "Leads a crew with Raina Koleva; once worked with Raul (\"They used to work together, Raul and Kordell\") and later turns on him; Karim wants revenge on him",
+                   "nl": "Leidt een crew met Raina Koleva; werkte ooit met Raul (\"They used to work together, Raul and Kordell\") en keert zich later tegen hem; Karim wil wraak op hem",
+                   "fr": "Dirige une équipe avec Raina Koleva ; a travaillé avec Raul (« They used to work together, Raul and Kordell ») et se retourne ensuite contre lui ; Karim veut se venger de lui"},
  "rosebud": {"en": "One of the Dodos Rising eco activists (players call her Dodo Rosebud)",
              "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen haar Dodo Rosebud)",
              "fr": "L'une des militantes écologistes de Dodos Rising (les joueurs l'appellent Dodo Rosebud)"},
