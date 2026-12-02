@@ -140,9 +140,9 @@ def title_of(p):
     return p.stem
 
 
-files = []
+files = []                               # found in the English notebook, so every translation links the same files
 for d in SCAN:
-    for p in sorted((BASE / d).rglob("*.md")):
+    for p in sorted((ROOT / d).rglob("*.md")):
         if p.name in ("INDEX.md", "README.md") and d == "trivia/characters":
             continue
         files.append(p)
@@ -156,12 +156,16 @@ for g, gname in enumerate(T["groups"]):
             continue
         who, ties = words[LANG]
         rx = re.compile(pat)
-        own = (BASE / "trivia/characters" / page) if page else None
+        own = (ROOT / "trivia/characters" / page) if page else None
         hits = sorted(((len(rx.findall(text[p])), p) for p in files if p != own and rx.search(text[p])), key=lambda t: (-t[0], str(t[1])))
-        links = [f"[{title_of(p)}]({Path('../..', p.relative_to(BASE)).as_posix()})" for _, p in hits[:8]]
+        links = []
+        for _, p in hits[:8]:
+            rel = p.relative_to(ROOT)
+            shown = BASE / rel if (BASE / rel).exists() else p
+            links.append(f"[{title_of(shown)}]({Path('../..', rel).as_posix()})")
         if len(hits) > 8:
             links.append(T["more"].format(n=len(hits) - 8))
-        label = f"[{name}]({page})" if page and own.exists() else name
+        label = f"[{name}]({page})" if page and own.exists() else name   # names stay as the game spells them
         out.append(f"| {label} | {who} | {ties} | {', '.join(links) or T['none']} |")
     out.append("")
 OUT.write_text("\n".join(out), encoding="utf-8")
