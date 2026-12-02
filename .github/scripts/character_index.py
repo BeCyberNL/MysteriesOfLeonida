@@ -205,6 +205,10 @@ MODELS = [
    "en": "One of the Dodos Rising eco activists (players call him Dodo Jeff); the game's text has lines to him (\"Aren't you supposed to be zen?\")",
    "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen hem Dodo Jeff); de tekst van de game spreekt hem aan (\"Aren't you supposed to be zen?\")",
    "fr": "L'un des militants écologistes de Dodos Rising (les joueurs l'appellent Dodo Jeff) ; le texte du jeu s'adresse à lui (« Aren't you supposed to be zen? »)"}),
+ ("Dolores", {
+   "en": "Jason's pet corn snake; she survives the fire at his Key Lento house and nests under the back stairs (\"Headin' out... feed Dolores\")",
+   "nl": "Jasons huisslang, een korenslang; ze overleeft de brand in zijn huis in Key Lento en nestelt onder de achtertrap (\"Headin' out... feed Dolores\")",
+   "fr": "Le serpent des blés de Jason ; elle survit à l'incendie de sa maison de Key Lento et fait son nid sous l'escalier de derrière (« Headin' out... feed Dolores »)"}),
  ("Dook", None), ("Doug", None),
  ("Dr. Ray D'Angelo", None), ("Dylan Mac", None), ("Emelda", None), ("Erjon", None), ("Fabi", {
    "en": "Kat's friend at Mattia's yacht party", "nl": "Vriendin van Kat op het jachtfeest van Mattia", "fr": "Amie de Kat à la fête de Mattia sur le yacht"}),

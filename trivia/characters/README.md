@@ -146,6 +146,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | DJ SJ's manager | A named character in the game's files | — |
 | DJ Tipdollaz | A named character in the game's files | — |
 | Dobbs | Story or world character | — |
+| Dolores | Jason's pet corn snake; she survives the fire at his Key Lento house and nests under the back stairs ("Headin' out... feed Dolores") | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Domestobot | Easter egg or cameo | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Vice-Dale County & Vice City](../../trivia/places/vice-dale-county.md) |
 | Don Antonio de Ramos | In books, comics, TV or games | — |
 | Donatello Lambrini's assistant | A named character in the game's files | — |
