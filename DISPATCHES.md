@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-03: Venus and Mars in Gallo's tower ([file](mysteries/four-horsemen.md))
+
+Giorgio Gallo's penthouse is full of statues: about 105 emperor busts and heads, about 33 heads in the style of Venus, and 63 warrior statues of the Mars type, around the REVELARE fresco (CONFIRMED, the statues). In myth Venus and Mars are the parents of the four emblem figures, and the Caesars claimed descent from both (THEORY) ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-03: New theory: the hunt follows the Book of Revelation ([theory](theories/the-book-of-revelation.md))
 
 The Latin plaque is Revelation 17:8, and more of the hunt fits the same book: Revelation's pale horse is green in Greek and carries Death, the riddle's green horse is "feared by all", and the beast of the plaque's verse has a cult in the game that swears by "the Seven". Against it, the emblems come from Greek myth (Moderate) ([The hunt follows the Book of Revelation](theories/the-book-of-revelation.md)).
