@@ -161,8 +161,9 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Dre'Quan Priest | Family, friend or neighbour | — |
 | Drunk Jimmy | Random encounter | — |
 | Duke | Contact, fence or trader | [President Russo's Bunkers & Project Rumba](../../mysteries/project-rumba.md), [Monument of Leonidan Supremacy](../../trivia/monuments/monument-of-leonidan-supremacy.md) |
+| Dumpster Lawyer | A lawyer in a grey suit and bow tie who lives in a dumpster (also called Dumpster Man); the name is not in the game's readable text | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Dunk | Contact, fence or trader | — |
-| DWNPLY | Random encounter | — |
+| DWNPLY | His real name is Gilbert ("yo real name GILBERT", the game's text) | — |
 | Dylan Mac | A named character in the game's files | — |
 | Eddie Acosta | Side-quest character | — |
 | Elias Delgado | In books, comics, TV or games | — |

@@ -217,6 +217,10 @@ MODELS = [
    "en": "A doctor in the game's text who is carried in a car trunk in one mission (\"Get Dr. Bill out of the trunk\"); players give his full name as William Howard",
    "nl": "Een dokter in de tekst van de game die in een missie in een kofferbak wordt vervoerd (\"Get Dr. Bill out of the trunk\"); spelers noemen zijn volledige naam William Howard",
    "fr": "Un médecin dans le texte du jeu, transporté dans un coffre de voiture lors d'une mission (« Get Dr. Bill out of the trunk ») ; les joueurs lui donnent le nom complet de William Howard"}),
+ ("Dumpster Lawyer", {
+   "en": "A lawyer in a grey suit and bow tie who lives in a dumpster (also called Dumpster Man); the name is not in the game's readable text",
+   "nl": "Een advocaat in grijs pak met vlinderdas die in een afvalcontainer woont (ook Dumpster Man genoemd); de naam staat niet in de leesbare tekst van de game",
+   "fr": "Un avocat en costume gris et nœud papillon qui vit dans une benne à ordures (aussi appelé Dumpster Man) ; le nom n'est pas dans le texte lisible du jeu"}),
  ("Dook", None), ("Doug", None),
  ("Dr. Ray D'Angelo", None), ("Dylan Mac", None), ("Emelda", None), ("Erjon", None), ("Fabi", {
    "en": "Kat's friend at Mattia's yacht party", "nl": "Vriendin van Kat op het jachtfeest van Mattia", "fr": "Amie de Kat à la fête de Mattia sur le yacht"}),
@@ -269,6 +273,9 @@ LIB_WHAT = {
  "tyler": {"en": "One of the Dodos Rising eco activists (players call him Dodo Tyler); Lucia meets him (\"You must be Tyler\")",
            "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen hem Dodo Tyler); Lucia ontmoet hem (\"You must be Tyler\")",
            "fr": "L'un des militants écologistes de Dodos Rising (les joueurs l'appellent Dodo Tyler) ; Lucia le rencontre (« You must be Tyler »)"},
+ "dwnply": {"en": "His real name is Gilbert (\"yo real name GILBERT\", the game's text)",
+            "nl": "Zijn echte naam is Gilbert (\"yo real name GILBERT\", tekst van de game)",
+            "fr": "Son vrai nom est Gilbert (« yo real name GILBERT », texte du jeu)"},
  "rosebud": {"en": "One of the Dodos Rising eco activists (players call her Dodo Rosebud)",
              "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen haar Dodo Rosebud)",
              "fr": "L'une des militantes écologistes de Dodos Rising (les joueurs l'appellent Dodo Rosebud)"},
