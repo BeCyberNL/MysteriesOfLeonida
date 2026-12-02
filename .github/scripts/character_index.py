@@ -423,6 +423,230 @@ MODELS = [
    "en": "The rapper, appearing as herself (\"Ladies, Sexyy Red is in this biatch!\")",
    "nl": "De rapper, als zichzelf (\"Ladies, Sexyy Red is in this biatch!\")",
    "fr": "La rappeuse, dans son propre rôle (« Ladies, Sexyy Red is in this biatch! »)"}),
+ ("Officer Jackson", {
+   "en": "A Vice City police officer, with Officer Gutierrez under Sergeant Galecki (\"You've already met Officer Jackson, Officer Gutierrez.\")",
+   "nl": "Een agent in Vice City, met agent Gutierrez onder brigadier Galecki (\"You've already met Officer Jackson, Officer Gutierrez.\")",
+   "fr": "Un policier de Vice City, avec l'agent Gutierrez sous les ordres du sergent Galecki (« You've already met Officer Jackson, Officer Gutierrez. »)"}),
+ ("Officer Gutierrez", {
+   "en": "A Vice City police officer, with Officer Jackson under Sergeant Galecki",
+   "nl": "Een agent in Vice City, met agent Jackson onder brigadier Galecki",
+   "fr": "Un policier de Vice City, avec l'agent Jackson sous les ordres du sergent Galecki"}),
+ ("Officer Miguel Castro", {
+   "en": "A police officer (\"Officer Castro.\")",
+   "nl": "Een politieagent (\"Officer Castro.\")",
+   "fr": "Un policier (« Officer Castro. »)"}),
+ ("Cullen", {
+   "en": "An animal-rights activist sent ahead to scout a marine park, where the activists want to free orcas and manatees",
+   "nl": "Een dierenactivist die vooruit wordt gestuurd naar een zeepark, waar de activisten orka's en zeekoeien willen bevrijden",
+   "fr": "Un militant de la cause animale envoyé en éclaireur dans un parc marin, où les militants veulent libérer orques et lamantins"}),
+ ("Dodo Jeremy", {
+   "en": "One of the Dodos Rising eco activists; he brings the others in by boat to document conditions",
+   "nl": "Een van de milieuactivisten van Dodos Rising; hij brengt de anderen per boot binnen om de omstandigheden vast te leggen",
+   "fr": "L'un des militants écologistes de Dodos Rising ; il amène les autres en bateau pour documenter les conditions"}),
+ ("Dodo Steve", {
+   "en": "One of the Dodos Rising eco activists (\"Release it, Dodo Steve.\")",
+   "nl": "Een van de milieuactivisten van Dodos Rising (\"Release it, Dodo Steve.\")",
+   "fr": "L'un des militants écologistes de Dodos Rising (« Release it, Dodo Steve. »)"}),
+ ("Bailey the Pillar", {
+   "en": "A Pillar, a senior rank in Cellerica (\"Then it's Pillars, like Bailey, and Whispers, like me!\")",
+   "nl": "Een Pillar, een hogere rang bij Cellerica (\"Then it's Pillars, like Bailey, and Whispers, like me!\")",
+   "fr": "Une Pillar, un rang supérieur chez Cellerica (« Then it's Pillars, like Bailey, and Whispers, like me! »)"}),
+ ("Judd Beaven", {
+   "en": "Of CC Entertainment PLC; his partner blames everything on him (\"This was all Judd!\")",
+   "nl": "Van CC Entertainment PLC; zijn partner schuift alles op hem af (\"This was all Judd!\")",
+   "fr": "De CC Entertainment PLC ; son associé lui met tout sur le dos (« This was all Judd! »)"}),
+ ("Wax", {
+   "en": "A music producer (\"Everybody know Wax in the lab, Wax in the stu'\")",
+   "nl": "Een muziekproducer (\"Everybody know Wax in the lab, Wax in the stu'\")",
+   "fr": "Un producteur de musique (« Everybody know Wax in the lab, Wax in the stu' »)"}),
+ ("EJ", {
+   "en": "A rival in a bike race (\"Should be able to at least beat EJ.\")",
+   "nl": "Een tegenstander in een fietsrace (\"Should be able to at least beat EJ.\")",
+   "fr": "Un rival dans une course à vélo (« Should be able to at least beat EJ. »)"}),
+ ("Brittney", {
+   "en": "A new member of Billy's biker crew (\"This is Brittney, she's new, but we love her anyway.\")",
+   "nl": "Een nieuw lid van de motorbende van Billy (\"This is Brittney, she's new, but we love her anyway.\")",
+   "fr": "Une nouvelle membre de la bande de motards de Billy (« This is Brittney, she's new, but we love her anyway. »)"}),
+ ("Arlo", {
+   "en": "Kordell's contact who finds people for a job (\"He'll find the ones that will.\"); met Kordell in prison",
+   "nl": "Het contact van Kordell dat mensen voor een klus zoekt (\"He'll find the ones that will.\"); leerde Kordell kennen in de gevangenis",
+   "fr": "Le contact de Kordell qui trouve des gens pour un coup (« He'll find the ones that will. ») ; a connu Kordell en prison"}),
+ ("Pineapples", {
+   "en": "A man whose word decides whether Jason gets the boats (\"they'll hand the boats to Jason if Pineapples tells them to\")",
+   "nl": "Een man wiens woord beslist of Jason de boten krijgt (\"they'll hand the boats to Jason if Pineapples tells them to\")",
+   "fr": "Un homme dont la parole décide si Jason obtient les bateaux (« they'll hand the boats to Jason if Pineapples tells them to »)"}),
+ ("Jacki", {
+   "en": "Minds the door and keeps a dog (\"Yo, Jacki, I told you watch the motherfuckin' door!\")",
+   "nl": "Bewaakt de deur en heeft een hond (\"Yo, Jacki, I told you watch the motherfuckin' door!\")",
+   "fr": "Surveille la porte et a un chien (« Yo, Jacki, I told you watch the motherfuckin' door! »)"}),
+ ("Ernesto", {
+   "en": "Ernesto Guardia, an old gangster who once ran the town (\"If Ernesto still ran this town...\"), named in a true-crime podcast with Juan Cortez",
+   "nl": "Ernesto Guardia, een oude gangster die ooit de stad runde (\"If Ernesto still ran this town...\"), genoemd in een true-crimepodcast met Juan Cortez",
+   "fr": "Ernesto Guardia, un vieux gangster qui tenait autrefois la ville (« If Ernesto still ran this town... »), cité dans un podcast true crime avec Juan Cortez"}),
+ ("Terro", {
+   "en": "A member of the M7 gang who is called a traitor (\"Are you also a traitor, Terro?\")",
+   "nl": "Een lid van de M7-bende dat een verrader wordt genoemd (\"Are you also a traitor, Terro?\")",
+   "fr": "Un membre du gang M7 traité de traître (« Are you also a traitor, Terro? »)"}),
+ ("Janice", {
+   "en": "A woman Jason or Lucia deals with at a crate delivery and an authentication",
+   "nl": "Een vrouw met wie Jason of Lucia te maken krijgt bij een levering van kratten en een echtheidscontrole",
+   "fr": "Une femme que Jason ou Lucia rencontre lors d'une livraison de caisses et d'une authentification"}),
+ ("Alicia", {
+   "en": "A woman who gets hit in an attack (\"Oh fuck, Alicia got tagged\")",
+   "nl": "Een vrouw die geraakt wordt bij een aanval (\"Oh fuck, Alicia got tagged\")",
+   "fr": "Une femme touchée lors d'une attaque (« Oh fuck, Alicia got tagged »)"}),
+ ("Bert", {
+   "en": "A neighbour who fights the holiday rental next door (\"Living next to you is psychological warfare, Bert.\")",
+   "nl": "Een buurman die strijdt tegen het vakantiehuis naast hem (\"Living next to you is psychological warfare, Bert.\")",
+   "fr": "Un voisin en guerre contre la location saisonnière d'à côté (« Living next to you is psychological warfare, Bert. »)"}),
+ ("Rodney", {
+   "en": "An adult-film actor (\"RODNEY'S BIG DAY\"), on set with Sasha and Samantha",
+   "nl": "Een pornoacteur (\"RODNEY'S BIG DAY\"), op de set met Sasha en Samantha",
+   "fr": "Un acteur de films pour adultes (« RODNEY'S BIG DAY »), sur le plateau avec Sasha et Samantha"}),
+ ("Sasha", {
+   "en": "An actress on an adult-film set, with Rodney and the \"pool boy\"",
+   "nl": "Een actrice op een pornoset, met Rodney en de \"pool boy\"",
+   "fr": "Une actrice sur un tournage pour adultes, avec Rodney et le « pool boy »"}),
+ ("Samantha", {
+   "en": "An actress on an adult-film set, with Rodney and the \"pool boy\"",
+   "nl": "Een actrice op een pornoset, met Rodney en de \"pool boy\"",
+   "fr": "Une actrice sur un tournage pour adultes, avec Rodney et le « pool boy »"}),
+ ("BootyBang Director", {
+   "en": "Directs the adult-film shoot; players tie it to Gil Reynolds's porn business",
+   "nl": "Regisseert de pornoshoot; spelers verbinden dat met het pornobedrijf van Gil Reynolds",
+   "fr": "Dirige le tournage pour adultes ; les joueurs le relient au business porno de Gil Reynolds"}),
+ ("Shirley Baker", {
+   "en": "Miss Shirley, who gives Jason jobs in Key Lento (\"what crimes have you committed for Miss Shirley today?\")",
+   "nl": "Miss Shirley, die Jason klusjes geeft in Key Lento (\"what crimes have you committed for Miss Shirley today?\")",
+   "fr": "Miss Shirley, qui confie des boulots à Jason à Key Lento (« what crimes have you committed for Miss Shirley today? »)"}),
+ ("Celine", {
+   "en": "Miss Celine, in a guided meditation and an argument with a millionaire DJ",
+   "nl": "Miss Celine, in een begeleide meditatie en een ruzie met een miljonair-dj",
+   "fr": "Miss Celine, dans une méditation guidée et une dispute avec un DJ millionnaire"}),
+ ("Hugo el Capitan", {
+   "en": "Hugo from the Bantam Boxing gym, a fighter (Spanish commentary)",
+   "nl": "Hugo van de Bantam Boxing-gym, een vechter (Spaans commentaar)",
+   "fr": "Hugo de la salle Bantam Boxing, un combattant (commentaire en espagnol)"}),
+ ("Debora", {
+   "en": "A woman who saw something one night (\"He had a dark aura, Debora, a dark aura.\")",
+   "nl": "Een vrouw die op een nacht iets zag (\"He had a dark aura, Debora, a dark aura.\")",
+   "fr": "Une femme témoin d'une certaine nuit (« He had a dark aura, Debora, a dark aura. »)"}),
+ ("Pablo", {
+   "en": "Swimwear Pablo, a bartender moved inside from the beach bar",
+   "nl": "Swimwear Pablo, een barman die van de strandbar naar binnen is verplaatst",
+   "fr": "Swimwear Pablo, un barman déplacé du bar de plage vers l'intérieur"}),
+ ("Bones", {
+   "en": "A crew member (\"Bones, you're with me. Let's roll out.\")",
+   "nl": "Een crewlid (\"Bones, you're with me. Let's roll out.\")",
+   "fr": "Un membre de l'équipe (« Bones, you're with me. Let's roll out. »)"}),
+ ("Dorean", {
+   "en": "Works at the Rusty Anchor bar (\"it's Dorean down at the Rusty Anchor\")",
+   "nl": "Werkt in bar de Rusty Anchor (\"it's Dorean down at the Rusty Anchor\")",
+   "fr": "Travaille au bar le Rusty Anchor (« it's Dorean down at the Rusty Anchor »)"}),
+ ("Sam the Bookie", {
+   "en": "A bookie (\"Got my boy Sam the fuckin' bookie turnin' up\")",
+   "nl": "Een bookmaker (\"Got my boy Sam the fuckin' bookie turnin' up\")",
+   "fr": "Un bookmaker (« Got my boy Sam the fuckin' bookie turnin' up »)"}),
+ ("Lexy Campbell", {
+   "en": "A dancer at the Jack of Hearts (\"Hit up JOH last night. That bitch Lexy?\")",
+   "nl": "Een danseres in de Jack of Hearts (\"Hit up JOH last night. That bitch Lexy?\")",
+   "fr": "Une danseuse du Jack of Hearts (« Hit up JOH last night. That bitch Lexy? »)"}),
+ ("Danny the Night Manager", {
+   "en": "A night manager who had to give the police a statement about \"what he saw in that room\" (many chainsaws)",
+   "nl": "Een nachtmanager die bij de politie een verklaring moest afleggen over \"what he saw in that room\" (veel kettingzagen)",
+   "fr": "Un gérant de nuit qui a dû témoigner à la police sur « what he saw in that room » (beaucoup de tronçonneuses)"}),
+ ("Marv", {
+   "en": "A man who hangs out in front of the building where Jason and Lucia move in (\"Everybody calls me Marv.\")",
+   "nl": "Een man die rondhangt voor het gebouw waar Jason en Lucia gaan wonen (\"Everybody calls me Marv.\")",
+   "fr": "Un homme qui traîne devant l'immeuble où emménagent Jason et Lucia (« Everybody calls me Marv. »)"}),
+ ("Ian", {
+   "en": "A crew member who waits with the truck (\"Ian's waiting with the truck under the freeway in the decor district!\")",
+   "nl": "Een crewlid dat met de truck wacht (\"Ian's waiting with the truck under the freeway in the decor district!\")",
+   "fr": "Un membre de l'équipe qui attend avec le camion (« Ian's waiting with the truck under the freeway in the decor district! »)"}),
+ ("Maryam Ansari", {
+   "en": "A woman whose house Jason or Lucia visits (\"Go to Maryam's house\")",
+   "nl": "Een vrouw wier huis Jason of Lucia bezoekt (\"Go to Maryam's house\")",
+   "fr": "Une femme chez qui Jason ou Lucia se rend (« Go to Maryam's house »)"}),
+ ("Sir Todd Bancroft", {
+   "en": "A treasure hunter whose death is announced (\"the great Sir Todd Bancroft. RIP to the greatest treasure hunter\")",
+   "nl": "Een schattenjager wiens dood wordt aangekondigd (\"the great Sir Todd Bancroft. RIP to the greatest treasure hunter\")",
+   "fr": "Un chasseur de trésors dont la mort est annoncée (« the great Sir Todd Bancroft. RIP to the greatest treasure hunter »)"}),
+ ("Frankie Delight", {
+   "en": "Runs the Delights club, where Linda Sykes works",
+   "nl": "Runt club Delights, waar Linda Sykes werkt",
+   "fr": "Dirige le club Delights, où travaille Linda Sykes"}),
+ ("Jack Duval", {
+   "en": "Jason's father, called Jackie, whom Jason visited on family days at Carcer Correctional (see the pop-culture page)",
+   "nl": "De vader van Jason, Jackie genoemd, die Jason op familiedagen bezocht in Carcer Correctional (zie de popcultuurpagina)",
+   "fr": "Le père de Jason, appelé Jackie, à qui Jason rendait visite les jours de visite à Carcer Correctional (voir la page pop culture)"}),
+ ("Zaria \"Ri Ri\" Luckett", {
+   "en": "Ri Ri, whom someone calls for (\"Where's Ri Ri?\")",
+   "nl": "Ri Ri, naar wie iemand roept (\"Where's Ri Ri?\")",
+   "fr": "Ri Ri, que quelqu'un appelle (« Where's Ri Ri? »)"}),
+ ("Nayib", {
+   "en": "A man greeted on the street (\"Yo, Nayib!\")",
+   "nl": "Een man die op straat wordt begroet (\"Yo, Nayib!\")",
+   "fr": "Un homme salué dans la rue (« Yo, Nayib! »)"}),
+ ("Marcel", {
+   "en": "A rapper (\"it's Marcel, boy, look, real money\")",
+   "nl": "Een rapper (\"it's Marcel, boy, look, real money\")",
+   "fr": "Un rappeur (« it's Marcel, boy, look, real money »)"}),
+ ("Roscoe", {
+   "en": "A man greeted on the street (\"Yo. What up, Roscoe?\")",
+   "nl": "Een man die op straat wordt begroet (\"Yo. What up, Roscoe?\")",
+   "fr": "Un homme salué dans la rue (« Yo. What up, Roscoe? »)"}),
+ ("Andrew from Chuck's", {
+   "en": "Answers the phone at Chuck's Tackle & Shot (\"Chuck's, this is Andrew.\")",
+   "nl": "Neemt de telefoon op bij Chuck's Tackle & Shot (\"Chuck's, this is Andrew.\")",
+   "fr": "Répond au téléphone chez Chuck's Tackle & Shot (« Chuck's, this is Andrew. »)"}),
+ ("Isabella Brady", {
+   "en": "Mentioned in passing (\"say hello to Isabella for me\")",
+   "nl": "Terloops genoemd (\"say hello to Isabella for me\")",
+   "fr": "Mentionnée en passant (« say hello to Isabella for me »)"}),
+ ("Abel", {
+   "en": "Dirty Abel, a name in the game's text",
+   "nl": "Dirty Abel, een naam in de tekst van de game",
+   "fr": "Dirty Abel, un nom dans le texte du jeu"}),
+ ("Kent Andrews", {
+   "en": "Named in the game's credits as players list them; nothing more about them in the game's text yet",
+   "nl": "Genoemd in de aftiteling van de game zoals spelers die opsommen; verder nog niets over hen in de tekst van de game",
+   "fr": "Cité au générique du jeu d'après la liste des joueurs ; rien de plus à son sujet dans le texte du jeu pour l'instant"}),
+ ("Peewees Squatter", {
+   "en": "Named in the game's credits as players list them; nothing more about them in the game's text yet",
+   "nl": "Genoemd in de aftiteling van de game zoals spelers die opsommen; verder nog niets over hen in de tekst van de game",
+   "fr": "Cité au générique du jeu d'après la liste des joueurs ; rien de plus à son sujet dans le texte du jeu pour l'instant"}),
+ ("Percy", {
+   "en": "Named in the game's credits as players list them; nothing more about them in the game's text yet",
+   "nl": "Genoemd in de aftiteling van de game zoals spelers die opsommen; verder nog niets over hen in de tekst van de game",
+   "fr": "Cité au générique du jeu d'après la liste des joueurs ; rien de plus à son sujet dans le texte du jeu pour l'instant"}),
+ ("Drunk Aussie", {
+   "en": "Named in the game's credits as players list them; nothing more about them in the game's text yet",
+   "nl": "Genoemd in de aftiteling van de game zoals spelers die opsommen; verder nog niets over hen in de tekst van de game",
+   "fr": "Cité au générique du jeu d'après la liste des joueurs ; rien de plus à son sujet dans le texte du jeu pour l'instant"}),
+ ("Priscilla Pace", {
+   "en": "Named in the game's credits as players list them; nothing more about them in the game's text yet",
+   "nl": "Genoemd in de aftiteling van de game zoals spelers die opsommen; verder nog niets over hen in de tekst van de game",
+   "fr": "Cité au générique du jeu d'après la liste des joueurs ; rien de plus à son sujet dans le texte du jeu pour l'instant"}),
+ ("The Pianist", {
+   "en": "Played by the producer Scott Storch, as players list the credits; nothing more in the game's text yet",
+   "nl": "Gespeeld door producer Scott Storch, zoals spelers de aftiteling opsommen; verder nog niets in de tekst van de game",
+   "fr": "Joué par le producteur Scott Storch, d'après la liste des joueurs ; rien de plus dans le texte du jeu pour l'instant"}),
+ ("Camillo", {
+   "en": "Named in the game's credits as players list them; nothing more about them in the game's text yet",
+   "nl": "Genoemd in de aftiteling van de game zoals spelers die opsommen; verder nog niets over hen in de tekst van de game",
+   "fr": "Cité au générique du jeu d'après la liste des joueurs ; rien de plus à son sujet dans le texte du jeu pour l'instant"}),
+ ("Cygnus", {
+   "en": "Named in the game's credits as players list them; nothing more about them in the game's text yet",
+   "nl": "Genoemd in de aftiteling van de game zoals spelers die opsommen; verder nog niets over hen in de tekst van de game",
+   "fr": "Cité au générique du jeu d'après la liste des joueurs ; rien de plus à son sujet dans le texte du jeu pour l'instant"}),
+ ("TV Man", {
+   "en": "Named in the game's credits as players list them; nothing more about them in the game's text yet",
+   "nl": "Genoemd in de aftiteling van de game zoals spelers die opsommen; verder nog niets over hen in de tekst van de game",
+   "fr": "Cité au générique du jeu d'après la liste des joueurs ; rien de plus à son sujet dans le texte du jeu pour l'instant"}),
+ ("Alex Consani", {
+   "en": "The model, in a voice-only role as players list it; her name is not in the game's text",
+   "nl": "Het model, in een stemrol zoals spelers die opsommen; haar naam staat niet in de tekst van de game",
+   "fr": "Le mannequin, dans un rôle vocal d'après la liste des joueurs ; son nom n'est pas dans le texte du jeu"}),
  ("Rob the car salesman", None), ("Rocky Chavez", None),
  ("Rosella Gallo", {
    "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),
