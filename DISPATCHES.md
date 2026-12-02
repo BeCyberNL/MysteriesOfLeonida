@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: A correction: Gallo's rabbit mask is likely, not certain ([file](mysteries/four-horsemen.md))
+
+Whose a wardrobe is, the game's files say outright only when the head inside is named; otherwise we place it by the files' order. Around the wardrobe we gave to Giorgio Gallo that order is visibly shifted, so the rabbit mask in it is likely his, not certain (LEAD). Camila Fuentes, Donatello Lambrini and Gil Reynolds stay certain, and Andrew Node and the Morris head hold up ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: Cecilia Richardson is a face filter ([file](mysteries/four-horsemen.md))
 
 We read the game's own story videos. One shows Cecilia Richardson's vlog in editing software: the CEO's face glitches into a different woman in front of a green screen, so the Cecilia of the videos is a filter and the "real" Cecilia of the CEO reveal is the woman behind it (CONFIRMED). In Gallo's penthouse storyline a news clip has Senator Camila Fuentes drop her support for a key bill, the payoff of the hard drive (THEORY). Dr. Merle's clone chamber sits at the county sewer department, and the South Point bunker's monitor shows something alive at 34 to 36 °F ([The Four Horsemen](mysteries/four-horsemen.md), [South Point Airfield Alien Bunker](mysteries/south-point-bunker.md)).
