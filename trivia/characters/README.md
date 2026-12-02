@@ -193,6 +193,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Jack Howitzer | An action-movie star from earlier GTA games, only named in this one ("Everybody thinks they're Jack fuckin' Howitzer", "Why do you look like a Jack Howitzer movie?") | — |
 | Jackson Strap | Side-quest character | — |
 | Jada Watts | A named character in the game's files | — |
+| Jalen "J-Wang" Wang | Goes by J-Wang ("Yo, I'm Jalen, J-Wang"); posts the "J-Wang Journey" for his followers | — |
 | Janet | Side-quest character | — |
 | Jasir | A named character in the game's files | — |
 | Jaylah | A named character in the game's files | — |
@@ -200,13 +201,14 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Jimmy De Santa | From earlier GTA games | — |
 | Joey | Contact, fence or trader | — |
 | Johannes Zuch | In books, comics, TV or games | [Tenebrae Lux (JoySystem Minigame)](../../mysteries/tenebrae-lux.md), [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
+| Jumbo | An alligator in the game's text ("Oh, shit! No Jumbo! Bad Jumbo!") | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Justin Tipman | A named character in the game's files | — |
 | Kai | A named character in the game's files | — |
 | Kamal | Side-quest character | — |
 | Kandi | On a collectible card | — |
 | Karen | Enemy or boss | [The HOA killer of Waning Sands](../../mysteries/hoa-killer.md), [The Mysteries](../../mysteries/INDEX.md) |
 | Karim | Crime or crew character | — |
-| Kat | Story or world character | — |
+| Kat | Katerina Rosselli, Mattia's girlfriend, who was in prison with Lucia ("Name's... Kat. Katerina Rosseli") | — |
 | KD | A VIP at the club, a friend of Lucia's circle; the game warns that he "can get a little desperate" | — |
 | Kent Paul | Shares his name with Kent Paul of GTA: Vice City | [The Vice City Portal](../../mysteries/vice-city-portal.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Kenton Rees | Buyer of the Belpoint meteorite | [The Four Horsemen](../../mysteries/four-horsemen.md), [The circle stays young on meteorite](../../theories/meteorite-longevity.md), [Meteorite chunks](../../trivia/collectibles/meteorites.md) |

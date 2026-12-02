@@ -228,6 +228,14 @@ MODELS = [
    "en": "An action-movie star from earlier GTA games, only named in this one (\"Everybody thinks they're Jack fuckin' Howitzer\", \"Why do you look like a Jack Howitzer movie?\")",
    "nl": "Een actiefilmster uit eerdere GTA-games, in deze game alleen genoemd (\"Everybody thinks they're Jack fuckin' Howitzer\", \"Why do you look like a Jack Howitzer movie?\")",
    "fr": "Une star de films d'action des GTA précédents, seulement citée dans celui-ci (« Everybody thinks they're Jack fuckin' Howitzer », « Why do you look like a Jack Howitzer movie? »)"}),
+ ("Jalen \"J-Wang\" Wang", {
+   "en": "Goes by J-Wang (\"Yo, I'm Jalen, J-Wang\"); posts the \"J-Wang Journey\" for his followers",
+   "nl": "Noemt zich J-Wang (\"Yo, I'm Jalen, J-Wang\"); post de \"J-Wang Journey\" voor zijn volgers",
+   "fr": "Se fait appeler J-Wang (« Yo, I'm Jalen, J-Wang ») ; publie le « J-Wang Journey » pour ses abonnés"}),
+ ("Jumbo", {
+   "en": "An alligator in the game's text (\"Oh, shit! No Jumbo! Bad Jumbo!\")",
+   "nl": "Een alligator in de tekst van de game (\"Oh, shit! No Jumbo! Bad Jumbo!\")",
+   "fr": "Un alligator dans le texte du jeu (« Oh, shit! No Jumbo! Bad Jumbo! »)"}),
  ("Jada Watts", None), ("Jasir", None),
  ("Jaylah", None), ("Justin Tipman", None), ("Kai", None), ("Kent Paul", {
    "en": "Shares his name with Kent Paul of GTA: Vice City", "nl": "Deelt zijn naam met Kent Paul uit GTA: Vice City", "fr": "Porte le nom de Kent Paul de GTA: Vice City"}),
@@ -280,6 +288,9 @@ LIB_WHAT = {
  "dwnply": {"en": "His real name is Gilbert (\"yo real name GILBERT\", the game's text)",
             "nl": "Zijn echte naam is Gilbert (\"yo real name GILBERT\", tekst van de game)",
             "fr": "Son vrai nom est Gilbert (« yo real name GILBERT », texte du jeu)"},
+ "kat": {"en": "Katerina Rosselli, Mattia's girlfriend, who was in prison with Lucia (\"Name's... Kat. Katerina Rosseli\")",
+         "nl": "Katerina Rosselli, de vriendin van Mattia, die met Lucia in de gevangenis zat (\"Name's... Kat. Katerina Rosseli\")",
+         "fr": "Katerina Rosselli, la petite amie de Mattia, qui était en prison avec Lucia (« Name's... Kat. Katerina Rosseli »)"},
  "rosebud": {"en": "One of the Dodos Rising eco activists (players call her Dodo Rosebud)",
              "nl": "Een van de milieuactivisten van Dodos Rising (spelers noemen haar Dodo Rosebud)",
              "fr": "L'une des militantes écologistes de Dodos Rising (les joueurs l'appellent Dodo Rosebud)"},
