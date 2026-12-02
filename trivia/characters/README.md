@@ -217,6 +217,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Kordell Grant | Crime or crew character | — |
 | Kyle | Side-quest character | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Kyle McKittrick | Side-quest character | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
+| Lance Vance | Tommy Vercetti's partner in GTA: Vice City; no appearance or mention in GTA VI is known yet | — |
 | LaVaughn | A named character in the game's files | — |
 | Levi | A named character in the game's files | — |
 | Lex | Story or world character | — |

@@ -245,6 +245,10 @@ MODELS = [
    "en": "A VIP at the club, a friend of Lucia's circle; the game warns that he \"can get a little desperate\"",
    "nl": "Een VIP in de club, uit de vriendenkring van Lucia; de game waarschuwt dat hij \"can get a little desperate\"",
    "fr": "Un VIP du club, de l'entourage de Lucia ; le jeu prévient qu'il « can get a little desperate »"}),
+ ("Lance Vance", {
+   "en": "Tommy Vercetti's partner in GTA: Vice City; no appearance or mention in GTA VI is known yet",
+   "nl": "De partner van Tommy Vercetti in GTA: Vice City; een verschijning of vermelding in GTA VI is nog niet bekend",
+   "fr": "Le partenaire de Tommy Vercetti dans GTA: Vice City ; aucune apparition ni mention dans GTA VI n'est encore connue"}),
  ("LaVaughn", None), ("Levi", None), ("Lorena Caminos", {
    "en": "Shares the Caminos name with Lucia", "nl": "Deelt de naam Caminos met Lucia", "fr": "Porte le nom Caminos, comme Lucia"}),
  ("Lucia's father", {
