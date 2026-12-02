@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: Two tests for players ([file](mysteries/four-horsemen.md))
+
+The narrow, empty fifth part of the Tallaloko fountain points north-north-east, and nothing we can find lies on its line. The summoning circle on Evergreen's floor does not repeat a block of glyphs, so it is not one label written four times. Two things only a player can try: the numbers of the amphitheater's pillar figures, 876 and 643 (or 678 and 346), on the small safe in Lake View; and 6834, 7548 or 7304 on the lone keypad on the farm below the monument ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: The circles, read ([file](mysteries/four-horsemen.md))
 
 We read the two big glyph circles on the amphitheater's pillars and the summoning circle on Evergreen's floor from the game's own textures. Each pillar circle is one figure, three glyphs of Fielding's chart drawn over each other: no new letters. The floor ring holds about 27 glyphs, six letters of the chart and four or five shapes that are not in it. Those shapes are where the missing letters must be, and a key for them is still wanted ([The Four Horsemen](mysteries/four-horsemen.md)).
