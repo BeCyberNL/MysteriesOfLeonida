@@ -14,4 +14,5 @@ Reference notes for in-game places, monuments, characters, apps, radio stations,
 | [Notes, Logbooks & Graffiti](notes-and-logs/README.md) | Physical notes, firewatch logbooks, photos, social posts and graffiti |
 | [Apps, Radio & Brands](apps-and-radio/README.md) | In-game phone apps, radio stations, websites and billboards |
 | [Collectibles](collectibles/README.md) | Trackers for collectibles across the map, spot by spot: the meteorite chunks |
+| [Trophies](trophies/README.md) | Every trophy and achievement, the 28 hidden ones included, with grades, gamerscore and how many players earned them |
 | [The Library](library/README.md) | Every character, brand, weapon, vehicle, business, animal, activity and song the fan library gta6.house lists, by name, checked against the game's files |
