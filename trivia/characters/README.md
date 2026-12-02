@@ -195,6 +195,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Karen | Enemy or boss | [The HOA killer of Waning Sands](../../mysteries/hoa-killer.md), [The Mysteries](../../mysteries/INDEX.md) |
 | Karim | Crime or crew character | — |
 | Kat | Story or world character | — |
+| KD | A VIP at the club, a friend of Lucia's circle; the game warns that he "can get a little desperate" | — |
 | Kent Paul | Shares his name with Kent Paul of GTA: Vice City | [The Vice City Portal](../../mysteries/vice-city-portal.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Kenton Rees | Buyer of the Belpoint meteorite | [The Four Horsemen](../../mysteries/four-horsemen.md), [The circle stays young on meteorite](../../theories/meteorite-longevity.md), [Meteorite chunks](../../trivia/collectibles/meteorites.md) |
 | Kirk | Side-quest character | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md), [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md) |

@@ -193,6 +193,10 @@ MODELS = [
    "en": "Shares his name with Kent Paul of GTA: Vice City", "nl": "Deelt zijn naam met Kent Paul uit GTA: Vice City", "fr": "Porte le nom de Kent Paul de GTA: Vice City"}),
  ("Kenton Rees", {
    "en": "Buyer of the Belpoint meteorite", "nl": "Koper van de meteoriet van Belpoint", "fr": "Acheteur de la météorite de Belpoint"}),
+ ("KD", {
+   "en": "A VIP at the club, a friend of Lucia's circle; the game warns that he \"can get a little desperate\"",
+   "nl": "Een VIP in de club, uit de vriendenkring van Lucia; de game waarschuwt dat hij \"can get a little desperate\"",
+   "fr": "Un VIP du club, de l'entourage de Lucia ; le jeu prévient qu'il « can get a little desperate »"}),
  ("LaVaughn", None), ("Levi", None), ("Lorena Caminos", {
    "en": "Shares the Caminos name with Lucia", "nl": "Deelt de naam Caminos met Lucia", "fr": "Porte le nom Caminos, comme Lucia"}),
  ("Lucia's father", {
