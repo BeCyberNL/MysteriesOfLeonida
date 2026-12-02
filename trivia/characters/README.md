@@ -319,5 +319,6 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Yago Jimenez | Story or world character | — |
 | Yasmani Cabrera | Shop owner with CCTV screens in his office; players tie him to the circle (LEAD) | — |
 | Yolanda | Story or world character | — |
+| Yvonne | Leader of the Dodos Rising eco activists, whom players call Mother Dodo; the Dodos send Jason or Lucia to her ("Yvonne is really counting on us, Chosen-Baby-Dodo-Lucia") | — |
 | Zach | A named character in the game's files | [Port Gellhorn's Missing Tourists & Serial Killer Chain](../../mysteries/port-gellhorn-killings.md) |
 | Zeek | A named character in the game's files | — |

@@ -277,6 +277,10 @@ MODELS = [
    "en": "Shares the Russo name with the president", "nl": "Deelt de naam Russo met de president", "fr": "Porte le nom Russo, comme le président"}),
  ("Valentina", None), ("Vicki", None), ("Viper", None), ("Wyman", None), ("Yago Jimenez", None), ("Yasmani Cabrera", {
    "en": "Shop owner with CCTV screens in his office; players tie him to the circle (LEAD)", "nl": "Winkeleigenaar met camerabeelden in zijn kantoor; spelers koppelen hem aan de kring (LEAD)", "fr": "Commerçant aux écrans de vidéosurveillance dans son bureau ; des joueurs le relient au cercle (LEAD)"}),
+ ("Yvonne", {
+   "en": "Leader of the Dodos Rising eco activists, whom players call Mother Dodo; the Dodos send Jason or Lucia to her (\"Yvonne is really counting on us, Chosen-Baby-Dodo-Lucia\")",
+   "nl": "Leider van de milieuactivisten van Dodos Rising, door spelers Mother Dodo genoemd; de Dodos sturen Jason of Lucia naar haar toe (\"Yvonne is really counting on us, Chosen-Baby-Dodo-Lucia\")",
+   "fr": "Cheffe des militants écologistes de Dodos Rising, que les joueurs appellent Mother Dodo ; les Dodos envoient Jason ou Lucia vers elle (« Yvonne is really counting on us, Chosen-Baby-Dodo-Lucia »)"}),
  ("Yolanda", None), ("Zach", None), ("Zeek", None),
  ("The Cellerica girls (Cassie, Jenna, Lauren, Megan, Natalie)", {
    "en": "Five characters named after Cellerica in the files", "nl": "Vijf personages die in de bestanden naar Cellerica zijn genoemd", "fr": "Cinq personnages nommés d'après Cellerica dans les fichiers"}),
