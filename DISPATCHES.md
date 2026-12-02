@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: A magazine for the 1% of the 1% ([file](mysteries/four-horsemen.md))
+
+We read *Endowed*, Issue 27, page by page from the game's own textures. Among its talking points for the very rich: Tallaloko, "the perfect place to plan world-changing events with like-minded creatives", and a super yacht whose parties are all blindfolded. The CEO of Sahara bets against the survival of complex society. And a Roman fresco, REVELARE, missing since 1995 and said to belong to an elusive Vice City billionaire, hangs in Giorgio Gallo's tower, beside his penthouse ([The Four Horsemen](mysteries/four-horsemen.md), CONFIRMED).
+
 ## 2026-12-02: Two tests for players ([file](mysteries/four-horsemen.md))
 
 The narrow, empty fifth part of the Tallaloko fountain points north-north-east, and nothing we can find lies on its line. The summoning circle on Evergreen's floor does not repeat a block of glyphs, so it is not one label written four times. Two things only a player can try: the numbers of the amphitheater's pillar figures, 876 and 643 (or 678 and 346), on the small safe in Lake View; and 6834, 7548 or 7304 on the lone keypad on the farm below the monument ([The Four Horsemen](mysteries/four-horsemen.md)).
