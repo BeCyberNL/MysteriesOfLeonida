@@ -2,6 +2,8 @@
 
 Individual reference files for protagonists, supporting cast, elites and mystery figures across Leonida.
 
+**[Character index](INDEX.md):** everyone who matters to the mysteries, how they tie to each other, and every file that mentions them.
+
 | Character / Group | Role | File |
 |---|---|---|
 | Lucia Caminos | Protagonist | [lucia-caminos.md](lucia-caminos.md) |
@@ -18,4 +20,13 @@ Individual reference files for protagonists, supporting cast, elites and mystery
 | A. Majuelo & P. Jermaine | Kalaga Tower firewatch | [firewatch-personnel.md](firewatch-personnel.md) |
 | Godfrey Asher & Frank Pudney | 1909 St. Lucia Lighthouse ghosts | [lighthouse-keepers.md](lighthouse-keepers.md) |
 | Martha Washington & Lyle McKenzie | Leonida Lovebirds | [leonida-lovebirds.md](leonida-lovebirds.md) |
+| Dante Fresh | Musician / masked guest (Morris) | [dante-fresh.md](dante-fresh.md) |
+| Donatello Lambrini | Actor / masked guest | [donatello-lambrini.md](donatello-lambrini.md) |
+| Gil Reynolds | Booty Bang CEO / masked guest | [gil-reynolds.md](gil-reynolds.md) |
+| Dr. Merle | NoFlushers leader / the chamber | [dr-merle.md](dr-merle.md) |
+| Bret Vogel | Jason's army buddy / sacrifice permit | [bret-vogel.md](bret-vogel.md) |
+| Mattia Tauro | Gallo's man / the Otaria | [mattia-tauro.md](mattia-tauro.md) |
+| Raul Bautista | Heist planner / houseboat | [raul-bautista.md](raul-bautista.md) |
+| Scarlet Sun | Grayson aura reader | [scarlet-sun.md](scarlet-sun.md) |
+| Andrew the Hollow Earther | Emerald Springs digger | [andrew-the-hollow-earther.md](andrew-the-hollow-earther.md) |
 | Supporting, Strangers & Media Figures | Full cast & minor contacts | [supporting-and-strangers.md](supporting-and-strangers.md) |

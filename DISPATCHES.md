@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: A character index ([file](trivia/characters/INDEX.md))
+
+On Ivy's suggestion the notebook has a [character index](trivia/characters/INDEX.md): everyone who matters to the mysteries, how they tie to each other, and every file that mentions them, rebuilt from the files at each write-up. Nine new profile pages join it: Dante Fresh, Donatello Lambrini, Gil Reynolds, Dr. Merle, Bret Vogel, Mattia Tauro, Raul Bautista, Scarlet Sun and Andrew the Hollow Earther.
+
 ## 2026-12-02: The cat-litter raid, and the WhizL channel read again ([file](mysteries/the-seal.md))
 
 The cat house of the Gomez story is a random event in Grayson: agents raid a woman's house as a Kitty Litter drug lab, but she makes real cat litter and candles, and a crowd of cats runs out of her garage (CONFIRMED, the game's text has the raid). One player finished the cat chain the same night after it (LEAD) ([The seal](mysteries/the-seal.md)). We read the whole WhizL channel again and added twelve rows to [the other claims](claims/other.md): Rita bursting into flames, Grayson's burning houses, a "We Are Not Alone" graphic in Key Lento (CONFIRMED in the files), the alien rescue's bad ending (CONFIRMED in the files), the gnome trail, the staring deer and more.
