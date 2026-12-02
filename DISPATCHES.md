@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: The first reports from visitors ([file](claims/other.md))
+
+Since yesterday the map has a Report a finding button, and the first reports are in. One visitor's screenshots show the board in the Belville garage from the San Andreas teaser: "It's a simulation", "Identical people", "Why can't I leave?" (CONFIRMED, [Crossovers](mysteries/pop-culture-and-crossovers.md)). Another shows the word SACRIFICE painted above the altar in the Capri warehouse (row 16). A third leads to Dante's house in Capri: of twelve mansions built to the same plan, only this one has a recording studio (CONFIRMED); that it is Dante's is a LEAD, and that he lures victims for the Tallaloko circle a THEORY (row 135). Thank you for sending them in.
+
 ## 2026-12-01: Two men shot for the same lights ([file](mysteries/threads.md))
 
 We set the WhizL channel's finds beside the whole archive and drew the lines in [Do the threads connect?](mysteries/threads.md). Two men are shot from afar, and both carry rings read as the craft's lights: the man with the Dalton ferry ticket and the snipers' first target (LEAD / THEORY). A wall map in Russo's bunkers, Project Eggplant, may mark the alien's prison; if its circle is South Point, the Russo wire meets the aliens in the world (LEAD / THEORY). The hollow-earth man's GRIA reaches the sniper chain's agencies, and Camila's podcast puts her in Epsilon (LEAD). Echoes: Cuba between Camila and Russo, crows, Virgo, Mars, a hollow earth under the sea, and horse figures wherever the symbols are. Two reports meet our own tests: the SERA_BUNKER name is now CONFLICTING, and Yasmani's cameras may be the generic shop monitor we already cut.

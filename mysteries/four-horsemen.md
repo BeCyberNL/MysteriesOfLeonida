@@ -1,6 +1,6 @@
 # The Four Horsemen
 
-> **LA-04-H** · Status: **Partly solved** · Opened 2026-11-24 · Updated 2026-12-01 · [Case file on the map](https://theleonidasecrets.com/#file=four-horsemen)
+> **LA-04-H** · Status: **Partly solved** · Opened 2026-11-24 · Updated 2026-12-02 · [Case file on the map](https://theleonidasecrets.com/#file=four-horsemen)
 
 Four horses in four metals stand on a monument above Manifest Canyon. A riddle names their colours. Each line points to a place, each place hides a glyph, and the glyphs open a door at Lake Tallaloko.
 
@@ -259,6 +259,7 @@ Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=pl
 | Shirts with four panels, at Poppers in Watson Bay and at the horse monument, mark where the secret society has been at work. | THEORY | Vice UGC ([clip](https://www.youtube.com/watch?v=Ir0bVqtHiKk), 2026-11-29; description and a summary read, video not viewed) |
 | Dalton Island, Evergreen and Burg's underwater stations are three tiers of one alien-worshipping society led by Zanda Burg, and an undiscovered trigger on Dalton Island will set off a sky event over the sculpture arch, the scene drawn on the back of the dead man's ferry ticket ([SERA](sera.md)). | THEORY | Vice UGC ([clip](https://www.youtube.com/watch?v=Ir0bVqtHiKk), 2026-11-29; description and a summary read, video not viewed) |
 | The airport murals' red line symbols, circles crossed by strokes, small rings and stars, are drawn like the glyphs carved at Lake Tallaloko. | THEORY | Our comparison of u/Unlucky-Interest5690's screenshots (2026-12-01); the carvings' own pictures are not used at the airport |
+| Dante Fresh lures the victims for the circle; his house in Capri holds a recording studio. | THEORY (the luring) / CONFIRMED (the studio house) | A visitor's report through the site (2026-12-02); see [other claims](../claims/other.md), row 135 |
 | Creaking Pine also carries a P. | NOT CONFIRMED | The community map; the P was not found in the game world |
 | By the same rule Angler's Retreat carries A and R, and Evergreen an E. | NOT CONFIRMED | Follows from the rule; no carving stands at either cabin in the part of the game world we can read, and nobody has shown one |
 | Giorgio Gallo and Senator Camila Fuentes can be seen at the pool party in the projector film. | NOT CONFIRMED | Community |
