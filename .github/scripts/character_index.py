@@ -301,6 +301,14 @@ MODELS = [
    "en": "An old party man in a cravat (\"Señor Cristobal! Now the party can start!\"); in a Spanish line he pleads \"you can't kill Rolo Cristóbal\"",
    "nl": "Een oudere feestganger met een sjaaltje (\"Señor Cristobal! Now the party can start!\"); in een Spaanse regel smeekt hij \"you can't kill Rolo Cristóbal\"",
    "fr": "Un vieux fêtard en foulard (« Señor Cristobal! Now the party can start! ») ; dans une réplique en espagnol il supplie « you can't kill Rolo Cristóbal »"}),
+ ("Rudi", {
+   "en": "The shirtless man on the green pickup in the first trailer, mourned in a social post (\"RIP Rudi - C U in heaven, cuz.\"); his name is not in the game's text",
+   "nl": "De man met ontbloot bovenlijf op de groene pick-up in de eerste trailer, betreurd in een social post (\"RIP Rudi - C U in heaven, cuz.\"); zijn naam staat niet in de tekst van de game",
+   "fr": "L'homme torse nu sur le pick-up vert de la première bande-annonce, pleuré dans un post (« RIP Rudi - C U in heaven, cuz. ») ; son nom n'est pas dans le texte du jeu"}),
+ ("Sarah Fitzroy", {
+   "en": "A police officer; the game's text names her Fitzroy (\"Keep an eye on that piece of shit, Fitzroy.\"), and players give her first name as Sarah",
+   "nl": "Een politieagente; de tekst van de game noemt haar Fitzroy (\"Keep an eye on that piece of shit, Fitzroy.\"), en spelers geven haar de voornaam Sarah",
+   "fr": "Une policière ; le texte du jeu l'appelle Fitzroy (« Keep an eye on that piece of shit, Fitzroy. »), et les joueurs lui donnent le prénom Sarah"}),
  ("Rob the car salesman", None), ("Rocky Chavez", None),
  ("Rosella Gallo", {
    "en": "Shares the Gallo name with Giorgio", "nl": "Deelt de naam Gallo met Giorgio", "fr": "Porte le nom Gallo, comme Giorgio"}),

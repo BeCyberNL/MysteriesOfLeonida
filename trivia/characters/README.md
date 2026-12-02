@@ -285,9 +285,11 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Rosella Gallo | Shares the Gallo name with Giorgio | — |
 | Roxy | One of the two Nasty Dimez, with Bae-Luxe; Roxy's W-10 SMG is named after her. Players give her full name as Roxy Rashad, which is not in the game's text | — |
 | Royce Jones | Contact, fence or trader | — |
+| Rudi | The shirtless man on the green pickup in the first trailer, mourned in a social post ("RIP Rudi - C U in heaven, cuz."); his name is not in the game's text | — |
 | Sahara Driver | Random encounter | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Sandy | A named character in the game's files | — |
 | Santino | Story or world character | — |
+| Sarah Fitzroy | A police officer; the game's text names her Fitzroy ("Keep an eye on that piece of shit, Fitzroy."), and players give her first name as Sarah | — |
 | Satan | Enemy or boss | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |
 | Sex Robot | Enemy or boss | — |
 | Shanese | A named character in the game's files | — |
