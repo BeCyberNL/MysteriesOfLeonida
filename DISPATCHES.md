@@ -4,7 +4,7 @@ What changed, newest first. Mirrors the dispatches on the map.
 
 ## 2026-12-03: The floor ring spells the four names ([file](mysteries/four-horsemen.md))
 
-A community decode reads the glyph runs of Evergreen's floor ring as EROS, DEIMOS, HARMONIA and PHOBOS, and the ring as the game draws it bears that out: every letter Fielding's chart already gives sits where these words need it (CONFIRMED). That fixes six letters past J: M, O, S, R, N and P. The banner's N is now borne out; its C, T and Z stay the community's reading ([The Four Horsemen](mysteries/four-horsemen.md)).
+A community decode reads the glyph runs of Evergreen's floor ring as EROS, DEIMOS, HARMONIA and PHOBOS, and the ring as the game draws it bears that out: every letter Fielding's chart already gives sits where these words need it (CONFIRMED). That fixes six letters past J: M, O, S, R, N and P. Hung point down, the banner's C and T are the clubhouse's carved initials and its N is the ring's, so only its Z is still a guess ([The Four Horsemen](mysteries/four-horsemen.md)).
 
 ## 2026-12-03: What the hard drive holds ([file](mysteries/four-horsemen.md))
 
