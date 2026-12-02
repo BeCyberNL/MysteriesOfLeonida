@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: The Otaria stays moored ([file](mysteries/four-horsemen.md))
+
+The yacht of *Day Release* is part of the map itself: its hull and its interior, with the busts and the party furniture, are placed off Vice City, and nothing in the map can switch them off (CONFIRMED, in the map files). Whether a mission script hides it after the party is for players to check: sail out there after *Day Release* and tell us ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-02: The missing cat on the poster ([file](mysteries/the-seal.md))
 
 Two boards of lost-pet posters stand near the Grayson pet cemetery, and one of the nine missing pets is Dempster, a black cat with a white chest (CONFIRMED, the posters). The ghost cat that leads players to the cemetery is black too; whether the cat that comes back from the dead is Dempster is our THEORY. Players call it Gomez, a name the game's files do not have. A player on Discord gives the storyline in order, starting at a cat house; that first step is a LEAD ([The seal](mysteries/the-seal.md)).
