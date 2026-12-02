@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: A ticket for 3:34 AM ([file](mysteries/sera.md))
+
+From [A Quiet After](https://www.youtube.com/watch?v=ShL9GNGlLXc)'s walk through the doomsday mystery, four new details, each a LEAD: the Dalton ferry ticket runs until 3:34 AM on March 12 ([SERA](mysteries/sera.md)); scanning Big Entrance with Waink warns you off the symbols, one of which is Waink's own logo; the door under Dalton Island is labelled "Bronze"; and in the dream two giant planets tear apart ([South Point](mysteries/south-point-bunker.md)). His four endings for the story are filed as THEORY in [The Four Horsemen](mysteries/four-horsemen.md).
+
 ## 2026-12-02: Epsilon is in the game, and a black sphere in the dream ([file](claims/other.md))
 
 The game's own text names the Epsilon Program for the first time: a social post calls it a cult, and the horror game on the in-game console is tagged as an Epsilon puzzle (CONFIRMED). In the WhizL channel players report an Epsilon building by the Russo monument, "JD" on the Tallaloko Knife's hilt, a misspelt "Jhobos" in the ritual circle and the Apocalypse Stallion, a black car whose name is in the game (other claims 136 to 150). From [Robbin Rams](https://www.youtube.com/watch?v=9ITHOvBC-SQ): the dream's planet room holds a black sphere that takes no light, and the game builds the orrery with a black sphere of its own (CONFIRMED, [South Point](mysteries/south-point-bunker.md)). His reading of Lake View's glyphs as A, L, R, V meets our own reading, which found only L and V of them (CONFLICTING).

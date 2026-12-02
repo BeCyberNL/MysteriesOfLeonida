@@ -11,11 +11,11 @@ to its marker.
 <!-- MYSTERIES:START -->
 | Mystery | Status | In short |
 |---|---|---|
+| [SERA](mysteries/sera.md) | Open | Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the god of war. A van in Millport is painted with warnings about it, and a rocket's wreckage lies in the hills. A rumour of a SERA bunker on Dalton Island spread fast. We looked: it is not in anything we can read. |
 | [Do the threads connect?](mysteries/threads.md) | Open | Every file in this archive seems to touch the others. We sorted each link by how it was found: wired together in the world itself, sharing only a theme, or tested and cut. |
 | [The ley lines](mysteries/ley-lines.md) | Open | An account that posts as #RealLeonida shares a hand-drawn map: ley lines under Mount Kalaga and Lake Tallaloko, where visitors from space are said to charge their ships. We laid the map over Leonida. Its lines meet at the lake beside Evergreen, one crossing sits on the bell of dread, and the riddle itself is posted in the comments. |
 | [Is Mandy a serial killer?](mysteries/mandy.md) | Open | Mandy rents a house on Peach Palm Drive in Key Lento, close to Jason's, from Brian. You meet her early in the story, when Jason fixes her blocked sink and pulls out something that looks like a human finger, which she snatches away. Players who went back found tools for cutting and cleaning in her car, a fresh hole the size of a body behind the house, and a bedroom she keeps locked. Is she a killer, or is the game only teasing? |
 | [Messages in bottles](mysteries/messages-in-bottles.md) | Open | Six bottles wash up on six islands of the Shoeless Keys, north-west of Key Lento. Each holds a note signed YCP, from a man trapped inside a sunken boat somewhere between Vice City and Cuba. The notes are a story with a last clue, and nobody has found the boat. |
-| [SERA](mysteries/sera.md) | Open | Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the god of war. A van in Millport is painted with warnings about it, and a rocket's wreckage lies in the hills. A rumour of a SERA bunker on Dalton Island spread fast. We looked: it is not in anything we can read. |
 | [The sniper chain](mysteries/sniper-chain.md) | Open | Three sniper nests sit on rooftops beside the beach in Washington Beach, one for each of three agencies: the FIB, the IAA and Internal Affairs. Two of them hold a dead sniper. The chain plays out in front of the player: at night a paranoid man in a car on top of a car park is shot from the towers, and a UFO hovers over the roof and shoots away. The nests, the bodies, the photos, the rifles, the shot and the UFO are now on players' own clips. Who shot whom, and who the UFO takes, are still open. |
 | [The Wild Hog Point Mural](mysteries/wild-hog-point.md) | Open | Inside an old radar dome at Wild Hog Point near Port Gellhorn sits a dense wall mural—*"Aliens are closer than you think"*—surrounded by a golden eye, moon phases, numbers and a sittable chair in the centre of the room. |
 | [They Were Here](mysteries/they-were-here.md) | Open | A disc three hundred and eighty metres wide hangs a hundred and fifty metres over the Grassrivers, hidden until something switches it on. Across the state: craters, lights in the sky, and clothes left lying where people stood. |
@@ -172,6 +172,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[u/p5ychedelics (the number cubes)](https://www.reddit.com/r/GTAVIMystery/comments/1y8n6fr/)** (Reddit)
 - **[Visitor reports (the site's form)](https://theleonidasecrets.com/)** (Site)
 - **[Robbin Rams (a black hole in the dream)](https://www.youtube.com/watch?v=9ITHOvBC-SQ)** (YouTube)
+- **[A Quiet After (the Doomsday Mystery, explained)](https://www.youtube.com/watch?v=ShL9GNGlLXc)** (YouTube)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)

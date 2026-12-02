@@ -1,6 +1,6 @@
 # SERA
 
-> **LA-03-S** · Status: **Open** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=sera)
+> **LA-03-S** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-02 · [Case file on the map](https://theleonidasecrets.com/#file=sera)
 
 Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the god of war. A van in Millport is painted with warnings about it, and a rocket's wreckage lies in the hills. A rumour of a SERA bunker on Dalton Island spread fast. We looked: it is not in anything we can read.
 
@@ -64,6 +64,7 @@ Two announcements in the game's text order an evacuation because an **NHI escape
 | The back of the ferry ticket to and from Dalton Island shows the craft's light patterns. | LEAD | Community |
 | The back of the sign that welcomes you to the Dalton Island Helipad is written over by hand: it insists that SERA is real and adds "SERA controls us". Shown in a player's in-game screenshot. | LEAD | A post on r/GTAVIMystery, 2026-11-29 ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)); one source |
 | The man who drops the ticket asks the player for cash that cannot be traced, sure that he is being tracked, and is shot in daylight from a nearby glass tower. The ticket is for the ferry from Dalton Island to Waxman Island and was paid by card. Its back shows a hand-drawn sun ringed by planets joined by dotted trails. | LEAD | Vice UGC ([clip](https://www.youtube.com/watch?v=Ir0bVqtHiKk), 2026-11-29; description and a summary read, video not viewed) |
+| The Dalton ferry ticket is valid until 3:34 AM on March 12. The narrator reads its drawing as the sky over Dalton Island on the night the planets line up, which the man saw before he tried to flee. | LEAD (the date and time) / THEORY (the alignment) | A Quiet After ([clip](https://www.youtube.com/watch?v=ShL9GNGlLXc), 2026-12-02; a summary read, video not viewed); the game's text has no line for it, so it is on the ticket's picture |
 | The handwriting plays on that artist's name. | THEORY | The same post ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)) |
 | The game labels the bronze door on Dalton Island as the SERA bunker. Checked: no such label in anything we can read. | NOT CONFIRMED | Community |
 
