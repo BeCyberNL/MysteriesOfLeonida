@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-02: 7,476 files ([file](theories/cals-file-is-the-circles-archive.md))
+
+[Mingo Atlas](https://www.youtube.com/watch?v=nVoM3ugtysQ) counts the files Cal opens after the credits: 7,476, the same number that leaves Gallo's computer in the finale (LEAD). If the screens agree, the files reach Cal through the office screen, which settles a conflict in [Do the threads connect?](mysteries/threads.md). Gallo's "World War Three with just one boop", the Secretary of State on hold, the stalled State Department and the IP address in Panama are all lines in the game's text (CONFIRMED). Whether Cal asks "who" or "what" do we have here, the text has both.
+
 ## 2026-12-02: A ticket for 3:34 AM ([file](mysteries/sera.md))
 
 From [A Quiet After](https://www.youtube.com/watch?v=ShL9GNGlLXc)'s walk through the doomsday mystery, four new details, each a LEAD: the Dalton ferry ticket runs until 3:34 AM on March 12 ([SERA](mysteries/sera.md)); scanning Big Entrance with Waink warns you off the symbols, one of which is Waink's own logo; the door under Dalton Island is labelled "Bronze"; and in the dream two giant planets tear apart ([South Point](mysteries/south-point-bunker.md)). His four endings for the story are filed as THEORY in [The Four Horsemen](mysteries/four-horsemen.md).

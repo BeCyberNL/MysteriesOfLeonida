@@ -1,6 +1,6 @@
 # Cal's file is the circle's archive
 
-> Status: **THEORY** · Strength: **Weak** · Opened 2026-11-29 · Updated 2026-11-29 · Mysteries: [Do the threads connect?](../mysteries/threads.md), [The Four Horsemen](../mysteries/four-horsemen.md), [SERA](../mysteries/sera.md)
+> Status: **THEORY** · Strength: **Weak** · Opened 2026-11-29 · Updated 2026-12-02 · Mysteries: [Do the threads connect?](../mysteries/threads.md), [The Four Horsemen](../mysteries/four-horsemen.md), [SERA](../mysteries/sera.md)
 
 After the credits, Cal opens a file downloaded from Giorgio Gallo's computer and says "No. Fucking. Way." The theory says the file is the masked circle's dirt on itself: proof of the club Cal has talked about since the first mission. The story never shows the file. The side mysteries are the only way to work out what is in it.
 
@@ -8,6 +8,8 @@ After the credits, Cal opens a file downloaded from Giorgio Gallo's computer and
 
 | Piece | Grade | Where |
 |---|---|---|
+| Gallo's own words for his computer are in the game's text: "The shit I have on my computer, I could start World War Three with just one boop." | CONFIRMED | Checked by the Leonida Anomalies Archive (2026-12-02) |
+| The story keeps pointing above the senator: an aide reminds Fuentes of a call with the Secretary of State; the pardon stalls because "the state department just stopped taking my calls"; Kareem traces the drive to "an IP address, in Panama" | CONFIRMED (the lines) | Mingo Atlas, as above; lines checked by the Leonida Anomalies Archive (2026-12-02) |
 | In the first Jason mission Cal says rich and powerful people are recruited on yachts, and asks Jason to look for yacht logs | LEAD | The opening mission with Jason and Cal |
 | In *Day Release* Jason has Lucia photograph the Otaria's passenger log to send to Cal. It names Dante Fresh, Camila Fuentes and Donatello Lambrini | LEAD | *Day Release*, Mattia's yacht party |
 | Gallo's social account posts a photo of the Otaria | LEAD | The in-game social feed |
@@ -15,6 +17,9 @@ After the credits, Cal opens a file downloaded from Giorgio Gallo's computer and
 | In the finale, Lucia says Gallo's computer holds a backup of the drive "plus a whole lot more", and the office screen sends the download to Cal | LEAD | The finale (Brian's route) |
 | After the credits Cal opens the one available file. He says "What do we have here?", "Finally, here we go", then "No. Fucking. Way." The file's contents are never shown | LEAD | ScereBro PSNU ([clip](https://www.youtube.com/watch?v=4tKIGuvRwX4&t=26s)) |
 | In Chapter 1 Weazel News shows Fuentes defending the Gallo family over a 20-ton cocaine find; later she bargains with Gallo for the drive | LEAD | The Media Knights 2.0 ([TV at 1:27:54](https://www.youtube.com/watch?v=k5E_sQqW7FY&t=5274s)), Mrfastsnail2 ([clear audio at 32:44](https://www.youtube.com/watch?v=OzhHmVtSswk&t=1964s)) |
+| The same count, 7,476 items, shows on Gallo's office screen as the files upload to Cal's server in the finale, and on Cal's counter as he decrypts after the credits. That would settle how the files reach him: through the finale's screen | LEAD | Mingo Atlas ([clip](https://www.youtube.com/watch?v=nVoM3ugtysQ), 2026-12-02; a summary read, video not viewed); screens are not in the readable text |
+| Cal's line when the file appears is "Who do we have here?", which expects a person. The game's text has both "Who do we have here?" and "What do we have here?"; which one Cal says cannot be read from it | LEAD | Mingo Atlas, as above |
+| The senator's clip shows a third man in a dark suit at the left edge, behind her, besides the man called Big Daddy | LEAD | Mingo Atlas, as above |
 | Fuentes and Gallo are both among the masked guests of the ritual room's film | See [The Four Horsemen](../mysteries/four-horsemen.md) | |
 
 ## The reasoning
@@ -38,3 +43,4 @@ Cal spends the story chasing a club of the rich and powerful. The yacht log he a
 | Who | Date | For / against | Evidence (link to your own clip or a source) |
 |---|---|---|---|
 | Bars | 2026-11-29 | For | The yacht log, Gallo's Otaria post and the after-credits clip above |
+| Mingo Atlas | 2026-12-02 | For, in part | Ranks what Cal saw: the senator's tape (least likely), Jason's written confession, the full senator video with the third man's face, and dirt on someone above the senator (most likely) ([clip](https://www.youtube.com/watch?v=nVoM3ugtysQ)) |

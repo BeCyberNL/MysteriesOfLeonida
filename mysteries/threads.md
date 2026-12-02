@@ -1,6 +1,6 @@
 # Do the threads connect?
 
-> **LA-00-T** · Status: **Open** · Opened 2026-11-27 · Updated 2026-12-01 · [Case file on the map](https://theleonidasecrets.com/#file=threads)
+> **LA-00-T** · Status: **Open** · Opened 2026-11-27 · Updated 2026-12-02 · [Case file on the map](https://theleonidasecrets.com/#file=threads)
 
 Every file in this archive seems to touch the others. We sorted each link by how it was found: wired together in the world itself, sharing only a theme, or tested and cut.
 
@@ -161,9 +161,9 @@ The second is a map in Russo's own bunkers. A wall map there, Project Eggplant, 
 | [Project Rumba](project-rumba.md) | [The South Point bunker](south-point-bunker.md) | The Project Eggplant map hangs in Russo's bunkers; a circle on it is read as the alien's prison, and a document is said to name Eggplant as Rumba (row 117) | LEAD (map and document) / THEORY (the circle) |
 | The hollow-earth man | [The sniper chain](sniper-chain.md) | He says the IAA and the other agencies all answer to "GRIA" (row 111); the three sniper nests are the FIB's, the IAA's and Internal Affairs' | LEAD (the line is not yet checked in the game's text) |
 | [Camila Fuentes](../trivia/characters/camila-fuentes.md) | Epsilon | Her episode of *Vice City True Stories* says she was briefly in Epsilon, with Cruz as guru (row 123); a self-aware man's shelf holds a Kifflom-style book (row 109) | LEAD (the episode) / ECHO (the book) |
+| Yasmani's shop | Evergreen and Andrew Node | The same box above his fridge as under the projector, and a shop feed said to show the four cameras from Node's garage (row 121) | LEAD (the box) / likely CUT (the cameras: see the generic monitor below) |
 | Camila Fuentes | The Russo assassination | Cuba. Her family fled Cuba and President Quintana (row 123); #RealLeonida says Russo was killed by the grays, not by Cuba. A player reads the man behind her in the Oval Office scene as Russo, which the dates rule out: Russo died in '65 | ECHO |
 | The Chinese spy | The spy boat in the Permit Keys | A spy watching Camila and Jason (row 108), and a derelict spy vessel whose note names the president | ECHO |
-| Yasmani's shop | Evergreen and Andrew Node | The same box above his fridge as under the projector, and a shop feed said to show the four cameras from Node's garage (row 121) | LEAD (the box) / likely CUT (the cameras: see the generic monitor below) |
 | The Tallaloko lamps | Birds and crows | The lamps sound like crows when shot (row 112); a dead crow lay by the bell on one player's first visit and never again; the airport mural has a crow, and the D-207 birds graffiti stands in two buildings | ECHO |
 | Virgo | The monument, the bunker, the lamps | The monument's plaque gives 1982, when Mars stood by Spica in Virgo (row 133); the dream's blue star is read as a pulsar in Virgo; the Tallaloko lamps are read as Virgo (row 112). Our own check found Leonida's sky is not a map of the real one ([The Four Horsemen](four-horsemen.md)) | ECHO / THEORY |
 | Mars | SERA and the pyramids | SERA is ARES backwards and Olympus Mons is on Dalton; a video reads the pyramids' ciphers as a Mars year and a Mars day (row 119) | ECHO |
@@ -198,6 +198,7 @@ The checks above point at places a player can settle in an evening. They are ran
 
 | Report | Grade | From |
 |---|---|---|
+| The finale's upload from Gallo's computer and Cal's decryption after the credits count the same 7,476 items, so the files reach Cal through the office screen. | LEAD | Mingo Atlas ([clip](https://www.youtube.com/watch?v=nVoM3ugtysQ), 2026-12-02); see [Cal's file is the circle's archive](../theories/cals-file-is-the-circles-archive.md) |
 | Everything is connected: the cult, the senator, the billionaire, the president's murder and the craft. | THEORY | Community |
 
 ## Tested and rejected

@@ -11,8 +11,8 @@ to its marker.
 <!-- MYSTERIES:START -->
 | Mystery | Status | In short |
 |---|---|---|
-| [SERA](mysteries/sera.md) | Open | Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the god of war. A van in Millport is painted with warnings about it, and a rocket's wreckage lies in the hills. A rumour of a SERA bunker on Dalton Island spread fast. We looked: it is not in anything we can read. |
 | [Do the threads connect?](mysteries/threads.md) | Open | Every file in this archive seems to touch the others. We sorted each link by how it was found: wired together in the world itself, sharing only a theme, or tested and cut. |
+| [SERA](mysteries/sera.md) | Open | Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the god of war. A van in Millport is painted with warnings about it, and a rocket's wreckage lies in the hills. A rumour of a SERA bunker on Dalton Island spread fast. We looked: it is not in anything we can read. |
 | [The ley lines](mysteries/ley-lines.md) | Open | An account that posts as #RealLeonida shares a hand-drawn map: ley lines under Mount Kalaga and Lake Tallaloko, where visitors from space are said to charge their ships. We laid the map over Leonida. Its lines meet at the lake beside Evergreen, one crossing sits on the bell of dread, and the riddle itself is posted in the comments. |
 | [Is Mandy a serial killer?](mysteries/mandy.md) | Open | Mandy rents a house on Peach Palm Drive in Key Lento, close to Jason's, from Brian. You meet her early in the story, when Jason fixes her blocked sink and pulls out something that looks like a human finger, which she snatches away. Players who went back found tools for cutting and cleaning in her car, a fresh hole the size of a body behind the house, and a bedroom she keeps locked. Is she a killer, or is the game only teasing? |
 | [Messages in bottles](mysteries/messages-in-bottles.md) | Open | Six bottles wash up on six islands of the Shoeless Keys, north-west of Key Lento. Each holds a note signed YCP, from a man trapped inside a sunken boat somewhere between Vice City and Cuba. The notes are a story with a last clue, and nobody has found the boat. |
@@ -173,6 +173,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Visitor reports (the site's form)](https://theleonidasecrets.com/)** (Site)
 - **[Robbin Rams (a black hole in the dream)](https://www.youtube.com/watch?v=9ITHOvBC-SQ)** (YouTube)
 - **[A Quiet After (the Doomsday Mystery, explained)](https://www.youtube.com/watch?v=ShL9GNGlLXc)** (YouTube)
+- **[Mingo Atlas (Cal's file)](https://www.youtube.com/watch?v=nVoM3ugtysQ)** (YouTube)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)
