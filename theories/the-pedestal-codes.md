@@ -9,7 +9,7 @@ The pedestal numbers are codes for a keypad still to be found, not decoys.
 | Piece | Grade | Where |
 |---|---|---|
 | One glyph stands beside each horse; in verse order they read six, eight, three or two, four | CONFIRMED | The world |
-| A lone keypad stands on a farm building about 300 m below the monument | LEAD | The world |
+| A lone keypad stands on a farm building 305 m due south of the monument, Manifest Canyon, Kelly County, at (-5872, 5237) ([map](https://theleonidasecrets.com/#r=place%3Ahm-keypad)) | LEAD | The world |
 | Guides call both numbers decoys | CONFLICTING | Guides |
 
 ## The reasoning
