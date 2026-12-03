@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-03: FOILED, read cover to cover ([file](claims/other.md))
+
+Robbin Rams found a readable copy of the conspiracy magazine *FOILED* in a Kelly County gas station (LEAD). We read its pages: the cover says "Governor Mike Jimenez is a reptiloid", and the AI that "solves" Russo's assassination, Slop.ai, repeats a forum theory of a second, hidden rumba band and rules "Reptiles = confirmed" (CONFIRMED; [Project Rumba](mysteries/project-rumba.md)). The back cover advertises a psychic on the Sunbelt Highway on Key Lento, where a psychic's house stands: with Rita and Scarlet Sun in Grayson, Leonida has at least three (CONFIRMED). Rows 165 to 169 in [other claims](claims/other.md).
+
 ## 2026-12-02: Gil Reynolds on the yacht, confirmed ([file](mysteries/four-horsemen.md))
 
 [PowerPyx](https://www.powerpyx.com/gta-6-gil-reynolds-character/)'s picture of Gil Reynolds at his villa pool shows the man from the film's yacht: the same aviators, swept-back hair, round face and gold chain bracelet. With his wardrobe, that makes it CONFIRMED: the porn entrepreneur among the masked guests parties unmasked on the circle's yacht ([The Four Horsemen](mysteries/four-horsemen.md)).
