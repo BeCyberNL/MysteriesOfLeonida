@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-03: Fifteen new leads from the WhizL channel ([file](claims/other.md))
+
+We read the WhizL Discord's game channel again, from 30 November to today. New leads: shooting the radio on the tower above the old mine sets off a scream; an abandoned observatory whose astronomers would not share their telescope with demon hunters; "If it swoops, it snoops!" on a shack wall full of eyes; a second green horse statue with a cone; a sunken jet marked 69; Scarlet Sun at the Steel Drop; and Rita, whose readings know what you have done (all LEAD). A free camera again finds nothing behind the doors of Dalton Island. Rows 170 to 184 in [other claims](claims/other.md).
+
 ## 2026-12-03: FOILED, read cover to cover ([file](claims/other.md))
 
 Robbin Rams found a readable copy of the conspiracy magazine *FOILED* in a Kelly County gas station (LEAD). We read its pages: the cover says "Governor Mike Jimenez is a reptiloid", and the AI that "solves" Russo's assassination, Slop.ai, repeats a forum theory of a second, hidden rumba band and rules "Reptiles = confirmed" (CONFIRMED; [Project Rumba](mysteries/project-rumba.md)). The back cover advertises a psychic on the Sunbelt Highway on Key Lento, where a psychic's house stands: with Rita and Scarlet Sun in Grayson, Leonida has at least three (CONFIRMED). Rows 165 to 169 in [other claims](claims/other.md).

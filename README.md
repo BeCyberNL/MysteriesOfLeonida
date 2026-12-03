@@ -240,6 +240,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[gameranx (top 20 secrets)](https://www.youtube.com/watch?v=Qcs8zj9NPlA)** (YouTube)
 - **[gta6.house (the library)](https://gta6.house/library)** (Database)
 - **[WhizL Discord community, #gta-vi](https://discord.com/channels/324282875035779072/1181582790886707260)** (Discord)
+- **[WhizL Discord community, #gta-vi (second sweep)](https://discord.com/channels/324282875035779072/1181582790886707260)** (Discord)
 
 ### Repository Contributors
 - BeCyber
