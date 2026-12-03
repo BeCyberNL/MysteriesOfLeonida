@@ -40,6 +40,8 @@ to its marker.
 Reading order and one-line summaries: [mysteries/INDEX.md](mysteries/INDEX.md). Places, monuments, characters and in-game texts: [trivia/README.md](trivia/README.md). What changed lately:
 [DISPATCHES.md](DISPATCHES.md).
 
+For the solved mysteries there are step-by-step walkthroughs: [Guides](guides/README.md).
+
 ## How sure is it? The grades
 
 Every claim in this repo carries one grade. Grades only move with evidence, and every move is written down.
