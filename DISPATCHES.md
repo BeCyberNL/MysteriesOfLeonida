@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-03: A crashed ATV on Belpoint ([file](mysteries/drug-island.md))
+
+A visitor reported a second wreck on the drug island: an ATV crashed into a tree about 195 m west of the stage, with a burned body beside it and three fires that never go out, seen at 2 am. The fires are part of the map itself (CONFIRMED); the ATV and the body are not in the map files, so the game brings them in while it runs (LEAD). It is not the burnt-out buggy north of the stage.
+
 ## 2026-12-03: Fifteen new leads from the WhizL channel ([file](claims/other.md))
 
 We read the WhizL Discord's game channel again, from 30 November to today. New leads: shooting the radio on the tower above the old mine sets off a scream; an abandoned observatory whose astronomers would not share their telescope with demon hunters; "If it swoops, it snoops!" on a shack wall full of eyes; a second green horse statue with a cone; a sunken jet marked 69; Scarlet Sun at the Steel Drop; and Rita, whose readings know what you have done (all LEAD). A free camera again finds nothing behind the doors of Dalton Island. Rows 170 to 184 in [other claims](claims/other.md).
