@@ -1,6 +1,6 @@
 # Cal's file is the circle's archive
 
-> Status: **THEORY** · Strength: **Weak** · Opened 2026-11-29 · Updated 2026-12-02 · Mysteries: [Do the threads connect?](../mysteries/threads.md), [The Four Horsemen](../mysteries/four-horsemen.md), [SERA](../mysteries/sera.md)
+> Status: **THEORY** · Strength: **Weak** · Opened 2026-11-29 · Updated 2026-12-05 · Mysteries: [Do the threads connect?](../mysteries/threads.md), [The Four Horsemen](../mysteries/four-horsemen.md), [SERA](../mysteries/sera.md)
 
 After the credits, Cal opens a file downloaded from Giorgio Gallo's computer and says "No. Fucking. Way." The theory says the file is the masked circle's dirt on itself: proof of the club Cal has talked about since the first mission. The story never shows the file. The side mysteries are the only way to work out what is in it.
 
@@ -21,6 +21,7 @@ After the credits, Cal opens a file downloaded from Giorgio Gallo's computer and
 | Cal's line when the file appears is "Who do we have here?", which expects a person. The game's text has both "Who do we have here?" and "What do we have here?"; which one Cal says cannot be read from it | LEAD | Mingo Atlas, as above |
 | The senator's clip shows a third man in a dark suit at the left edge, behind her, besides the man called Big Daddy | LEAD | Mingo Atlas, as above |
 | Fuentes and Gallo are both among the masked guests of the ritual room's film | See [The Four Horsemen](../mysteries/four-horsemen.md) | |
+| Cal has a "Booty Bang conspiracy theory": "Cal ever tell you about his Booty Bang conspiracy theory?" and "It combines two of his favorite things, right?". Booty Bang is the studio of Gil Reynolds, a masked guest of the film. What the theory says is never told | CONFIRMED (the lines) / THEORY (that it is about the circle) | Game text, checked by the Leonida Anomalies Archive (2026-12-05); see [Gil Reynolds shot the film](gil-reynolds-shot-the-film.md) |
 
 ## The drive's route
 

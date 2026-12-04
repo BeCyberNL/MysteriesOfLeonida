@@ -1,6 +1,6 @@
 # Meteorite chunks
 
-> Status: **Open** · Opened 2026-11-30 · Updated 2026-12-04 · Mysteries: [The ley lines](../../mysteries/ley-lines.md), [The seal](../../mysteries/the-seal.md) · Theory: [The circle stays young on meteorite](../../theories/meteorite-longevity.md)
+> Status: **Open** · Opened 2026-11-30 · Updated 2026-12-05 · Mysteries: [The ley lines](../../mysteries/ley-lines.md), [The seal](../../mysteries/the-seal.md) · Theory: [The circle stays young on meteorite](../../theories/meteorite-longevity.md)
 
 Glowing pieces of meteorite lie all over Leonida: on beaches and islands, in caves, in safes and inside wrecks on the seabed. Pick them up with the prompt "Take Meteorite" and sell them at a pawn shop (Collectible Items) or to Kenton Rees, the treasure hunter in Key Lento. They glow, so they are easiest to see at night. This page tracks every spot players have reported, so the whole map can be covered.
 
@@ -18,7 +18,7 @@ Grades follow [CONTRIBUTING.md](../../CONTRIBUTING.md). A spot shown in a player
 | 3 | Facility 1 (underwater, west of Milezero Air Station) | In the safe (code 80085) | 1 | CONFIRMED | — | Bouncing Ball Clips ([clip](https://www.youtube.com/shorts/6genKyw4uX0)); GTA6Ops; GTA6 Pocket; confirmed in play by the notebook's maintainer (2026-11-30): the code is in the email on the station's computer. Some guides give 880585 for this safe ([gta6.house](https://gta6.house/library/brands/burg-industries)); the code that opened it in play is 80085 |
 | 2 | Sands of Time, Waning Sands | The desk in the downstairs office, past the pool table | 1 | LEAD | The home (319, 4433) | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
 | 4 | Facility 1 | On the seabed near the station: a large meteorite set piece; whether a chunk can be taken there is open | 1 | LEAD | The set piece lies there in the world | [The seal](../../mysteries/the-seal.md) |
-| 5 | Mount Kalaga National Park | Smoking crater at a wrecked campsite, halfway up the trail: Hillside Campsite, south-west of Dawson Dam (TheClick, ShowGamer, gtavibes, GTA6BUGS) | 1 | LEAD | — | GTA6Ops (GTA6Bugs and Enzo's captures), TheClick, GTA6 Pocket, Power Up Gaming |
+| 5 | Mount Kalaga National Park | Smoking crater at a wrecked campsite, halfway up the trail: Hillside Campsite, south-west of Dawson Dam (TheClick, ShowGamer, gtavibes, GTA6BUGS) | 1 | LEAD | Perhaps: a camp the game files as a meteor shower, hidden until switched on, 255 m east of the summit (−3154, 6300), 315 m up: tents, a barbecue, a campfire, beer, luggage and flip-flops ([The ley lines](../../mysteries/ley-lines.md), World checks). That it is this campsite is not yet shown by a player | GTA6Ops (GTA6Bugs and Enzo's captures), TheClick, GTA6 Pocket, Power Up Gaming |
 
 | 6 | Killtelligence Provisions (Kalaga peak) | In the rocks below the tower to the south-east | 1 | LEAD | — | TheClick, GTA6 Pocket, The Big Lead |
 | 7 | East Lummox County | On a log on the tiny island just north of the M of the county name on the map | 1 | LEAD | — | TheClick, GTA6 Pocket, The Big Lead |

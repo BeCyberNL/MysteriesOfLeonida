@@ -1,6 +1,6 @@
 # The Wild Hog Point Mural
 
-> **LA-24-W** · Status: **Open** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=wild-hog-point)
+> **LA-24-W** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=wild-hog-point)
 
 Inside an old radar dome at Wild Hog Point near Port Gellhorn sits a dense wall mural—*"Aliens are closer than you think"*—surrounded by a golden eye, moon phases, numbers and a sittable chair in the centre of the room.
 
@@ -56,6 +56,8 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The mural's words | Not in the game's readable text: they are painted on the wall | NOT CONFIRMED (in text) |
+| The nearest alien places | The nearest places the game sets up for its alien story: two small concrete bases with a pole, where clothes lie as if people vanished out of them ([They Were Here](they-were-here.md)), 1.8 and 1.9 km east of the dome; and the motel near Port Gellhorn that the abduction story uses, 2.2 km east. Nothing of the alien story stands in or by the dome itself. Nearness only | CONFIRMED (the distances) / THEORY (any tie) |
+| The golden eye | An eye is common in Leonida: the graffiti of a hand and a triangle that hold an eye is on 229 buildings ([Do the threads connect?](threads.md)). The mural's eye alone ties it to nothing | CONFIRMED (the count) |
 
 ## Confirmations
 

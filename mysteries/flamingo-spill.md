@@ -1,6 +1,6 @@
 # The flamingo spill
 
-> **LA-20-F** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=flamingo-spill)
+> **LA-20-F** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=flamingo-spill)
 
 A freighter, the Meerwunder, ran aground on Featherstone Island and spilled its cargo along the beach: shipping containers and hundreds of pink lawn flamingos. Players found that a few of them stand apart and are full of cocaine. The world agrees, and it has more flamingos like them.
 
@@ -12,7 +12,7 @@ A freighter, the Meerwunder, ran aground on Featherstone Island and spilled its 
 | A second wreck | Leonard County | CONFIRMED | A wreck on the shore with 72 lawn flamingos around it. | [map](https://theleonidasecrets.com/#r=place%3Afl-leonard) |
 | The burning container | Belpoint, Mariana County | CONFIRMED | A container of pink flamingos on fire, and its burnt-out remains. It is the only shipping container on the island of a men's retreat that ended in murder: see [The drug island of Belpoint](drug-island.md). | [map](https://theleonidasecrets.com/#r=place%3Afl-belpoint) |
 | The flamingo warehouse | Salton, Vice City | CONFIRMED | A warehouse that keeps drug flamingos. | [map](https://theleonidasecrets.com/#r=place%3Afl-salton) |
-| Flamingo damage | Milezero Airbase, Mariana County | LEAD | A spot marked for flamingo damage. What happened here is not known. | [map](https://theleonidasecrets.com/#r=place%3Afl-milezero) |
+| Flamingo damage | Milezero Airbase, Mariana County, about (-6158, -6979) | LEAD | A spot marked for flamingo damage. The game files it as damage dressing for drug-flamingo location number 28, so it is most likely one of the cocaine-flamingo spots, shown after the flamingo is shot (our reading). | [map](https://theleonidasecrets.com/#r=place%3Afl-milezero) |
 
 ## Write-up
 
@@ -37,7 +37,7 @@ The flock on Featherstone is not alone.
 | Leonard County shore | A second wreck on the beach, with 72 lawn flamingos and a lockbox around it | CONFIRMED |
 | Belpoint, Mariana County | A shipping container of pink flamingos on fire, the burnt-out remains, and 200 more flamingos on the island | CONFIRMED |
 | Salton, Vice City | A warehouse that keeps drug flamingos | CONFIRMED |
-| Milezero Airbase | A spot marked for flamingo damage | LEAD |
+| Milezero Airbase | A spot marked for flamingo damage: the game files it as damage dressing for drug-flamingo location 28, most likely a cocaine-flamingo spot | LEAD |
 
 Places: A second wreck ([map](https://theleonidasecrets.com/#r=place%3Afl-leonard)), The burning container ([map](https://theleonidasecrets.com/#r=place%3Afl-belpoint)), The flamingo warehouse ([map](https://theleonidasecrets.com/#r=place%3Afl-salton)), Flamingo damage ([map](https://theleonidasecrets.com/#r=place%3Afl-milezero))
 
@@ -70,7 +70,7 @@ Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../
 
 - Who buys the cocaine from the flamingos? One guide says the packages can be sold to any fence and names no special buyer (LEAD: [GTA 6 Bugs](https://gta6bugs.com/collectibles/cocaine-flamingos), 2026-11-25; no finder named). PowerPyx's guide says the same: a fence takes it, and selling is not needed for completion ([guide](https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/)). No source names a special buyer, and the game's readable text has no line about one. Still open.
 - Was the Featherstone freighter Gallo's, and where was it going? Its name is settled: the Wreck of the Meerwunder (CONFIRMED). Wanted: the scan's own text on screen, and anything that ties the Meerwunder to Bilgeco.
-- What happened at the flamingo-damage spot by Milezero Airbase? A search on 2026-11-29 found no player report of it.
+- What happened at the flamingo-damage spot by Milezero Airbase? A search on 2026-11-29 found no player report of it. Partly answered (2026-12-05): the game files the spot as the damage dressing of drug-flamingo location number 28, so it is most likely where a cocaine flamingo stands, as it looks once shot. Of the numbered names 0 to 130, only number 28 is placed this way. Wanted: is a cocaine flamingo listed at Milezero, near (-6158, -6979), in the flamingo guides?
 - Who is the dead person by the burning container at Belpoint, and who is burning the flamingos there? Partly answered: Belpoint held a men's business retreat whose guests killed each other after, in the survivor's words, a container of cocaine came. The houses in the south-east, where flamingos burn, are the retreat, 690 m from the container. Our reading (THEORY): this is that container. The body by it is not one of the bodies the game places in the island's scenes we can read, so who it is stays open ([The drug island of Belpoint](drug-island.md)).
 
 ## World checks (Leonida Anomalies Archive)
@@ -83,6 +83,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The cheat | Inflatable Flamingo exists as an item name | CONFIRMED |
 | The Featherstone spill | 444 lawn flamingos around a wrecked freighter, 64 containers, rigging, life rings and three lockboxes | CONFIRMED |
 | Bilgeco containers | Three in the Featherstone wreck; none at the Leonard County wreck or the Belpoint fire. Bilgeco is Gallo's company, with a cocaine scandal in the news | CONFIRMED |
+| The flamingo-damage spot | At about (-6158, -6979), Milezero Airbase: the game files it as the damage dressing of drug-flamingo location 28. No other numbered location from 0 to 130 is placed under that name, and a misspelt control finds none | CONFIRMED (the name) / LEAD (that it is a cocaine-flamingo spot) |
 | The freighter's name | The name Meerwunder is not in the game's readable text (two players' guides show it in the scanning app); a tattoo called Beached Cargo is | NOT CONFIRMED (the name, in text) / CONFIRMED (the tattoo) |
 
 ## Confirmations

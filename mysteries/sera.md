@@ -1,6 +1,6 @@
 # SERA
 
-> **LA-03-S** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-02 · [Case file on the map](https://theleonidasecrets.com/#file=sera)
+> **LA-03-S** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=sera)
 
 Players know SERA as Leonida's space agency. Spelled backwards it is ARES, the god of war. A van in Millport is painted with warnings about it, and a rocket's wreckage lies in the hills. A rumour of a SERA bunker on Dalton Island spread fast. We looked: it is not in anything we can read.
 
@@ -52,7 +52,7 @@ That is our reading. The world says nothing more.
 
 ### Loose ends
 
-Two announcements in the game's text order an evacuation because an **NHI escape protocol** has started, and later state that the protocol is complete. Community guides confirm this plays at the **South Point Airfield Alien Bunker** (Hamlet/Grassrivers): after entering the tower hatch, using keypad code `2134`, and solving the whiteboard panel (`4, 3, 4, 3, 1`), picking up **Subject NHI-01** in the medical "OP" room triggers the NHI escape protocol alarm, a nerve agent flood, a government ambush outside, a rescuing UFO, and permanent stat boosts.
+Two announcements in the game's text order an evacuation because an **NHI escape protocol** has started, and later state that the protocol is complete. Community guides confirm this plays at the **South Point Airfield Alien Bunker** (Hamlet/Grassrivers): after entering the tower hatch, entering the keypad code from the dream (it differs from save to save; `2134` in one game), and solving the light panel (`4, 3, 4, 3, 1` works only from one starting state), picking up **Subject NHI-01** in the medical "OP" room triggers the NHI escape protocol alarm, a nerve agent flood, a government ambush outside, a rescuing UFO, and permanent stat boosts.
 
 ## Community reports
 
@@ -66,7 +66,8 @@ Two announcements in the game's text order an evacuation because an **NHI escape
 | The man who drops the ticket asks the player for cash that cannot be traced, sure that he is being tracked, and is shot in daylight from a nearby glass tower. The ticket is for the ferry from Dalton Island to Waxman Island and was paid by card. Its back shows a hand-drawn sun ringed by planets joined by dotted trails. | LEAD | Vice UGC ([clip](https://www.youtube.com/watch?v=Ir0bVqtHiKk), 2026-11-29; description and a summary read, video not viewed) |
 | The Dalton ferry ticket is valid until 3:34 AM on March 12. The narrator reads its drawing as the sky over Dalton Island on the night the planets line up, which the man saw before he tried to flee. | LEAD (the date and time) / THEORY (the alignment) | A Quiet After ([clip](https://www.youtube.com/watch?v=ShL9GNGlLXc), 2026-12-02; a summary read, video not viewed); the game's text has no line for it, so it is on the ticket's picture |
 | The handwriting plays on that artist's name. | THEORY | The same post ([post](https://www.reddit.com/r/GTAVIMystery/comments/1y7qypb/handwriting_on_back_of_dalton_island_helipad_sign/)) |
-| The game labels the bronze door on Dalton Island as the SERA bunker. Checked: no such label in anything we can read. | NOT CONFIRMED | Community |
+| The game labels the bronze door on Dalton Island as the SERA bunker. A player in the WhizL Discord community says he read the name SERA_BUNKER in the game files ([other claims](../claims/other.md), row 124). Our checks found no such name, a second time on 2026-12-05 against the game's text labels, where the same check finds known labels. | CONFLICTING (a player's reading against our checks) | Community; Bars in the WhizL Discord community (2026-11-29) |
+| The C0-B8 wreckage points at the burnt fire tower. The engine in Moreau and two pieces on Featherstone Island lie on one straight line, within about 25 m, running east to west. Carried on east, that line passes about 20 m from the Moreau Tower that burned down, 430 m past the engine. A rocket that broke up and fell along that line, its engine landing in the hills by the tower, would be a down-to-earth twin of the logbooks' lights and fire over Moreau ([The ley lines](ley-lines.md)). The third piece on Featherstone lies off the line, and a random spot east of the engine falls that close to the line about one time in 28. | THEORY | Our reading of our own check of the four pieces' places (2026-12-05) |
 
 ## Tested and rejected
 
@@ -82,6 +83,7 @@ Theories about this file: [SERA is ARES: the mystery points to Mars](../theories
 - Dalton Island is modelled on a real private island; does anything in that history carry over? Background: [Dalton Island and the real Fisher Island](../trivia/places/dalton-island-and-fisher-island.md).
 - What does the back of the Dalton ferry ticket show? Vice UGC (2026-11-29): a hand-drawn sun ringed by planets joined by dotted trails (LEAD); a clear picture is still wanted.
 - Does anything tie the C0-B8 rocket to SERA?
+- Does the C0-B8 rocket tie to the burnt fire tower? Its wreckage lines up with the tower (THEORY, Community reports). Wanted: the full notes on the wreckage as players read them, and any logbook page that mentions a launch.
 - How do you get SERA Serum, and what does it do? The game's text names it next to an Advanced Serum, a Special Serum and a Prepper Injector (CONFIRMED, the names only) and counts all four among the things a player can unlock. Whether they are bought, given or found is not readable; this question used to ask where they are sold, which nothing supports (corrected 2026-11-29). Wanted: a player's screenshot of one in the inventory, a menu or a mission. The Experimental Drug in the hidden lab at the Mill Station Radar Base is a different item ([other claims](../claims/other.md), row 28).
 - Players say the first man shot in [The sniper chain](sniper-chain.md) in Washington Beach is a SERA man in a car (LEAD). What marks him as SERA, and is he the passer-by who drops the Dalton Island ferry ticket?
 
@@ -95,7 +97,8 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The C0-B8 wreckage | Four pieces: three on Featherstone Island and one in western Moreau | CONFIRMED |
 | The sculptors by the helipad | The plaques in the sculpture park name Sarah Sawyer (Demeter, Shoal, Obstructions), Innis B. Gray (Big Entrance) and Leroy Ellis (Untitled (Melting)) | CONFIRMED |
 | SERA Serum | Four item names stand together in the game's text: SERA Serum, Advanced Serum, Special Serum and Prepper Injector, all among the game's unlockable items. How you get them (bought, given or found) and what they do is not readable | CONFIRMED (the names) |
-| A SERA bunker | No name, object, room or switch for one in the readable world | NOT CONFIRMED |
+| A SERA bunker | No name, object, room or switch for one in the readable world. Rechecked on 2026-12-05: the name SERA_BUNKER, and variants of it for a door, a plaque or an interior, are not among the game's text labels, and not among the names of its interiors, objects or switched sets. Known labels such as the one for rifle ammunition are found by the same check | NOT CONFIRMED |
+| The C0-B8 line | The engine (about −4226, 7814) and two of the Featherstone pieces (about −4831, 7892 and −5421, 7891) lie on a straight line within about 25 m. Carried east, it passes about 20 m from the burnt Moreau Tower (−3794, 7781). The third Featherstone piece (about −5927, 7658) lies about 280 m off it | CONFIRMED (the places) |
 | The Dalton helipad sign | The sign stands in Dalton, Vice Beach. Neither the handwriting nor even the sign's own front lettering shows in what we can read, so the writing sits in a layer we cannot see. Not finding it is no evidence against it | UNKNOWN |
 
 ## Confirmations

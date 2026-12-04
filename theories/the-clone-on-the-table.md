@@ -1,6 +1,6 @@
 # The man on the table is Zanda Burg's clone
 
-> Status: **THEORY** · Strength: **Strong** · Opened 2026-11-29 · Updated 2026-11-30 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md)
+> Status: **THEORY** · Strength: **Moderate** · Opened 2026-11-29 · Updated 2026-12-05 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md)
 
 The man strapped to the table in the ritual room's film is a clone of Zanda Burg, made by Andrew Node and hurt in the club's longevity rite.
 
@@ -20,6 +20,9 @@ The man strapped to the table in the ritual room's film is a clone of Zanda Burg
 | Node keeps a sheet of replicas, and the only ones put back among people with success are those whose original is marked D | LEAD | The same post; that D means dead is our reading |
 | The bodies there are near-naked men in briefs, as the man on the table is; the poster names three of them, one a double of Jason that takes no damage | LEAD | The same post |
 | Burg Industries is a longevity company | LEAD | Players' guides |
+| In the film the stabbed man gets back up, as a copy that "must feel pain" for longevity data might | LEAD | [NiaMeowDB](https://meowdb.com/gta6/easter-eggs), relaying two players' posts; see [The Four Horsemen](../mysteries/four-horsemen.md) |
+| In a Capri pentagram warehouse, a laid-out body gets up again, with the same three tarot cards on show as in Evergreen | ECHO | [Do the threads connect?](../mysteries/threads.md) |
+| Clips disagree on whether Zanda Burg is a man or a woman; the game's readable text never says. A woman's copy could not be the man on the table | CONFLICTING | [The Four Horsemen](../mysteries/four-horsemen.md), Community reports |
 
 ## The reasoning
 
@@ -57,4 +60,5 @@ Add a row for or against, with your evidence.
 | Leonida Anomalies Archive | 2026-11-29 | For | The game's text has Dr. Merle's cloning chamber lines, the posts that call him a confirmed clone and the stranger who says he flushed him; see [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
 | Leonida Anomalies Archive | 2026-11-29 | For (a reading) | The Project Remus terminal on Gloriana Key: replacements counted across sewage plants, one called Frampton; see [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
 | Leonida Anomalies Archive | 2026-11-29 | For | The basement of the Gloriana Key sewage works: a flushing chamber, DNA-extraction notes and the Frampton bunker's code on one whiteboard; see [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
+| Leonida Anomalies Archive | 2026-12-05 | Against (in part) | The pieces that name Burg, the club's chat and Node's sheet of replicas, rest on one post's screenshots, and Burg's sex is in dispute. Strength lowered from Strong to Moderate until a second source shows the chat |
 | | | | |

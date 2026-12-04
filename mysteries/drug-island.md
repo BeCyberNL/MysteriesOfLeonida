@@ -1,6 +1,6 @@
 # The drug island of Belpoint
 
-> **LA-34-D** · Status: **Partly solved** · Opened 2026-11-30 · Updated 2026-12-03
+> **LA-34-D** · Status: **Partly solved** · Opened 2026-11-30 · Updated 2026-12-05
 
 Belpoint, a long island west of Capri off the coast of Mariana County, held a retreat for men who wanted to grind: business, fitness and networking, with no women and no parties. It ended in murder. A party stage stands in front of a green screen among bodies, a burned body lies by a wrecked buggy, and flamingos burn on the beach. One guest (Max Manhours Bro, as the game labels him) is still alive, talking to himself in a fishing cabin on the northern tip. Players call him Max Manhours. In his telling, a container of cocaine came, then a yacht, and they killed each other. The game's own name for the place is the drug island. The earliest report we found is Game Rant's guide of 2026-11-21. The survivor is also the lobster shack man, one of the secrets this notebook listed as unfound.
 
@@ -10,7 +10,7 @@ Belpoint, a long island west of Capri off the coast of Mariana County, held a re
 |---|---|---|---|---|
 | Max Manhours Executive Island Retreat | Belpoint, Mariana County: the south-east end of the island, among the houses by the lighthouse | CONFIRMED | A party stage with turntables, speakers and stage lights in front of a green screen, cloth banners, a bar under gazebos, loungers, a beach gym, tents further north-east, 81 lawn flamingos and blood. Bodies lie around it. | — |
 | The lighthouse | About 40 m north-east of the stage | CONFIRMED (the lighthouse) / LEAD (a body on it) | A lighthouse you can climb; a flamingo on top hides drugs. The game places a body high on it, about 17 m up, with blood on the ground below. | — |
-| The burnt-out buggy | About 20 m north of the stage | CONFIRMED (a burned body by a burning wreck) / LEAD (the ropes) | A wrecked vehicle on fire among scorched chairs. The body above it hangs on ropes tied about 8 m up; the game's own name for him is the flayed man. | — |
+| The burnt-out buggy | About 20 m north of the stage | CONFIRMED (a burned body by a burning wreck) / LEAD (the ropes) | A wrecked vehicle on fire among scorched chairs. The body above it hangs on ropes tied about 8 m up; the game's own name for him is the flayed man. The game files the burning wreck under the word ranger (LEAD: a park ranger, or only the vehicle's name). | — |
 | The crashed ATV | About 195 m west of the stage, at (-8185, -491) | CONFIRMED (the fires) / LEAD (the ATV and the body) | An ATV crashed into a tree inside a ring of fires that never go out, with a burned body beside it, seemingly its driver. A different wreck from the buggy north of the stage. | — |
 | The pier | About 130 m east of the stage | CONFIRMED | More banners, a body with blood beside it, and cocaine flamingos. | — |
 | The burning container | The western beach, about 690 m west-north-west of the stage | CONFIRMED | The only shipping container on the island, full of pink flamingos and on fire, with 92 lawn flamingos around it. Players report a body by the fire. See [The flamingo spill](flamingo-spill.md). | [map](https://theleonidasecrets.com/#r=place%3Afl-belpoint) |
@@ -53,6 +53,8 @@ A body lies by the fire at the container, next to a knocked-over camping chair (
 
 The man the guests cut open after the yacht arrived is not named. The body over the burning wreck is the only one the game calls flayed. Our reading (THEORY): he is the man from the yacht. Guides report a half-sunk yacht with a safe in the water nearby; whether it is his yacht is not known.
 
+A rival reading (LEAD): the game files the burning wreck under him, with the ropes he hangs from, under the word ranger. He may be a park ranger who came to the island in his vehicle, not the man from the yacht. The word may also be only the name of a vehicle model, so this is weak. A look at the burnt vehicle and at the body's clothes would settle it.
+
 ### How to see it
 
 1. Take a boat to Belpoint, the long island west of Capri. At night the party lights show from the water. The guides give no chapter or time.
@@ -65,7 +67,7 @@ The man the guests cut open after the yacht arrived is not named. The body over 
 
 THEORY: a send-up of hustle-culture retreats for men. They came to cut out women, parties and games and grind, and the first container of cocaine was all it took. Their slogans run through the survivor's lines.
 
-THEORY: the container is the burning flamingo container, and the flayed man came on the yacht (see above).
+THEORY: the container is the burning flamingo container, and the flayed man came on the yacht (see above). LEAD against the second half: the game files his burning wreck under the word ranger.
 
 LEAD: Max Manhours is the retreat's name, not his. The game's posts use it for the retreat and its network, and his label calls him a Max Manhours bro. The guides read it as his name.
 
@@ -91,7 +93,7 @@ THEORY: he is not only a witness. He alone is alive, he boasts that he alone was
 
 ## Open questions
 
-- Who came on the yacht? Is he the flayed man, and is the half-sunk yacht nearby his?
+- Who came on the yacht? Is he the flayed man, and is the half-sunk yacht nearby his? Or is the flayed man a park ranger? The game files his burning wreck under the word ranger. Wanted: a close look at the burnt vehicle north of the stage (a ranger's truck or buggy?) and at the hanging body's clothes.
 - Did the survivor kill the others, or only outlive them?
 - Who is the body by the burning container, and who set the fires?
 - The body high on the lighthouse: has anyone seen it? Where is the headless body, which our checks do not place?
@@ -115,6 +117,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The container | The only shipping container on the island: burning, with 92 lawn flamingos around it; the game can swap it for its burnt-out remains. None of the island's scenes we can read puts a body there | CONFIRMED / UNKNOWN (the body players report) |
 | Mount Kalaga | The island's secret has one more spot, in Mount Kalaga Park: a dead parachutist under a snagged canopy, hidden until the game switches him on. His scene reuses the island's hanging pose. The meteor shower stands 210 m away, in a group of its own | CONFIRMED (the spot) / DEBUNKED (a link to the meteor shower) |
 | The crashed ATV | At the spot a visitor pinned, 195 m west of the stage, the map itself places four fire effects (three round, one long) that burn there for good: the fires that do not go out. No vehicle, body or scene of the island's secret stands within 120 m, so the ATV and the burned driver are brought in by the game while it runs, as the island's other bodies are | CONFIRMED (the fires) / LEAD (the ATV and the body) |
+| The burning wreck's name | The burning wreck about 18 m north of the stage, at about (-7992, -516), and the rope ties of the flayed man above it stand at the same spot. The game files the fire under the word ranger. Whether that means a park ranger or a vehicle called a Ranger cannot be read | CONFIRMED (the name) / LEAD (what it means) |
 | The lighthouse body | About 17 m up the lighthouse, in the pose the game also uses for the hanging parachutist on Mount Kalaga; blood on the ground below | LEAD |
 | Other lines | A streamer's line insisting something is not a green screen, a reply calling it fake, a name "Lobster guy" and a question whether someone is a guy or a lobster. None is tied to the island in what we can read | LEAD |
 

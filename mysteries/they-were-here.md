@@ -1,6 +1,6 @@
 # They Were Here
 
-> **LA-69-U** · Status: **Open** · Opened 2026-11-26 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=they-were-here)
+> **LA-69-U** · Status: **Open** · Opened 2026-11-26 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=they-were-here)
 
 A disc three hundred and eighty metres wide hangs a hundred and fifty metres over the Grassrivers, above the Mill Station Radar Base, hidden until something switches it on. Across the state: craters, lights in the sky, and clothes left lying where people stood.
 
@@ -28,13 +28,17 @@ West of Mount Kalaga, something came down burning. Fires spread across the groun
 
 Three camps of people who wanted to see one: at Lake Tallaloko, on the north coast, and by a river west of Mount Kalaga.
 
-Each camp exists twice. Before: tents and cages. After: a circular crater nineteen metres across, and the camp in pieces.
+Each camp exists twice. Before: tents and cages. After: a circular crater fifteen to twenty metres across, and the camp in pieces.
+
+The north coast camp is the UFO seeker's spot 470 metres from the burnt fire tower in Moreau ([The ley lines](ley-lines.md)). The Lake Tallaloko camp stands inside the hand-drawn ley-line map, about a kilometre from where its lines meet, but 266 metres from the nearest line: the one landing crater the game keeps at the lake ignores the lines.
 
 ### The vanished
 
 Six small concrete bases with a pole stand in the north and in Big Pine. Around them, and twice in Manifest Canyon, clothes lie spread over the ground, as if their owners stepped out of them.
 
 The clothes are not there until something has happened. An abandoned car in Big Pine has the same story.
+
+That car may be more than a copy. In the game's files, the abduction story's own stops are a motel near Port Gellhorn, where only beds are set out, and then an abandoned car in Big Pine with the craft 130 metres from it, 740 metres from the hidden disc. The guides put the car and the clearing near the Starlet Motel, by Port Gellhorn, six kilometres to the north.
 
 ### What we cannot see
 
@@ -50,7 +54,7 @@ There is no jetpack.
 
 | Report | Grade | From |
 |---|---|---|
-| The 2 am abduction near Port Gellhorn gives code 2134 for South Point Airfield. Taking Subject NHI-01 brings the escape protocol, an ambush and a rescuing craft. | CONFIRMED | RetroBroker / GameSpot (guides); see [South Point bunker](south-point-bunker.md) |
+| The 2 am abduction near Port Gellhorn gives the keypad code for South Point Airfield (`2134` in one game; the code differs from save to save). Taking Subject NHI-01 brings the escape protocol, an ambush and a rescuing craft. | CONFIRMED | RetroBroker / GameSpot (guides); see [South Point bunker](south-point-bunker.md) |
 | At the Port Gellhorn abduction a trail of the woman's clothes runs from her abandoned car into the woods to the spot where she was taken; Focus picks them out. | CONFIRMED | [Push Square](https://www.pushsquare.com/guides/gta-6-ufo-walkthrough) (Robert Ramsey); [Aftermath](https://aftermath.site/alien-abduction-gta-6-cows/) (Nicole Carpenter, 2026-11-25); [GTA Base](https://www.gtabase.com/gta-6/strangers/ufo-abduction); [Vice](https://www.vice.com/en/article/gta-6-alien-abduction-location/) (Brent Koepp, 2026-11-29); [VGC](https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/) (Dave Aubrey, 2026-11-22) |
 | The clothes left at the concrete bases with a pole, in Big Pine and in Manifest Canyon come from the same kind of abduction. | THEORY | Our reading of the trail above; nobody has reported those spots yet |
 
@@ -65,6 +69,8 @@ Theories about this file: [The fire-tower logbooks tell the UFO story](../theori
 - What switches the hidden craft over the Grassrivers on?
 - Who are the people whose clothes lie where they stood? At Port Gellhorn the trail is the abducted woman's (CONFIRMED); the other spots have no report yet.
 - Does the bunker under South Point tie to Facility 1?
+- Where is the woman taken: near Port Gellhorn, as the guides say, or in Big Pine, where the files put the story's car and craft? Wanted: after the abduction, a visit to the abandoned car in Big Pine (about −4385, −2458).
+- Which version of each seekers' camp shows, camp or crater? Wanted: pictures from the three spots, with the chapter.
 
 ## World checks (Leonida Anomalies Archive)
 
@@ -74,6 +80,8 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 |---|---|---|
 | The craft | A disc about 380 m wide, 150 m over the Grassrivers, hidden until the game switches it on | CONFIRMED |
 | The NHI announcements | Both lines exist in the game's text; they play in the bunker under South Point | CONFIRMED |
+| The seekers' craters | The craters measure about 19 m at Lake Tallaloko (about −2522, 7716), 20 m on the north coast (about −3651, 8233) and 15 to 18 m by the river (about −5404, 4599). On the north coast the plain ground the crater replaces is a larger patch, about 33 m across | CONFIRMED |
+| Where the abduction story stands | The story's stops in the files: a motel near Port Gellhorn (about −5366, 3485) with only beds set out, then an abandoned car in Big Pine (about −4385, −2458) and the craft 130 m from it, then the disc over the Grassrivers. The guides put the car near the Starlet Motel | CONFIRMED (the stops in the files) / CONFLICTING (where the car stands) |
 
 ## Confirmations
 

@@ -1,6 +1,6 @@
 # The haunting followed the realtor from Grayson to Crosstown
 
-> Status: **THEORY** · Strength: **Moderate** · Opened 2026-11-29 · Updated 2026-11-29 · Mysteries: [The seal](../mysteries/the-seal.md)
+> Status: **THEORY** · Strength: **Moderate** · Opened 2026-11-29 · Updated 2026-12-05 · Mysteries: [The seal](../mysteries/the-seal.md)
 
 The Grayson realtor fled to Vice City, and whatever haunted Grayson followed them to the Marbelle Hotel.
 
@@ -30,4 +30,4 @@ Add a row for or against, with your evidence.
 
 | Who | Date | For / against | Evidence (link to your own clip or a source) |
 |---|---|---|---|
-| | | | |
+| Leonida Anomalies Archive | 2026-12-05 | For | A closer check of what each building draws: the seal is drawn only by the Grayson shop, its office and the Marbelle stairwell; two Grayson houses and D-207 share the stairwell's rarer occult sheets but not the seal ([The seal](../mysteries/the-seal.md), World checks) |

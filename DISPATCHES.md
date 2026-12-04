@@ -2,6 +2,19 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-05: A research round across the whole notebook ([threads](mysteries/threads.md))
+
+We read every file again against the game itself, looking for links, mistakes and leads. The biggest moves:
+
+- **Project Rumba's killers were a rumba band.** The Big Pine memo picks three candidates, No. 06, 07 and 09 (the keypad's 090607), and the game's lines make them rumba musicians. The IAA's own file makes Bermúdez the Cuban agent they kept drunk, so [the Bermúdez theory](theories/bermudez-the-conditioned-killer.md) is debunked. Rita's warning, "Do not go to the pool", points the same way, and the trail's last step, Jose at a bar table, stands on Frampton Island, 555 m from the bunker of bodies.
+- **The glyphs are letters, for certain:** the floor ring spells EROS, DEIMOS, HARMONIA and PHOBOS. But the cabin initials fall apart: Lake View's "L and V" are Fielding's C and J ([The Four Horsemen](mysteries/four-horsemen.md)).
+- **"Three lights must awake" is Tenebrae Lux's own note,** one of eleven named for the Tree of Life ([Tenebrae Lux](mysteries/tenebrae-lux.md)).
+- **Weakened or rejected:** being close to a ley line means nothing (half of all spots lie within 90 m of one), the three red lights are ordinary red and green markers, the Tallaloko lamps are not Virgo, the Epsilon puzzle is just puzzle five of nine, and Olympus Mons cannot be spelled from the Dalton glyphs we can read.
+- **Settled:** the sniper chain's man in the car is a drug runner, the portal's twelve substations follow the guide, the power station is Tortoise Head, Russo died on 21 November, Nancy's tower is the Manifest Canyon mast, and the farm door's car is a classic pickup (the Tempesta belongs to Angler's Retreat).
+- **Tidied:** the South Point code now reads "differs per save" everywhere, the seal is only where the game draws it, and duplicate rows are merged.
+
+Many of the leads now come with an in-game test. Try one and tell us.
+
 ## 2026-12-04: The woman who ages ([file](mysteries/ley-lines.md))
 
 WhizL's video on immortality adds a twist to the meteorite woman at the Sands of Time: give her rock away and, in a white flash, she is decades older, like the film *Cocoon*. The game's text has her lines only from before the handover, so it stays a LEAD until a clip shows it. The same video adds that Burg calls the staff the company's lysosomes and has all five stations hunting one object from billions of light-years away, that *Endowed* also talks of the singularity and rising seas, and that 268 meteorite spots are known ([The Four Horsemen](mysteries/four-horsemen.md)).

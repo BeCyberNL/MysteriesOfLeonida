@@ -1,6 +1,6 @@
 # Messages in bottles
 
-> **LA-31-Y** · Status: **Open** · Opened 2026-11-30 · Updated 2026-11-30
+> **LA-31-Y** · Status: **Open** · Opened 2026-11-30 · Updated 2026-12-05
 
 Six bottles wash up on six islands of the Shoeless Keys, north-west of Key Lento. Each holds a note signed YCP, from a man trapped inside a sunken boat somewhere between Vice City and Cuba. The notes are a story with a last clue, and nobody has found the boat.
 
@@ -24,7 +24,9 @@ The notes are signed YCP: Yordanis Castillo Perez. He is trapped inside Yaniel's
 
 ### What it might mean
 
-THEORY: the boat is out there and the sixth note is the way to it. The notes may also tie in with the Cuban spy boat in the Permit Keys ([other claims](../claims/other.md), rows 51 and 52).
+THEORY: the boat is out there and the sixth note is the way to it. The Cuban spy boat in the Permit Keys ([other claims](../claims/other.md), rows 51 and 52) is not it: the game files that boat as a step of the Russo chain ([Project Rumba](project-rumba.md)), and its note is for Agent Trogon.
+
+LEAD: the game has a seventh bottle note that belongs to a different find, at a door in Port Gellhorn, Kelly County, about (-6945, 3686), where a scene plays when you knock and someone answers. Whether it is Yanpier's house, or tied to these six notes at all, is not known. The six notes themselves are placed by the game while it runs, so their spots cannot be read from the map.
 
 ## Community reports
 
@@ -33,7 +35,7 @@ THEORY: the boat is out there and the sixth note is the way to it. The notes may
 | Six bottles on six islands of the Shoeless Keys hold notes signed YCP: Yordanis Castillo Perez, trapped in a sunken boat between Vice City and Cuba with rum and cigars; his mother Yarelys lives in Little Cuba, his friend is Alberto. Either character, any chapter; the reward is a Complete notice. | CONFIRMED | [Item Level](https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/) (Christian Gallos, own run, 2026-11-21); [TheClick](https://www.theclick.gg/gta-6-messages-in-bottles/) (2026-11-23); [GTA6Bugs](https://gta6bugs.com/easter-eggs/messages-in-bottles-shoeless-keys) (2026-11-27); [HeistAtlas](https://heistatlas.com/en/database/secrets/messages-in-bottles/) (2026-11-25); Postmode ([clip](https://www.youtube.com/watch?v=gOQGanj5iMg), title only) |
 | The sixth note gives a clue measured from "Yanpier's house". | LEAD | TheClick only |
 | A glowing bottle lies somewhere with no prompt to pick it up. | LEAD | One guide |
-| The boat is the Cuban spy boat of the Permit Keys. | THEORY | Our reading; the spy boat's note is about a meeting in Vice Beach, not about rum |
+| The boat is the Cuban spy boat of the Permit Keys. | DEBUNKED | Our reading at first; but the spy boat's note is about a meeting in Vice Beach, not about rum, and the game files the boat as a step of the Russo chain ([Project Rumba](project-rumba.md)) |
 
 ## Tested and rejected
 
@@ -42,7 +44,7 @@ THEORY: the boat is out there and the sixth note is the way to it. The notes may
 ## Open questions
 
 - Where is the sunken boat, and is Yordanis in it?
-- Who is Yanpier, and where is his house? What exactly does the sixth note say? Wanted: a screenshot of each note.
+- Who is Yanpier, and where is his house? What exactly does the sixth note say? Wanted: a screenshot of each note. A place to try: after all six bottles, knock at the door in Port Gellhorn at about (-6945, 3686), where the game has a knock-and-answer scene with a bottle note of its own.
 - Is there a reward beyond the Complete notice?
 - Where is the glowing bottle that cannot be picked up?
 
@@ -52,6 +54,8 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 
 | What we checked | Result | Grade |
 |---|---|---|
+| The bottle notes | The game has six bottle notes, which it places itself while it runs, and a seventh that belongs to a separate find: a door in Port Gellhorn, about (-6945, 3686), with a scene in which someone answers a knock | CONFIRMED (the notes and the door scene) / LEAD (any tie to Yordanis) |
+| The spy boat | The boat hatch in the Permit Keys, about (-5553, -6718), is a step of the Russo chain in the game's files | CONFIRMED |
 | The names in the notes | None of Yordanis, Yarelys, Yaniel, Yanpier or YCP is in the game's readable text: notes are pictures, which this check cannot read | NOT CONFIRMED (in text) |
 
 ## Confirmations

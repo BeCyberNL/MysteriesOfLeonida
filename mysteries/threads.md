@@ -1,6 +1,6 @@
 # Do the threads connect?
 
-> **LA-00-T** · Status: **Open** · Opened 2026-11-27 · Updated 2026-12-02 · [Case file on the map](https://theleonidasecrets.com/#file=threads)
+> **LA-00-T** · Status: **Open** · Opened 2026-11-27 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=threads)
 
 Every file in this archive seems to touch the others. We sorted each link by how it was found: wired together in the world itself, sharing only a theme, or tested and cut.
 
@@ -62,12 +62,12 @@ The trail of the Russo assassination hands out a photograph. It is night, before
 
 Another photo from the same trail shows men in suits at a fenced bunker on Sharktooth Island, dated the twenty-first of November, 1965: the day before the twenty-second. Pinned beside it, a sticky note asks whether the date matters, and whether they were that arrogant. It ends: I think it's connected.
 
-Russo was killed in '65. The photograph puts a man who looks the part beside a visitor three years earlier, on a mountain whose name every San Andreas veteran knows.
+Russo was killed in '65, and the day is now settled: the conspiracy magazine *FOILED* puts his death on the morning of November 21, the Sharktooth photo reads Nov 21st 1965, and the note on the spy boat sets the meeting by the Lampedusa's pool at 11:15 a.m. on 21 November. So the men in suits stand at the bunker on the day the president died. The other photograph puts a man who looks the part beside a visitor three years earlier, on a mountain whose name every San Andreas veteran knows.
 
 | From | To | What ties them | Grade |
 |---|---|---|---|
 | The Russo assassination | The aliens | A photograph in the trail: a man in a suit shakes hands with an alien, marked Chiliad '62 | WIRED |
-| The Russo assassination | A date | A photo dated the day before the twenty-second of November, and a note that calls the date important | ECHO |
+| The Russo assassination | A date | The day of his death, the morning of 21 November 1965 (*FOILED*), is the date on the Sharktooth photo, which a pinned note calls important, and the day of the spy-boat note's 11:15 a.m. meeting by the Lampedusa's pool | WIRED |
 
 ### A third wire: the seal
 
@@ -77,7 +77,7 @@ One hand marked three buildings far apart: a shop in Grayson, a stairwell in Cro
 |---|---|---|---|
 | The Grayson shop | The Crosstown stairwell | The same seal, which appears nowhere else | WIRED |
 | The Grayson shop | The D-207 island | The same wall of drawn eyes, found in only three buildings | WIRED |
-| The Grayson houses | The Marbelle block | The game's files use the seal, the star sigil, the planetary sigil and BE SWALLOWED / FALL on these buildings only: the seal shop, the house with the same eyes, the houses with the star and the planet sigils, and the Crosstown hotel of the dark stairwell | WIRED (in the files) |
+| The Grayson houses | The Marbelle block | The seal itself is drawn only in three places: the stairwell of the Marbelle hotel in Crosstown, the Grayson shop and its office. The two sigil houses do not carry it. The planet-sigil house shares the BE SWALLOWED / FALL sheet and three rare occult sheets in the same hand; the star-sigil house shares no rare drawing with the shop (corrected 2026-12-05) | WIRED (the seal: the shop and the stairwell) / LEAD (the planet-sigil house, by the same hand) |
 | The realtor's five houses | The occult houses of Grayson | The notepad in the seal shop lists five Grayson houses whose viewings went wrong (pentagrams, wailing, blood from the taps, dead animals, a fire). Three marked houses now stand besides the shop: the house with the same eyes and the two sigil houses ([The seal](the-seal.md)) | LEAD |
 | Facility 1 | The D-207 island | Seven hundred metres of water apart; players start the chain at the station | ECHO |
 
@@ -154,12 +154,13 @@ These share a theme with the Four Horsemen, and with each other. We found no mar
 | The Russo assassination | The craft over the Grassrivers | An alien, yes; this craft, no. Nothing places the visitor from the photograph here. A post blames aliens for the president's death | ECHO |
 | The ritual room | A crime family's tomb, an office above a gas station | The same tarot cards and trinket box, which turn up all over Leonida | ECHO |
 | The resort fountain | The riddle's places | Its dark lines point at them; that happens by chance about once in thirty tries | ECHO |
-| SERA | The Four Horsemen | SERA backwards is ARES, father of the riddle's four emblems; two of them name the moons of Mars | ECHO |
+| SERA | The Four Horsemen | SERA backwards is ARES, father of the riddle's four emblems; two of them name the moons of Mars. Now one object carries both SERA words: the airport capstone names the Citizens and an Olympus Mons Airport Authority (the great volcano of Mars), beside an emblem drawn in the circle style of the horsemen; the SERA van in Millport says the citizens are watching and that they are on Mars. The banner's CTZN is read as citizens | LEAD (raised from ECHO, 2026-12-05) |
 | Facility 1 | The craft over the Grassrivers | The station's back room is drawn full of aliens and a domed craft | ECHO |
 | The ritual room | Andrew Node's clones | A circle that wants to stay young, a rite that needs pain, and a billionaire accused of making copies of people | ECHO |
 | The ritual room | The Capri pentagram, a psychic's house in Key Lento | All three cards on the cabin's table also lie on show in these two buildings, and the pair the tomb shares is on show in five buildings in all; dozens more rooms keep the cards hidden until the game lays them out. They are the game's tarot spread, laid out wherever one is wanted, a psychic's table among them: they mark a kind of room, not one hand. At Capri a laid-out body gets up again; in the film, players say, the stabbed man does too | ECHO |
 | The HOA killer | Port Gellhorn's missing tourists | Two serial killers, each with a trail of bodies and a lair at the end. Not one object the game sets up for one chain is used in the other, and they lie several kilometres apart | ECHO |
 | The Hyde Island hunt | The Frampton bunker | Neighbouring islands in the Moreau River, about a kilometre apart: on one people are hunted, on the other bodies lie in a pile. Nothing else is shared | ECHO |
+| [Project Rumba](project-rumba.md) | The Frampton bunker | The last step of the Rumba trail, José at a barrel table, is placed on Frampton Island, 555 m from the bunker of bodies. Nothing else is shared: the bunker still lacks the recorder that marks Russo's places | ECHO (by place) |
 | The Sands of Time | Facility 1 | A meteorite and a promise of youth at each: a resident who feels young again, and Burg's email about living forever (known from screenshots). Different rocks, and nothing else in common | ECHO |
 | The Chiliad '62 photo | The talk of Mount Chiliad | Aliens, eggs and a camper on Mount Chiliad, overheard in bars and pinned to boards. All of it points out of Leonida, to San Andreas, and the game's text names the mountain once, in a survivalist's memory | ECHO |
 | The drug island of Belpoint | The yacht wire | A yacht comes to the island and the men cut its man open; the story's own yacht, the Otaria, carries the circle. Nothing names the island's yacht | ECHO |
@@ -170,23 +171,23 @@ These share a theme with the Four Horsemen, and with each other. We found no mar
 
 We read the WhizL Discord's game channel from its first message and set what it reports beside everything in this archive. The rows it gave are in [other claims](../claims/other.md), rows 107 to 134. Most lines below rest on one player's report, so few of them are more than a LEAD yet.
 
-The strongest new line is a pattern of lights. Two men in Leonida are shot from a distance, and both carry the craft's lights on paper. The man who drops the Dalton ferry ticket is shot in daylight from a glass tower, and the back of his ticket shows a hand-drawn sun ringed by planets ([SERA](sera.md)); one player reads it as the UFO's light pattern. The first man the snipers on Washington Beach go after holds a note with rings that a second player matches to the craft's lights ([other claims](../claims/other.md), row 128). If both drawings are the craft's pattern, the snipers and the ticket's killer are silencing the same secret.
+The strongest new line was a pattern of lights. Two men in Leonida are shot from a distance, and both carry the craft's lights on paper. The man who drops the Dalton ferry ticket is shot in daylight from a glass tower, and the back of his ticket shows a hand-drawn sun ringed by planets ([SERA](sera.md)); one player reads it as the UFO's light pattern. The first man the snipers on Washington Beach go after holds a note with rings that a second player matches to the craft's lights ([other claims](../claims/other.md), row 128). If both drawings are the craft's pattern, the snipers and the ticket's killer are silencing the same secret. But the game itself names the man in the car a sniped drug runner, filed under the FIB nest's scene ([The sniper chain](sniper-chain.md)), which makes a SERA secret a weaker reading of that killing.
 
 The second is a map in Russo's own bunkers. A wall map there, Project Eggplant, carries red and blue lines, and a typed document is said to give Eggplant as another name for Project Rumba (row 117). A player reads one circle on it as the place where the alien is kept. If that circle is the bunker under South Point Airfield, the Russo wire and the aliens meet inside the world for the first time, and not only in #RealLeonida's posts.
 
 | From | To | What ties them | Grade |
 |---|---|---|---|
-| The Dalton ferry ticket | [The sniper chain](sniper-chain.md) | Two men shot from afar, each carrying rings read as the craft's light pattern: the ticket's back and the first target's note (rows 128 and the ticket row in SERA) | LEAD (both drawings exist by players' photos) / THEORY (that both are the craft's pattern) |
+| The Dalton ferry ticket | [The sniper chain](sniper-chain.md) | Two men shot from afar, each carrying rings read as the craft's light pattern: the ticket's back and the first target's note (rows 128 and the ticket row in SERA). The game names the sniped man in the car a drug runner, under the FIB nest's scene, so the SERA reading of the chain is weaker | LEAD (both drawings exist by players' photos) / THEORY (weak: that both are the craft's pattern) |
 | [Project Rumba](project-rumba.md) | [The South Point bunker](south-point-bunker.md) | The Project Eggplant map hangs in Russo's bunkers; a circle on it is read as the alien's prison, and a document is said to name Eggplant as Rumba (row 117) | LEAD (map and document) / THEORY (the circle) |
-| The hollow-earth man | [The sniper chain](sniper-chain.md) | He says the IAA and the other agencies all answer to "GRIA" (row 111); the three sniper nests are the FIB's, the IAA's and Internal Affairs' | LEAD (the line is not yet checked in the game's text) |
+| The hollow-earth man | [The sniper chain](sniper-chain.md) | He says the IAA and the other agencies all answer to "GRIA" (row 111); the three sniper nests are the FIB's, the IAA's and Internal Affairs'. The line is in the game's text: "Those groups are all taking orders from the GRIA." The expansion players give, Geographical Researchers of America, is not (no line) | CONFIRMED (the line) / LEAD (the link to the nests) |
 | [Camila Fuentes](../trivia/characters/camila-fuentes.md) | Epsilon | Her episode of *Vice City True Stories* says she was briefly in Epsilon, with Cruz as guru (row 123); a self-aware man's shelf holds a Kifflom-style book (row 109) | LEAD (the episode) / ECHO (the book) |
 | Yasmani's shop | Evergreen and Andrew Node | The same box above his fridge as under the projector, and a shop feed said to show the four cameras from Node's garage (row 121) | LEAD (the box) / likely CUT (the cameras: see the generic monitor below) |
 | Camila Fuentes | The Russo assassination | Cuba. Her family fled Cuba and President Quintana (row 123); #RealLeonida says Russo was killed by the grays, not by Cuba. A player reads the man behind her in the Oval Office scene as Russo, which the dates rule out: Russo died in '65 | ECHO |
 | The Chinese spy | The spy boat in the Permit Keys | A spy watching Camila and Jason (row 108), and a derelict spy vessel whose note names the president | ECHO |
 | The Tallaloko lamps | Birds and crows | The lamps sound like crows when shot (row 112); a dead crow lay by the bell on one player's first visit and never again; the airport mural has a crow, and the D-207 birds graffiti stands in two buildings | ECHO |
-| Virgo | The monument, the bunker, the lamps | The monument's plaque gives 1982, when Mars stood by Spica in Virgo (row 133); the dream's blue star is read as a pulsar in Virgo; the Tallaloko lamps are read as Virgo (row 112). Our own check found Leonida's sky is not a map of the real one ([The Four Horsemen](four-horsemen.md)) | ECHO / THEORY |
-| Mars | SERA and the pyramids | SERA is ARES backwards and Olympus Mons is on Dalton; a video reads the pyramids' ciphers as a Mars year and a Mars day (row 119) | ECHO |
-| Hollow Earth | The sea floor | A "THE EARTH IS HOLLOW" billboard stands at the Devil's Den dive spot (row 130); players report lights and a base on the sea floor to the west (row 131) and caves with coloured guide ropes | ECHO |
+| Virgo | The monument, the bunker, the lamps | The star slab Shoal on Dalton Island is Virgo (CONFIRMED: 15 of its 16 stars land on Virgo's figure); a lit room under Dalton is reported in Virgo's shape, with Mars inside; the monument's plaque gives 1982, when Mars stood by Spica in Virgo (row 133); the dream's blue star is read as a pulsar in Virgo. The Tallaloko lamps are not Virgo: fitted onto the resort's street lamps, Virgo does no better than random points (row 112; [The Four Horsemen](four-horsemen.md), World checks). The night sky is open: the sky picture's layer of constellations is no map of the real bright stars, but the stars themselves are placed while the game runs, from data we cannot read ([The Four Horsemen](four-horsemen.md)) | ECHO / THEORY (CONFIRMED: Shoal is Virgo; NOT FOUND: the lamps) |
+| Mars | SERA and the pyramids | SERA is ARES backwards; the airport capstone names an Olympus Mons Airport Authority (a reading of the Dalton glyphs as Olympus Mons is not borne out by the glyphs we can read there); a video reads the pyramids' ciphers as a Mars year and a Mars day (row 119) | ECHO |
+| Hollow Earth | The sea floor | The "THE EARTH IS HOLLOW" signs are the roadside stand's own signage, about 900 m along the road and 330 m west of the Devil's Den decking, not a billboard at the dive spot (row 130); players report lights and a base on the sea floor to the west (row 131) and caves with coloured guide ropes | ECHO (by place only) |
 | Horse figures | Giorgio Gallo | Small horses stand beside the symbol pyramids in shops and offices (row 119), gold horses in every Tallaloko cabin (row 114) and horses in Gallo's office (row 129). His file calls his stallion the only horse statue in a private building; these are figures, not statues, but they are everywhere the circle's symbols are | ECHO |
 
 Two reports run into what this archive already tested. The SERA_BUNKER name for the Big Entrance plaque (row 124) is now CONFLICTING: one player reads it in the game files, and our own search found no such name. Yasmani's camera link (row 121) may be the shops' generic security monitor, which this file already cut.
@@ -205,7 +206,7 @@ The checks above point at places a player can settle in an evening. They are ran
 
 1. The gas station office in the Grassrivers, about 300 m west of the bunker at South Point Airfield and 400 m south-west of Skeeter's bar. Go in and photograph the walls. If D-207's birds graffiti is there, the seal's island has a twin on the mainland, beside the alien bunker. It would settle the D-207 row above, and part of the question in [the seal](the-seal.md) about D-207.
 2. The bottom of the mine north of Dawson Dam. After the ending of the missing tourists chain that leads into the mine, wait a few days and go back to the pit where the killer died. Record the haze, the push, the hour and the chapter, then ask Rita in Grayson for a reading. It would show in play that the ley lines' ghost crossing is the killer's ghost.
-3. The note on the spy boat in the Permit Keys and the photos in the Sharktooth safe. Screenshot the note and the dated photo at full size. Does the note give a year? It would settle the date the two share, and whether the twenty-first is the day Russo died.
+3. The note on the spy boat in the Permit Keys and the photos in the Sharktooth safe. Screenshot the note and the dated photo at full size. Does the note give a year? The day itself is settled: the twenty-first is the day Russo died (*FOILED*).
 4. Rita in Grayson, after Big Pine. Finish the conditioning program under the Big Pine hatch, then pay Rita for a reading. Then follow the trail after the program to the Lampedusa's pool, and pay her again. Her pool warning comes in two forms, a before and an after. A clip of both would tie the psychic to [Project Rumba](project-rumba.md).
 5. The lab under South Point Airfield. On the way to Subject NHI-01, look for dairy cows and canisters of milk kept below ground, near the tape recorder. It would put the milk of the #RealLeonida post in a player's own clip.
 6. The old television on Hyde Island. Before the container opens, screenshot the masked man on the screen, and set his mask beside the hare masks of the Evergreen film. Nothing ties the hunt to the circle yet; a mask would.
@@ -225,7 +226,6 @@ The checks above point at places a player can settle in an evening. They are ran
 Ideas we tested against the world. Each one failed.
 
 - The constellation on Dalton Island is not a map of the sculptures. It fits them no better than random dots.
-- The night sky holds no real constellations to line up with.
 - No hour of the day and no weather changes anything at the riddle's places. The only exception is the lightning at the monument.
 - The symbol on the hotel tower over the club is the hotel's own lettering, not a glyph.
 - The security monitor that flips between camera angles shows generic pictures, shared by shops all over Leonida.
@@ -235,7 +235,7 @@ Ideas we tested against the world. Each one failed.
 - The HOA killer and Port Gellhorn's killer share nothing in the world: none of the objects either chain sets up turns up in the other.
 - Facility 1, the Wild Hog Point dome and the bunker under South Point share no drawing and no object beyond common furniture. Nothing in the world joins the three alien places.
 - The dead birds outside the Wild Hog Point dome do not tie it to D-207's birds: the birds graffiti shows in two buildings only, D-207 and a gas station office in the Grassrivers.
-- The Frampton bunker is not one of Russo's: the recorder the game puts in his two bunkers, and in the Little Cuba flat where his chain starts, is not there. Its keypad is a common one.
+- The Frampton bunker is not one of Russo's: the recorder the game puts in his two bunkers, and in the Little Cuba flat where his chain starts, is not there. Its keypad is a common one. (The Rumba trail does end on the same island, at José's barrel table 555 m away; see Echoes.)
 - The injector pen in the party cabin is a common one, placed in more than four hundred spots. It ties the film neither to the lab at the radar base nor to SERA Serum.
 - Andrew Node is tied neither to the Hyde Island hunt nor to Mutandis: none of the more than a hundred lines that name Node mentions the hunt, natural selection or Mutandis, and none of Mutandis' 42 lines names Node.
 - The Hollow Earth camp's Andrew shares a first name with Andrew Node and nothing else: no Hollow Earth line names Node or clones.
@@ -252,10 +252,10 @@ Theories about this file: [José Bermúdez was made into Russo's killer at Big P
 - Do the wired lines (the riddle and the film, the Russo assassination, the seal, the milk, the haze in the mine) meet anywhere in the world?
 - Is the man on the table Zanda Burg's clone?
 - Is Dr. Merle replaced by a clone after his sewage plant mission? The game's text has posts that say so (CONFIRMED that the lines exist); see [The Frampton Island bunker](frampton-bunker.md).
-- Does Project Remus tie the cloning story to Frampton? A sewage company's terminal at the Gloriana Key sewage works counts replacements and lists a treatment plant called Frampton, and a whiteboard in the basement of the works carries the code players use on the Frampton bunker (LEAD: both are in the game world, no player has reported them yet); see [The Frampton Island bunker](frampton-bunker.md).
+- Does Project Remus tie the cloning story to Frampton? A sewage company's terminal at the Gloriana Key sewage works counts replacements and lists a treatment plant called Frampton, and a whiteboard in the basement of the works carries the code players use on the Frampton bunker (LEAD: both are in the game world; the Remus screen now has its first player report, Crytz in The Leonida Secrets Discord, 2026-12-04, on a laptop; the whiteboard has none yet); see [The Frampton Island bunker](frampton-bunker.md).
 - Does the gas station office in the Grassrivers, near South Point Airfield, show D-207's birds graffiti in play? Does anything switch on the candles, the skull and the flamingos there? Wanted: a screenshot of its walls.
 - Is the haze at the bottom of the missing tourists' mine the killer's ghost, and does it show only after the chain is done?
-- Is the twenty-first of November the day Russo died? The note on the spy boat and the Sharktooth photo share the date. Is 1121 on the conditioning computer the same date?
+- ~~Is the twenty-first of November the day Russo died?~~ Answered (2026-12-05): yes. *FOILED* puts his death on the morning of November 21, the Sharktooth photo reads Nov 21st 1965, and the spy-boat note sets its meeting at 11:15 a.m. on 21 November. Still open: is 1121 on the conditioning computer the same date?
 - Does Rita's warning about the pool follow the conditioning room at Big Pine?
 - Does the masked man on the Hyde Island television wear one of the circle's hare masks?
 - Has anyone seen the dairy cows in the bunker under South Point Airfield?
@@ -265,6 +265,7 @@ Theories about this file: [José Bermúdez was made into Russo's killer at Big P
 - Where is the circle on the Project Eggplant map, and is it the bunker under South Point Airfield? Wanted: a full photo of the map and the document that names Eggplant as Rumba.
 - Does the hollow-earth man in the Sapphire Hotel really say GRIA, and does the name appear anywhere else, at a sniper nest or a bunker?
 - Does Camila's episode of *Vice City True Stories* say she was in Epsilon? Wanted: the episode's name and the minute.
+- Does Leonida's night sky show the real constellations? Two players name real ones. The sky picture's layer of constellations is no map of the real bright stars, but the stars themselves are placed while the game runs, from data we cannot read, so the question is open, not rejected (moved from Tested and rejected, 2026-12-05; see [The Four Horsemen](four-horsemen.md)). Wanted: a clear screenshot of the night sky with the in-game time and place.
 
 ## World checks (Leonida Anomalies Archive)
 

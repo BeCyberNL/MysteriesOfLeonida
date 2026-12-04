@@ -1,6 +1,6 @@
 # The Skunk Ape (Mr. Mangrove)
 
-> **LA-25-A** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-02 · [Case file on the map](https://theleonidasecrets.com/#file=skunk-ape)
+> **LA-25-A** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=skunk-ape)
 
 Flyers near gun stores and the Grassrivers point to Leonida's regional cryptid—the Skunk Ape ("Mr. Mangrove")—alongside bulletin-board clues about a streamer hunting San Andreas-style myths on the peaks.
 
@@ -20,7 +20,9 @@ Flyers near gun stores and the Grassrivers point to Leonida's regional cryptid�
 
 Flyers posted near gun stores and community boards in the Grassrivers advertise a phone number and cryptid hunt, backed up by in-game smartphone articles. Following the trail past a crashed lootable plane leads to random encounters with Leonida's Bigfoot counterpart, the **Skunk Ape** (referred to by players as **Mr. Mangrove**).
 
-Separately, bulletin-board clues on `r/GTA6` mention a camper named **Stefan Haggard** livestreaming a search for San Andreas-style myths on mountain peaks—an open lead players are still checking for a follow-up encounter.
+Separately, players on `r/GTA6` quoted a bulletin-board notice about a camper named **Stefan Haggard** livestreaming a search for San Andreas' greatest mystery. The notice is a page of the conspiracy magazine *FOILED*: its bulletin board says its reporter Stefan Haggard has camped on the summit of Mount Chiliad for 2,190 hours (World checks). It is a joke about GTA V, not a camp to find in Leonida.
+
+The same magazine also runs "The Search for Sherrick", about a crypto investor who vanished. Harry Sherrick is the name Kirk lets slip for Mr. Mangrove, and the game gives Kirk a motive: a line about "the passcode to all of Harry Sherrick's accounts", and Kirk's "it's Sherrick! Shoot him, I'll cut you in!" (World checks).
 
 ### How to see it
 
@@ -29,20 +31,22 @@ Separately, bulletin-board clues on `r/GTA6` mention a camper named **Stefan Hag
 
 ### What it might mean
 
-THEORY: The Skunk Ape continues Rockstar's tradition of Bigfoot/Sasquatch cryptid hunts, while the Stefan Haggard bulletin-board lead may point to a separate peak encounter.
+THEORY: The Skunk Ape continues Rockstar's tradition of Bigfoot/Sasquatch cryptid hunts. The Stefan Haggard notice is a magazine joke about Mount Chiliad, not a separate encounter.
+
+THEORY: Kirk is after Sherrick's money, not the truth: the missing crypto investor's accounts, which would explain why he offers to cut the player in.
 
 ## Community reports
 
 | Report | Grade | From |
 |---|---|---|
 | Flyers, smartphone articles, and crashed-plane trail lead to Skunk Ape ("Mr. Mangrove") encounters in the Grassrivers. | CONFIRMED | r/GTA6 / Red Bull |
-| A bulletin-board notice says camper Stefan Haggard is on top of Mount Chiliad, livestreaming his search for San Andreas' greatest mystery: a nod to GTA V, so there may be no camp to find in Leonida. | LEAD | r/GTA6; [gta6wiki.eu](https://gta6wiki.eu/easter-eggs/) (2026-11-25, compiled) |
+| A bulletin-board notice says camper Stefan Haggard is on top of Mount Chiliad, livestreaming his search for San Andreas' greatest mystery: a nod to GTA V, so there may be no camp to find in Leonida. The notice is the bulletin-board page of the magazine *FOILED*, which names him as its reporter (World checks). | CONFIRMED (in the magazine) | r/GTA6; [gta6wiki.eu](https://gta6wiki.eu/easter-eggs/) (2026-11-25, compiled) |
 | The Skunk Ape is a hunt in several stages with a cryptid investigator called Kirk: spores and pollen that knock you out, effigies hidden in the swamp, a mutated boar, a nest and night trips, a helicopter chase with tranquilizers, and an ending where the player chooses whether to shoot the creature or the investigator. Summary published 2026-11-19; it relays a walkthrough by The Big Lead and names no places. | LEAD | Matt Konopka, [Dread Central](https://www.dreadcentral.com/news/598338/gta-vi-has-a-full-blown-bigfoot-horror-mystery-hidden-in-its-swamps/) |
 
 | The first sighting is on the road south of Hamlet, by Cottonmouth Lake: the creature is by the roadside, runs into the swamp and leads to an effigy in green mist; staying in the mist knocks the player out and he wakes nearby. Three guides agree on the place (GTA Base adds Watson Bay, Turkey Creek and the Shoeless Keys as other spots; VGC puts it on the way to a camp south of Hamlet). Open from early in Chapter 1. | CONFIRMED | [PowerPyx](https://www.powerpyx.com/gta-6-bigfoot-sasquatch-easter-egg-location/) (2026-11-18), Alessandro Dato at [GTA Base](https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape) (2026-11-20), Jordan Middler at [VGC](https://www.videogameschronicle.com/guide/gta-6-bigfoot-explained-how-to-find-bigfoot-in-gta-6/) (2026-11-19) |
 | Kirk's first hunt: read the flyer at Skeeter's bar in Hamlet (GTA Base also names one inside the Fleeca bank), call Kirk from the contacts, and go to the swamp marker at night. Follow his drone, look at a nest and claw marks, chase the creature and inspect a tree effigy; a wild boar then charges on the way back to the truck and Kirk steps in. Pays $1,000. | CONFIRMED | [PowerPyx](https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/) (2026-11-18), [GTA Base](https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape) (2026-11-20) |
 | Later stages: a text from Kirk opens a search for three tree effigies in Pelican Valley, which pays nothing; some days later a second text opens the last hunt, at night at Cottonmouth Lake, in Kirk's helicopter with a tranquilizer rifle. | CONFIRMED | [PowerPyx](https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/) (own screenshots), Haider at [GamesFuze](https://gamesfuze.com/guides/how-to-unlock-sniper-rifle-in-gta-6-sasquatch-quest/) (own play, 2026-11-19), [GTA Base](https://www.gtabase.com/gta-6/strangers/help-kirk-find-mr-mangrove); the game's text has the effigies, the darts and the shots from the air |
-| The ending is a choice, and only one answer pays: shooting Mr. Mangrove pays $10,000; shooting Kirk, or nobody, pays nothing. The tranquilizer rifle is kept either way. Knocked out by the spores, you overhear Kirk: the creature is a missing man called Harry Sherrick. The game's text has those lines. | CONFIRMED | [PowerPyx](https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/), [GamesFuze](https://gamesfuze.com/guides/how-to-unlock-sniper-rifle-in-gta-6-sasquatch-quest/), [GTA Base](https://www.gtabase.com/gta-6/strangers/help-kirk-find-mr-mangrove) |
+| The ending is a choice, and only one answer pays: shooting Mr. Mangrove pays $10,000; shooting Kirk, or nobody, pays nothing. The tranquilizer rifle is kept either way. Knocked out by the spores, you overhear Kirk: the creature is a missing man called Harry Sherrick. The game's text has those lines. The magazine *FOILED* has a feature on the search for Sherrick, a vanished crypto investor (World checks). | CONFIRMED | [PowerPyx](https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/), [GamesFuze](https://gamesfuze.com/guides/how-to-unlock-sniper-rifle-in-gta-6-sasquatch-quest/), [GTA Base](https://www.gtabase.com/gta-6/strangers/help-kirk-find-mr-mangrove) |
 | Inside the last hunt, knocked out by the spores, the player sees through the swamp's animals while Mr. Mangrove talks: first as a frog that hops out of the shack and eats flies at three spots, then as a fly that lands at Kirk's helicopter. | CONFIRMED | [PowerPyx](https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/) (its own walkthrough); the game's text has the objective to eat a fly, the prompt to charge a hop and a voice that keeps saying to eat the flies |
 | What happens to Kirk. PowerPyx and GTA Base: nobody walks away from the helicopter. VGC: Kirk survives, and the $10,000 comes if you negotiate. A comment under GTA Base's page reports $5,000 after a different answer. Two more guides name the helicopter pilot, Noah: shoot Mr. Mangrove and he wakes in flight, the helicopter crashes and Kirk and Noah die ($10,000); shoot Kirk and Mr. Mangrove carries him into the swamp while Noah flies off; shoot neither and Kirk is taken ([TechWiser](https://techwiser.com/should-you-shoot-mr-mangrove-kirk-gta-6/), 2026-11-27); in [NoobFeed](https://www.noobfeed.com/articles/gta-6-kill-mr-mangrove-or-kirk)'s version (2026-11-23) he is killed outright and the promised payment never comes. | CONFLICTING | [PowerPyx](https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/), [GTA Base](https://www.gtabase.com/gta-6/strangers/help-kirk-find-mr-mangrove), [VGC](https://www.videogameschronicle.com/guide/shoot-kirk-or-mr-mangrove-gta-6/) |
 | Who can play the hunt. PowerPyx: Jason or Lucia, at night. VGC: Jason only. GTA Base: the last stage is Lucia only. | CONFLICTING | PowerPyx, VGC, GTA Base (links above) |
@@ -56,7 +60,8 @@ THEORY: The Skunk Ape continues Rockstar's tradition of Bigfoot/Sasquatch crypti
 
 ## Open questions
 
-- Can Stefan Haggard or his campsite be found anywhere? His notice puts him on Mount Chiliad, in San Andreas (LEAD), so perhaps not in Leonida at all.
+- ~~Can Stefan Haggard or his campsite be found anywhere?~~ Answered (2026-12-05): he is the reporter on the bulletin-board page of the magazine *FOILED*, camped on Mount Chiliad in San Andreas. There is no camp in Leonida to find.
+- Does Kirk want Sherrick's money? The game has a line about the passcode to all of Harry Sherrick's accounts, and Kirk offers to cut the player in. Wanted: a clip of the ending with each answer, and of who says the passcode line.
 - Is there a second trigger after the initial Mr. Mangrove encounter? Answered (CONFIRMED, PowerPyx and GTA Base, 2026-11-29): the first sighting south of Hamlet and a flyer at Skeeter's bar open a hunt in stages with an investigator called Kirk. The later stages and what the ending pays are now CONFIRMED too (PowerPyx, GamesFuze, GTA Base, 2026-11-29). Still open: what happens to Kirk (CONFLICTING), and which character can play each stage (the guides disagree).
 
 ## World checks (Leonida Anomalies Archive)
@@ -73,6 +78,8 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The frog section | The game's text has an objective to eat a fly, a prompt to hold and release a button for a hop, a one-word fail message for a dead frog, and a voice that says to look for the bodies, eat the flies, and that "we are the swamp" | CONFIRMED |
 | After the first sighting | The game's text has Jason and Lucia talking it over: arms, legs and a lot of hair, a question about what they are breathing, and neither knowing how they got back to the car. It matches the mist and the blackout the guides describe | CONFIRMED (the lines) |
 | The two cabins | An abandoned cabin in Pelican Valley has a dead hunter's camp set beside it. About 320 m to the south-south-east, by a wall, lie paint tins, spray cans and a brush. The words on the wall would be a picture, which our checks cannot read, and the phone's video is not in the readable text | CONFIRMED (the camp; the paint) / NOT CONFIRMED (the words; the video) |
+| FOILED's bulletin board | The magazine's bulletin-board page says its reporter Stefan Haggard has camped on the summit of Mount Chiliad for 2,190 hours, livestreaming "San Andreas's greatest unsolved mystery". The name Haggard is not in the game's readable text; it is on the page, a picture | CONFIRMED (the page) |
+| The Search for Sherrick | *FOILED* runs a feature, "The Search for Sherrick", about a crypto investor who vanished. The game's text has "With the passcode to all of Harry Sherrick's accounts" and Kirk's "Okay, goddammit, it's him! It's Sherrick! Shoot him, I'll cut you in!" | CONFIRMED (the page and the lines) / THEORY (that Kirk is after the money) |
 | FOILED's Skunk Ape | The conspiracy magazine *FOILED* has the Skunk Ape on its cover, on a pyramid under UFOs, and a card that gives it 7 feet or more, the Grassrivers, "glowing eyes + stench" and a realness of 10. Its letters page has a man who says the Skunk Ape got his wife pregnant | CONFIRMED |
 
 ## Confirmations
