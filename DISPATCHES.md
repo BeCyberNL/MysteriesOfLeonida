@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-04: The Citizens' stone, confirmed ([file](mysteries/four-horsemen.md))
+
+The airport capstone moves from LEAD to CONFIRMED. A clear frame of Robbin Rams' clip and spacerock89's own screenshots in our Discord show the words: a time capsule for those still here in 2143, laid by the Citizens on March 21, 1963, under the Olympus Mons Airport Authority. It hangs between two lifts in the terminal under the rooftop helipads, and it is now on the map. The game names the group that the banner's four glyphs are read as.
+
 ## 2026-12-04: The farm door below the monument has its own code ([file](mysteries/four-horsemen.md))
 
 A visitor reports that the lone keypad on the farm below the war monument opens with 360782, the code a guide gives for the Red Apple Orchard, and that a car waits inside, a Pegassi Tempesta. The code is written in a magazine on the barn's upper floor. The world fits: a parking spot for one special car stands behind the door, and a car magazine lies upstairs in the next building. So the keypad is not where the pedestal numbers go. The code stays a LEAD until someone shows it.

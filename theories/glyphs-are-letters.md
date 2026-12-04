@@ -18,7 +18,7 @@ The glyphs stand for letters as well as digits, and stacked glyphs spell words.
 | With the community's key the four glyphs read C T Z N; the Z is a guess | LEAD | [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) on r/GTAVIMystery |
 | Woodland Whisper carries W and W | CONFLICTING | A players' screenshot shows two glyphs alike; in the world we read two different ones |
 | The carvings are the cabins' initials as a rule (Creaking Pine's P not found; no carving at Angler's Retreat or Evergreen) | THEORY | Corrected 2026-11-29: first graded CONFIRMED before every carving was read |
-| A capstone at the airport is laid by the Citizens, under an Olympus Mons Airport Authority: the group's name written out in the world, and the same Olympus Mons the Dalton glyphs are read to spell | LEAD | Robbin Rams ([clip](https://www.youtube.com/watch?v=T_9VD8bRhyw), 2026-12-04; a summary read, video not viewed); the words are not in the game's readable text |
+| A capstone at the airport is laid by the Citizens, under an Olympus Mons Airport Authority: the group's name written out in the world, and the same Olympus Mons the Dalton glyphs are read to spell | CONFIRMED (the words) | Robbin Rams ([clip](https://www.youtube.com/watch?v=T_9VD8bRhyw&t=45), 2026-12-04; the stone read in the frame at 0:45); spacerock89 in The Leonida Secrets Discord (2026-12-04, own screenshots of the stone and of the map) |
 | CTZN stands for citizens | THEORY | u/TheDodoXIII, in the comments of [The glyph key](https://www.reddit.com/r/GTAVIMystery/comments/1y6ygxt/) |
 | A conspiracy board's curse on the cistern belongs with the CTZN banner | THEORY | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); the game uses the cistern only as a NoFlushers slogan, for Dr. Merle |
 
@@ -33,7 +33,7 @@ The cabins show the alphabet at work, in part: three of them carry glyphs that a
 - A glyph row that reads as a clear word and leads somewhere
 - A carved Z somewhere its letter is certain, or the carvings at Angler's Retreat (A and R) and Evergreen (E)
 - The game using CTZN or citizens at the ritual room itself
-- A screenshot of the airport capstone that shows "laid by the Citizens" plainly
+- ~~A screenshot of the airport capstone that shows "laid by the Citizens" plainly~~ Shown (2026-12-04): the Citizens are named on the stone. What is left is the Z: a carved Z where its letter is certain
 
 ## What would break it
 
