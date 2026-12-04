@@ -1,6 +1,6 @@
 # Meteorite chunks
 
-> Status: **Open** · Opened 2026-11-30 · Updated 2026-12-01 · Mysteries: [The ley lines](../../mysteries/ley-lines.md), [The seal](../../mysteries/the-seal.md) · Theory: [The circle stays young on meteorite](../../theories/meteorite-longevity.md)
+> Status: **Open** · Opened 2026-11-30 · Updated 2026-12-04 · Mysteries: [The ley lines](../../mysteries/ley-lines.md), [The seal](../../mysteries/the-seal.md) · Theory: [The circle stays young on meteorite](../../theories/meteorite-longevity.md)
 
 Glowing pieces of meteorite lie all over Leonida: on beaches and islands, in caves, in safes and inside wrecks on the seabed. Pick them up with the prompt "Take Meteorite" and sell them at a pawn shop (Collectible Items) or to Kenton Rees, the treasure hunter in Key Lento. They glow, so they are easiest to see at night. This page tracks every spot players have reported, so the whole map can be covered.
 
@@ -64,7 +64,7 @@ Money and nothing else, as far as anyone has found: the 100 % checklist has no l
 ## Open questions
 
 - Spot 1, the woman at the Sands of Time, is also one of the game's hidden secrets: the one it calls the beach lady ([Six hidden secrets](../../mysteries/unfound-secrets.md)). Is the rock she gives you an ordinary chunk you can sell? And does a second rock ever lie in the pond by the home?
-- How many chunks are there, and do they really come back the next in-game day?
+- How many chunks are there, and do they really come back the next in-game day? WhizL counts 268 meteorite spots found across the map so far (LEAD, WhizL ([video](https://www.youtube.com/watch?v=WQ5VxXzqoJw), 2026-12-04; a summary read, video not viewed)).
 - Which wrecks are the guides' crashed plane and crashed yacht?
 - Where exactly is each island spot? A clip or a screenshot with the map open settles one.
 - Are the game's nine named meteorites special pieces, separate from the chunks?

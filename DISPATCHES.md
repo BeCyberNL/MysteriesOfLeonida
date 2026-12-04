@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-04: The woman who ages ([file](mysteries/ley-lines.md))
+
+WhizL's video on immortality adds a twist to the meteorite woman at the Sands of Time: give her rock away and, in a white flash, she is decades older, like the film *Cocoon*. The game's text has her lines only from before the handover, so it stays a LEAD until a clip shows it. The same video adds that Burg calls the staff the company's lysosomes and has all five stations hunting one object from billions of light-years away, that *Endowed* also talks of the singularity and rising seas, and that 268 meteorite spots are known ([The Four Horsemen](mysteries/four-horsemen.md)).
+
 ## 2026-12-04: Where Leonida's stars come from ([file](mysteries/four-horsemen.md))
 
 We dug into the night sky. The game places its stars while it runs, from a list it keeps in memory, and no file holds that list. The sky picture has a layer the game calls its constellations, about 110 bright points, but they are no map of the real bright stars, whichever way they are laid over the sky. So players who see the Big Dipper or Orion may be right, but only a screenshot can show it. Send us a clear one of the night sky, with the in-game time and place.
