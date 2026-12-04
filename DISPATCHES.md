@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-04: The poster's grid and the pedestal numbers ([file](mysteries/four-horsemen.md))
+
+The state map poster in the Rockstar Store carries a grid of letters and numbers, and Fielding's chart pairs every glyph with a letter and a digit. Read as two grid cells, the war monument's 6834 gives G8 and D4, the cells of the two horse monuments. The other numbers lead nowhere: 7548 and 7304 point at cells with nothing from the case. A THEORY for now, and possibly chance.
+
 ## 2026-12-03: A crashed ATV on Belpoint ([file](mysteries/drug-island.md))
 
 A visitor reported a second wreck on the drug island: an ATV crashed into a tree about 195 m west of the stage, with a burned body beside it and three fires that never go out, seen at 2 am. The fires are part of the map itself (CONFIRMED); the ATV and the body are not in the map files, so the game brings them in while it runs (LEAD). It is not the burnt-out buggy north of the stage.
