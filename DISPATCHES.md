@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-04: The farm door below the monument has its own code ([file](mysteries/four-horsemen.md))
+
+A visitor reports that the lone keypad on the farm below the war monument opens with 360782, the code a guide gives for the Red Apple Orchard, and that a car waits inside, a Pegassi Tempesta. The code is written in a magazine on the barn's upper floor. The world fits: a parking spot for one special car stands behind the door, and a car magazine lies upstairs in the next building. So the keypad is not where the pedestal numbers go. The code stays a LEAD until someone shows it.
+
 ## 2026-12-04: A stone laid by the Citizens ([file](mysteries/four-horsemen.md))
 
 Robbin Rams read the time capsule stone at Vice City's airport: laid by the Citizens in 1963, to be opened in 2143, under the Olympus Mons Airport Authority. If the wording holds, the game itself names the group that the banner's four glyphs are read as, and the Olympus Mons that the Dalton glyphs are read to spell. A LEAD for now: the words are not in the game's readable text, and a clear screenshot would settle them. The same video says the flame on the war monument stays out once the bodies are taken away.
