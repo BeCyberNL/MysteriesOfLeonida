@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-04: A stone laid by the Citizens ([file](mysteries/four-horsemen.md))
+
+Robbin Rams read the time capsule stone at Vice City's airport: laid by the Citizens in 1963, to be opened in 2143, under the Olympus Mons Airport Authority. If the wording holds, the game itself names the group that the banner's four glyphs are read as, and the Olympus Mons that the Dalton glyphs are read to spell. A LEAD for now: the words are not in the game's readable text, and a clear screenshot would settle them. The same video says the flame on the war monument stays out once the bodies are taken away.
+
 ## 2026-12-04: Three telephones in the woods, and the pentagram on the map ([file](mysteries/ley-lines.md))
 
 Two visitors' reports through the site. JackAnnon found a phone booth alone in the woods on Mount Kalaga; the game files it with its hidden content, and it is one of three on the mountain's slopes, now on the map. What they do is not known yet. The other report pinned the Capri pentagram warehouse, which now has its own place on the map ([claims](claims/other.md), row 16).
