@@ -1,6 +1,6 @@
 # The Frampton Island Bunker & Buried Bunkers
 
-> **LA-27-B** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-02 · [Case file on the map](https://theleonidasecrets.com/#file=frampton-bunker)
+> **LA-27-B** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-04 · [Case file on the map](https://theleonidasecrets.com/#file=frampton-bunker)
 
 A bunker on Frampton Island north-east of Lummox County opens with keypad code `3612`, while community mappers continue searching northern Lummox County for rumoured buried facilities with no active keypads yet.
 
@@ -40,6 +40,8 @@ THEORY: The Frampton Island bunker may be another Cold War installation alongsid
 
 | Report | Grade | From |
 |---|---|---|
+| The plant screen reads Frampton WAAT online, Bialke WAAT online and Zephyr WAAT offline, on a laptop in what the player calls the clone factory. Bialke is said to be an army contractor, but no facility, sign or container of Bialke has turned up. | LEAD | Crytz in The Leonida Secrets Discord (2026-12-04); where the army contractor line is written is not said, and Bialke is in none of the game's readable text |
+| At Zephyr Island three pipes let out water. They seem to point toward Draper Island, but they run into the ground under water, so where they go cannot be followed by diving. | LEAD | Crytz in The Leonida Secrets Discord (2026-12-04) |
 | Frampton Island bunker keypad takes `3612`: a green steel door in the hillside with a keypad beside it, a hallway to a wall marked for water analysis and testing, a body under a pipe, and a lit campfire behind the bunker. Nothing reacts. Three players have their own clips of the bunker; two of them name the code. | CONFIRMED | Dynasty ([clip](https://www.youtube.com/watch?v=SF1ABspXgjE), 2026-11-23; description read, not the video), Vice City Buckz ([clip](https://www.youtube.com/watch?v=hrweAAoNdSM), 2026-11-24; the title names the bunker and the code) and Robbin Rams ([clip](https://www.youtube.com/watch?v=0yV2R4TJtJA), 2026-11-23; the title names the bunker on Frampton Island). The dates of the last two are as [GTA Culture](https://gtaculture.com/guides/gta-6-easter-eggs) gives them. Was a LEAD on Dynasty alone until 2026-11-30 |
 | How many bodies, before and after: before Dr. Merle's mission the bunker holds a single body; after *The Final Flush* there are three, one like your own character, one like Dr. Merle and an unknown bald man. This settles the three ways the pile was told: the early clips came before the mission. | CONFIRMED (after) / LEAD (before: one guide) | [GamesHorizon](https://gameshorizon.com/guides/how-to-find-the-frampton-island-bunker-code-in-gta-6/) (Kirthana K, 2026-11-26); [Hold To Reset](https://holdtoreset.com/gta-6-the-final-flush-guide/) (enricofairme, updated 2026-11-28); clips titled for it by Lootward ([clip](https://www.youtube.com/watch?v=fdEtiGah7pE)), Critical Geek ([clip](https://www.youtube.com/shorts/PUX5eDfMV3Y)) and Loredonia ([clip](https://www.youtube.com/watch?v=qwWGH4_PMnU)) (titles checked, not viewed) |
 | At the chamber you can leave Dr. Merle to drown or flush him. Then you either stay and fight off the guards and the police, or step into the vat yourself and are flushed too: you wake at home, it does not count as a death, and that choice gives the stamina reward. | CONFIRMED (stepping in) / LEAD (Merle can drown) | [Hold To Reset](https://holdtoreset.com/gta-6-the-final-flush-guide/) (enricofairme, updated 2026-11-28); GTA Base and GameSpot's stat-boost guide (2026-11-28) |
@@ -93,6 +95,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The body places | The scene on the bunker's pile has optional places for Dr. Merle, Jason, Lucia and one more corpse. The world does not show which are used in a given game | CONFIRMED (the places exist) |
 | The code 3612 | Not in the game's readable text. It is drawn, circled in red, on the whiteboard in the basement of the Gloriana Key sewage works, so where the code comes from is settled. That it opens this keypad is now shown by three players' clips (see Community reports). Dynasty's clip describes one body where we count several below the door | CONFIRMED (the source) |
 | The three plants | Zephyr Island, in Lummox County, has a raw sewage dump and no plant building. Frampton Island has no sewage plant at all, only this bunker, whose entrance carries the state seal and the Vice-Dale County mark. Bialke is no place, name or line anywhere else in the game | UNKNOWN (Bialke) |
+| The pipes at Zephyr | The raw sewage dump at Zephyr Island has three pipes, part of the game's hidden content, laid in a line from about (-6845, 5726) to (-6955, 5500), the southern ones under water. Carried on, that line runs south-south-west and passes Draper Island's east shore | CONFIRMED (the pipes and their line) / LEAD (where they lead) |
 
 ## Confirmations
 

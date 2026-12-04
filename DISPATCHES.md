@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-04: From our Discord's general chat ([file](mysteries/four-horsemen.md))
+
+We read the general chat of our own Discord. The farm door below the war monument is settled: Jack Annon's screenshot shows 360782 on its keypad, and behind it stands a red and white classic pickup, not the sports car a visitor named. In [The Frampton Island bunker](mysteries/frampton-bunker.md), Crytz reads the plant screen as Frampton and Bialke WAAT online, Zephyr WAAT offline, and the three pipes at Zephyr Island lie in a line that runs past Draper Island. New readings: lines along the way the horses face, a sky chart for the Dalton artworks, and Tenebrae Lux as part of the Gliding Man story.
+
 ## 2026-12-04: The Citizens' stone, confirmed ([file](mysteries/four-horsemen.md))
 
 The airport capstone moves from LEAD to CONFIRMED. A clear frame of Robbin Rams' clip and spacerock89's own screenshots in our Discord show the words: a time capsule for those still here in 2143, laid by the Citizens on March 21, 1963, under the Olympus Mons Airport Authority. It hangs between two lifts in the terminal under the rooftop helipads, and it is now on the map. The game names the group that the banner's four glyphs are read as.

@@ -9,7 +9,7 @@ The pedestal numbers are codes for a keypad still to be found, not decoys.
 | Piece | Grade | Where |
 |---|---|---|
 | One glyph stands beside each horse; in verse order they read six, eight, three or two, four | CONFIRMED | The world |
-| A lone keypad stands on a farm building 305 m due south of the monument, Manifest Canyon, Kelly County, at (-5872, 5237) ([map](https://theleonidasecrets.com/#r=place%3Ahm-keypad)). Its own code is 360782, from a guide and from a player, and a car stands behind it: no place for the pedestal numbers after all | CONFIRMED (the keypad) / LEAD (its code) | The world; [GTA Boom](https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af); a visitor's report through the [site](https://theleonidasecrets.com/)'s form (2026-12-04, no name given) |
+| A lone keypad stands on a farm building 305 m due south of the monument, Manifest Canyon, Kelly County, at (-5872, 5237) ([map](https://theleonidasecrets.com/#r=place%3Ahm-keypad)). Its own code is 360782, from a guide and from a player, and a car stands behind it: no place for the pedestal numbers after all | CONFIRMED | The world; Jack Annon's screenshot of the keypad showing the code (The Leonida Secrets Discord, 2026-12-03); [GTA Boom](https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af); a visitor's report through the [site](https://theleonidasecrets.com/)'s form (2026-12-04, no name given) |
 | Guides call both numbers decoys | CONFLICTING | Guides |
 
 ## The reasoning
