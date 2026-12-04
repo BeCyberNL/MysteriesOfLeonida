@@ -1,6 +1,6 @@
 # The ley lines
 
-> **LA-07-L** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-01 · [Case file on the map](https://theleonidasecrets.com/#file=ley-lines)
+> **LA-07-L** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-04 · [Case file on the map](https://theleonidasecrets.com/#file=ley-lines)
 
 An account that posts as #RealLeonida shares a hand-drawn map: ley lines under Mount Kalaga and Lake Tallaloko, where visitors from space are said to charge their ships. We laid the map over Leonida. Its lines meet at the lake beside Evergreen, one crossing sits on the bell of dread, and the riddle itself is posted in the comments.
 
@@ -15,6 +15,7 @@ An account that posts as #RealLeonida shares a hand-drawn map: ley lines under M
 | The old gold mine | Moreau, Lummox County | CONFIRMED | Mine carts, ropes and tarps in an old working (probably the MacAlister mine), two hundred and fifty metres from the burnt tower. In one corner, a pile of bones. | [map](https://theleonidasecrets.com/#r=place%3Agold-mine) |
 | The ghost crossing | Mount Kalaga Park, Lummox County | LEAD | The line west from the lake crosses the red line that runs north to south. Close by, a ghostly haze gathers and pushes visitors away. | [map](https://theleonidasecrets.com/#r=place%3Aley-ghost) |
 | The summit crossing | Summit of Mount Kalaga, Lummox County | LEAD | Two lines cross at the top of the mountain, beside a meditation spot four hundred metres up. A flag stands a little to the north. A meteor shower, telephones in the woods and the remains of a parachutist lie on the slopes around. | [map](https://theleonidasecrets.com/#r=place%3Aley-summit) |
+| The telephones in the woods | Mount Kalaga Park, Lummox County | CONFIRMED (the booths) / LEAD (what they do) | Three phone booths stand alone among the trees on the mountain's slopes, between 240 and 300 metres up, about 300 to 400 metres from the summit crossing. The game files them with its hidden content. By one of them: a bench, a sign forbidding anyone to relieve themselves, a toilet roll and what was left anyway. | [1](https://theleonidasecrets.com/#r=place%3Aley-phone-1), [2](https://theleonidasecrets.com/#r=place%3Aley-phone-2), [3](https://theleonidasecrets.com/#r=place%3Aley-phone-3) |
 | The second knot | Mount Kalaga Park, Lummox County | LEAD | Four lines meet on a cliff above the highway. A billboard nearby holds someone's things on its platform, a hundred and forty metres up. | [map](https://theleonidasecrets.com/#r=place%3Aley-southwest) |
 | Past the edge of the map | Moreau riverside, Lummox County | THEORY | Two of the free lines meet here, just beyond the top of the drawing. A cottage nearby has a garage door that the story opens and shuts. Placed roughly: the point lies off the map, so it may be a hundred metres out. | [map](https://theleonidasecrets.com/#r=place%3Aley-north) |
 
@@ -113,6 +114,7 @@ Places: The burnt tower ([map](https://theleonidasecrets.com/#r=place%3Aburnt-to
 | The burnt tower's night static plays between 21:00 and 03:00, and if Jason is there with Lucia he asks "Did you see that?" | LEAD | WhizL ([video](https://www.youtube.com/watch?v=y9t4rArsNUQ), a summary read, 2026-12-02); other accounts give 22:00 |
 | On a structure at the old mine workings near the burnt tower, a second radio gives the same static, beside a yellow case holding a Flasher Flare Gun with three flares. All four towers can be seen from there, and the three flares may be meant for the three standing towers (THEORY). The game's text has the Flasher Flare Gun, and a radio structure stands about 285 m east of the burnt tower | LEAD | WhizL ([video](https://www.youtube.com/watch?v=y9t4rArsNUQ), a summary read, 2026-12-02); the item and the structure checked in the game files |
 | A locked storage room near Kalaga Reservoir, which has to be broken into, holds a framed picture of a fire lookout tower with a UFO beside it | LEAD | WhizL ([video](https://www.youtube.com/watch?v=y9t4rArsNUQ), a summary read, 2026-12-02) |
+| A phone booth stands in the woods on Mount Kalaga. | CONFIRMED | JackAnnon, through the [site](https://theleonidasecrets.com/)'s form (2026-12-03) |
 | The symbols on the stones are letters written on top of each other, and together they spell a word. | THEORY | Community |
 
 ## Tested and rejected
@@ -123,6 +125,7 @@ Places: The burnt tower ([map](https://theleonidasecrets.com/#r=place%3Aburnt-to
 
 Theories about this file: [The glyphs are letters as much as digits](../theories/glyphs-are-letters.md), [The fire-tower logbooks tell the UFO story](../theories/the-gliding-man.md), [The three red lights are the Featherstone beacons](../theories/the-three-red-lights.md).
 
+- Do the three telephones in the woods ring, and does anyone answer? A clip from any of them would settle it.
 - What does the voice on the Moreau radio say?
 - What switches the UFO seeker's spot near the burnt tower from plain ground to the crater and the wrecked camp?
 - Do the three flares from the mine, fired at the standing towers, do anything?
@@ -146,6 +149,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The woman with the meteorite | A woman stands under the Sands of Time parasols at Vinewood Beach with a meteorite, the one meteorite the game places where we can read it. The game has her lines about the rock from the roof, feeling young again and her lucky charm | CONFIRMED |
 | The three red lights | Navigation beacons stand on the Featherstone sandbars about 2 km west-north-west of the tower, next to the freighter wreck | LEAD |
 | A shed with a code | A lone keypad on a house by a dock in western Moreau, about 800 m south-west of the burnt tower | LEAD |
+| The telephones in the woods | Three phone booths on the slopes: (-3706, 6426) at 301 m, (-3242, 6651) at 240 m and (-3112, 6101) at 277 m. The game files them with its hidden content, numbered one to three. Nothing the game switches stands within 150 m of any of them, and no line of the game's text belongs to them | CONFIRMED (the booths) / NOT FOUND (what they do) |
 | The smoke bearings as a map | From the three standing towers, the logged bearings never cross at one place, whichever tower is which | DEBUNKED (as a triangulation) |
 
 ## Confirmations

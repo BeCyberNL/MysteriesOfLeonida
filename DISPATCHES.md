@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-04: Three telephones in the woods, and the pentagram on the map ([file](mysteries/ley-lines.md))
+
+Two visitors' reports through the site. JackAnnon found a phone booth alone in the woods on Mount Kalaga; the game files it with its hidden content, and it is one of three on the mountain's slopes, now on the map. What they do is not known yet. The other report pinned the Capri pentagram warehouse, which now has its own place on the map ([claims](claims/other.md), row 16).
+
 ## 2026-12-04: The poster's grid and the pedestal numbers ([file](mysteries/four-horsemen.md))
 
 The state map poster in the Rockstar Store carries a grid of letters and numbers, and Fielding's chart pairs every glyph with a letter and a digit. Read as two grid cells, the war monument's 6834 gives G8 and D4, the cells of the two horse monuments. The other numbers lead nowhere: 7548 and 7304 point at cells with nothing from the case. A THEORY for now, and possibly chance.
