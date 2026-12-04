@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-04: Shoal is Virgo, not Pegasus ([file](mysteries/four-horsemen.md))
+
+rinobambino caught our mistake: the star slab on Dalton Island, titled Shoal, is Virgo. We fitted its 16 stars onto the real sky, and 15 of them land on Virgo's 15 stars, where random star fields reach at most 8 and Pegasus no better than chance. Corrected everywhere. rinobambino also reads the title: with Virgo opposite the Sun, the Sun stands in Pisces, the fish, a shoal (THEORY).
+
 ## 2026-12-04: From our Discord's general chat ([file](mysteries/four-horsemen.md))
 
 We read the general chat of our own Discord. The farm door below the war monument is settled: Jack Annon's screenshot shows 360782 on its keypad, and behind it stands a red and white classic pickup, not the sports car a visitor named. In [The Frampton Island bunker](mysteries/frampton-bunker.md), Crytz reads the plant screen as Frampton and Bialke WAAT online, Zephyr WAAT offline, and the three pipes at Zephyr Island lie in a line that runs past Draper Island. New readings: lines along the way the horses face, a sky chart for the Dalton artworks, and Tenebrae Lux as part of the Gliding Man story.
