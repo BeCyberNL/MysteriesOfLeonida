@@ -293,7 +293,7 @@ The chessboard. An idea put to us on 2026-12-02: split the three numbers into a 
 
 The sky. Leonida's night sky has a Milky Way and two fields of stars, but they are not a map of the real sky. The stars are thinnest exactly where the Milky Way runs, which real stars never are. As far as we can read, there is no Pegasus up there to line up with. (We looked for Pegasus then; the slab has since proved to be Virgo, see World checks.)
 
-Two players now say otherwise: they pick out real constellations by name (Community reports, CONFLICTING). The game draws its stars one by one rather than from a painted picture, and the list of those stars is not readable to us, so this check may have looked at the wrong layer. Treat the sky as open, not rejected.
+Two players now say otherwise: they pick out real constellations by name (Community reports, CONFLICTING). A deeper look (4 December) found where the stars come from. The game places each star while it runs, from a list it keeps in memory; no file holds that list. The sky picture does have a layer the game calls its constellations, about 110 bright points, but it is no map of the real bright stars, whichever way it is laid over the sky (World checks). So if the real constellations are up there, they come from that unreadable list. Treat the sky as open, not rejected.
 
 If any of these hides a trigger, it is in the parts of the game that stay sealed.
 
@@ -314,7 +314,7 @@ Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../
 - When does the monument beep, and what is the pattern? A clip with the sound, the time and the weather would settle it. A likely answer (LEAD, 2026-11-29): it is the scanning app's cue for a sculpture nearby, not a message. The test: does the monument still beep after you have scanned it?
 - Which glyphs are carved at Angler's Retreat and at Evergreen? We find none in the part of the world we can read; the initials theory predicts A and R, and E. A screenshot of either would settle it.
 - Woodland Whisper: are its two carvings alike (W and W), as a players' screenshot shows, or different, as we read them? And is there a P at Creaking Pine? A screenshot of each wall is wanted.
-- Does Leonida's night sky match the real one? Two players name real constellations; our check disagreed. Wanted: a player's comparison with a star chart, with the in-game clock time and the place. If it matches, do the star and planet clues here (Shoal, the planet plaque) point at something up there?
+- Does Leonida's night sky match the real one? Two players name real constellations; the sky picture holds none, and the stars the game places while it runs cannot be read. Wanted: a clear screenshot of the night sky, with the in-game clock time and the place; we can match it against the real bright stars. If it matches, do the star and planet clues here (Shoal, the planet plaque) point at something up there?
 - Is there a horse at the airport? Answered in part: screenshots show horses in at least four murals inside the terminal (CONFIRMED); no statue has been found.
 - What is on the Rabbit Hole computer, and where does it stand?
 - What do K, Q and X look like? The community's key has not found them.
@@ -405,7 +405,9 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | Doors named for the metals | No door model and no line of text is named for bronze, gold, black or green, so a Bronze door, or Gold, Black and Green ones, is not in what we can read | NOT CONFIRMED |
 | A horse at the airport | No horse statue is found at the airport in what we can read | UNKNOWN |
 | The tarot card | Which way up the Queen of Pentacles lies could not be settled | UNKNOWN |
-| The stars | The game draws its stars one by one over the sky, not from a painted picture. No list of them is readable, so we can neither confirm nor reject a match with the real sky | UNKNOWN |
+| The stars | The game draws its stars one by one over the sky, not from a painted picture. The program that places them takes no star list from any file: it reads them from data the game fills while it runs. No file or name in the game holds a star catalogue | UNKNOWN (the star list) |
+| The sky picture's layers | The sky picture has four layers, matching the four the weather settings name: the Milky Way as a whole-sky picture (it wraps the full 360 degrees, the galaxy's centre a little above the middle), two photographed star fields that repeat across the sky, and a layer the game calls its constellations, about 110 bright points with their own size and brightness. The sky dome lays the picture out as a view from below, the zenith in the middle and the horizon on the rim | CONFIRMED |
+| The constellations layer against the real sky | The 30 brightest real stars were laid over those 110 points in every way the data suggests, each with every turn, mirror and shift: like the Milky Way picture (6 of 30 land on a point, random skies 6.3), in ordinary sky coordinates (4, random 4.2) and as the sky over Leonida at any hour on the dome (5, random 6.1). The Big Dipper, Orion, Cassiopeia, the Southern Cross and Scorpius were searched for in every layer without assuming any layout, and turn up no more often than in random dots (research/sky_star_map.py, sky_star_map2.py, sky_star_dome.py, sky_asterisms.py) | NOT FOUND (no real stars in the picture) |
 | The pedestals by compass | Read round each monument by the way the horses face, not in verse order: the horse monument in Manifest Canyon gives 4368 clockwise from north and 4863 the other way, the Rialto obelisk 8547 and 8745. Codes sit in the scripts, so these can only be tried in the game, at the Lake View safe or the farm keypad | UNKNOWN (to be tried) |
 
 ## Confirmations

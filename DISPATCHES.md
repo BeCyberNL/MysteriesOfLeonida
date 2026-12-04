@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-04: Where Leonida's stars come from ([file](mysteries/four-horsemen.md))
+
+We dug into the night sky. The game places its stars while it runs, from a list it keeps in memory, and no file holds that list. The sky picture has a layer the game calls its constellations, about 110 bright points, but they are no map of the real bright stars, whichever way they are laid over the sky. So players who see the Big Dipper or Orion may be right, but only a screenshot can show it. Send us a clear one of the night sky, with the in-game time and place.
+
 ## 2026-12-04: Shoal is Virgo, not Pegasus ([file](mysteries/four-horsemen.md))
 
 rinobambino caught our mistake: the star slab on Dalton Island, titled Shoal, is Virgo. We fitted its 16 stars onto the real sky, and 15 of them land on Virgo's 15 stars, where random star fields reach at most 8 and Pegasus no better than chance. Corrected everywhere. rinobambino also reads the title: with Virgo opposite the Sun, the Sun stands in Pisces, the fish, a shoal (THEORY).
