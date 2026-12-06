@@ -1,6 +1,6 @@
 # The ley lines
 
-> **LA-07-L** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=ley-lines)
+> **LA-07-L** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-06 · [Case file on the map](https://theleonidasecrets.com/#file=ley-lines)
 
 An account that posts as #RealLeonida shares a hand-drawn map: ley lines under Mount Kalaga and Lake Tallaloko, where visitors from space are said to charge their ships. We laid the map over Leonida. Its lines meet at the lake beside Evergreen, one crossing sits on the bell of dread, and the riddle itself is posted in the comments.
 
@@ -89,6 +89,7 @@ Places: The burnt tower ([map](https://theleonidasecrets.com/#r=place%3Aburnt-to
 
 | Report | Grade | From |
 |---|---|---|
+| The lines are a guide to finds: running along them turns up collectibles, Easter eggs and places of interest, and we are meant to extend the map ourselves. Raven has marked what stands at the crossings (big stones, places of interest, nothing). Our caution: half of all spots on the map lie within 90 m of some line, so finds near a line prove little; a crossing-by-crossing count against random spots would test it. | THEORY | Raven and Beter Barker in The Leonida Secrets Discord (2026-12-05) |
 | The lines lead to the cabin, and two lines cross at the black bell. | CONFIRMED | Community |
 | A woman on the beach by the Sands of Time holds a meteorite to her chest. She found the rock on the roof, has felt like a new woman since, calls it her lucky charm, and says the retirement village gave her a new lease on life. She stands under the home's parasols. | CONFIRMED | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); the game has her lines (checked by the Leonida Anomalies Archive) |
 | The woman with the meteorite is one of the game's hidden secrets, the one it calls "beach lady" ([Six hidden secrets](unfound-secrets.md)). The secret's scene has her offer you the rock from a lounger under a parasol, and has a part where she falls asleep. The game can also show one section of the home's roof broken and covered in rubble, and a rock about a metre across in a pond 75 m away. | CONFIRMED (that she is the secret) / LEAD (her falling asleep, the broken roof and the rock in the pond) | Leonida Anomalies Archive (2026-11-30); Postmode ([video](https://www.youtube.com/watch?v=IecMzKRAIrE), seen 2026-11-30) |

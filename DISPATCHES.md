@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-06: From our Discord, again ([file](mysteries/four-horsemen.md))
+
+Two leads are now settled by players' own pictures: *Endowed*'s talking points do name the singularity and rising sea levels, and the mural from the Stockyard Walls post has been found. New leads: a fenced trailer with satellite dishes halfway between the Blanco Memorial and the war monument, a player who was flushed several times and never found a double in the Frampton bunker, a sky that matches the real one at another scale, and a song whose lyrics read like directions to a lighthouse and a hidden town. New readings: lines drawn along the horses and statues that cross on Penmarch Isle, and star-sign posts that may give away the game's date.
+
 ## 2026-12-05: A research round across the whole notebook ([threads](mysteries/threads.md))
 
 We read every file again against the game itself, looking for links, mistakes and leads. The biggest moves:
