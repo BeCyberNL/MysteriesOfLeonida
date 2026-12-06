@@ -1,6 +1,6 @@
 # Cal's file is the circle's archive
 
-> Status: **THEORY** · Strength: **Weak** · Opened 2026-11-29 · Updated 2026-12-05 · Mysteries: [Do the threads connect?](../mysteries/threads.md), [The Four Horsemen](../mysteries/four-horsemen.md), [SERA](../mysteries/sera.md)
+> Status: **THEORY** · Strength: **Weak** · Opened 2026-11-29 · Updated 2026-12-06 · Mysteries: [Do the threads connect?](../mysteries/threads.md), [The Four Horsemen](../mysteries/four-horsemen.md), [SERA](../mysteries/sera.md)
 
 After the credits, Cal opens a file downloaded from Giorgio Gallo's computer and says "No. Fucking. Way." The theory says the file is the masked circle's dirt on itself: proof of the club Cal has talked about since the first mission. The story never shows the file. The side mysteries are the only way to work out what is in it.
 
@@ -11,7 +11,7 @@ After the credits, Cal opens a file downloaded from Giorgio Gallo's computer and
 | Gallo's own words for his computer are in the game's text: "The shit I have on my computer, I could start World War Three with just one boop." | CONFIRMED | Checked by the Leonida Anomalies Archive (2026-12-02) |
 | The story keeps pointing above the senator: an aide reminds Fuentes of a call with the Secretary of State; the pardon stalls because "the state department just stopped taking my calls"; Kareem traces the drive to "an IP address, in Panama" | CONFIRMED (the lines) | Mingo Atlas, as above; lines checked by the Leonida Anomalies Archive (2026-12-02) |
 | In the first Jason mission Cal says rich and powerful people are recruited on yachts, and asks Jason to look for yacht logs | LEAD | The opening mission with Jason and Cal |
-| In *Day Release* Jason has Lucia photograph the Otaria's passenger log to send to Cal. It names Dante Fresh, Camila Fuentes and Donatello Lambrini | LEAD | *Day Release*, Mattia's yacht party |
+| In *Day Release* Jason has Lucia photograph the Otaria's passenger log to send to Cal. It names Dante Fresh, Camila Fuentes and Donatello Lambrini. A player's photo of the open book (headed PASSENGER LOG) and a streamer's [clip](https://www.twitch.tv/tsm_theoddone/clip/GlamorousHeartlessBeefImGlitch-QX5bZW_v9waGbrGh) show the scene: wait in the Otaria's bridge and Jason picks the book up; leave early and you miss it (mackoz in The Leonida Secrets Discord, 2026-12-06). The names are too blurred to read in the photo | CONFIRMED (the scene and the log) / LEAD (the three names) | *Day Release*, Mattia's yacht party |
 | Gallo's social account posts a photo of the Otaria | LEAD | The in-game social feed |
 | Gallo calls the drive "just a taste" and says what is on his computer could start a world war | LEAD | Gallo's story missions |
 | In the finale, Lucia says Gallo's computer holds a backup of the drive "plus a whole lot more", and the office screen sends the download to Cal | LEAD | The finale (Brian's route) |

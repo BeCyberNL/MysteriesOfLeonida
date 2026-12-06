@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-06: The passenger log, seen ([file](theories/cals-file-is-the-circles-archive.md))
+
+A player found the Otaria's passenger log in play and posted a streamer's clip and a photo of the pages: go into the yacht's bridge in *Day Release* and wait, and Jason picks the book up for Lucia to photograph for Cal. Leave early and you miss it. The names are too blurred to read: if you have the photo in Lucia's phone, send it to us. For the song's clues, the flooded mining town is Bonanza (a newspaper there says so), it has a lighthouse of its own, and a player has mapped all six lighthouses known so far ([other claims](claims/other.md) row 188).
+
 ## 2026-12-06: No Crastenburg yacht, a man who can be saved, and the 12th of March ([file](mysteries/sera.md))
 
 We searched every vessel in the game for the Von Crastenburg super yacht and found none: if it exists, the game makes it while it runs. Two invisible yacht markers far out at sea are the best places to look. Cal's transit logs are a passenger book on the Otaria's bridge, read by Lucia in *Day Release*. The man who is shot with the Dalton ferry ticket in his wallet has an event of his own, and one of its scenes is a tackle that pulls him out of the line of fire: try to save him. New in the files: eight piles of a woman's things left where she was taken, a back-room surgery in Ambrosia, the robot dolls' crates in rich people's garages, and two boards by South Point whose messages change. New theories: the unnumbered Tenebrae Lux note prints the dates of Pisces, and the ticket's 12 March falls inside them; Project Rumba's lines speak of time travel and a cycle to break; and the Skunk Ape hops between dimensions.
