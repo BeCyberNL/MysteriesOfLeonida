@@ -1,6 +1,6 @@
 # President Russo's Bunkers & Project Rumba
 
-> **LA-09-R** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=project-rumba)
+> **LA-09-R** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-06 · [Case file on the map](https://theleonidasecrets.com/#file=project-rumba)
 
 A hidden conspiracy chain starting with Jose Bermudez in Downtown Vice City leads through two Cold War bunkers—on Sharktooth Island and in Big Pine—and culminates in an MKUltra-style conditioning sequence called Project Rumba.
 
@@ -69,6 +69,7 @@ THEORY: Project Rumba ties President Russo's 1965 assassination to an MKUltra-st
 | After the program the trail goes on: the dossier to Jose in his apartment, a scene at the Lampedusa's pool at night with rumba music, then a meeting with Jose at the Steel Drop in East Lummox County where both men tap the table. Details under "What one player found after the program" in the write-up. | LEAD (the steps) / CONFIRMED (the meeting: the chain's last scene, two people at a barrel table at a bar on Frampton Island, is in the game world) | [Hold To Reset](https://holdtoreset.com/gta-6-brainwashed-guide/) (enricofairme, own run, updated 2026-11-28); the scene's place checked by the Leonida Anomalies Archive (2026-12-05) |
 | The plaques at the Lampedusa say the IAA covered up the assassination with agents dressed as a rumba band. | LEAD | [Hold To Reset](https://holdtoreset.com/gta-6-presidents-bunkers-guide/); the game's text has handlers insisting on Rumba musicians (see World checks) |
 | The tank you keep at the end is a Rhino. | CONFLICTING (the name) | gameranx ([clip](https://www.youtube.com/watch?v=Qcs8zj9NPlA&t=1649), a summary read); the guides call it the Hauners Ridgway (see Places) |
+| A video shows how to set off a "secret Russo killer encounter". Probably a second source for the meeting with Jose, unconfirmed until watched. | LEAD | Robbin Rams ([video](https://www.youtube.com/watch?v=5_a_o3w3BAw), 2026-12-03); title read, video not viewed |
 
 ## Tested and rejected
 

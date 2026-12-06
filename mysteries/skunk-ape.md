@@ -1,6 +1,6 @@
 # The Skunk Ape (Mr. Mangrove)
 
-> **LA-25-A** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=skunk-ape)
+> **LA-25-A** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-06 · [Case file on the map](https://theleonidasecrets.com/#file=skunk-ape)
 
 Flyers near gun stores and the Grassrivers point to Leonida's regional cryptid—the Skunk Ape ("Mr. Mangrove")—alongside bulletin-board clues about a streamer hunting San Andreas-style myths on the peaks.
 
@@ -53,6 +53,7 @@ THEORY: Kirk is after Sherrick's money, not the truth: the missing crypto invest
 | More from VGC: a flyer also hangs at the Rusty Anchor in Key Lento; Kirk meets you at night by his truck on the Pelican River; the hunt can start in Chapter 1 but needs Chapter 2 to finish; the effigies glow orange at night; the rifle is the Mister Mangrove Laird 350. A Skunk Ape report also plays on Weazel News on the TV in Jason's house. | LEAD | [VGC](https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/) (Jordan Middler, 2026-11-22); TechWiser (the rifle); gta6wiki.eu (the TV report) |
 | The WAiNK app's entry for the Deserted Home in Emerald Springs (an abandoned house with a safe, [other claims](../claims/other.md) row 79) lists, by Postmode's description, the commonest reasons people in Leonida leave their homes: seeing the Skunk Ape comes first, seeing two of them second, and the list ends with an alien abduction that leaves a lasting distrust of cows. Nothing in the house itself points to the Skunk Ape. | LEAD | Postmode ([clip](https://www.youtube.com/watch?v=ydNq8b23W1Y), 2026-11-20, description read) |
 | Two cabins in Pelican Valley hold clues: at one, two victims lie dead and a phone on the ground plays the video of the Skunk Ape's attack; on a wall at the other, someone has written "He must be found". Weapons lie around. | CONFIRMED (a dead hunter's camp at the first cabin) / LEAD (the video; the words) | The Open GTA 6 Map's pins (no finder named), shown on the separate [Leonida Secrets](https://github.com/ruchira-edirisinghe/leonida-secrets) fan 3D map (2026-11-30), whose own entry gathers them from the news reports |
+| A humanoid Tree Man, ringed by spore flowers, stands in the mangroves south of Hamlet near the Kingfishers camp; walking up to it plays a scene with the creature. It may be part of the spore stage. | LEAD | Dread Central (2026-11-23), citing a GTA Base listing and @0xSeinz |
 
 ## Tested and rejected
 
@@ -79,6 +80,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | After the first sighting | The game's text has Jason and Lucia talking it over: arms, legs and a lot of hair, a question about what they are breathing, and neither knowing how they got back to the car. It matches the mist and the blackout the guides describe | CONFIRMED (the lines) |
 | The two cabins | An abandoned cabin in Pelican Valley has a dead hunter's camp set beside it. About 320 m to the south-south-east, by a wall, lie paint tins, spray cans and a brush. The words on the wall would be a picture, which our checks cannot read, and the phone's video is not in the readable text | CONFIRMED (the camp; the paint) / NOT CONFIRMED (the words; the video) |
 | FOILED's bulletin board | The magazine's bulletin-board page says its reporter Stefan Haggard has camped on the summit of Mount Chiliad for 2,190 hours, livestreaming "San Andreas's greatest unsolved mystery". The name Haggard is not in the game's readable text; it is on the page, a picture | CONFIRMED (the page) |
+| A jump scare away from the hunt | The game places a jump scare with Mr. Mangrove, for Jason or Lucia, at Emerald Springs, about (-4395, 2497), 370 m east of the Hollow Earth stand and far from the first sighting south of Hamlet ([other claims](../claims/other.md) row 203) | CONFIRMED (in the game's files) |
 | The Search for Sherrick | *FOILED* runs a feature, "The Search for Sherrick", about a crypto investor who vanished. The game's text has "With the passcode to all of Harry Sherrick's accounts" and Kirk's "Okay, goddammit, it's him! It's Sherrick! Shoot him, I'll cut you in!" | CONFIRMED (the page and the lines) / THEORY (that Kirk is after the money) |
 | FOILED's Skunk Ape | The conspiracy magazine *FOILED* has the Skunk Ape on its cover, on a pyramid under UFOs, and a card that gives it 7 feet or more, the Grassrivers, "glowing eyes + stench" and a realness of 10. Its letters page has a man who says the Skunk Ape got his wife pregnant | CONFIRMED |
 

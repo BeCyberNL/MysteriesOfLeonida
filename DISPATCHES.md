@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-06: Twenty hidden places, and the web's latest ([file](claims/other.md))
+
+We went through the game's own list of hidden content and found twenty places nobody has written up. The best: a Lovers Tree with a wishing well in Mount Kalaga Park (toss a coin in) and a hidden Lovers Logbook; a second J+L carving on a Key Lento pier; a dead digger 530 m from the Hollow Earth stand; a burning plane over the Shoeless Keys whose explosion the game calls a UFO crash; Black Dragon Billy's crash in Manifest Canyon; and a rooftop party on Ocean Beach that may be the hidden trophy In The Beginning. None has been seen in play yet: go and look. From the web: a candle-lit room behind a hotel door in *Day Release*, a Christmas house in Key Lento, a Liberty City postcard, a city hidden in the zombie minigame, an invisible car, and the clown in the lift turning out to be a prank show's stunt.
+
 ## 2026-12-06: From our Discord, again ([file](mysteries/four-horsemen.md))
 
 Two leads are now settled by players' own pictures: *Endowed*'s talking points do name the singularity and rising sea levels, and the mural from the Stockyard Walls post has been found. New leads: a fenced trailer with satellite dishes halfway between the Blanco Memorial and the war monument, a player who was flushed several times and never found a double in the Frampton bunker, a sky that matches the real one at another scale, and a song whose lyrics read like directions to a lighthouse and a hidden town. New readings: lines drawn along the horses and statues that cross on Penmarch Isle, and star-sign posts that may give away the game's date.

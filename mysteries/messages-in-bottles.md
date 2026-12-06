@@ -1,6 +1,6 @@
 # Messages in bottles
 
-> **LA-31-Y** · Status: **Open** · Opened 2026-11-30 · Updated 2026-12-05
+> **LA-31-Y** · Status: **Open** · Opened 2026-11-30 · Updated 2026-12-06
 
 Six bottles wash up on six islands of the Shoeless Keys, north-west of Key Lento. Each holds a note signed YCP, from a man trapped inside a sunken boat somewhere between Vice City and Cuba. The notes are a story with a last clue, and nobody has found the boat.
 
@@ -36,6 +36,7 @@ LEAD: the game has a seventh bottle note that belongs to a different find, at a 
 | The sixth note gives a clue measured from "Yanpier's house". | LEAD | TheClick only |
 | A glowing bottle lies somewhere with no prompt to pick it up. | LEAD | One guide |
 | The boat is the Cuban spy boat of the Permit Keys. | DEBUNKED | Our reading at first; but the spy boat's note is about a meeting in Vice Beach, not about rum, and the game files the boat as a step of the Russo chain ([Project Rumba](project-rumba.md)) |
+| A video of underwater secrets has a three-minute chapter called Six Messages From The Seabed (8:44 to 11:41). It may show the bottles or the sunken boat. | LEAD | [BDZ](https://www.youtube.com/watch?v=RtoQrvvDOLo) (2026-12-04); chapter title read, video not viewed |
 
 ## Tested and rejected
 
