@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-06: Palms facing a lighthouse at sea ([file](claims/other.md))
+
+For the song's "palms upon the midnight sea": a player stood under the palms at the NoFlusher spot in the Grassrivers and saw a lighthouse out at sea, about 1.4 km to the south-west; our check of the game world agrees. He also reads the passenger log's "OFF GRN" as the Grassrivers. Both are readings for now (rows 188 and 216). Go there at midnight and tell us what the lighthouse does.
+
 ## 2026-12-06: Drain Kalaga Reservoir ([file](claims/other.md))
 
 You can empty a lake. Climb in through the roof hatch of the hut at Kalaga Reservoir's dam, set the console to LOW and pull the lever, and a wrecked car comes out of the water with cases, luggage and a unique pistol (Schlayer's clip; our check of the game world agrees, row 228). Two older leads now stand in the game world too: the crashed paraglider in a tree at Bobcat Bight (row 55), and the fallen satellite, which can come down in three places, one of them close to Bonanza (row 61).
