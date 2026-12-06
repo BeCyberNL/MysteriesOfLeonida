@@ -35,8 +35,8 @@ LEAD: the game has a seventh bottle note that belongs to a different find, at a 
 | Six bottles on six islands of the Shoeless Keys hold notes signed YCP: Yordanis Castillo Perez, trapped in a sunken boat between Vice City and Cuba with rum and cigars; his mother Yarelys lives in Little Cuba, his friend is Alberto. Either character, any chapter; the reward is a Complete notice. | CONFIRMED | [Item Level](https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/) (Christian Gallos, own run, 2026-11-21); [TheClick](https://www.theclick.gg/gta-6-messages-in-bottles/) (2026-11-23); [GTA6Bugs](https://gta6bugs.com/easter-eggs/messages-in-bottles-shoeless-keys) (2026-11-27); [HeistAtlas](https://heistatlas.com/en/database/secrets/messages-in-bottles/) (2026-11-25); Postmode ([clip](https://www.youtube.com/watch?v=gOQGanj5iMg), title only) |
 | The sixth note gives a clue measured from "Yanpier's house". | LEAD | TheClick only |
 | A glowing bottle lies somewhere with no prompt to pick it up. | LEAD | One guide |
-| The boat is the Cuban spy boat of the Permit Keys. | DEBUNKED | Our reading at first; but the spy boat's note is about a meeting in Vice Beach, not about rum, and the game files the boat as a step of the Russo chain ([Project Rumba](project-rumba.md)) |
 | A video of underwater secrets has a three-minute chapter called Six Messages From The Seabed (8:44 to 11:41). It may show the bottles or the sunken boat. | LEAD | [BDZ](https://www.youtube.com/watch?v=RtoQrvvDOLo) (2026-12-04); chapter title read, video not viewed |
+| The boat is the Cuban spy boat of the Permit Keys. | DEBUNKED | Our reading at first; but the spy boat's note is about a meeting in Vice Beach, not about rum, and the game files the boat as a step of the Russo chain ([Project Rumba](project-rumba.md)) |
 
 ## Tested and rejected
 

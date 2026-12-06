@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-06: The passenger log, read ([file](theories/cals-file-is-the-circles-archive.md))
+
+The Otaria's passenger log can now be read. The players' photos were too blurred, but the game's own picture of the two pages is sharp, and all three names Cal's file theory hangs on are there: Dante Fresh on 13 April, Camila Fuentes on 15 April and Donatello Lambrini on 1 June, among about fifty passengers between April and June. A note at the foot of the page reads "142.4 NM" and "OFF GRN 20.9". If you know what it points to, tell us.
+
 ## 2026-12-06: A body under the St. Lucia Lighthouse's sea ([file](mysteries/ghost-ship.md))
 
 Looking for the song's broken signs, we found something else: the game places a body it calls the lighthouse's mystery corpse beside a rowing boat, 14 m down, 232 m east of the St. Lucia Lighthouse, right where the ghost ship's fog stops your boat. A line in the game is glad "those old fuckers at the lighthouse" will "shut up at last". Dive at about (896, 6336) and tell us what you see.

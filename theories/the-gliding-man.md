@@ -12,11 +12,11 @@ The logbooks are the alien strand told as a lookout's diary, and "YOU GOT PUNKED
 | The logbooks name the operators and tell the story day by day: lights and music from Moreau, a storm with voices, one operator gone, another dead, the gliding man drawn on June 14, the tower burning on June 16 | CONFIRMED | The world (pages read) and Jetro ([video](https://www.youtube.com/watch?v=8KEDkjGP8vo)) |
 | The radio at the burnt tower gives static at night after all logs are read | CONFIRMED | Players (two sources) |
 | Nothing near the burnt tower can be switched: the static is scripted | CONFIRMED | The world |
-| The smoke bearings point at one place | DEBUNKED | The world (tower positions) |
 | A phone on Mount Kalaga holds a video of a man pulled into the sky by a UFO | CONFIRMED | Players ([The ley lines](../mysteries/ley-lines.md), Community reports) |
 | A UFO seeker's spot 470 m from the burnt tower, which the game can switch to a landing crater beside a wrecked camp | CONFIRMED (in the game files) / LEAD (when it shows) | The world ([The ley lines](../mysteries/ley-lines.md), [They Were Here](../mysteries/they-were-here.md)) |
 | A framed picture of a fire lookout tower with a UFO beside it, in a locked storage room near Kalaga Reservoir | LEAD | WhizL ([The ley lines](../mysteries/ley-lines.md), Community reports) |
 | A van with a purple horse is abducted near the burnt tower | LEAD | The WhizL Discord community ([other claims](../claims/other.md), row 140) |
+| The smoke bearings point at one place | DEBUNKED | The world (tower positions) |
 
 ## The reasoning
 

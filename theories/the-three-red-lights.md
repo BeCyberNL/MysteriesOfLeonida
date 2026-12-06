@@ -9,10 +9,10 @@ The "island with three red lights" the burnt tower's transmitter faces is the Fe
 | Piece | Grade | Where |
 |---|---|---|
 | Navigation beacons stand on the Featherstone sandbars, about 2 km west-north-west of the tower | CONFIRMED | The world |
-| The transmitter faces north-west toward a sandbar with three red lights | LEAD | Players |
 | The beacons are ordinary channel markers in red and green pairs, like some 430 others across Leonida. In the cluster at 280 to 287 degrees from the tower stand two red and four green; two more reds stand at 250 and 260 degrees. No three reds stand together, and none to the north-west | CONFIRMED | Our check (2026-12-05) |
 | The only three red lights together to the north-west of the tower are three buoys 2.1 to 2.2 km to the north-north-west, over open water rather than a sandbar | CONFIRMED | Our check (2026-12-05) |
 | The tower's one directional antenna, a small dish, points along the line east to west (83 or 263 degrees), not north-west | CONFIRMED | Our check (2026-12-05) |
+| The transmitter faces north-west toward a sandbar with three red lights | LEAD | Players |
 
 ## The reasoning
 
