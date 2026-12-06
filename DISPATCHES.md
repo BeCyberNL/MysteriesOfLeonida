@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-06: A body under the St. Lucia Lighthouse's sea ([file](mysteries/ghost-ship.md))
+
+Looking for the song's broken signs, we found something else: the game places a body it calls the lighthouse's mystery corpse beside a rowing boat, 14 m down, 232 m east of the St. Lucia Lighthouse, right where the ghost ship's fog stops your boat. A line in the game is glad "those old fuckers at the lighthouse" will "shut up at last". Dive at about (896, 6336) and tell us what you see.
+
 ## 2026-12-06: The passenger log, seen ([file](theories/cals-file-is-the-circles-archive.md))
 
 A player found the Otaria's passenger log in play and posted a streamer's clip and a photo of the pages: go into the yacht's bridge in *Day Release* and wait, and Jason picks the book up for Lucia to photograph for Cal. Leave early and you miss it. The names are too blurred to read: if you have the photo in Lucia's phone, send it to us. For the song's clues, the flooded mining town is Bonanza (a newspaper there says so), it has a lighthouse of its own, and a player has mapped all six lighthouses known so far ([other claims](claims/other.md) row 188).

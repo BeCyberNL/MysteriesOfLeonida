@@ -1,6 +1,6 @@
 # St. Lucia Lighthouse & The Ghost Ship
 
-> **LA-22-G** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-11-30 · [Case file on the map](https://theleonidasecrets.com/#file=ghost-ship)
+> **LA-22-G** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-06 · [Case file on the map](https://theleonidasecrets.com/#file=ghost-ship)
 
 On Little Hardin Island, two 1909 lighthouse keepers re-enact a fatal argument after midnight, leading players out into the fog to recover the glowing Cursed Knife and witness a spectral green ghost ship.
 
@@ -45,6 +45,7 @@ A standalone maritime ghost story, distinct from the Tallaloko Knife in [The Fou
 
 ## Open questions
 
+- Whose body lies by the rowing boat 14 m down east of the lighthouse, and can it be found by day, before the fog? Wanted: a dive at about (896, 6336).
 - The encounter and the reward are complete. One small question: do the ghosts appear from 22:00 or only after midnight (CONFLICTING)? A clip with the clock on screen would settle it.
 
 ## World checks (Leonida Anomalies Archive)
@@ -56,6 +57,8 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The ghost ship | A ghost-ship object exists that the game places itself | CONFIRMED |
 | The Cursed Knife | Exists as an item | CONFIRMED |
 | St. Lucia Lighthouse | An in-game ad calls it one of the oldest lighthouses in the country, north of Waning Sands | CONFIRMED |
+| A body under the water | The game places a body it calls the lighthouse's mystery corpse beside a rowing boat, 14 m down, 232 m east of the lighthouse, at about (896, 6336): where the hunt sends you east of the lighthouse and the fog stops the boat over the wreck. Our guess: the keeper who goes over the rail in the 1909 scene, or the Cursed Knife's owner | CONFIRMED (in the game's files) / THEORY (whose body) |
+| A line about the keepers | "Those old fuckers at the lighthouse... Maybe now they'll shut up at last... Pain in the ass..." Who says it is not marked; by its words, someone glad the arguing ghosts will be quiet, perhaps once the knife is taken | CONFIRMED (the line) / THEORY (when it plays) |
 
 ## Confirmations
 
