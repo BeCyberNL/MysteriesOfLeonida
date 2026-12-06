@@ -2,9 +2,13 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-06: No Crastenburg yacht, a man who can be saved, and the 12th of March ([file](mysteries/sera.md))
+
+We searched every vessel in the game for the Von Crastenburg super yacht and found none: if it exists, the game makes it while it runs. Two invisible yacht markers far out at sea are the best places to look. Cal's transit logs are a passenger book on the Otaria's bridge, read by Lucia in *Day Release*. The man who is shot with the Dalton ferry ticket in his wallet has an event of his own, and one of its scenes is a tackle that pulls him out of the line of fire: try to save him. New in the files: eight piles of a woman's things left where she was taken, a back-room surgery in Ambrosia, the robot dolls' crates in rich people's garages, and two boards by South Point whose messages change. New theories: the unnumbered Tenebrae Lux note prints the dates of Pisces, and the ticket's 12 March falls inside them; Project Rumba's lines speak of time travel and a cycle to break; and the Skunk Ape hops between dimensions.
+
 ## 2026-12-06: Cal's transit logs can be found ([file](claims/other.md))
 
-WhizL's video on Dalton Island ends by asking players to find the yacht transit logs Cal talks about. The game already knows they can be found: it has a line in which the player spots them and takes a picture for Cal. Where that happens, nobody has said yet. The man shot after asking for untraceable cash is now matched to his lines in the game ("They know I know, you know?"), and the Dalton Island name as a nod to Jeffrey Epstein, who once taught at the Dalton School, goes in as a theory.
+WhizL's video on Dalton Island ends by asking players to find the yacht transit logs Cal talks about. The game already knows they can be found: it has a line in which the player spots them and takes a picture for Cal. They are on the Otaria in *Day Release* (see the next dispatch). The man shot after asking for untraceable cash is now matched to his lines in the game ("They know I know, you know?"), and the Dalton Island name as a nod to Jeffrey Epstein, who once taught at the Dalton School, goes in as a theory.
 
 ## 2026-12-06: Twenty hidden places, and the web's latest ([file](claims/other.md))
 

@@ -1,6 +1,6 @@
 # The sniper chain
 
-> **LA-33-W** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=sniper-chain)
+> **LA-33-W** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-06 · [Case file on the map](https://theleonidasecrets.com/#file=sniper-chain)
 
 Three sniper nests sit on rooftops beside the beach in Washington Beach, one for each of three agencies: the FIB, the IAA and Internal Affairs. Two of them hold a dead sniper. The chain plays out in front of the player: at night a paranoid man in a car on top of a car park is shot from the towers, and a UFO hovers over the roof and shoots away. The nests, the bodies, the photos, the rifles, the shot and the UFO are now on players' own clips. Who shot whom, and who the UFO takes, are still open.
 
@@ -45,7 +45,7 @@ THEORY: the photos at each nest show that sniper's target. The FIB sniper was wa
 
 THEORY: the Internal Affairs sniper was shot (his phone films it, and his nest has blood) and then taken by the UFO, which is why his nest has no body. Nothing in the nest says so.
 
-THEORY (weakened 2026-12-05): the man shot first may be the same man as in an older report in [SERA](sera.md), where a passer-by in Vice City is shot by a sniper and drops a Dalton Island ferry ticket. Nobody has shown the two are one event, and the game's own name for the shooting is the sniped drug runner (World checks), which fits the cocaine and cash in his car and says nothing of SERA.
+DEBUNKED (2026-12-06; weakened 2026-12-05): the man shot first may be the same man as in an older report in [SERA](sera.md), where a passer-by in Vice City is shot by a sniper and drops a Dalton Island ferry ticket. Nobody has shown the two are one event, and the game's own name for the shooting is the sniped drug runner (World checks), which fits the cocaine and cash in his car and says nothing of SERA. The man with the ticket has a street event of his own (see [SERA](sera.md), World checks).
 
 The game files that shooting under the FIB nest, the first nest of the chain. That fits the order players give: the man in the car is shot from the FIB nest (World checks).
 
@@ -76,7 +76,7 @@ The game files that shooting under the FIB nest, the first nest of the chain. Th
 - Does the chain play out live in front of the player, or does the player only find what is left? Answered: it plays out live. The shot and the UFO happen in front of the player at the car park (JackStarGaming's clip, CONFIRMED with the reports above).
 - Who is abducted: the Internal Affairs sniper, as the commenter says and his empty, bloodied nest suggests, or the FIB sniper, as Lootward's clip title says?
 - Is "after 7:30" morning or evening, and does it need a chapter, a character or a weather? The clip that shows it is at night, as Lucia.
-- Who is the man in the car, and what ties him to SERA? Is he the passer-by with the Dalton Island ferry ticket in [SERA](sera.md)? Partly answered (2026-12-05): the game names him a drug runner, and files his shooting under the FIB nest. Nothing in the game's files ties him to SERA.
+- Who is the man in the car, and what ties him to SERA? Is he the passer-by with the Dalton Island ferry ticket in [SERA](sera.md)? Partly answered (2026-12-05): the game names him a drug runner, and files his shooting under the FIB nest. Nothing in the game's files ties him to SERA. Answered (2026-12-06): he is not the man with the ticket, who has an event of his own.
 - Who fires the red laser sight at the Internal Affairs sniper?
 - Does the abduction tie in with the craft in [They Were Here](they-were-here.md) or the bunker in [South Point](south-point-bunker.md)?
 

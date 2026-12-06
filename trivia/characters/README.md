@@ -252,7 +252,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Kent Paul | Shares his name with Kent Paul of GTA: Vice City | [The Vice City Portal](../../mysteries/vice-city-portal.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |
 | Kenton Rees | Buyer of the Belpoint meteorite | [The Four Horsemen](../../mysteries/four-horsemen.md), [The circle stays young on meteorite](../../theories/meteorite-longevity.md), [Meteorite chunks](../../trivia/collectibles/meteorites.md) |
 | Kevin Kueh | One of the three "tips of the Trident", retired Navy ORCAs who made the Savage Mentality Mindset (an advert in the game's text) | — |
-| Kirk | Side-quest character | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md), [South Point Airfield Alien Bunker (Subject NHI-01)](../../mysteries/south-point-bunker.md) |
+| Kirk | Side-quest character | [The Skunk Ape (Mr. Mangrove)](../../mysteries/skunk-ape.md) (the Kirk in the South Point bunker file is the guide writer Kirk McKeand) |
 | Kodak Black | Radio or podcast voice | — |
 | Kordell Grant | Leads a crew with Raina Koleva; once worked with Raul ("They used to work together, Raul and Kordell") and later turns on him; Karim wants revenge on him | — |
 | Kyle | Side-quest character | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md), [Supporting Cast, Strangers & Media Figures](../../trivia/characters/supporting-and-strangers.md) |

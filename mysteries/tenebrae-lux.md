@@ -1,6 +1,6 @@
 # Tenebrae Lux (JoySystem Minigame)
 
-> **LA-29-T** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=tenebrae-lux)
+> **LA-29-T** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-06 · [Case file on the map](https://theleonidasecrets.com/#file=tenebrae-lux)
 
 Unlocked during the *Feng Shui* mission on Jason's JoySystem console, *Tenebrae Lux* is a black-and-white walking-simulator puzzle game hiding 11 notes, randomized bunker phone codes, shadow creatures and a fourth-wall-breaking narrator.
 
@@ -66,6 +66,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The maker and his post | The game's credits name Johannes Zuch as the maker of Tenebrae Lux, his profile calls him its only developer, and the game's text holds a social post with the "multiple beginnings" slogan signed Tenebrae Lux | CONFIRMED |
 | A note on the Tree of Life | The game's text holds one note in eleven versions. Each says "Those with *X* know; empty is also complete", where *X* is one of the ten spheres of the Tree of Life (Crown, Wisdom, Understanding, Mercy, Severity, Beauty, Victory, Splendor, Foundation, Kingdom) or a blank. It goes on: "Sun. Moon. All is equal in the sky. One burns. One reflects yet reveals", "Create NOTHING to continue", and "Three lights must awake to unseal the path ahead. To kindle each another must surely fade." It opens with "two sides to every story … like you and the other you", which fits the credits' "The Man" and "The Other Man". This fits the notes being dialled in the order of the Tree of Life. Which version a player sees, and when, is not readable | CONFIRMED (the text) |
 | Mars and Virgo | Neither Mars nor Virgo appears in any of Tenebrae Lux's lines we can read | NOT CONFIRMED (in text) |
+| The dates on the eleventh note | The note that "was never numbered" ("Form the tree. Follow the path of lightning. Then call me") prints two dates, FEBRUARY 19 and MARCH 20. They are the first and last days of Pisces, and the only date range anywhere in the game's text. See [SERA](sera.md) for what they may point at | CONFIRMED (the dates) / THEORY (their meaning) |
 
 ## Confirmations
 

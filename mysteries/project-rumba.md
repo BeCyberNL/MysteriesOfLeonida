@@ -119,6 +119,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The three candidates | A typed IAA memo of 18 September 1965 at the Big Pine hatch, on the completion of Project Eggplant, names three selected candidates, No. 06, No. 07 and No. 09, and advises going ahead with Project Rumba. The game's text has "Three of our candidates are the key" and "All three now react violently to rumba". The keypad code `090607` is the three numbers | CONFIRMED (the memo, read from its picture; the lines) |
 | Agent Trogon | An IAA dossier in the Little Cuba flat names the Cuban agent TROGON as "likely a Mr. JOSE BERMUDEZ", sent to stop Project Rumba, and a plan, Operation Welcome Hamper, to keep him drunk and busy | CONFIRMED (read from the dossier's pages) |
 | Keypad `090607` | The digits are not in the game's readable text; keypad codes usually are not | NOT CONFIRMED |
+| A loop the game names | Lines in the game's text speak of a loop, and of breaking it: "Man no... c'mon... I've seen visions of this... You always kill me... But you don't have to... Break the cycle...", "Nah, man, nah... I'm time traveling again... here we go, there you are, round and fucking round we go..." (the only line in the game with the words time travel) and "The cycle repeats. Are we the same as we were before?". Another asks "So, you were trying to save Russo?". Who speaks them is not marked; by their words, Russo in the loops | CONFIRMED (the lines) / THEORY (Russo knows he is in a loop) |
 
 ## Confirmations
 

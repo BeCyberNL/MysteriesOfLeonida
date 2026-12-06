@@ -1,6 +1,6 @@
 # They Were Here
 
-> **LA-69-U** · Status: **Open** · Opened 2026-11-26 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=they-were-here)
+> **LA-69-U** · Status: **Open** · Opened 2026-11-26 · Updated 2026-12-06 · [Case file on the map](https://theleonidasecrets.com/#file=they-were-here)
 
 A disc three hundred and eighty metres wide hangs a hundred and fifty metres over the Grassrivers, above the Mill Station Radar Base, hidden until something switches it on. Across the state: craters, lights in the sky, and clothes left lying where people stood.
 
@@ -82,6 +82,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The NHI announcements | Both lines exist in the game's text; they play in the bunker under South Point | CONFIRMED |
 | The seekers' craters | The craters measure about 19 m at Lake Tallaloko (about −2522, 7716), 20 m on the north coast (about −3651, 8233) and 15 to 18 m by the river (about −5404, 4599). On the north coast the plain ground the crater replaces is a larger patch, about 33 m across | CONFIRMED |
 | Where the abduction story stands | The story's stops in the files: a motel near Port Gellhorn (about −5366, 3485) with only beds set out, then an abandoned car in Big Pine (about −4385, −2458) and the craft 130 m from it, then the disc over the Grassrivers. The guides put the car near the Starlet Motel | CONFIRMED (the stops in the files) / CONFLICTING (where the car stands) |
+| Eight piles of a woman's things | Eight hidden sets each hold a woman's clothes with a handbag, foundation, lipstick, nail polish, powder and a phone: the same set as the abandoned car in Big Pine. Two in Manifest Canyon (one 276 m from the monument, at about (-5633, 5674); the other at (-5440, 4778)), three around Gellhorn ((-5649, 3618), (-5691, 3348), (-5433, 2346)), one at Emerald Springs (-4523, 2609), one in Belville (-1382, 4044) and one at Gellhorn Raceway (-6139, 1261). All are off until something switches them on | CONFIRMED (in the game's files) / LEAD (what switches them on) |
 
 ## Confirmations
 
