@@ -186,6 +186,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Insider Gaming](https://insider-gaming.com/christmas-house-gta-6/)** (Article)
 - **[WhizL (Jeffrey Epstein found in GTA 6?)](https://www.youtube.com/watch?v=Gv6emSiCG9M)** (YouTube)
 - **The Leonida Anomalies Archive (a search of the game's files and the notebook)** (Game data)
+- **[Schlayer, "You Need To Do This In GTA 6 Right Now"](https://www.youtube.com/shorts/YlOqrFVF3Og)** (Video)
 
 ### Guides, Wikis & Editorial Sources
 - **[GameSpot (Russo / NHI-01 / Lighthouse / Dexter)](https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/)** (Guide site)

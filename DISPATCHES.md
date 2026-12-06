@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-06: Drain Kalaga Reservoir ([file](claims/other.md))
+
+You can empty a lake. Climb in through the roof hatch of the hut at Kalaga Reservoir's dam, set the console to LOW and pull the lever, and a wrecked car comes out of the water with cases, luggage and a unique pistol (Schlayer's clip; our check of the game world agrees, row 228). Two older leads now stand in the game world too: the crashed paraglider in a tree at Bobcat Bight (row 55), and the fallen satellite, which can come down in three places, one of them close to Bonanza (row 61).
+
 ## 2026-12-06: A yard of fallen road signs north of Grayson ([file](claims/other.md))
 
 A player spotted a trailer up north near Grayson with dozens of stop signs around it, many of them busted. We counted: about 130 road signs, close to forty of them knocked over and one upside down, piled up by the trailer, some 1.7 km from Bonanza. It may be the song's "broken signs" (row 227 and row 188). Also on the passenger log: "Donny P.", whom a player reads as Vice City's mayor. And the log's "142.4 NM" is about 264 km, far beyond the map, so it is not a distance inside the world.
