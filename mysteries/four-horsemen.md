@@ -313,6 +313,7 @@ Theories about this file: [The cocaine flamingos were Giorgio Gallo's cargo](../
 - Who ate the meal at Evergreen, and was it him?
 - Is the film among the files on the hard drive? The part that is decrypted holds other footage, and the rest stays locked (LEAD, 2026-11-30). The game's own screens show the drive's folders and a transfer of 7,476 files, but no film by name (World checks).
 - What does the sign on the cabin wall say, and why does it show only there?
+- Where are the yacht transit logs Cal speaks of? The game has a line for finding them and photographing them for Cal ([other claims](../claims/other.md) row 216), and they may lead to *Endowed*'s Von Crastenburg super yacht, which no file or line names. Wanted: where the line plays.
 - What does the narrow, empty fifth part of the fountain mean? Measured: it spans 57 degrees against 76 for the others and is centred on 23 degrees, north-north-east of the fountain. Inside its wedge lie only a mud-angel imprint, 440 m out, and the last step of the spy bunker chain, 760 m out, and neither lies on its centre line. So it points at nothing we can find (World checks, Leonida Anomalies Archive, 2026-11-27).
 - Does the constellation on Dalton Island, Shoal, ask you to stand somewhere?
 - ~~What do the rest of the glyphs in the summoning circle say?~~ Answered (2026-12-02): its four runs spell the emblems' names, EROS, DEIMOS, HARMONIA and PHOBOS, which gives six letters past J (see World checks).

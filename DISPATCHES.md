@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-06: Cal's transit logs can be found ([file](claims/other.md))
+
+WhizL's video on Dalton Island ends by asking players to find the yacht transit logs Cal talks about. The game already knows they can be found: it has a line in which the player spots them and takes a picture for Cal. Where that happens, nobody has said yet. The man shot after asking for untraceable cash is now matched to his lines in the game ("They know I know, you know?"), and the Dalton Island name as a nod to Jeffrey Epstein, who once taught at the Dalton School, goes in as a theory.
+
 ## 2026-12-06: Twenty hidden places, and the web's latest ([file](claims/other.md))
 
 We went through the game's own list of hidden content and found twenty places nobody has written up. The best: a Lovers Tree with a wishing well in Mount Kalaga Park (toss a coin in) and a hidden Lovers Logbook; a second J+L carving on a Key Lento pier; a dead digger 530 m from the Hollow Earth stand; a burning plane over the Shoeless Keys whose explosion the game calls a UFO crash; Black Dragon Billy's crash in Manifest Canyon; and a rooftop party on Ocean Beach that may be the hidden trophy In The Beginning. None has been seen in play yet: go and look. From the web: a candle-lit room behind a hotel door in *Day Release*, a Christmas house in Key Lento, a Liberty City postcard, a city hidden in the zombie minigame, an invisible car, and the clown in the lift turning out to be a prank show's stunt.
