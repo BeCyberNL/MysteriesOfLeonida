@@ -261,6 +261,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[The Leonida Secrets Discord, #general (third sweep)](https://discord.gg/r7Gxp4vfMm)** (Discord)
 - **[The Leonida Secrets Discord, #general (fourth sweep)](https://discord.gg/r7Gxp4vfMm)** (Discord)
 - **[The Leonida Secrets Discord, #general (fifth sweep)](https://discord.gg/r7Gxp4vfMm)** (Discord)
+- **[The Leonida Secrets Discord, #general (sixth sweep)](https://discord.gg/r7Gxp4vfMm)** (Discord)
 
 ### Repository Contributors
 - BeCyber

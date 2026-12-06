@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-06: The note on the spy boat, photographed ([file](claims/other.md))
+
+A player went out to the wrecked spy boat in the Permit Keys at night and photographed the Old Note in its hatch: it is addressed to Agent Trogon and names a "Joe S. Ru…", the Lampedusa in Vice Beach, a Rumba band, the morning and the pool area, with lines blacked out. The note's wording is now CONFIRMED; whether the name reads Russo in full still needs a sharper photo (row 52).
+
 ## 2026-12-06: A hidden wreck by the lighthouse at sea ([file](claims/other.md))
 
 The song sings of a lighthouse "burning miles from shore, appearing for a moment, then existing no more". The lighthouse out at sea south-west of the NoFlusher spot is there at all hours, but about 250 m north of it, 13 m under the water, the game keeps the wreck of a boat that blew up, hidden until something switches it on. We do not know what does. Go out to that lighthouse, at night and by day, after the song's other places, and tell us if you see a boat burn or the wreck appear (row 188).
