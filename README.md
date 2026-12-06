@@ -258,6 +258,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[YouTube (Rifle Gaming, The Easter Egg Hunter, MrDalekJD, BDZ, Robbin Rams, Jason Pixel)](https://www.youtube.com/watch?v=RtoQrvvDOLo)** (YouTube)
 - **[libertycity.net and Rare Thief](https://libertycity.net/map/gta6/1275-waink-landmark-hoffman-observatory.html)** (Map / Guide)
 - **[The Leonida Secrets Discord, #general (third sweep)](https://discord.gg/r7Gxp4vfMm)** (Discord)
+- **[The Leonida Secrets Discord, #general (fourth sweep)](https://discord.gg/r7Gxp4vfMm)** (Discord)
 
 ### Repository Contributors
 - BeCyber

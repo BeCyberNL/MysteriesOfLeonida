@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-06: A yard of fallen road signs north of Grayson ([file](claims/other.md))
+
+A player spotted a trailer up north near Grayson with dozens of stop signs around it, many of them busted. We counted: about 130 road signs, close to forty of them knocked over and one upside down, piled up by the trailer, some 1.7 km from Bonanza. It may be the song's "broken signs" (row 227 and row 188). Also on the passenger log: "Donny P.", whom a player reads as Vice City's mayor. And the log's "142.4 NM" is about 264 km, far beyond the map, so it is not a distance inside the world.
+
 ## 2026-12-06: The passenger log, read ([file](theories/cals-file-is-the-circles-archive.md))
 
 The Otaria's passenger log can now be read. The players' photos were too blurred, but the game's own picture of the two pages is sharp, and all three names Cal's file theory hangs on are there: Dante Fresh on 13 April, Camila Fuentes on 15 April and Donatello Lambrini on 1 June, among about fifty passengers between April and June. A note at the foot of the page reads "142.4 NM" and "OFF GRN 20.9". If you know what it points to, tell us.
