@@ -16,11 +16,11 @@ A player went out to the wrecked spy boat in the Permit Keys at night and photog
 
 ## 2026-12-06: A hidden wreck by the lighthouse at sea ([file](claims/other.md))
 
-The song sings of a lighthouse "burning miles from shore, appearing for a moment, then existing no more". The lighthouse out at sea south-west of the NoFlusher spot is there at all hours, but about 250 m north of it, 13 m under the water, the game keeps the wreck of a boat that blew up, hidden until something switches it on. We do not know what does. Go out to that lighthouse, at night and by day, after the song's other places, and tell us if you see a boat burn or the wreck appear (row 188).
+The song's riddle speaks of a lighthouse burning far out at sea that shows for a moment and is gone. The lighthouse out at sea south-west of the NoFlusher spot is there at all hours, but about 250 m north of it, 13 m under the water, the game keeps the wreck of a boat that blew up, hidden until something switches it on. We do not know what does. Go out to that lighthouse, at night and by day, after the song's other places, and tell us if you see a boat burn or the wreck appear (row 188).
 
 ## 2026-12-06: Palms facing a lighthouse at sea ([file](claims/other.md))
 
-For the song's "palms upon the midnight sea": a player stood under the palms at the NoFlusher spot in the Grassrivers and saw a lighthouse out at sea, about 1.4 km to the south-west; our check of the game world agrees. He also reads the passenger log's "OFF GRN" as the Grassrivers. Both are readings for now (rows 188 and 216). Go there at midnight and tell us what the lighthouse does.
+For the song's palms on the midnight sea: a player stood under the palms at the NoFlusher spot in the Grassrivers and saw a lighthouse out at sea, about 1.4 km to the south-west; our check of the game world agrees. He also reads the passenger log's "OFF GRN" as the Grassrivers. Both are readings for now (rows 188 and 216). Go there at midnight and tell us what the lighthouse does.
 
 ## 2026-12-06: Drain Kalaga Reservoir ([file](claims/other.md))
 
