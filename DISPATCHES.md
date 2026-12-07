@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-07: The spider web, carried over? ([file](claims/other.md))
+
+Robbin Rams looks for Red Dead Redemption 2's spider-web mystery in Leonida: a dreamcatcher over a note about a spider infestation in Brian's lockup, and a Capri house with a question-mark hedge and a guitar pointing at a pole (row 229). No web in the game world is built to appear only at night, so if the mystery is here, a script drives it. His video also settles two older leads: the Spiderweb Coquette (row 93) and the jade-mask painting from *Undead Nightmare* ([Crossovers](mysteries/pop-culture-and-crossovers.md)) are both CONFIRMED.
+
 ## 2026-12-07: Two ways to read the radio song ([file](claims/other.md))
 
 WhizL made a [video](https://www.youtube.com/watch?v=pTiCaDI0rnI) about the radio song with our Discord's transcript, and rinobambino matched its lines one by one to easter eggs the notebook already has: the ghost ship, the 2002 portal, the Hell egg, the bridge where the radio dies, the Skunk Ape, the UFO abduction, a room that should not exist. The other reading is one long riddle toward an entrance to the Hollow Earth. Both are theories for now (row 188).
