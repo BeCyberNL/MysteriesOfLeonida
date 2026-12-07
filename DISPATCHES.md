@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-07: Correction: what may lie under the map ([file](claims/other.md))
+
+We wrote that nothing lies deep under Vice City but the heist's bank vault. That holds only for rooms the map itself places: scripts can place rooms where the map files do not, and four rooms exist in the game that no map file places at all (a nightclub with a backstage, a service warehouse, a bare room, a ship's hold). So a city below ground is not ruled out. Close to the riddle's route, the game also keeps a cargo ship off the Grassrivers in two versions, afloat and sunk (row 188).
+
 ## 2026-12-07: A route for the radio riddle ([file](claims/other.md))
 
 We searched the whole game world for the radio song's clues. The best fit so far: leave Vice City south-west by Hamlet, past a road-works yard with 33 knocked-over road signs, the largest heap of fallen signs in the state; cross the Grassrivers to the NoFlusher spot under the palms; look out to the lighthouse at sea, beside which the game hides a boat wreck. It is a reading, not proof, and nothing in the world is built to appear only at midnight, so if something happens there a script does it. Drive it at midnight with the radio on and tell us what you hear and see (row 188).
