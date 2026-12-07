@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-07: A route for the radio riddle ([file](claims/other.md))
+
+We searched the whole game world for the radio song's clues. The best fit so far: leave Vice City south-west by Hamlet, past a road-works yard with 33 knocked-over road signs, the largest heap of fallen signs in the state; cross the Grassrivers to the NoFlusher spot under the palms; look out to the lighthouse at sea, beside which the game hides a boat wreck. It is a reading, not proof, and nothing in the world is built to appear only at midnight, so if something happens there a script does it. Drive it at midnight with the radio on and tell us what you hear and see (row 188).
+
 ## 2026-12-07: The spider web, carried over? ([file](claims/other.md))
 
 Robbin Rams looks for Red Dead Redemption 2's spider-web mystery in Leonida: a dreamcatcher over a note about a spider infestation in Brian's lockup, and a Capri house with a question-mark hedge and a guitar pointing at a pole (row 229). No web in the game world is built to appear only at night, so if the mystery is here, a script drives it. His video also settles two older leads: the Spiderweb Coquette (row 93) and the jade-mask painting from *Undead Nightmare* ([Crossovers](mysteries/pop-culture-and-crossovers.md)) are both CONFIRMED.
