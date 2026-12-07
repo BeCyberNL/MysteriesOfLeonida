@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-07: A floating van by the horse monument ([file](claims/other.md))
+
+Just east of the Monument of Leonidan Supremacy in Manifest Canyon, by the lay-by, a van hangs in the air, bobbing about 1.3 m above the grass, with rocks floating around it and something small circling it. The game keeps it among its hidden discoveries, and its scene goes further: the van shimmers, drops with a burst, slams into the ground, bounces and settles on its wheels, and something on it switches on as it lands. Nobody knows yet what sets it off. Go and look: walk up to it, touch it, shoot it, come back at night, and tell us whether it falls, what switches on and where the rocks go (row 232).
+
 ## 2026-12-07: Welcome to Earth ([file](claims/other.md))
 
 On a roof in Tequesta by the bay, someone has been waiting for visitors: a landing circle with "Welcome to Earth", an old warplane with a shark's mouth, and walls full of alien graffiti, including "I believe" crossed out for "I know" and a phone number for lonely aliens, 686-555-0170. Call it from Jason's or Lucia's phone and tell us what happens (row 231).
