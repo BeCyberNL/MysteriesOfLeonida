@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-07: The floating van's camp ([file](claims/other.md))
+
+The floating van by the horse monument has a second place. 1.17 km east-north-east and uphill, at about (-4707, 5891), the game keeps a camp hidden until something switches it on: a tent, a gazebo over a table with a laptop and two cameras, a barbecue, chairs, a portable toilet and litter, and tyre tracks leading away to the north-west. No van stands there. At the monument the van hovers until the game flips one switch, then drops; nothing readable says what flips it, so the script decides. The camp has lamps the game shows from far away at night: after dark, look north-east from the monument. Go to the camp and to the van, in both orders, walk up to the van, touch it, shoot it, and tell us what makes it fall (row 232).
+
 ## 2026-12-07: A floating van by the horse monument ([file](claims/other.md))
 
 Just east of the Monument of Leonidan Supremacy in Manifest Canyon, by the lay-by, a van hangs in the air, bobbing about 1.3 m above the grass, with rocks floating around it and something small circling it. The game keeps it among its hidden discoveries, and its scene goes further: the van shimmers, drops with a burst, slams into the ground, bounces and settles on its wheels, and something on it switches on as it lands. Nobody knows yet what sets it off. Go and look: walk up to it, touch it, shoot it, come back at night, and tell us whether it falls, what switches on and where the rocks go (row 232).
