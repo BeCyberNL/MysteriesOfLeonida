@@ -2,7 +2,7 @@
 
 > **LA-00-R** · Status: **Open** · Opened 2026-12-06 · Updated 2026-12-07 · [Case file on the map](https://theleonidasecrets.com/#file=radio-song)
 
-Inside the dance track "Rhythm of the Night" on the CircoLoco Records Radio station, a deep spoken voice gives what sound like directions: beyond the marshes to the edge of the map, past broken signs where the radio dies, to palms on the sea at midnight and a lighthouse that burns far out and vanishes. Players have found the pieces one by one. Whether they make one route is open. The full history of the hunt is in [other claims](../claims/other.md) row 188; this file gathers the places.
+Inside Michael Bibi's dance track "Rhythm of the Night" (from the CircoLoco Records album Vice City Dreamin', as Genius credits it) on the CircoLoco Records Radio station, a deep spoken voice gives what sound like directions: beyond the marshes to the edge of the map, past broken signs where the radio dies, to palms on the sea at midnight and a lighthouse that burns far out and vanishes. Players have found the pieces one by one. Whether they make one route is open. The full history of the hunt is in [other claims](../claims/other.md) row 188; this file gathers the places.
 
 ## Places
 
@@ -20,7 +20,7 @@ Inside the dance track "Rhythm of the Night" on the CircoLoco Records Radio stat
 
 ### What was found
 
-The riddle is a spoken part mixed into the song; there is no separate voice track in the game's files, and none of the spoken words are in the game's readable text, though the title is. In our own words, following the fullest transcript: drive beyond the marshes to the edge of the map, past broken signs where the radio dies; a road old maps do not show, under palms on the sea at midnight; a lighthouse burning far out at sea that shows for a moment and is gone; a soft voice on the air that lures people where they should not go; under the neon skyline a city below ground, from which those who cross the threshold never come home; and a warning to drive on until morning if you hear distant voices at night. Whispers between the lines ask the listener to follow and to listen. Transcripts differ on single words (a road, a room or a town; a city underground, under glass or under Vice).
+The riddle is a spoken part mixed into the song; there is no separate voice track in the game's files, and none of the spoken words are in the game's readable text, though the title is. In our own words, the transcripts agree on the first half: drive beyond the marshes to the edge of the map, past broken signs where the radio dies; a road (or a turn) that should not be there, hidden under palms by the sea at midnight; a lighthouse burns far out at sea, shows for a moment and is gone; a soft voice on the air speaks of places people should not go, or of things they should not know. From the city on they split. In the fullest player transcript, under the neon skyline lies a city below ground where nothing is as it looks, those who cross its threshold never get home, and whoever hears distant voices at night should turn round and drive until morning. In the transcript on [Genius](https://genius.com/Michael-bibi-rhythm-of-the-night-lyrics) (one contributor, two words marked as not heard), a skyline and a dream of riches lead to a city under ice that is not what it looks, a journey after which only those who chase the music get to stay, a few lines about holding out in the crowd, and laughter under the whispers; there is no warning to drive until morning. Transcripts also differ on single words (a road, a room or a town that should not be; a city underground, under glass, under Vice or under ice).
 
 ### How to see it
 
@@ -41,6 +41,7 @@ THEORY: one easter egg per pair of lines, or one riddle leading to an entrance t
 | A trailer near Grayson with dozens of busted stop signs | CONFIRMED | Beter Barker (2026-12-06), counted in the game world by the Leonida Anomalies Archive |
 | Palms at the NoFlusher spot facing a lighthouse at sea | CONFIRMED | Thiago Matheus (own screenshots, 2026-12-06), checked by the Leonida Anomalies Archive |
 | The spoken part isolated and written down; uncertain words marked | LEAD | lily, Kevy and Jack Annon in The Leonida Secrets Discord (2026-12-06) |
+| A second transcript of the spoken part: the same first half, then a different ending (a city under ice, staying with the music, no warning to drive until morning); two words marked as not heard | LEAD | One contributor on [Genius](https://genius.com/Michael-bibi-rhythm-of-the-night-lyrics) (seen 2026-12-07) |
 | Every known lighthouse, mapped | LEAD | Jack Annon (own map, 2026-12-06) |
 | The road, the town and the dying radio as a railway tunnel under a house | THEORY | Kevy (2026-12-06) |
 | Each line points to a different easter egg; or one riddle toward the Hollow Earth | THEORY | WhizL ([video](https://www.youtube.com/watch?v=pTiCaDI0rnI), 2026-12-06), rinobambino (2026-12-07) |
@@ -56,6 +57,7 @@ THEORY: one easter egg per pair of lines, or one riddle leading to an entrance t
 - Does the boat by the lighthouse at sea ever burn in plain play, or only in Kenton's treasure hunt?
 - Where is the city below ground? The map files place no room deep under Vice City but the heist's bank vault; rooms that only scripts place exist (a nightclub with a backstage, a service warehouse, a bare room, a ship's hold), and where they go is not known.
 - Which word is right: a road, a room or a town that should not be?
+- Which ending is right? The transcripts split from the city line on: a city below ground or under ice; never coming home and driving until morning, or staying with the music. A clean listen to the spoken part settles it.
 
 ## World checks (Leonida Anomalies Archive)
 
