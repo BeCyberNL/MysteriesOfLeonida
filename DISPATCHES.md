@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-07: Welcome to Earth ([file](claims/other.md))
+
+On a roof in Tequesta by the bay, someone has been waiting for visitors: a landing circle with "Welcome to Earth", an old warplane with a shark's mouth, and walls full of alien graffiti, including "I believe" crossed out for "I know" and a phone number for lonely aliens, 686-555-0170. Call it from Jason's or Lucia's phone and tell us what happens (row 231).
+
 ## 2026-12-07: Kenton's treasure ship ([file](claims/other.md))
 
 The ship that exists twice off the Grassrivers is Kenton Rees's treasure ship. In the plane part of his treasure hunt it catches fire, a container goes into the sea and the ship blows up and sinks; the same mission sends a plane into the sea 3 to 5 km past the edge of the map. It lies 700 m from the lighthouse at sea, so it may be the radio song's vanishing light. If you have played Kenton's treasure hunt, tell us what you saw (row 230).
