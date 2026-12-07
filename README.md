@@ -262,6 +262,7 @@ This archive is built from community discoveries, clips and confirmations.
 - **[The Leonida Secrets Discord, #general (fourth sweep)](https://discord.gg/r7Gxp4vfMm)** (Discord)
 - **[The Leonida Secrets Discord, #general (fifth sweep)](https://discord.gg/r7Gxp4vfMm)** (Discord)
 - **[The Leonida Secrets Discord, #general (sixth sweep)](https://discord.gg/r7Gxp4vfMm)** (Discord)
+- **[WhizL, "GTA 6: This Radio Song Hides a MASSIVE Mystery!"](https://www.youtube.com/watch?v=pTiCaDI0rnI)** (Video)
 
 ### Repository Contributors
 - BeCyber

@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-07: Two ways to read the radio song ([file](claims/other.md))
+
+WhizL made a [video](https://www.youtube.com/watch?v=pTiCaDI0rnI) about the radio song with our Discord's transcript, and rinobambino matched its lines one by one to easter eggs the notebook already has: the ghost ship, the 2002 portal, the Hell egg, the bridge where the radio dies, the Skunk Ape, the UFO abduction, a room that should not exist. The other reading is one long riddle toward an entrance to the Hollow Earth. Both are theories for now (row 188).
+
 ## 2026-12-06: The note on the spy boat, photographed ([file](claims/other.md))
 
 A player went out to the wrecked spy boat in the Permit Keys at night and photographed the Old Note in its hatch: it is addressed to Agent Trogon and names a "Joe S. Ru…", the Lampedusa in Vice Beach, a Rumba band, the morning and the pool area, with lines blacked out. The note's wording is now CONFIRMED; whether the name reads Russo in full still needs a sharper photo (row 52).
