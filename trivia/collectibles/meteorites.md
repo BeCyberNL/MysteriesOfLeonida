@@ -2,7 +2,7 @@
 
 > Status: **Open** · Opened 2026-11-30 · Updated 2026-12-05 · Mysteries: [The ley lines](../../mysteries/ley-lines.md), [The seal](../../mysteries/the-seal.md) · Theory: [The circle stays young on meteorite](../../theories/meteorite-longevity.md)
 
-Glowing pieces of meteorite lie all over Leonida: on beaches and islands, in caves, in safes and inside wrecks on the seabed. Pick them up with the prompt "Take Meteorite" and sell them at a pawn shop (Collectible Items) or to Kenton Rees, the treasure hunter in Key Lento. They glow, so they are easiest to see at night. This page tracks every spot players have reported, so the whole map can be covered.
+Glowing pieces of meteorite lie all over Leonida: on beaches and islands, in caves, in safes and inside wrecks on the seabed. Pick them up with the prompt "Take Meteorite" and sell them at a pawn shop (Collectible Items) or to Kenton Rees, the treasure hunter in Key Lento (his own treasure hunt ends at a ship that blows up off the Grassrivers: [other claims](../../claims/other.md) row 230). They glow, so they are easiest to see at night. This page tracks every spot players have reported, so the whole map can be covered.
 
 ## How many there are
 

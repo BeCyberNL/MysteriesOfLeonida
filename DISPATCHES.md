@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-07: Kenton's treasure ship ([file](claims/other.md))
+
+The ship that exists twice off the Grassrivers is Kenton Rees's treasure ship. In the plane part of his treasure hunt it catches fire, a container goes into the sea and the ship blows up and sinks; the same mission sends a plane into the sea 3 to 5 km past the edge of the map. It lies 700 m from the lighthouse at sea, so it may be the radio song's vanishing light. If you have played Kenton's treasure hunt, tell us what you saw (row 230).
+
 ## 2026-12-07: Correction: what may lie under the map ([file](claims/other.md))
 
 We wrote that nothing lies deep under Vice City but the heist's bank vault. That holds only for rooms the map itself places: scripts can place rooms where the map files do not, and four rooms exist in the game that no map file places at all (a nightclub with a backstage, a service warehouse, a bare room, a ship's hold). So a city below ground is not ruled out. Close to the riddle's route, the game also keeps a cargo ship off the Grassrivers in two versions, afloat and sunk (row 188).
