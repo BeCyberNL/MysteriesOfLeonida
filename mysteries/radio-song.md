@@ -15,6 +15,8 @@ Inside Michael Bibi's dance track "Rhythm of the Night" (from the CircoLoco Reco
 | The lighthouse at sea | Off the Grassrivers, Mariana County, about (-6054, -4908) | CONFIRMED | A lighthouse out at sea, standing at all hours | [map](https://theleonidasecrets.com/#file=radio-song) |
 | The hidden boat wreck | 250 m north of the lighthouse at sea, 13 m down | CONFIRMED (in the game's files) | The wreck of a boat that blew up, hidden until the game switches it on | [map](https://theleonidasecrets.com/#file=radio-song) |
 | Kenton's treasure ship | Off the Grassrivers, about (-6450, -4300) | CONFIRMED (in the game's files) / LEAD (in play) | A cargo ship kept afloat and sunk; it burns and blows up in Kenton Rees's treasure hunt ([row 230](../claims/other.md)) | [map](https://theleonidasecrets.com/#file=radio-song) |
+| The old broken bridge | Beside the highway west of Key Lento toward Abismo Key, from about (-3435, -6837) to (-6028, -7006) | CONFIRMED | An old bridge in broken pieces runs next to the road for some 3 km: a road that is there but leads into the water | [map](https://theleonidasecrets.com/#file=radio-song) |
+| The lighthouse far out at sea in the south | South of the Keys, about (-2271, -8323) | CONFIRMED (the lighthouse) / LEAD (a red pane) | A lighthouse alone at sea with a room inside, probably the one BTwomey climbs; he reports a single red pane in its lantern | [map](https://theleonidasecrets.com/#file=radio-song) |
 
 ## Write-up
 
@@ -33,6 +35,8 @@ THEORY: the route that fits best leaves Vice City south-west by Hamlet, past the
 
 THEORY: one easter egg per pair of lines, or one riddle leading to an entrance to the Hollow Earth ([WhizL](https://www.youtube.com/watch?v=pTiCaDI0rnI)). rinobambino matches each line to an easter egg the notebook already has: the ghost ship, the 2002 portal, the Hell egg, the bridge where the radio dies, the Skunk Ape, the UFO abduction, a room that should not be.
 
+THEORY: a second route runs south instead of west ([BTwomey](https://www.youtube.com/watch?v=e4FRZRM2aGQ)): from the marshes through Hamlet's road works with the fallen signs, along the highway to Key Lento and on toward Abismo Key, where the old broken bridge beside the road is the road that should not be; from there a lighthouse stands far out at sea, and one red pane in its lantern makes the turning beam flash red from afar, like a fire that is there for a moment and gone. Both routes start at the same heap of fallen signs.
+
 ## Community reports
 
 | Report | Grade | From |
@@ -44,8 +48,11 @@ THEORY: one easter egg per pair of lines, or one riddle leading to an entrance t
 | A second transcript of the spoken part: the same first half, then a different ending (a city under ice, staying with the music, no warning to drive until morning); two words marked as not heard | LEAD | One contributor on [Genius](https://genius.com/Michael-bibi-rhythm-of-the-night-lyrics) (seen 2026-12-07) |
 | Every known lighthouse, mapped | LEAD | Jack Annon (own map, 2026-12-06) |
 | A third hearing of the line after the city: the mission starts the journey and the player's own map marker sets the way. Test: stand at the palms and put a marker on the lighthouse | LEAD | Slowman on The Leonida Secrets Discord (2026-12-08) |
+| One red pane in the lantern of a lighthouse far out at sea makes its beam flash red from afar; he found it on no other lighthouse | LEAD | BTwomey ([video](https://www.youtube.com/watch?v=e4FRZRM2aGQ), seen 2026-12-08) |
+| A fourth hearing of the spoken part, which he places about 1:48 into the song: the same first half; in the second, a fortune under the skyline, a city hidden under grass, a marker that guides the mission, and only those who follow strange letters may stay | LEAD | BTwomey ([video](https://www.youtube.com/watch?v=e4FRZRM2aGQ), seen 2026-12-08) |
 | The road, the town and the dying radio as a railway tunnel under a house | THEORY | Kevy (2026-12-06) |
 | Each line points to a different easter egg; or one riddle toward the Hollow Earth | THEORY | WhizL ([video](https://www.youtube.com/watch?v=pTiCaDI0rnI), 2026-12-06), rinobambino (2026-12-07) |
+| A route south: Hamlet's fallen signs, Key Lento, and the old broken bridge toward Abismo Key as the road that should not be | THEORY | BTwomey ([video](https://www.youtube.com/watch?v=e4FRZRM2aGQ), seen 2026-12-08) |
 | The place is the road tunnel under the bay between the port and Waxman Island, about (490, -645) to (281, 240): a row of tall palms runs above it, sea-life murals line it, it is under Vice City, and of its many exit signs only one is lit; a Latin line is painted at the north entrance | THEORY | Dugongwong on The Leonida Secrets Discord (own photos, 2026-12-07) |
 
 ## Tested and rejected
@@ -60,6 +67,7 @@ THEORY: one easter egg per pair of lines, or one riddle leading to an entrance t
 - Where is the city below ground? The map files place no room deep under Vice City but the heist's bank vault; rooms that only scripts place exist (a nightclub with a backstage, a service warehouse, a bare room, a ship's hold), and where they go is not known.
 - Which word is right: a road, a room or a town that should not be?
 - Does a map marker on the lighthouse, set from the palms, change anything?
+- Does the far-south lighthouse's lantern have one red pane, and is it the only lighthouse that does? Watch its beam from the old bridge at night.
 - Which ending is right? The transcripts split from the city line on: a city below ground or under ice; never coming home and driving until morning, or staying with the music. A clean listen to the spoken part settles it.
 
 ## World checks (Leonida Anomalies Archive)
@@ -67,6 +75,8 @@ THEORY: one easter egg per pair of lines, or one riddle leading to an entrance t
 | What we checked | Result | Grade |
 |---|---|---|
 | The song | In the game's own audio as a track of the CircoLoco station; a single stereo stream with the voice mixed in | CONFIRMED |
+| Old bridges by Key Lento | An old bridge in broken pieces runs beside the highway for some 3 km toward Abismo Key; other broken bridges stand in the Grassrivers, at Bonanza and inland | CONFIRMED |
+| Lighthouses | Eight lighthouse lamps in the state; none is switched on or off by the game's scripts; the two lighthouses out at sea are different models, so 'the same model elsewhere' cannot be checked by matching them; the lantern glass is not checked yet | CONFIRMED (the lamps) / LEAD (the red pane) |
 | Fallen signs, statewide | Of some 43,000 road signs, 260 lean or lie down; the two biggest heaps are at Hamlet (33) and north of Grayson (30) | CONFIRMED |
 | Rooms deep under Vice City | Only the heist's bank vault among rooms the map places; four rooms exist that only scripts can place | CONFIRMED (the vault) / LEAD (the rest) |
 | Night-only objects | None that matter: nothing is built to appear around midnight | NOT FOUND |
