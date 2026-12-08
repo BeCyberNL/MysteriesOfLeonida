@@ -7,7 +7,7 @@ Watch two ghost keepers fight at the top of St. Lucia Lighthouse, then sail into
 - Chapter or story point: from Chapter 1 on. The ghost ship comes back every night.
 - Character: Not known. No guide names one.
 - Time of day: night. The ghosts appear between 22:00 and 04:00 (one guide says only after midnight). The wreck works between 01:00 and 01:30.
-- Weather: the fog at the wreck rolls in by itself, and you need it. FinalBoss says to wait for a storm before you set out (LEAD); Hold To Reset says some players think a storm helps but could not confirm it.
+- Weather: the fog at the wreck rolls in by itself, and you need it. The ship brings its own storm: proven in the game's scripts (checked by the Leonida Anomalies Archive), when the ghost ship appears the game turns the weather to a thunderstorm itself and holds it while the ship is out. FinalBoss says to wait for a storm before you set out (LEAD); Hold To Reset says some players think a storm helps but could not confirm it.
 - Bring a boat, scuba gear and a metal detector. There is no bridge to the island (CONFIRMED).
 - Bring binoculars. The ship is tiny and gone in seconds.
 - Things to do first: pick up the scuba gear and the metal detector from the orange boat (step 8).

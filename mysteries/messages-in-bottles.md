@@ -1,6 +1,6 @@
 # Messages in bottles
 
-> **LA-31-Y** · Status: **Open** · Opened 2026-11-30 · Updated 2026-12-06
+> **LA-31-Y** · Status: **Open** · Opened 2026-11-30 · Updated 2026-12-08
 
 Six bottles wash up on six islands of the Shoeless Keys, north-west of Key Lento. Each holds a note signed YCP, from a man trapped inside a sunken boat somewhere between Vice City and Cuba. The notes are a story with a last clue, and nobody has found the boat.
 
@@ -56,6 +56,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The bottle notes | The game has six bottle notes, which it places itself while it runs, and a seventh that belongs to a separate find: a door in Port Gellhorn, about (-6945, 3686), with a scene in which someone answers a knock | CONFIRMED (the notes and the door scene) / LEAD (any tie to Yordanis) |
+| The six notes, in the game's scripts | Proven in the game's scripts (checked by the Leonida Anomalies Archive): six message-in-a-bottle notes, each a discovery of its own, lie on the coast of Mariana County, in the Keys; some come with a rum bottle. Picking one up completes it | CONFIRMED |
 | The spy boat | The boat hatch in the Permit Keys, about (-5553, -6718), is a step of the Russo chain in the game's files | CONFIRMED |
 | The names in the notes | None of Yordanis, Yarelys, Yaniel, Yanpier or YCP is in the game's readable text: notes are pictures, which this check cannot read | NOT CONFIRMED (in text) |
 

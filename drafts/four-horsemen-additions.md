@@ -11,7 +11,7 @@
 
 | Finding | Result | Who | Date | How (platform, steps, link to their own clip) |
 |---|---|---|---|---|
-| The cone on the green horse brings the storm and lightning strikes the globe | Confirmed | YouTube / WhizL | 2026-11-29 | Nighttime thunderstorm (~21:15) after removing cone ([clip 1](https://www.youtube.com/shorts/vElVH2K5FPw), [WhizL](https://www.youtube.com/shorts/-i3ALLkaV2Q)) |
+| The cone on the green horse brings the storm and lightning strikes the globe | Confirmed (the strike; the cone as its trigger was DEBUNKED on 2026-12-08, see [The Four Horsemen](../mysteries/four-horsemen.md), Tested and rejected) | YouTube / WhizL | 2026-11-29 | Nighttime thunderstorm (~21:15) after removing cone ([clip 1](https://www.youtube.com/shorts/vElVH2K5FPw), [WhizL](https://www.youtube.com/shorts/-i3ALLkaV2Q)) |
 
 ## Tested and rejected
 

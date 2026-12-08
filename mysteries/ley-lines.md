@@ -1,6 +1,6 @@
 # The ley lines
 
-> **LA-07-L** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-06 · [Case file on the map](https://theleonidasecrets.com/#file=ley-lines)
+> **LA-07-L** · Status: **Open** · Opened 2026-11-29 · Updated 2026-12-08 · [Case file on the map](https://theleonidasecrets.com/#file=ley-lines)
 
 An account that posts as #RealLeonida shares a hand-drawn map: ley lines under Mount Kalaga and Lake Tallaloko, where visitors from space are said to charge their ships. We laid the map over Leonida. Its lines meet at the lake beside Evergreen, one crossing sits on the bell of dread, and the riddle itself is posted in the comments.
 
@@ -148,6 +148,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The KEEP OUT paint | The western tower's shed has a switch, and the painted warning can be turned on and off | CONFIRMED |
 | The burnt tower's radio | Nothing near the burnt tower can be switched: the night static is played by the game's scripts alone | CONFIRMED |
 | The logbooks' pages | Three logbooks, read page by page: Kalaga Tower (A. Majuelo and P. Jermaine), Switchback Tower (S. Frosh and K. Bates) and Stone Hills Tower (D. Cortez and M. Herron). They hold the June 7 to 16 story as players tell it: "DC dead" on June 14, the radio call that sounded like CN "but def not him", the gliding man drawn at 23:59 on June 14, a page of "who is the gliding man", and the evacuation call at 03:04 on June 16 | CONFIRMED |
+| The logbooks as a set | Proven in the game's scripts (checked by the Leonida Anomalies Archive): three logbooks high in the Lummox County mountains form one set, one of them with a keypad nearby, and picking up the last of the three plays a closing moment. This matches the chime players report after reading all three (Community reports) | CONFIRMED |
 | The rocks at the Sands of Time fire | The game's text has the residents' lines about the rocks, about Joan on the beach and Karl, and the complaint of the one who has none. No line calls the rocks meteorites | CONFIRMED (the lines) |
 | The woman with the meteorite | A woman stands under the Sands of Time parasols at Vinewood Beach with a meteorite, the one meteorite the game places where we can read it. The game has her lines about the rock from the roof, feeling young again and her lucky charm | CONFIRMED |
 | The three red lights | Navigation beacons stand on the Featherstone sandbars about 2 km west-north-west of the tower, next to the freighter wreck. But they are ordinary channel markers in red and green pairs, like some 430 others across Leonida. In the cluster at 280 to 287 degrees from the tower stand two red and four green; two more reds stand at 250 and 260 degrees. No three reds stand together, and none stand to the north-west. The only three red lights together in that quarter are three buoys 2.1 to 2.2 km to the north-north-west, over open water, not on a sandbar. The tower's one directional antenna, a small dish, points along the line east to west (83 or 263 degrees), not north-west | CONFIRMED (the beacons there) / NOT CONFIRMED (three red lights) |

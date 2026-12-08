@@ -14,7 +14,7 @@ Grades follow [CONTRIBUTING.md](../../CONTRIBUTING.md). A spot shown in a player
 
 | # | Area | Spot | Chunks | Grade | Checked landmark | Sources |
 |---|---|---|---|---|---|---|
-| 1 | Vinewood Beach (Sands of Time) | Held by a woman on the beach under the home's parasols | 1 | CONFIRMED | The woman and the meteorite (445, 4547) | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); the game's lines |
+| 1 | Vinewood Beach (Sands of Time) | Held by a woman on the beach under the home's parasols. Her prompt reads Take Rock until you own a meteorite, then Take Meteorite (proven in the game's scripts) | 1 | CONFIRMED | The woman and the meteorite (445, 4547) | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)); the game's lines |
 | 3 | Facility 1 (underwater, west of Milezero Air Station) | In the safe (code 80085) | 1 | CONFIRMED | — | Bouncing Ball Clips ([clip](https://www.youtube.com/shorts/6genKyw4uX0)); GTA6Ops; GTA6 Pocket; confirmed in play by the notebook's maintainer (2026-11-30): the code is in the email on the station's computer. Some guides give 880585 for this safe ([gta6.house](https://gta6.house/library/brands/burg-industries)); the code that opened it in play is 80085 |
 | 2 | Sands of Time, Waning Sands | The desk in the downstairs office, past the pool table | 1 | LEAD | The home (319, 4433) | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
 | 4 | Facility 1 | On the seabed near the station: a large meteorite set piece; whether a chunk can be taken there is open | 1 | LEAD | The set piece lies there in the world | [The seal](../../mysteries/the-seal.md) |

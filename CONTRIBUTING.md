@@ -54,6 +54,18 @@ Write the test so anyone can repeat it: what the claim predicts, what you did, w
 **DEBUNKED** when the test is clear and nobody can show it working. Debunked claims stay in the file, struck through
 in a *Tested and rejected* list, so nobody spends a night on them again.
 
+## Proven in the game's scripts
+
+A check done by the notebook's maintainers (the Leonida Anomalies Archive), who read the game's own logic to see what
+makes a thing happen. It counts on its own: a finding **proven in the game's scripts** is **CONFIRMED**, and a claim is
+**DEBUNKED** when the scripts show that its cause or mechanism cannot be the trigger.
+
+- Public text gives the conclusion in plain words ("the strike needs night, a thunderstorm and the statue in view"),
+  never the game's internal names, numbers or labels.
+- In a mystery file it goes under *World checks* (or *Tested and rejected* for a debunk), marked "Proven in the game's
+  scripts (checked by the Leonida Anomalies Archive)".
+- Players' Confirmations rows count as before.
+
 ## Style
 
 - Plain sentences. Say what is there before saying what it means.

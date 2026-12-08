@@ -1,6 +1,6 @@
 # St. Lucia Lighthouse & The Ghost Ship
 
-> **LA-22-G** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-06 · [Case file on the map](https://theleonidasecrets.com/#file=ghost-ship)
+> **LA-22-G** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-08 · [Case file on the map](https://theleonidasecrets.com/#file=ghost-ship)
 
 On Little Hardin Island, two 1909 lighthouse keepers re-enact a fatal argument after midnight, leading players out into the fog to recover the glowing Cursed Knife and witness a spectral green ghost ship.
 
@@ -55,6 +55,8 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The ghost ship | A ghost-ship object exists that the game places itself | CONFIRMED |
+| Where the ship sails, and its storm | Proven in the game's scripts (checked by the Leonida Anomalies Archive): the ghost ship appears at sea in the Atlantic, far out in open ocean. When it starts, the game turns the weather to a thunderstorm over about 30 seconds and holds the storm for as long as the ghost ship is out | CONFIRMED |
+| A reading about the ship | Proven in the game's scripts (checked by the Leonida Anomalies Archive): the psychic has a reading about the ghost ship, remembered separately for Jason and for Lucia, as with every mystery that has a reading. That Rita's line about the old men at the lighthouse is this reading is our matching | CONFIRMED (a reading exists) / THEORY (which line) |
 | The Cursed Knife | Exists as an item | CONFIRMED |
 | St. Lucia Lighthouse | An in-game ad calls it one of the oldest lighthouses in the country, north of Waning Sands | CONFIRMED |
 | A body under the water | The game places a body it calls the lighthouse's mystery corpse beside a rowing boat, 14 m down, 232 m east of the lighthouse, at about (896, 6336): where the hunt sends you east of the lighthouse and the fog stops the boat over the wreck. Our guess: the keeper who goes over the rail in the 1909 scene, or the Cursed Knife's owner | CONFIRMED (in the game's files) / THEORY (whose body) |

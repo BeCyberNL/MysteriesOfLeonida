@@ -1,6 +1,6 @@
 # The seal
 
-> **LA-13-S** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=the-seal)
+> **LA-13-S** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-08 · [Case file on the map](https://theleonidasecrets.com/#file=the-seal)
 
 A chain players are walking step by step: an underwater station marked with a large 1 (Facility 1), symbols hidden under toys, a psychic in Grayson, an occult seal, and a Crosstown stairwell that goes dark and writes LIES on its walls. Every place in this file stands in the world. What waits at the end is not known yet.
 
@@ -158,6 +158,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The Crosstown stairwell building (the Marbelle Hotel) | A reinforced safe stands in the building, where the guides put the 955214 safe | CONFIRMED |
+| Facility 1, in the game's scripts | Proven in the game's scripts (checked by the Leonida Anomalies Archive): completing the station on its computer brings a phone message from the characters' "meteorite guy", with the meteorite attached, and the station's safe opens only once that meteorite has been found. Details and an open question: [The Four Horsemen](four-horsemen.md), World checks and Open questions | CONFIRMED |
 | The stairwell markings | Hidden until the game switches them on. The seal appears only in the Grayson shop, its office and this stairwell | CONFIRMED |
 | The graffiti on the Grayson houses (2026-12-05) | Checked by what each building draws: the seal is drawn only by the shop, its office and the stairwell. The planet-sigil house draws the BE SWALLOWED sheet and three rare occult sheets, not the seal. The star-sigil house draws none of the shop's rare sheets; its rarest pictures are shared only with a decal in the Waxman Island zoo, about (285, 471), not yet looked at. An earlier row here, which put the seal on both houses, is corrected | CONFIRMED (what the buildings draw) / LEAD (the Waxman Island decal) |
 | D-207's graffiti | Besides the drawn eyes, D-207 draws three rare occult sheets used only by the stairwell, the Grayson shop, its office, the house with the same eyes and the planet-sigil house. The bird graffiti is also drawn on the outside of two abandoned buildings beside it, about 50 m and 100 m away | CONFIRMED (the sheets) / LEAD (the birds outside, in play) |

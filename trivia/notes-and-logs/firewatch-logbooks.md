@@ -27,6 +27,6 @@ The video's summaries spell some names differently (S. Frost, M. Haron, A. Manue
 
 Jetro reports (LEAD, one clip):
 
-- Reading all three logbooks plays a chime. After that the Stone Hills shed locks itself for good, with a new KEEP OUT sign.
+- Reading all three logbooks plays a chime. After that the Stone Hills shed locks itself for good, with a new KEEP OUT sign. (The chime is now CONFIRMED: other players report it too, and proven in the game's scripts (checked by the Leonida Anomalies Archive), the three logbooks form one set whose last pickup plays a closing moment; see [The ley lines](../../mysteries/ley-lines.md), World checks.)
 - At the burnt tower the fire damage stops at the edge of the clearing, and only a radio is left. Waiting there overnight, he hears a distorted transmission at about 22:15, and Lucia reacts to it. Staying at Switchback overnight, lighting fires, smoking and using Lucia's focus brought nothing more.
 - His reading (THEORY): the ghost woman on a foggy Mount Kalaga road, under a green streetlamp, who whispers "Help me" and scrambles the car radio, is the missing Katie Bates or S. Frosh. Others tie the towers to the Four Horses monument (THEORY).
