@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-08: Nine hidden places nobody has shown yet ([file](claims/other.md))
+
+The game keeps a list of hidden discoveries, and nine of them are not in this notebook yet: a giant skeleton on the sea floor off Bobcat Key, a giant nest with eggs on top of a radio mast 400 m up in Bluegrass, a floating island of rubbish, abandoned trains in the forest, a burnt stretch of marsh, a toxic dump near the Skunk Ape's haunt, a coral farm under water, a house swallowed by kudzu and a register stone on a summit. Go and find them, and send us your photos (rows 237 to 245).
+
 ## 2026-12-08: Lamps that scream ([file](claims/other.md))
 
 Shoot the lantern-style lamps right by the Tallaloko cult's Evergreen cabin and some of them scream; so do the same lamps at Camila Fuentes's mansion on Starfish Island. Nothing in the game's files explains it. Tell us which lamps scream, and whether other cult members' homes have them too (row 236).
