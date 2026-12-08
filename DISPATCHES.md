@@ -2,9 +2,11 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
-## 2026-12-08: Proven in the game's scripts: the monument's lightning, and a cone that does nothing ([file](mysteries/four-horsemen.md))
+## 2026-12-08: Proven in the game's scripts: the monument's storm ([file](mysteries/four-horsemen.md))
 
-A new kind of check: the Leonida Anomalies Archive read the game's own logic to see what makes things happen ([CONTRIBUTING](CONTRIBUTING.md)). The lightning at the horse monument needs three things at once: night (20:00 to 04:59), a thunderstorm and the statue in view. At night the monument calls up the storm itself, so nobody has to wait for one, and it is not random. The traffic cone on the green horse plays no part, and neither does Facility 1: both are now DEBUNKED as triggers. Also proven: how Facility 1 is completed on its computer, with a phone message from the characters' "meteorite guy" (one open question about its safe, in [The Four Horsemen](mysteries/four-horsemen.md)); the ghost ship sails far out in the Atlantic and brings its own thunderstorm ([the ghost ship](mysteries/ghost-ship.md)); the psychic's readings follow the mysteries each character has been through ([other claims](claims/other.md) row 38); the three mountain logbooks form one set whose last pickup plays the chime ([The ley lines](mysteries/ley-lines.md)); the six bottle notes ([Messages in bottles](mysteries/messages-in-bottles.md)); the beach lady's Take Rock and Take Meteorite ([Six hidden secrets](mysteries/unfound-secrets.md)); and the 72 perk cards of the arcade game Survivor, whose DEVELOPER DEBUG card is the only developer debug in the game (rows 246 and 247). The story's chapters, home bases and seasons, and a late mission that remembers what you did, are in other claims behind spoiler folds (rows 189, 248 and 249).
+A new kind of check: the Leonida Anomalies Archive read the game's own logic to see what makes things happen ([CONTRIBUTING](CONTRIBUTING.md)). The lightning at the horse monument only happens at night (20:00 to 04:59) and in a thunderstorm. If no storm is blowing at night, the monument brings its own, so nobody has to wait for natural storm weather, and afterwards a hidden part of the place appears. Facility 1 has no part in it. Also proven: how Facility 1 is completed on its computer, with a phone message from the characters' "meteorite guy" ([The Four Horsemen](mysteries/four-horsemen.md)); the ghost ship sails far out in the Atlantic and brings its own thunderstorm ([the ghost ship](mysteries/ghost-ship.md)); the psychic's readings follow the mysteries each character has been through ([other claims](claims/other.md) row 38); the three mountain logbooks form one set whose last pickup plays the chime ([The ley lines](mysteries/ley-lines.md)); the six bottle notes ([Messages in bottles](mysteries/messages-in-bottles.md)); the beach lady's Take Rock and Take Meteorite ([Six hidden secrets](mysteries/unfound-secrets.md)); and the 72 perk cards of the arcade game Survivor, whose DEVELOPER DEBUG card is the only developer debug in the game (rows 246 and 247). The story's chapters, home bases and seasons, and a late mission that remembers what you did, are in other claims behind spoiler folds (rows 189, 248 and 249).
+
+Correction: an earlier version of this pass rejected the cone claim; the game's scripts do not rule it out, so it is restored.
 
 ## 2026-12-08: Nine hidden places nobody has shown yet ([file](claims/other.md))
 
@@ -708,8 +710,6 @@ A van in Millport warns about SERA, and a rocket's wreckage lies in the hills. T
 ## 2026-11-29: The storm at the monument ([file](mysteries/four-horsemen.md))
 
 The lightning that burns the monument's globe has a trigger: the traffic cone on the green horse's head. Knock it off and wait for the storm.
-
-Corrected 2026-12-08: the cone is not the trigger. Proven in the game's scripts, the strike needs night, a thunderstorm and the statue in view, and at night the monument calls up the storm itself (see the dispatch of 2026-12-08).
 
 ## 2026-11-29: The burnt tower ([file](mysteries/ley-lines.md))
 

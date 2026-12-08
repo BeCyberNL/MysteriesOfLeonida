@@ -60,7 +60,7 @@ A check done by the notebook's maintainers (the Leonida Anomalies Archive), who 
 makes a thing happen. It counts on its own: a finding **proven in the game's scripts** is **CONFIRMED**, and a claim is
 **DEBUNKED** when the scripts show that its cause or mechanism cannot be the trigger.
 
-- Public text gives the conclusion in plain words ("the strike needs night, a thunderstorm and the statue in view"),
+- Public text gives the conclusion in plain words ("the strike only happens at night, in a thunderstorm"),
   never the game's internal names, numbers or labels.
 - In a mystery file it goes under *World checks* (or *Tested and rejected* for a debunk), marked "Proven in the game's
   scripts (checked by the Leonida Anomalies Archive)".
