@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-08: Lamps that scream ([file](claims/other.md))
+
+Shoot the lantern-style lamps right by the Tallaloko cult's Evergreen cabin and some of them scream; so do the same lamps at Camila Fuentes's mansion on Starfish Island. Nothing in the game's files explains it. Tell us which lamps scream, and whether other cult members' homes have them too (row 236).
+
 ## 2026-12-08: A park map, a safe's symbols and one trophy for many events ([file](claims/other.md))
 
 A passer-by at the Four Horsemen monument reads a Grassrivers National Park map and drops it when robbed (row 233). After the mission Safe Word, a safe's dial shows a ring of symbols for a moment: photograph it if you see it (row 234). And the trophy What the Hell Happened unlocks at different strange events: tell us where you got it (row 235).
