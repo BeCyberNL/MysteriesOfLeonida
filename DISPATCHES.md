@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-08: A park map, a safe's symbols and one trophy for many events ([file](claims/other.md))
+
+A passer-by at the Four Horsemen monument reads a Grassrivers National Park map and drops it when robbed (row 233). After the mission Safe Word, a safe's dial shows a ring of symbols for a moment: photograph it if you see it (row 234). And the trophy What the Hell Happened unlocks at different strange events: tell us where you got it (row 235).
+
 ## 2026-12-07: The floating van's camp ([file](claims/other.md))
 
 The floating van by the horse monument has a second place. 1.17 km east-north-east and uphill, at about (-4707, 5891), the game keeps a camp hidden until something switches it on: a tent, a gazebo over a table with a laptop and two cameras, a barbecue, chairs, a portable toilet and litter, and tyre tracks leading away to the north-west. No van stands there. At the monument the van hovers until the game flips one switch, then drops; nothing readable says what flips it, so the script decides. The camp has lamps the game shows from far away at night: after dark, look north-east from the monument. Go to the camp and to the van, in both orders, walk up to the van, touch it, shoot it, and tell us what makes it fall (row 232).
