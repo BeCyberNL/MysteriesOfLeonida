@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-09: The websites behind the game ([file](trivia/apps-and-radio/real-websites.md))
+
+A new reference file lists every real web address the game leads to. The QR codes on the van and on the camper with the eye are one Rockstar short link, and it opens one of nine "seized by the FIB" pages at random, each sponsored by a joke advert: a trip to Colombia, a fake I.D., black rhinos by post, a masterclass by one Nicolas "Roadkill" Cardenas, a hair-loss cure made from cat hair. The ninth page, organized retail theft, is on no fan list, and its advert is empty in our copy. Fourteen other crime names we tried do not exist. Still open: the short link's higher numbers, the code on the box in Brian's office, a "real website" code by Wildland Zoo, and eight domains Take-Two registered in 2025. Each check takes a phone and a few minutes ([other claims](claims/other.md) row 67).
+
 ## 2026-12-09: A name for the man on the bike, a test for the car reveal and a theory for the dead cow ([file](mysteries/ley-lines.md))
 
 The man taken by the UFO in the phone's video by the bicycle on Mount Kalaga may be S. Frosh, the Switchback lookout who left for supplies on June 12 and never came back. Game Rant hears him shout Kaylah, not Caleb, which could be his partner K. (Katie) Bates, and sees a shadow burned into the rock behind the bike that matches the gliding man drawings. Listen to the video, write the name down and photograph the shadow ([The ley lines](mysteries/ley-lines.md)). A test for the car reveal: the game's other container cars only open with the Cut-Off Tool from Chapter 3, so visit the reveal's five containers before and after you have it ([Six hidden secrets](mysteries/unfound-secrets.md)). A new theory: the secret dead cow is Tootsie ([the theory](theories/the-dead-cow-is-tootsie.md)). And Vice & Cinema, who spread the radio song, outlined a search area that turned up nothing: it needs laying over our route ([The song on the radio](mysteries/radio-song.md)).

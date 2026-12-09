@@ -269,6 +269,9 @@ This archive is built from community discoveries, clips and confirmations.
 - **[Mobalytics (SCOOP container cars)](https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-secret-scoop-vehicles)** (Guide)
 - **[GamesRadar+ (the Cut-Off Tool)](https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/)** (Guide)
 - **[Vice & Cinema, via Gamers Extra](https://gamersextra.com/news/gta-6-players-find-a-cryptic-radio-message-about-a-town-that-shouldn-t-exist/)** (X / Article)
+- **[peekhole.de (a fan site on the Peekhole QR code)](https://peekhole.de/gta-6-peekhole)** (Fan site)
+- **[ANTI/HYPE (the QR codes)](https://antihype.com.br/c/games/peekhole-gta-6-onlyfans-parodia-qr-code/)** (Article)
+- **[RockstarINTEL (Tez2's domains)](https://rockstarintel.com/new-leaked-gta-6-details-reveal-funny-parodies/)** (Article)
 
 ### Repository Contributors
 - BeCyber
