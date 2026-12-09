@@ -4,7 +4,7 @@
 
 | Report | Grade | From |
 |---|---|---|
-| Evergreen ritual room (`7304`) requires Chapter 2+ and photographing Zanda Burg's and Marcus Fielding's emails; Tallaloko Knife is inside. | CONFIRMED | [YouTube guide](https://www.youtube.com/watch?v=OKK-WlY2JxU) |
+| Evergreen ritual room (`7304`) requires Chapter 2+ and photographing Zanda Burg's and Marcus Fielding's emails; Tallaloko Knife is inside. | CONFIRMED (corrected 2026-12-09: Burg's e-mail is not needed, see [The Four Horsemen](../mysteries/four-horsemen.md), Tested and rejected) | [YouTube guide](https://www.youtube.com/watch?v=OKK-WlY2JxU) |
 | Cracked globe at the Monument of Leonidan Supremacy can be climbed inside after lightning strikes. | LEAD | [ViceCityDB](https://vicecitydb.org/secrets) |
 
 ## Confirmations

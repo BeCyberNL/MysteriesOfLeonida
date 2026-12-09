@@ -1,6 +1,6 @@
 # The song on the radio
 
-> **LA-00-R** · Status: **Open** · Opened 2026-12-06 · Updated 2026-12-08 · [Case file on the map](https://theleonidasecrets.com/#file=radio-song)
+> **LA-00-R** · Status: **Open** · Opened 2026-12-06 · Updated 2026-12-09 · [Case file on the map](https://theleonidasecrets.com/#file=radio-song)
 
 Inside Michael Bibi's dance track "Rhythm of the Night" (from the CircoLoco Records album Vice City Dreamin', as Genius credits it) on the CircoLoco Records Radio station, a deep spoken voice gives what sound like directions: beyond the marshes to the edge of the map, past broken signs where the radio dies, to palms on the sea at midnight and a lighthouse that burns far out and vanishes. Players have found the pieces one by one. Whether they make one route is open. The full history of the hunt is in [other claims](../claims/other.md) row 188; this file gathers the places.
 
@@ -62,7 +62,7 @@ THEORY: a second route runs south instead of west ([BTwomey](https://www.youtube
 
 ## Open questions
 
-- Does the radio die anywhere on the route at midnight? No place in the game world is set up to silence it, so it would be scripted, like the static at the Moreau tower around 22:00.
+- Does the radio die anywhere on the route at midnight? Answered in part (2026-12-09): proven in the game's scripts, nowhere in the game does the car or phone radio die or turn to static just because of the place. The burnt Moreau tower has a scripted radio set of its own ([The ley lines](ley-lines.md)).
 - Does the boat by the lighthouse at sea ever burn in plain play, or only in Kenton's treasure hunt?
 - Where is the city below ground? The map files place no room deep under Vice City but the heist's bank vault; rooms that only scripts place exist (a nightclub with a backstage, a service warehouse, a bare room, a ship's hold), and where they go is not known.
 - Which word is right: a road, a room or a town that should not be?

@@ -1,6 +1,6 @@
 # The seal
 
-> **LA-13-S** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-08 · [Case file on the map](https://theleonidasecrets.com/#file=the-seal)
+> **LA-13-S** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-09 · [Case file on the map](https://theleonidasecrets.com/#file=the-seal)
 
 A chain players are walking step by step: an underwater station marked with a large 1 (Facility 1), symbols hidden under toys, a psychic in Grayson, an occult seal, and a Crosstown stairwell that goes dark and writes LIES on its walls. Every place in this file stands in the world. What waits at the end is not known yet.
 
@@ -9,7 +9,7 @@ A chain players are walking step by step: an underwater station marked with a la
 | Place | Area | Grade | What is there | Map |
 |---|---|---|---|---|
 | Facility 1 | Open sea, south-west | CONFIRMED | The one station of five with an alien room, BURG INDUSTRIES and a large 1. A meteorite lies on the seabed beside it. | [map](https://theleonidasecrets.com/#r=place%3Aseal-facility) |
-| Rita's tarot house | Grayson, Lummox County | CONFIRMED | A psychic who can be visited five times. On the last visit her eyes flare red. | [map](https://theleonidasecrets.com/#r=place%3Aseal-tarot) |
+| Rita's tarot house | Grayson, Lummox County | CONFIRMED | A psychic who can be visited five times. On the last visit her eyes flare red; on the fifth she shrieks (proven in the game's scripts, 2026-12-09). | [map](https://theleonidasecrets.com/#r=place%3Aseal-tarot) |
 | The seal shop | Grayson, Lummox County | CONFIRMED | An abandoned realtor's office, Benson Rentals (Benson Real Estate Office outside), turned shrine, marked with the seal. The realtor's notepad lies on the desk. | [map](https://theleonidasecrets.com/#r=place%3Aseal-office) |
 | A house with the same eyes | Grayson, Lummox County | CONFIRMED | The same drawn eyes and occult graffiti as the shop and the stairwell, without the seal. | [map](https://theleonidasecrets.com/#r=place%3Aseal-house) |
 | The house with the star sigil | Grayson, Lummox County | CONFIRMED | About 300 m north-east of the seal shop (−5419, 6945). A second sigil, a star of triangles with eyes and moons around a glyph cluster, is painted on its wooden ramp. A check of what the house draws finds none of the shop's rare graffiti sheets on it (see Two more houses in Grayson). | — |
@@ -157,6 +157,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 
 | What we checked | Result | Grade |
 |---|---|---|
+| The pet cemetery, in the game's scripts | Proven in the game's scripts (2026-12-09): Grayson's pet cemetery, by the rail tunnel, holds a secret: a feral cat with its own look, and a resurrection scene. What starts it is not proven from the scripts; players' accounts are in Community reports | CONFIRMED (the secret) / LEAD (how it starts) |
 | The Crosstown stairwell building (the Marbelle Hotel) | A reinforced safe stands in the building, where the guides put the 955214 safe | CONFIRMED |
 | Facility 1, in the game's scripts | Proven in the game's scripts (checked by the Leonida Anomalies Archive): an email on the station's computer gives the safe code 80085, and reading it adds a note with the code and the objective "Find the underwater meteorite"; this matches the safe code players use. Details: [The Four Horsemen](four-horsemen.md), World checks | CONFIRMED |
 | The stairwell markings | Hidden until the game switches them on. The seal appears only in the Grayson shop, its office and this stairwell | CONFIRMED |

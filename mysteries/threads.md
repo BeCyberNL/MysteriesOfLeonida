@@ -1,6 +1,6 @@
 # Do the threads connect?
 
-> **LA-00-T** · Status: **Open** · Opened 2026-11-27 · Updated 2026-12-05 · [Case file on the map](https://theleonidasecrets.com/#file=threads)
+> **LA-00-T** · Status: **Open** · Opened 2026-11-27 · Updated 2026-12-09 · [Case file on the map](https://theleonidasecrets.com/#file=threads)
 
 Every file in this archive seems to touch the others. We sorted each link by how it was found: wired together in the world itself, sharing only a theme, or tested and cut.
 
@@ -173,13 +173,13 @@ We read the WhizL Discord's game channel from its first message and set what it 
 
 The strongest new line was a pattern of lights. Two men in Leonida are shot from a distance, and both carry the craft's lights on paper. The man who drops the Dalton ferry ticket is shot in daylight from a glass tower, and the back of his ticket shows a hand-drawn sun ringed by planets ([SERA](sera.md)); one player reads it as the UFO's light pattern. The first man the snipers on Washington Beach go after holds a note with rings that a second player matches to the craft's lights ([other claims](../claims/other.md), row 128). If both drawings are the craft's pattern, the snipers and the ticket's killer are silencing the same secret. But the game itself names the man in the car a sniped drug runner, filed under the FIB nest's scene ([The sniper chain](sniper-chain.md)), which makes a SERA secret a weaker reading of that killing.
 
-The second is a map in Russo's own bunkers. A wall map there, Project Eggplant, carries red and blue lines, and a typed document is said to give Eggplant as another name for Project Rumba (row 117). A player reads one circle on it as the place where the alien is kept. If that circle is the bunker under South Point Airfield, the Russo wire and the aliens meet inside the world for the first time, and not only in #RealLeonida's posts.
+The second is a map in Russo's own bunkers. A wall map there, Project Eggplant, carries red and blue lines, and a typed memo gives Eggplant as the brainwashing programme that came before Project Rumba, not another name for it (proven in the game's documents, 2026-12-09; row 117). A player reads one circle on it as the place where the alien is kept, though Eggplant itself is not an alien site. If that circle is the bunker under South Point Airfield, the Russo wire and the aliens meet inside the world for the first time, and not only in #RealLeonida's posts.
 
 | From | To | What ties them | Grade |
 |---|---|---|---|
 | The hollow-earth man | [The sniper chain](sniper-chain.md) | He says the IAA and the other agencies all answer to "GRIA" (row 111); the three sniper nests are the FIB's, the IAA's and Internal Affairs'. The line is in the game's text: "Those groups are all taking orders from the GRIA." The expansion players give, Geographical Researchers of America, is not (no line) | CONFIRMED (the line) / LEAD (the link to the nests) |
 | The Dalton ferry ticket | [The sniper chain](sniper-chain.md) | Two men shot from afar, each carrying rings read as the craft's light pattern: the ticket's back and the first target's note (rows 128 and the ticket row in SERA). The game names the sniped man in the car a drug runner, under the FIB nest's scene, so the SERA reading of the chain is weaker | LEAD (both drawings exist by players' photos) / THEORY (weak: that both are the craft's pattern) |
-| [Project Rumba](project-rumba.md) | [The South Point bunker](south-point-bunker.md) | The Project Eggplant map hangs in Russo's bunkers; a circle on it is read as the alien's prison, and a document is said to name Eggplant as Rumba (row 117) | LEAD (map and document) / THEORY (the circle) |
+| [Project Rumba](project-rumba.md) | [The South Point bunker](south-point-bunker.md) | The Project Eggplant map hangs in Russo's bunkers; a circle on it is read as the alien's prison; the memo makes Eggplant the brainwashing before Rumba, not an alien site (row 117) | LEAD (the map) / THEORY (the circle) |
 | [Camila Fuentes](../trivia/characters/camila-fuentes.md) | Epsilon | Her episode of *Vice City True Stories* says she was briefly in Epsilon, with Cruz as guru (row 123); a self-aware man's shelf holds a Kifflom-style book (row 109) | LEAD (the episode) / ECHO (the book) |
 | Yasmani's shop | Evergreen and Andrew Node | The same box above his fridge as under the projector, and a shop feed said to show the four cameras from Node's garage (row 121) | LEAD (the box) / likely CUT (the cameras: see the generic monitor below) |
 | Camila Fuentes | The Russo assassination | Cuba. Her family fled Cuba and President Quintana (row 123); #RealLeonida says Russo was killed by the grays, not by Cuba. A player reads the man behind her in the Oval Office scene as Russo, which the dates rule out: Russo died in '65 | ECHO |
@@ -190,7 +190,7 @@ The second is a map in Russo's own bunkers. A wall map there, Project Eggplant, 
 | Hollow Earth | The sea floor | The "THE EARTH IS HOLLOW" signs are the roadside stand's own signage, about 900 m along the road and 330 m west of the Devil's Den decking, not a billboard at the dive spot (row 130); players report lights and a base on the sea floor to the west (row 131) and caves with coloured guide ropes | ECHO (by place only) |
 | Horse figures | Giorgio Gallo | Small horses stand beside the symbol pyramids in shops and offices (row 119), gold horses in every Tallaloko cabin (row 114) and horses in Gallo's office (row 129). His file calls his stallion the only horse statue in a private building; these are figures, not statues, but they are everywhere the circle's symbols are | ECHO |
 
-Two reports run into what this archive already tested. The SERA_BUNKER name for the Big Entrance plaque (row 124) is now CONFLICTING: one player reads it in the game files, and our own search found no such name. Yasmani's camera link (row 121) may be the shops' generic security monitor, which this file already cut.
+Two reports run into what this archive already tested. The SERA bunker name for the Big Entrance plaque (row 124) was CONFLICTING: one player read it in the game files, and our first search found no such name. It is now CONFIRMED: the game's scan app files Big Entrance as the SERA bunker, and the bunker is the sculpture itself (proven in the game's data, 2026-12-09). Yasmani's camera link (row 121) may be the shops' generic security monitor, which this file already cut.
 
 ### The pattern
 
@@ -210,7 +210,7 @@ The checks above point at places a player can settle in an evening. They are ran
 4. Rita in Grayson, after Big Pine. Finish the conditioning program under the Big Pine hatch, then pay Rita for a reading. Then follow the trail after the program to the Lampedusa's pool, and pay her again. Her pool warning comes in two forms, a before and an after. A clip of both would tie the psychic to [Project Rumba](project-rumba.md).
 5. The lab under South Point Airfield. On the way to Subject NHI-01, look for dairy cows and canisters of milk kept below ground, near the tape recorder. It would put the milk of the #RealLeonida post in a player's own clip.
 6. The old television on Hyde Island. Before the container opens, screenshot the masked man on the screen, and set his mask beside the hare masks of the Evergreen film. Nothing ties the hunt to the circle yet; a mask would.
-7. The riddle's places, at night. A meteorite chunk is reported in the ruined bell tower by Lake Tallaloko, just below the bell, and another on top of the monument. Look for chunks at the founders' obelisk and at Big Entrance too. Four of four would join the meteorites to the riddle ([The circle stays young on meteorite](../theories/meteorite-longevity.md)); none would weaken it.
+7. The riddle's places, at night. A meteorite chunk is reported in the ruined bell tower by Lake Tallaloko, just below the bell, and another on top of the monument. Look for chunks at the founders' obelisk and at Big Entrance too. Four of four would join the meteorites to the riddle ([The circle stays young on meteorite](../theories/meteorite-longevity.md)); none would weaken it. Tested (2026-12-09): it fails. Proven in the game's world data, a meteorite spot sits inside the monument's globe and one inside the bell tower, but none near Big Entrance (617 m) or the founders' obelisk (1.8 km).
 8. The pond at the Sands of Time, between the retirement home and the beach. Look for the rock in it at night, when meteorites glow, and listen to the residents at their fire. It would settle whether the residents' rocks are meteorites.
 9. The half-sunk yacht off Belpoint. Read its name and open its safe; the guides disagree on the code. If it is the yacht the survivor of the drug island talks about, it may say who the flayed man was, and whether the island touches the yacht wire ([The drug island of Belpoint](drug-island.md)).
 
@@ -230,7 +230,7 @@ Ideas we tested against the world. Each one failed.
 - The symbol on the hotel tower over the club is the hotel's own lettering, not a glyph.
 - The security monitor that flips between camera angles shows generic pictures, shared by shops all over Leonida.
 - The bonfire in the film matches no fire place on the map.
-- There is no SERA bunker on Dalton Island: no name, object, room or switch for one in anything we can read.
+- There is no SERA bunker on Dalton Island to enter: no object, room or switch for one. The game's scan app gives the Big Entrance sculpture that name, and the sculpture is all there is (corrected 2026-12-09).
 - Mandy's house is not the kill room dressed like Dexter's: the two are about 1.2 km apart.
 - The HOA killer and Port Gellhorn's killer share nothing in the world: none of the objects either chain sets up turns up in the other.
 - Facility 1, the Wild Hog Point dome and the bunker under South Point share no drawing and no object beyond common furniture. Nothing in the world joins the three alien places.
@@ -239,7 +239,7 @@ Ideas we tested against the world. Each one failed.
 - The injector pen in the party cabin is a common one, placed in more than four hundred spots. It ties the film neither to the lab at the radar base nor to SERA Serum.
 - Andrew Node is tied neither to the Hyde Island hunt nor to Mutandis: none of the more than a hundred lines that name Node mentions the hunt, natural selection or Mutandis, and none of Mutandis' 42 lines names Node.
 - The Hollow Earth camp's Andrew shares a first name with Andrew Node and nothing else: no Hollow Earth line names Node or clones.
-- Nothing in the game's text ties the C0-B8 rocket to SERA: no line names the flight, and SERA has two lines in all.
+- ~~Nothing ties the C0-B8 rocket to SERA~~ DEBUNKED (2026-12-09): proven in the game's data, the scan app files the C0-B8 wrecks under SERA as the SERA space launch. No line of dialogue names the flight, and SERA has three lines of text in all.
 - No Bilgeco container stands at the Salton warehouse that keeps drug flamingos: the nearest is almost 600 m away.
 - The cabin Evergreen and the Evergreen Mall in Waning Sands share a word and nothing else: the game's text uses it for the mall, and once for a heartthrob.
 - The burning container on Belpoint is not one of Gallo's: the three containers with Bilgeco's mark lie in the Featherstone wreck, none on Belpoint. Gallo's cocaine scandal does not reach the drug island through it.
@@ -262,7 +262,7 @@ Theories about this file: [José Bermúdez was made into Russo's killer at Big P
 - Is #RealLeonida the link between the riddle and the Russo assassination, or one more voice certain that everything is connected?
 - Whose yacht came to the drug island of Belpoint, and is the flayed man the man from it? See [The drug island of Belpoint](drug-island.md).
 - Are the rings on the Dalton ferry ticket and on the sniper target's note the same drawing, and are they the craft's lights? Wanted: both at full size, side by side with a clip of the craft.
-- Where is the circle on the Project Eggplant map, and is it the bunker under South Point Airfield? Wanted: a full photo of the map and the document that names Eggplant as Rumba.
+- Where is the circle on the Project Eggplant map, and is it the bunker under South Point Airfield? Wanted: a full photo of the map. (The memo is read: Eggplant is the brainwashing programme before Rumba, not an alien site.)
 - Does the hollow-earth man in the Sapphire Hotel really say GRIA, and does the name appear anywhere else, at a sniper nest or a bunker?
 - Does Camila's episode of *Vice City True Stories* say she was in Epsilon? Wanted: the episode's name and the minute.
 - Does Leonida's night sky show the real constellations? Two players name real ones. The sky picture's layer of constellations is no map of the real bright stars, but the stars themselves are placed while the game runs, from data we cannot read, so the question is open, not rejected (moved from Tested and rejected, 2026-12-05; see [The Four Horsemen](four-horsemen.md)). Wanted: a clear screenshot of the night sky with the in-game time and place.

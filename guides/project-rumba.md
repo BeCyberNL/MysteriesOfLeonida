@@ -47,13 +47,13 @@ Talk to a man who says he was framed, open two Cold War bunkers, and break a loo
 - `955214` does not open the Big Pine hatch. It belongs to the Marbelle Hotel safe in Crosstown.
 - The case file describes the button that opens the chair room in two ways: the red button in the control room, and the other button on the door terminal.
 - Guides disagree on the computer. Most list three choices; one names only two and calls the first by another name.
-- Whether the radio message is the same in every game is not shown. All guides give the same safe code, `2975`.
+- The radio message is the same in every game: it is one fixed recording, so the safe code is always `2975` (proven in the game's scripts, 2026-12-09).
 - The tank's name is CONFLICTING. One clip calls it a Rhino, and the game's readable text has a Rhino Tank and no Ridgway.
 - A second pistol, the Duke 1922, can be taken from a weapon case in the ruined lab (LEAD).
 - After the program, one guide writer went on (LEAD). He handed the dossier from the black site to Jose, who lies passed out on the couch in his Little Cuba apartment.
 - At night, by the memorial plaque at the Lampedusa's pool, with the character who sat in the chair, the screen blurs and rumba music starts. Watching the assassination clip on the phone there makes the character shoot a man in the pool, and the police come (LEAD).
 - Jose then waits at the Steel Drop on the coast of East Lummox County. Both men tap the table while they talk; nobody has read a message in it yet (LEAD).
-- A note on a wrecked spy boat in the Permit Keys sets a meeting at the Lampedusa's pool, with a rumba band, at 11:15 in the morning on November 21. The meeting is CONFIRMED; Russo's name in the note is a LEAD. See [the other claims](../claims/other.md), rows 51 and 52.
+- A note on a wrecked spy boat in the Permit Keys sets a meeting at the Lampedusa's pool, with a rumba band, at 11:15 in the morning on November 21. The meeting is CONFIRMED, and the note names Joe S. Russo (proven in the game's documents, 2026-12-09). See [the other claims](../claims/other.md), rows 51 and 52.
 - THEORY: Project Rumba ties Russo's 1965 assassination to an MKUltra-style program and, through the *Chiliad '62* photo, to Leonida's alien-coverup lore. See also [José Bermúdez was made into Russo's killer at Big Pine](../theories/bermudez-the-conditioned-killer.md).
 
 ## Sources

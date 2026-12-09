@@ -1,12 +1,12 @@
 # Meteorite chunks
 
-> Status: **Open** · Opened 2026-11-30 · Updated 2026-12-05 · Mysteries: [The ley lines](../../mysteries/ley-lines.md), [The seal](../../mysteries/the-seal.md) · Theory: [The circle stays young on meteorite](../../theories/meteorite-longevity.md)
+> Status: **Open** · Opened 2026-11-30 · Updated 2026-12-09 · Mysteries: [The ley lines](../../mysteries/ley-lines.md), [The seal](../../mysteries/the-seal.md) · Theory: [The circle stays young on meteorite](../../theories/meteorite-longevity.md)
 
 Glowing pieces of meteorite lie all over Leonida: on beaches and islands, in caves, in safes and inside wrecks on the seabed. Pick them up with the prompt "Take Meteorite" and sell them at a pawn shop (Collectible Items) or to Kenton Rees, the treasure hunter in Key Lento (his own treasure hunt ends at a ship that blows up off the Grassrivers: [other claims](../../claims/other.md) row 230). They glow, so they are easiest to see at night. This page tracks every spot players have reported, so the whole map can be covered.
 
 ## How many there are
 
-Nobody knows yet. GTA Base's map now lists 144 (2026-11-30), close to Robbin Rams' 144 to 150; Game Checklists lists 139 (2026-11-29); a commenter says the game's own count is 130 (unverified). All LEAD. The game's own collection names nine meteorites (and three types: Iron, Lunar and Martian). Guides count 21, 36 (the GTABase map) or "over 70"; Robbin Rams speaks of 303 for 100 %, of which the community has documented 144 to 150, and says they come back the next in-game day (LEAD). The game places the chunks while it runs, so no file we can read lists their spots: only players can. The one meteorite the game places where we can read it is the one the woman at the Sands of Time holds.
+The game's own world data holds about 260 meteorite spots, most of them under water, and they match the community's map (proven in the game's data, checked by the Leonida Anomalies Archive, 2026-12-09). GTA Base's map now lists 144 (2026-11-30), close to Robbin Rams' 144 to 150; Game Checklists lists 139 (2026-11-29); a commenter says the game's own count is 130 (unverified). All LEAD. The game's own collection names nine meteorites (and three types: Iron, Lunar and Martian). Guides count 21, 36 (the GTABase map) or "over 70"; Robbin Rams speaks of 303 for 100 %, of which the community has documented 144 to 150, and says they come back the next in-game day (LEAD). The spots are in the game's world data, so they can be read; who finds each one in play is still up to players. The one meteorite the game places where we can read it is the one the woman at the Sands of Time holds.
 
 ## Reported spots
 
@@ -37,9 +37,9 @@ Grades follow [CONTRIBUTING.md](../../CONTRIBUTING.md). A spot shown in a player
 | 20 | Leonida Bay | Under the lighthouse on the small island | 1 | LEAD | A lighthouse on a small island (-6054, -4908) | TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
 | 21 | Key Lento (the guides' "Belpoint" pier) | Under the northern pier, next to a Santa statue | 1 | LEAD | Two Santa statues (-2803, -6142) and (-2761, -6149) | GTA6Ops, TheClick, GTA6 Pocket, The Big Lead, Power Up Gaming |
 | 22 | Permit Keys | The beach about 30 m north of the Derelict Spy Vessel | 1 | LEAD | — | GTA6Ops, TheClick |
-| 23 | Lake Tallaloko ruined stone tower | The upper chamber, directly below the bell (the Bell of Dread, Abandoned Amphitheater, Mount Kalaga Park) | 1 | LEAD | — | GTA6Ops (xGarbett's clip) |
+| 23 | Lake Tallaloko ruined stone tower | The upper chamber, directly below the bell (the Bell of Dread, Abandoned Amphitheater, Mount Kalaga Park) | 1 | CONFIRMED | A meteorite spot inside the bell tower, in the game's world data (2026-12-09) | GTA6Ops (xGarbett's clip) |
 | 24 | Gellhorn Raceway, Port Gellhorn | The beach by the beached whale, a pink glow in the sand before the grass | 1 | LEAD | The beached whale (-7221, 1466) | GTA6Ops (Vice Keys' clip); Postmode ([clip](https://www.youtube.com/watch?v=7lCCZB39adY), description: a meteorite among what the whale spills); Clipr ([clip](https://www.youtube.com/watch?v=aontawomR3U), description); see [other claims](../../claims/other.md) row 77 |
-| 25 | On top of the Monument of Leonidan Supremacy | Beside the two bodies and a parachute | 1 | LEAD | — | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)) |
+| 25 | On top of the Monument of Leonidan Supremacy | Beside the two bodies and a parachute | 1 | CONFIRMED | A meteorite spot inside the globe, on its central axis, in the game's world data (2026-12-09) | Robbin Rams ([clip](https://www.youtube.com/watch?v=MoczVW7bLL4)) |
 | 26 | Underwater, off Abismo Key | In the front of the Fatal Incursion plane, 26 m down | 1 | LEAD | The plane (-3301, -7970) | Robbin Rams ([clip](https://www.youtube.com/watch?v=2q3v4OmVDiQ)) |
 | 27 | Underwater, east of Kenton's in Key Lento | By a crashed rescue helicopter | 1 | LEAD | A crashed rescue helicopter 14 m down (-1472, -5977), with a skeleton on a stretcher at the surface above it ([other claims](../../claims/other.md), row 98) | The Big Lead, Power Up Gaming; Robbin Rams ([clip](https://www.youtube.com/watch?v=PT5ZHsoaprE&t=94)) |
 | 28 | Underwater, south-east of the helicopter | Inside a sunken ship, in through a hole in its side | 1 | LEAD | A sunken ship you can enter, 40 to 60 m down (-1350, -6200) | The Big Lead, Power Up Gaming |
@@ -64,7 +64,7 @@ Money and nothing else, as far as anyone has found: the 100 % checklist has no l
 ## Open questions
 
 - Spot 1, the woman at the Sands of Time, is also one of the game's hidden secrets: the one it calls the beach lady ([Six hidden secrets](../../mysteries/unfound-secrets.md)). Is the rock she gives you an ordinary chunk you can sell? And does a second rock ever lie in the pond by the home?
-- How many chunks are there, and do they really come back the next in-game day? WhizL counts 268 meteorite spots found across the map so far (LEAD, WhizL ([video](https://www.youtube.com/watch?v=WQ5VxXzqoJw), 2026-12-04; a summary read, video not viewed)).
+- How many chunks are there, and do they really come back the next in-game day? Answered in part (2026-12-09): about 260 spots in the game's world data. WhizL counts 268 meteorite spots found across the map so far (LEAD, WhizL ([video](https://www.youtube.com/watch?v=WQ5VxXzqoJw), 2026-12-04; a summary read, video not viewed)).
 - Which wrecks are the guides' crashed plane and crashed yacht?
 - Where exactly is each island spot? A clip or a screenshot with the map open settles one.
 - Are the game's nine named meteorites special pieces, separate from the chunks?

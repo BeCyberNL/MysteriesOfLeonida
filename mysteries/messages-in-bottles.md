@@ -1,6 +1,6 @@
 # Messages in bottles
 
-> **LA-31-Y** · Status: **Open** · Opened 2026-11-30 · Updated 2026-12-08
+> **LA-31-Y** · Status: **Open** · Opened 2026-11-30 · Updated 2026-12-09
 
 Six bottles wash up on six islands of the Shoeless Keys, north-west of Key Lento. Each holds a note signed YCP, from a man trapped inside a sunken boat somewhere between Vice City and Cuba. The notes are a story with a last clue, and nobody has found the boat.
 
@@ -15,7 +15,7 @@ Six bottles wash up on six islands of the Shoeless Keys, north-west of Key Lento
 
 ### What was found
 
-The notes are signed YCP: Yordanis Castillo Perez. He is trapped inside Yaniel's sunken boat somewhere between Vice City and Cuba, with a cargo of rum and cigars. He writes of his mother, Yarelys, in Little Cuba, and of a friend called Alberto. The sixth note is said to give a clue measured from "Yanpier's house" (one guide only, and the names Yaniel and Yanpier do not agree there).
+The notes are signed YCP: Yordanis Castillo Perez. He is trapped inside Yaniel's sunken boat somewhere between Vice City and Cuba, with a cargo of rum and cigars. He writes of his mother, Yarelys, in Little Cuba, and of a friend called Alberto. The sixth note is said to give a clue measured from "Yanpier's house" (one guide only, and the names Yaniel and Yanpier do not agree there). Proven in the game's text (2026-12-09): the sixth note says the boat sank about 300 m from shore.
 
 ### How to see it
 
@@ -26,7 +26,7 @@ The notes are signed YCP: Yordanis Castillo Perez. He is trapped inside Yaniel's
 
 THEORY: the boat is out there and the sixth note is the way to it. The Cuban spy boat in the Permit Keys ([other claims](../claims/other.md), rows 51 and 52) is not it: the game files that boat as a step of the Russo chain ([Project Rumba](project-rumba.md)), and its note is for Agent Trogon.
 
-LEAD: the game has a seventh bottle note that belongs to a different find, at a door in Port Gellhorn, Kelly County, about (-6945, 3686), where a scene plays when you knock and someone answers. Whether it is Yanpier's house, or tied to these six notes at all, is not known. The six notes themselves are placed by the game while it runs, so their spots cannot be read from the map.
+LEAD: the game has a seventh bottle note that belongs to a different find, at a door in Port Gellhorn, Kelly County, about (-6945, 3686), where a scene plays when you knock and someone answers. It is not Yanpier's house: proven in the game's scripts, that knock is a separate encounter, a cheater caught out (2026-12-09). Whether its note ties to these six at all is not known. The six notes themselves are placed by the game while it runs, so their spots cannot be read from the map.
 
 ## Community reports
 
@@ -40,12 +40,12 @@ LEAD: the game has a seventh bottle note that belongs to a different find, at a 
 
 ## Tested and rejected
 
-- None recorded yet.
+- ~~The knock-and-answer door in Port Gellhorn is Yanpier's house~~ DEBUNKED (2026-12-09). Proven in the game's scripts: the scene there is a separate encounter, a cheater caught out, not the bottle writer's friend.
 
 ## Open questions
 
 - Where is the sunken boat, and is Yordanis in it?
-- Who is Yanpier, and where is his house? What exactly does the sixth note say? Wanted: a screenshot of each note. A place to try: after all six bottles, knock at the door in Port Gellhorn at about (-6945, 3686), where the game has a knock-and-answer scene with a bottle note of its own.
+- Who is Yanpier, and where is his house? Not the knock-and-answer door in Port Gellhorn (Tested and rejected). The sixth note says the boat sank about 300 m from shore: from which shore? Wanted: a screenshot of each note.
 - Is there a reward beyond the Complete notice?
 - Where is the glowing bottle that cannot be picked up?
 

@@ -1,6 +1,6 @@
 # The Vice City Portal
 
-> **LA-21-V** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-06 · [Case file on the map](https://theleonidasecrets.com/#file=vice-city-portal)
+> **LA-21-V** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-09 · [Case file on the map](https://theleonidasecrets.com/#file=vice-city-portal)
 
 An elaborate electrical-substation puzzle across Leonida opens a purple time-travel portal at T.H. Power Station Reactor 2, sending Jason back to a retro PS2-style recreation of the 2002 Malibu Club.
 
@@ -56,7 +56,7 @@ A tribute to *Grand Theft Auto: Vice City* (2002), using its time-acceleration c
 - Where do Kent Paul's later calls lead (CONFIRMED that he calls)? The first player passes on hearsay that he can be met in person in Leonida; nobody has shown it. Wanted: a recording of each call.
 - Who posted the solution first, and when? Memeio's dated post is 2026-11-23, a day after the GTAForums write-up (still CONFLICTING until his Reddit post's date is read).
 - ~~Is the T.H. Power Station north of Key Lento or east of Hamlet?~~ Answered (CONFIRMED, 2026-11-30): east of Hamlet, on an island. Still open: are the three switches at the Hamlet power station (LEAD) part of the chain?
-- What resets the count? A 24-hour in-game limit (CONFIRMED); fast travel, switching characters, a wrong lever, arrest or death (LEAD). Does sleeping?
+- What resets the count? Answered in part (2026-12-09): proven in the game's scripts, one wrong press resets the whole run, and a substation only counts if it is the next in order and inside the time limit that the tower's safety switch starts (the 24 in-game hours three sources give fits it). Fast travel, switching characters, arrest or death (LEAD). Does sleeping?
 - ~~Does the text message say `REACTOR2` or `REACTOR`?~~ Answered (CONFIRMED, 2026-11-30): `REACTOR2`.
 - Does the motorcycle come with the portal for everyone? Lucia can do the chain (CONFIRMED). Open: the bike's name, American Glory or Western Malibu Zombie Bobber (CONFLICTING).
 
@@ -70,6 +70,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | The reward motorcycle | The game's readable text has the name American Glory. It is a match by name only: nothing in the text ties it to the portal | CONFIRMED (the name) |
 | The two names of the bike | The game's text also has a family of Zombie Bobber bikes by name (Emerald, Oxygen, Dirt Rocket and a plain Zombie Bobber), so a Zombie Bobber called American Glory fits both accounts. That is our reading of the names | CONFIRMED (the names) |
 | The twelve substations | Each substation carries a painted stencil with its letters, numbered 1 to 12 in the game's files. In number order they read L, IF, EI, S, P, A, SS, IN, G, ME, B, Y: LIFE IS PASSING ME BY. The places: Downtown, Balsero, Key Lento, Penmarch Isle at Washington Beach, Crosstown, Port Gellhorn, Hamlet, Gloriana Key, Hamlet, the Gellhorn Raceway about 750 m south of the Port Gellhorn one, Hamlet, and Mariana County. They match the guide's list | CONFIRMED |
+| The chain, in the game's scripts | Proven in the game's scripts (2026-12-09): the power secrets are one puzzle, a radio tower in Key Lento and twelve substations, in exactly the order players found. The tower's safety switch turns the power on and starts a timer; each substation counts only if it is the next in order and inside the time limit; one wrong press resets the whole run. Finishing the portal keeps the retro club area switched on for good, Rita the psychic has a reading about it, and the reward vehicle comes with its radio set to Vice City FM | CONFIRMED |
 | The button stickers | Each substation also carries one to three stickers, each the word PRESS beside a W, an A, a D or a dot. The players' order (D, D, dot, A, dot, A, A, A, dot, W, D, W) uses a sticker that is really there at every one of the twelve stops. A random order would fit about 1 time in 700, and a random shuffle of the same twelve presses about 1 time in 600 (200,000 tries); none of the eleven rotations of the order fits, nor the order read backwards | CONFIRMED |
 | The power station's name | The game's map names the place Tortoise Head. The portal puzzle puts a safety switch there, at about (-1588, -3593). "Turtle head" is in the game's text only as a toilet joke | CONFIRMED |
 | The text message and Kent Paul's calls | The game's readable text has no line with the message players quote, and none that names Kent Paul; phone calls of this kind may not be in the text we can read | NOT CONFIRMED (in text) |

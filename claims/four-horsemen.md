@@ -2,7 +2,7 @@
 
 | # | Claim | Grade | Where in game (area, landmark) | Conditions (chapter, time, weather, character) | Source URL | Author | Date | Timestamp |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Evergreen ritual room (`7304`) requires Chapter 2+ and photographing Zanda Burg's and Marcus Fielding's emails | CONFIRMED | Lake Tallaloko, Evergreen | Chapter 2+ | [YouTube](https://www.youtube.com/watch?v=OKK-WlY2JxU) | YouTube guide | Nov 2026 | Video guide |
+| 1 | Evergreen ritual room (`7304`) requires Chapter 2+ and photographing Zanda Burg's and Marcus Fielding's emails | CONFIRMED (the end of chapter 2 and Fielding's e-mail; proven in the game's scripts, 2026-12-09; the photo is the players' account) / DEBUNKED (Burg's e-mail is not needed, 2026-12-09) | Lake Tallaloko, Evergreen | After chapter 2 is finished | [YouTube](https://www.youtube.com/watch?v=OKK-WlY2JxU) | YouTube guide | Nov 2026 | Video guide |
 | 2 | Evergreen ritual room (`7304`) yields the Tallaloko Knife and jewellery fenced to Yasmani | CONFIRMED | Lake Tallaloko, Evergreen | Chapter 2+ | [YouTube](https://www.youtube.com/shorts/6Hkq05407Ow) | YouTube guide | Nov 2026 | Video guide |
 | 3 | Tallaloko Knife has a filigreed gold handle and silver blade with gold runes | CONFIRMED | Lake Tallaloko, Evergreen | Inside `7304` room | [IGN](https://www.ign.com/wikis/gta-6/Melee_Weapons) | IGN | Nov 2026 | Guide |
 | 4 | Cursed Knife is separate: found at St. Lucia Lighthouse wreck at 01:00–01:30 | CONFIRMED | Little Hardin Island | 01:00–01:30 | [Dexerto](https://www.dexerto.com/wikis/gta-6/weapons/melee-weapons/cursed-knife/) | Dexerto | Nov 2026 | Guide |

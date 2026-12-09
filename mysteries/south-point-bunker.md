@@ -1,6 +1,6 @@
 # South Point Airfield Alien Bunker (Subject NHI-01)
 
-> **LA-18-N** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-05
+> **LA-18-N** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-09
 
 An alien abduction outside Port Gellhorn leads through a dream sequence to a hidden underground facility beneath South Point Airfield, where picking up Subject NHI-01 triggers the "NHI escape protocol" evacuation broadcast.
 
@@ -77,7 +77,7 @@ This solves where the game's "NHI escape protocol" evacuation announcements play
 
 - The keypad code: answered (CONFIRMED, 2026-11-29). It differs from save to save and is read by counting the lines above the keypad in the dream; six orders are confirmed so far (`2134`, `2341`, `2143`, `4231`, `2431`, `3214`), one is CONFLICTING (`2314`, from guides without their own play), and two more come from the community map (`1243`, `4312`, LEAD). Still open: is every order possible? And the panel: what decides its starting lights?
 - Does the South Point Airfield bunker share any direct link with Facility 1 or the Wild Hog Point mural?
-- Where is the woman taken? The guides say near the Starlet Motel by Port Gellhorn; the game's files put the abduction story's car and craft in Big Pine (CONFLICTING, World checks). Wanted: after the abduction, a visit to the abandoned car in Big Pine (about −4385, −2458).
+- Where is the woman taken? The guides say near the Starlet Motel by Port Gellhorn; the game's files put the abduction story's car and craft in Big Pine (CONFLICTING, World checks). Wanted: after the abduction, a visit to the abandoned car in Big Pine (about −4385, −2458). Proven in the game's scripts (2026-12-09): the abduction story starts at the Starlet Motel and plays at the abandoned car in Big Pine and inside the hovering craft, which stays hidden until the story runs. Where players meet the car is the part still open.
 - What is the blue world the second planet in the dream shows? (The scene itself is CONFIRMED since 2026-11-29; the game never names the planet. That it plays only once is a LEAD since 2026-11-30.)
 - The abducted woman talks about eggs afterwards, and the dream has a room of eggs. Is it the same room, and does she say more if you find her again? Wanted: a player's clip of the talk after the abduction.
 - Where does the man who wants to be abducted stand? Three guides say a dirt road in south Kelly County, one player Lake Tallaloko (CONFLICTING): perhaps he moves between spots, as one guide says. Does his floating-lady reply need the Port Gellhorn abduction first?
@@ -91,6 +91,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 
 | What we checked | Result | Grade |
 |---|---|---|
+| The abduction story, in the game's scripts | Proven in the game's scripts (2026-12-09): it starts at the Starlet Motel and plays at the abandoned car in Big Pine and inside the hovering craft; the craft is hidden until that story runs | CONFIRMED |
 | The announcements | The game's text holds both: the evacuation order for the NHI escape protocol, and the line that the protocol is complete | CONFIRMED |
 | Subject NHI 01 | A recorded line about a controlled feeding protocol for Subject NHI 01 | CONFIRMED |
 | The man who wants to be abducted | The game's text has the reply about a floating lady, his question whether she was curvy, and his line about grey-green hybrids and tractor beams. Where he stands and when the reply shows are not readable | CONFIRMED (the lines) |

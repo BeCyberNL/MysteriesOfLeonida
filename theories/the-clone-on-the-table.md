@@ -13,6 +13,7 @@ The man strapped to the table in the ritual room's film is a clone of Zanda Burg
 | Clones are a storyline of their own: Dr. Merle's mission ends at what he calls a cloning chamber, and afterwards posts call him a confirmed clone and a stranger says he flushed him | CONFIRMED | Game text (the lines exist; how they play is a LEAD). See [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
 | The film shows masked guests around a man on a table | CONFIRMED | The ritual room's projector |
 | The Frampton Island bunker holds a pile of bodies | CONFIRMED | World check in [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
+| The game's text writes Zanda Burg as non-binary ("their"); clips disagree on how Burg looks, so whether a copy of Burg could be the man on the table stays open | CONFIRMED (the text, 2026-12-09) / CONFLICTING (the clips) | [The Four Horsemen](../mysteries/four-horsemen.md), Community reports |
 | A sewage company's terminal on Gloriana Key runs a Project Remus that counts replacements, and failed ones, across three treatment plants, one of them called Frampton | LEAD | Read from an in-game screen by the Leonida Anomalies Archive; no player's report yet. See [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
 | The Gloriana Key sewage works has a basement with a flushing chamber and a whiteboard of DNA-extraction steps, and the Frampton bunker's code is circled on that board | LEAD | Seen in the game world by the Leonida Anomalies Archive; no player's report yet. See [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
 | The scene that fills the Frampton pile has places for Dr. Merle, Jason, Lucia and one more corpse | LEAD | The same check, under "World checks" in [The Frampton Island bunker](../mysteries/frampton-bunker.md) |
@@ -22,11 +23,10 @@ The man strapped to the table in the ritual room's film is a clone of Zanda Burg
 | Burg Industries is a longevity company | LEAD | Players' guides |
 | In the film the stabbed man gets back up, as a copy that "must feel pain" for longevity data might | LEAD | [NiaMeowDB](https://meowdb.com/gta6/easter-eggs), relaying two players' posts; see [The Four Horsemen](../mysteries/four-horsemen.md) |
 | In a Capri pentagram warehouse, a laid-out body gets up again, with the same three tarot cards on show as in Evergreen | ECHO | [Do the threads connect?](../mysteries/threads.md) |
-| Clips disagree on whether Zanda Burg is a man or a woman; the game's readable text never says. A woman's copy could not be the man on the table | CONFLICTING | [The Four Horsemen](../mysteries/four-horsemen.md), Community reports |
 
 ## The reasoning
 
-Node needs the NoFlushers discredited because they are right about him. Burg's price for the hit piece is another copy of himself, and his earlier copy is "unusable". Node is the one person in Leonida accused of making copies of people. The film's victim is never named. If Node's sheet is what it looks like, a copy only passes among people once its original is gone, and the bunker on Frampton Island is where the failed ones end up: bodies in briefs, like the man on the table.
+Node needs the NoFlushers discredited because they are right about him. Burg's price for the hit piece is another copy of Burg, and Burg's earlier copy is "unusable". Node is the one person in Leonida accused of making copies of people. The film's victim is never named. If Node's sheet is what it looks like, a copy only passes among people once its original is gone, and the bunker on Frampton Island is where the failed ones end up: bodies in briefs, like the man on the table.
 
 Added 2026-11-29: the game's own text carries the clone idea past rumour. Dr. Merle asks to be flushed into what he takes for Node's cloning chamber, and afterwards his own followers warn that he has been replaced. Whether that is true inside the story or only what the NoFlushers believe, the text does not say. If it is true, the body the poster names as Dr. Merle in the Frampton bunker would be the original, which is the same rule as on Node's sheet: the copy walks once the original is gone.
 
@@ -47,7 +47,7 @@ The sewage works on Gloriana Key, where Dr. Merle's mission plays, has a basemen
 
 - The man on the table identified as someone else
 - The chat's wording turning out to be misread
-- Zanda Burg has no character model or line in the game's readable data, and clips disagree on whether Burg is a man or a woman
+- Zanda Burg has no character model in the game's readable data (the text writes Burg as non-binary), and clips disagree on how Burg looks
 
 ## Discussion
 

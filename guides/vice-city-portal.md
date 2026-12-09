@@ -44,7 +44,8 @@ Flip a switch at a tower in Key Lento and press one button at each of twelve pow
 ## Good to know
 
 - The substations give no sign that a press counted. Only the tower answers with a sound. Keep count yourself.
-- What resets the count: going over 24 in-game hours, or a taxi ride (CONFIRMED). Fast travel, switching characters, and being arrested or killed (CONFIRMED: the case file's sources and Dexerto). Fast travel with the RydeMe app or auto-drive, and pulling the wrong lever (LEAD).
+- What resets the count: going over 24 in-game hours, or a taxi ride (CONFIRMED). Fast travel, switching characters, and being arrested or killed (CONFIRMED: the case file's sources and Dexerto). Fast travel with the RydeMe app or auto-drive, and pulling the wrong lever (LEAD). Proven in the game's scripts: one wrong press anywhere resets the whole run, and a substation only counts if it is the next in order and inside the time limit.
+- Afterwards: the retro club area stays switched on for good, the reward vehicle comes with its radio set to Vice City FM, and Rita the psychic in Grayson has a reading about the portal (proven in the game's scripts).
 - The time limit: GAMES.GG gives no fixed limit and instead warns against anything that skips time: sleeping, repairing your vehicle and ordering cars through the Scooter Bros app (LEAD). The GTA Wiki, HeistAtlas and IntoIndieGames give 24 in-game hours (CONFLICTING on the limit). So avoid sleeping during the chain.
 - If the tower's TV does not change after the breaker and the button, sleep, restart the game and start from scratch. That brought the Malibu logo back for one player. He guesses that dying, or pressing a substation button too early, had broken the chain (LEAD).
 - The graffiti letters spell the old *Vice City* cheat "LIFE IS PASSING ME BY", and the buttons follow that cheat's order.

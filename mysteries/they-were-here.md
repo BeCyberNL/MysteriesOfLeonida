@@ -1,6 +1,6 @@
 # They Were Here
 
-> **LA-69-U** · Status: **Open** · Opened 2026-11-26 · Updated 2026-12-06 · [Case file on the map](https://theleonidasecrets.com/#file=they-were-here)
+> **LA-69-U** · Status: **Open** · Opened 2026-11-26 · Updated 2026-12-09 · [Case file on the map](https://theleonidasecrets.com/#file=they-were-here)
 
 A disc three hundred and eighty metres wide hangs a hundred and fifty metres over the Grassrivers, above the Mill Station Radar Base, hidden until something switches it on. Across the state: craters, lights in the sky, and clothes left lying where people stood.
 
@@ -66,7 +66,7 @@ There is no jetpack.
 
 Theories about this file: [The fire-tower logbooks tell the UFO story](../theories/the-gliding-man.md).
 
-- What switches the hidden craft over the Grassrivers on?
+- ~~What switches the hidden craft over the Grassrivers on?~~ Answered (2026-12-09): the UFO abduction story; the craft stays hidden until it runs (proven in the game's scripts).
 - Who are the people whose clothes lie where they stood? At Port Gellhorn the trail is the abducted woman's (CONFIRMED); the other spots have no report yet.
 - Does the bunker under South Point tie to Facility 1?
 - Where is the woman taken: near Port Gellhorn, as the guides say, or in Big Pine, where the files put the story's car and craft? Wanted: after the abduction, a visit to the abandoned car in Big Pine (about −4385, −2458).
