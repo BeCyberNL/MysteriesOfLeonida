@@ -52,12 +52,39 @@ All sit under `rockstargames.com/VI/seized/`. Nine are known. The fan lists have
 Notes:
 
 - The three pages we opened cite the same made-up law for the seizure and carry the same two seals.
-- Each of them names a second address for itself, with `fib` in place of `seized`. We did not open those.
+- Each of them names a second address for itself, with `fib` in place of `seized`. That address does not open: we tried it for treason and got an error (2026-12-09).
 - The two phone numbers (1-999-NEWLIFE and 1-999-HACKOFF) have not been tried in the game.
 
 ### Names we tried that do not exist
 
 Fourteen guesses returned an error on 2026-12-09, so the set looks small and fixed: money laundering, racketeering, kidnapping, grand theft auto, animal trafficking, counterfeiting, arms trafficking, tax evasion, extortion, insider trading, espionage, human trafficking, mail fraud and cybercrime, each written with hyphens. The bare `seized` and `fib` addresses with no crime after them return an error too.
+
+## Every page under rockstargames.com/VI
+
+The game's official site, checked page by page on 2026-12-09. Only the seized pages are hidden jokes; the rest is the ordinary site. Listed so that a new page stands out when one appears.
+
+| Address under `/VI/` | What it is | Linked from the site? | Grade |
+|---|---|---|---|
+| (the home page) | The game's main page | — | CONFIRMED |
+| `music` | The soundtrack and its albums | Yes, from the home page | CONFIRMED |
+| `media` | Downloads: videos, screenshots, artwork | Yes | CONFIRMED |
+| `media/videos` | Five videos and nine clips | Yes, from `media` | CONFIRMED |
+| `media/screenshots` | 138 screenshots, with the Ultimate Edition and Vintage Vice City sets | Yes, from `media` | CONFIRMED |
+| `media/artwork-wallpapers` | 28 artworks and wallpapers | Yes, from `media` | CONFIRMED |
+| `only-in-leonida` | People and places. The six regions and the people open inside the page: they have no addresses of their own | Yes | CONFIRMED |
+| `launch-gallery` | A launch page | Yes | CONFIRMED |
+| `gta-plus` | The subscription's benefits | Yes | CONFIRMED |
+| `out-now` | The launch announcement | Not from the home page; the video pages link to it | CONFIRMED |
+| `launch-trailer`, `trailer-2`, `trailer-1` | One page per trailer | Not from the home page; `out-now` and the Extended Look page link to them | CONFIRMED (linked; not opened) |
+| `an-extended-look` | The Extended Look video | Not from the home page | CONFIRMED |
+| `editions` | Opens, but shows the main page's buying options and calls itself the home page | No | CONFIRMED |
+| `seized/` plus a crime | The nine seized pages above | No: only by the QR code | CONFIRMED |
+
+Two levels deep, then, there are only two families: the three `media` pages and the nine `seized` pages.
+
+Addresses we tried that do not exist (2026-12-09): `seized` and `fib` on their own, `fib/treason`, `peekhole`, `pre-load`, `wanted`, `visit-leonida`, `map`, `noflushers`, `truth` and `people`. The site publishes no list of its pages, so this was done by following links and by guessing; a page nobody links to and nobody guesses would not show up here.
+
+One more short link is on the home page: `rsg.ms/vi-news`, which goes to Rockstar's news. So the short links follow names as well as numbers.
 
 ## Domains registered by Take-Two
 
@@ -97,6 +124,7 @@ Each of these takes a phone and a few minutes.
 5. Open each of the eight Take-Two domains and look up who holds them now.
 6. In the game, dial 1-999-NEWLIFE and 1-999-HACKOFF, if the phone lets you.
 7. Come back after each game update: the short link has changed its target once already.
+8. Try short links by name as well as by number: `rsg.ms/` followed by an in-game name (a brand, an app, a slogan from a sticker).
 
 ## Confirmations
 
