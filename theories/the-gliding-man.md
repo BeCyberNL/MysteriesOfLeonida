@@ -15,6 +15,7 @@ The logbooks are the alien strand told as a lookout's diary, and "YOU GOT PUNKED
 | A phone on Mount Kalaga holds a video of a man pulled into the sky by a UFO | CONFIRMED | Players ([The ley lines](../mysteries/ley-lines.md), Community reports) |
 | The phone's video shows a man in a bike helmet; one hearing gives the name he shouts as Kaylah, another as Caleb | CONFIRMED (the video) / CONFLICTING (the name) | [The ley lines](../mysteries/ley-lines.md), Community reports |
 | A UFO seeker's spot 470 m from the burnt tower, which the game can switch to a landing crater beside a wrecked camp | CONFIRMED (in the game files) / LEAD (when it shows) | The world ([The ley lines](../mysteries/ley-lines.md), [They Were Here](../mysteries/they-were-here.md)) |
+| The burnt tower's night static is the same sound as the abandoned car's static in the Port Gellhorn abduction | LEAD | Game Rant ([The ley lines](../mysteries/ley-lines.md), Community reports) |
 | A shadow burned into the rock behind the bicycle matches the gliding man drawings | LEAD | Game Rant ([The ley lines](../mysteries/ley-lines.md), Community reports) |
 | A framed picture of a fire lookout tower with a UFO beside it, in a locked storage room near Kalaga Reservoir | LEAD | WhizL ([The ley lines](../mysteries/ley-lines.md), Community reports) |
 | A van with a purple horse is abducted near the burnt tower | LEAD | The WhizL Discord community ([other claims](../claims/other.md), row 140) |
