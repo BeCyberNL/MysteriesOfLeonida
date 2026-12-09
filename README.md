@@ -265,6 +265,10 @@ This archive is built from community discoveries, clips and confirmations.
 - **[The Leonida Secrets Discord, #general (fifth sweep)](https://discord.gg/r7Gxp4vfMm)** (Discord)
 - **[The Leonida Secrets Discord, #general (sixth sweep)](https://discord.gg/r7Gxp4vfMm)** (Discord)
 - **[WhizL, "GTA 6: This Radio Song Hides a MASSIVE Mystery!"](https://www.youtube.com/watch?v=pTiCaDI0rnI)** (Video)
+- **[Game Rant (the Gliding Man)](https://gamerant.com/gta-6-gliding-man-mystery/)** (Article)
+- **[Mobalytics (SCOOP container cars)](https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-secret-scoop-vehicles)** (Guide)
+- **[GamesRadar+ (the Cut-Off Tool)](https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/)** (Guide)
+- **[Vice & Cinema, via Gamers Extra](https://gamersextra.com/news/gta-6-players-find-a-cryptic-radio-message-about-a-town-that-shouldn-t-exist/)** (X / Article)
 
 ### Repository Contributors
 - BeCyber
