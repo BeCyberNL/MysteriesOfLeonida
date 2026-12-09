@@ -71,7 +71,7 @@ The game's official site, checked page by page on 2026-12-09. Only the seized pa
 | `media/videos` | Five videos and nine clips | Yes, from `media` | CONFIRMED |
 | `media/screenshots` | 138 screenshots, with the Ultimate Edition and Vintage Vice City sets | Yes, from `media` | CONFIRMED |
 | `media/artwork-wallpapers` | 28 artworks and wallpapers | Yes, from `media` | CONFIRMED |
-| `only-in-leonida` | People and places. The six regions and the people open inside the page: they have no addresses of their own | Yes | CONFIRMED |
+| `only-in-leonida` | People and places. The six regions and the eight people open inside the page, and each also has a short address of its own (next table) | Yes | CONFIRMED |
 | `launch-gallery` | A launch page | Yes | CONFIRMED |
 | `gta-plus` | The subscription's benefits | Yes | CONFIRMED |
 | `out-now` | The launch announcement | Not from the home page; the video pages link to it | CONFIRMED |
@@ -80,11 +80,34 @@ The game's official site, checked page by page on 2026-12-09. Only the seized pa
 | `editions` | Opens, but shows the main page's buying options and calls itself the home page | No | CONFIRMED |
 | `seized/` plus a crime | The nine seized pages above | No: only by the QR code | CONFIRMED |
 
-Two levels deep, then, there are only two families: the three `media` pages and the nine `seized` pages.
+Two levels deep, then, there are three families: the three `media` pages, the nine `seized` pages, and the people and places under `only-in-leonida/` (next table).
 
-Addresses we tried that do not exist (2026-12-09): `seized` and `fib` on their own, `fib/treason`, `peekhole`, `pre-load`, `wanted`, `visit-leonida`, `map`, `noflushers`, `truth` and `people`. The site publishes no list of its pages, so this was done by following links and by guessing; a page nobody links to and nobody guesses would not show up here.
+### Short addresses for people and places
 
-One more short link is on the home page: `rsg.ms/vi-news`, which goes to Rockstar's news. So the short links follow names as well as numbers.
+Found on 2026-12-09 by trying names. The site links to none of these, but it knows them: each opens the main site, where an unknown address gives an error. That difference is a way to test whether the site knows a name.
+
+| Address under `/VI/` | Opens | Also under `only-in-leonida/`? | Grade |
+|---|---|---|---|
+| `jason` | Jason Duval | Yes (tried) | CONFIRMED |
+| `lucia` | Lucia Caminos | Not tried | CONFIRMED |
+| `cal` | Cal Hampton | Not tried | CONFIRMED |
+| `boobie` | Boobie Ike | Not tried | CONFIRMED |
+| `drequan` | Dre'Quan Priest | Not tried | CONFIRMED |
+| `dimez` | Real Dimez | Not tried | CONFIRMED |
+| `raul` | Raul Bautista | Not tried | CONFIRMED |
+| `brian` | Brian Heder | Not tried | CONFIRMED |
+| `vice-city` | Vice City | Yes (tried) | CONFIRMED |
+| `leonida-keys` | The Leonida Keys | Not tried | CONFIRMED |
+| `grassrivers` | Grassrivers | Not tried | CONFIRMED |
+| `port-gellhorn` | Port Gellhorn | Not tried | CONFIRMED |
+| `ambrosia` | Ambrosia | Not tried | CONFIRMED |
+| `kalaga` | Mount Kalaga National Park | Yes (tried) | CONFIRMED |
+
+What we could see is that each address opens the main site without an error. That it jumps to that person or place is our reading of the names; open one in a browser to see it. The eight people and six regions are exactly the ones the site shows, so no hidden character or place turned up: `gallo`, `camila`, `russo`, `leonida`, `dalton-island`, the full names (`jason-duval`, `cal-hampton`, `boobie-ike`, `real-dimez`), `mount-kalaga` and `mount-kalaga-national-park` all give an error, and so does a nonsense name under `only-in-leonida/`.
+
+Other addresses we tried that do not exist (2026-12-09): `seized` and `fib` on their own, `fib/treason`, `peekhole`, `pre-load`, `pre-order`, `collectors-edition`, `album`, `wanted`, `visit-leonida`, `map`, `noflushers`, `truth`, `people` and `people/jason-duval`. The site publishes no list of its pages, so this was done by following links and by guessing; a page nobody links to and nobody guesses would not show up here.
+
+One more short link is on the home page: `rsg.ms/vi-news`, which goes to Rockstar's news. So the short links follow names as well as numbers. Rockstar's social posts use a third kind, seven random letters and digits (for the launch post and the shop), which cannot be guessed.
 
 ## Domains registered by Take-Two
 
@@ -102,6 +125,16 @@ In September 2025 the insider Tez2 found eight domains registered on 27 May 2025
 | `myboyhasacreepycorndog.com` | Not in the notebook | Not reached | LEAD / NOT CONFIRMED | The same |
 
 Also Take-Two's, from GTA V: `lifeinvader.com`, which redirects to the series' page (ANTI/HYPE).
+
+## Addresses and numbers written inside the game
+
+Not websites, but the same kind of thing: details in the game that look as if they lead outside it.
+
+| What | Where in the game | Outside the game | Grade | From |
+|---|---|---|---|---|
+| An e-mail address at `poozle.info`, with the number 305-555-0199 | On the back of a photo in the floorboard stash at Jason's first house, under the cash; the stash is lost at the end of Chapter 1 | The domain is said to be registered, with no website and no mail behind it. Who holds it is not given. A real job-search app shares the name and says it has nothing to do with Rockstar | LEAD | [Poozle](https://www.poozle.io/blog/ccoyoting99-poozle-info-gta-6) (the app's own blog, so it has an interest) |
+| 786-555-0109 | Brian's Boat Works and Marina | A number from the block kept for fiction; a real call fails | LEAD | [GeekRadar](https://geekradar.co/article/gta-vi-fake-phone-numbers-florida-qr-codes), after Kotaku |
+| A QR code at a booth | Not given | The seized pages | LEAD | Kotaku, as relayed by [GeekRadar](https://geekradar.co/article/gta-vi-fake-phone-numbers-florida-qr-codes) |
 
 ## Not Rockstar
 
@@ -124,7 +157,9 @@ Each of these takes a phone and a few minutes.
 5. Open each of the eight Take-Two domains and look up who holds them now.
 6. In the game, dial 1-999-NEWLIFE and 1-999-HACKOFF, if the phone lets you.
 7. Come back after each game update: the short link has changed its target once already.
-8. Try short links by name as well as by number: `rsg.ms/` followed by an in-game name (a brand, an app, a slogan from a sticker).
+8. Look up who holds `poozle.info`, and whether it is on Take-Two's name servers.
+9. Use the main site's own test on more names: an address under `/VI/` that opens the site instead of an error is a name the site knows. Try characters and places from late in the story.
+10. Try short links by name as well as by number: `rsg.ms/` followed by an in-game name (a brand, an app, a slogan from a sticker).
 
 ## Confirmations
 
