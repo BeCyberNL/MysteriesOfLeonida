@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-12: An escape tunnel, a cult arcade and four more ([file](claims/other.md))
+
+The game's files hold six finds the notebook did not have. An inmate vanished in a collapsed escape tunnel from Leonida State Prison, and the game hides three escaped men north of the prison. Hit the arcade machine in the Electric Fang Tattoo shop and the speaker switches to a hidden cult station that plays CircoLoco's music. Also: a mystery box above the paper mill ruins, a Hollow Earth convention on Oldby Island, a billboards puzzle in Belville and a stalked hiker. Go and find them (rows 250 to 255).
+
 ## 2026-12-09: The websites behind the game ([file](trivia/apps-and-radio/real-websites.md))
 
 A new reference file lists every real web address the game leads to. The QR codes on the van and on the camper with the eye are one Rockstar short link, and it opens one of nine "seized by the FIB" pages at random, each sponsored by a joke advert: a trip to Colombia, a fake I.D., black rhinos by post, a masterclass by one Nicolas "Roadkill" Cardenas, a hair-loss cure made from cat hair. The ninth page, organized retail theft, is on no fan list, and its advert is empty in our copy. Fourteen other crime names we tried do not exist. Still open: the short link's higher numbers, the code on the box in Brian's office, a "real website" code by Wildland Zoo, and eight domains Take-Two registered in 2025. Each check takes a phone and a few minutes ([other claims](claims/other.md) row 67).
