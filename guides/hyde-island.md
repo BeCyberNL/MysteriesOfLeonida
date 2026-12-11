@@ -9,12 +9,12 @@ Get knocked out, wake in a shipping container with an explosive collar, and surv
 - Time of day and weather: not known. In PowerPyx's run you land at sunset and the hunt plays out in the dark (LEAD).
 - Money: put your cash in your Buckme account first. Dying in the hunt costs it (IGN).
 - Gear: you wake without your gear. You find weapons on the island and get your gear back at the end.
-- Two ways in: land on Hyde Island yourself, or meet the couch woman on the mainland (LEAD).
+- Two ways in: land on Hyde Island yourself, or meet the couch woman on the mainland (LEAD; the couch woman herself is CONFIRMED in the game's files).
 
 ## Step by step
 
 1. Go to Hyde Island, across the Moreau River in northern Lummox County. Land there alone. PowerPyx and GTA Base take a boat from the docks just south of the island on the Moreau River; Hold To Reset says you can also swim (LEAD).
-2. Or take the other way in (LEAD): a woman asks for help loading a couch into her truck. Take the heavy end and she knocks you out. Sources place her in Grayson or in Vice City.
+2. Or take the other way in (LEAD): a woman asks for help loading a couch into her truck. Take the heavy end and she knocks you out. Sources place her in Grayson or in Vice City; both are right, because the game has 18 possible spots for her across the state (CONFIRMED in the game's files).
 3. On the island, walk around for a short while until a tranquilizer dart hits you (PowerPyx, GTA Base). Either way, you wake up inside a shipping container, wearing an explosive collar.
 4. Watch the old television. A figure gives the rules and counts down ten seconds. Then the container opens.
 5. Grab the pistol straight ahead. It has two bullets.
@@ -38,8 +38,8 @@ Get knocked out, wake in a shipping container with an explosive collar, and surv
 
 - Dying does not end it for good. Go back to the island alone to try again. PowerPyx says you wake on the mainland. GTA Base says you lose part of your cash and wake near a safehouse (LEAD).
 - The game shows three objectives in turn: survive, go to the boathouse, retrieve gear.
-- Guides say a masked man on the television talks of natural selection and an audience, and a woman's voice announces when you have won (LEAD). FrazJ heard the gladiators' salute before the count (LEAD).
-- Where the couch woman stands is not settled: Grayson by ViceCityDB, Vice City by PowerPyx and GTA Base (LEAD).
+- Guides say a masked man on the television talks of natural selection and an audience, and FrazJ heard the gladiators' salute before the count: those lines are in the game's text (CONFIRMED). A woman's voice announces when you have won (LEAD).
+- Where the couch woman stands: Grayson by ViceCityDB, Vice City by PowerPyx and GTA Base. Both are right: the game gives her 18 possible spots, among them Grayson, several Vice City districts, Hamlet, Belville, Big Pine and Waning Sands (CONFIRMED in the game's files).
 - Not known: who the voice on the television is, and whether the hunter has a name.
 - THEORY: the hunt is an homage to Hard Target, Saw and Rockstar's own Manhunt.
 

@@ -1,6 +1,6 @@
 # Every billionaire is in the film
 
-> Status: **THEORY** · Strength: **Weak** · Opened 2026-12-02 · Updated 2026-12-02 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md)
+> Status: **THEORY** · Strength: **Weak** · Opened 2026-12-02 · Updated 2026-12-11 · Mysteries: [The Four Horsemen](../mysteries/four-horsemen.md)
 
 Every billionaire in Leonida appears in the ritual room's projector film, masked or unmasked. The film shows the whole circle, not only the six masked guests.
 
@@ -13,7 +13,7 @@ Every billionaire in Leonida appears in the ritual room's projector film, masked
 | *Endowed* recommends Tallaloko as "the perfect place to plan world-changing events with like-minded creatives" | CONFIRMED | The magazine's own pages |
 | Three unmasked men at the pool, on the yacht and in the night selfie are not named yet | LEAD | The film's stills |
 | Sahara's CEO, Cherrise Ricco, pictured in *Endowed*, looks like the woman on the steps of the Tallaloko Clubhouse in the film, and perhaps like the woman lying face down on the rug in the ritual shot | THEORY | The notebook's maintainer, comparing the magazine page and the film (2026-12-02) |
-| Zanda Burg of Burg Industries, the longevity trillionaire, is not in the readable text and has no known character model; he is not found in the film | NOT CONFIRMED | Game data |
+| Zanda Burg of Burg Industries, the longevity trillionaire, is in the readable text (a news article that writes Burg as "their", Burg's e-mails to the staff, a chat on Andrew Node's computer) but has no known character model; Burg is not found in the film | NOT CONFIRMED (in the film) | Game text and data; corrected 2026-12-11 |
 | Don Percival is a billionaire in one line ("Don Percival is a shady fuckin' dude"); he is not found in the film | NOT CONFIRMED | Game text |
 
 ## The reasoning

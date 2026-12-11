@@ -344,7 +344,7 @@ Everyone else the game's files name, with what little is known so far. Most have
 | Roscoe | A man greeted on the street ("Yo. What up, Roscoe?") | — |
 | Rosebud | One of the Dodos Rising eco activists (players call her Dodo Rosebud) | [Leonida Crossovers & Pop-Culture Easter Eggs](../../mysteries/pop-culture-and-crossovers.md) |
 | Rosella Gallo | Shares the Gallo name with Giorgio | — |
-| Roxy | One of the two Nasty Dimez, with Bae-Luxe; Roxy's W-10 SMG is named after her. Players give her full name as Roxy Rashad, which is not in the game's text | — |
+| Roxy | One of the two Nasty Dimez, with Bae-Luxe; Roxy's W-10 SMG is named after her. Players give her full name as Roxy Rashad. The game's text has a voicemail greeting from "Roxandrea Rashad", most likely her full name (nothing in the text ties the line to her) | — |
 | Royce Jones | Contact, fence or trader | — |
 | Rudi | The shirtless man on the green pickup in the first trailer, mourned in a social post ("RIP Rudi - C U in heaven, cuz."); his name is not in the game's text | — |
 | Sahara Driver | Random encounter | [Claims — Other Mysteries & Easter Eggs](../../claims/other.md) |

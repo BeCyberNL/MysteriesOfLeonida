@@ -1,6 +1,6 @@
 # SERA is ARES: the mystery points to Mars
 
-> Status: **THEORY** · Strength: **Moderate** · Opened 2026-11-29 · Updated 2026-11-29 · Mysteries: [SERA](../mysteries/sera.md), [The Four Horsemen](../mysteries/four-horsemen.md)
+> Status: **THEORY** · Strength: **Moderate** · Opened 2026-11-29 · Updated 2026-12-11 · Mysteries: [SERA](../mysteries/sera.md), [The Four Horsemen](../mysteries/four-horsemen.md)
 
 SERA spelled backwards is ARES, and the Four Horsemen's emblems are Ares' children: the trail leads on to Mars, perhaps in later content.
 
@@ -9,7 +9,7 @@ SERA spelled backwards is ARES, and the Four Horsemen's emblems are Ares' childr
 | Piece | Grade | Where |
 |---|---|---|
 | SERA appears in the game: an item (SERA Serum) and a line about the citizens of SERA | CONFIRMED | Game text |
-| The four emblems are Eros, Deimos, Harmonia and Phobos, the children of Ares; Phobos and Deimos are Mars' moons | LEAD | Players' reading of Fielding's chart |
+| The four emblems are Eros, Deimos, Harmonia and Phobos, the children of Ares; Phobos and Deimos are Mars' moons | CONFIRMED (the names: Fielding's e-mail in the game's text names Deimos, Eros, Harmonia and Phobos, and Evergreen's floor ring spells them; see [The glyphs are letters](glyphs-are-letters.md)). That they are Ares' children is Greek myth, not a reading | Game text; the world. The "Initiate" chat on Andrew Node's computer carries the four-colour riddle lines too |
 | The Truther van says they are on Mars | LEAD | Community screenshot |
 | The ritual room's banner reads CTZN, a citizen | THEORY | Players' reading |
 

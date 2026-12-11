@@ -13,7 +13,7 @@ Flip a switch at a tower in Key Lento and press one button at each of twelve pow
 
 ## Step by step
 
-1. Go to the radio tower in Key Lento: the LPL Tower in the case file, the Badger R&D tower in the GTA Wiki, GAMES.GG and Dexerto. GAMES.GG puts it on the bay side of Key Lento and climbs the ladders to the small control room near the top (LEAD).
+1. Go to the radio tower in Key Lento: the Badger R&D Tower, as the GTA Wiki, GAMES.GG and Dexerto call it. The chain's tower switch stands at the very spot the scanning app names Badger R&D Tower (CONFIRMED in the game's files); "LPL Tower", the case file's first name for it, is not a name in the game. GAMES.GG puts it on the bay side of Key Lento and climbs the ladders to the small control room near the top (LEAD).
 2. Flip the breaker and press the button, in that order. The old TV shows a 1986 advert for the Malibu Club, and the tower answers with a sound. GAMES.GG found the lever on a switch box under a High Voltage sign and the button on a cabinet beside the TV (LEAD). Posters in the room for the power company and for a JoySystem 8 console ("Lose Track of Time") hint at what comes next (GTA Wiki, Push Square: CONFIRMED).
 3. Now visit the twelve substations in order. Each one has graffiti with letters, and stickers marked W, A, D and a dot. Press only the marked control at each stop and leave the others alone. On a controller, D is Circle (PlayStation) or B (Xbox), A is Square or X, W is Triangle or Y, and the dot is L1 or LB (GTA Wiki, GAMES.GG: CONFIRMED). The letters, the buttons and the places below are CONFIRMED (the places by Push Square and GAMES.GG); the extra details in brackets come from GAMES.GG alone (LEAD).
 4. Substation 1, Downtown Vice City (an LPL building by the elevated highway). Graffiti: L. Press D.
@@ -49,7 +49,7 @@ Flip a switch at a tower in Key Lento and press one button at each of twelve pow
 - The time limit: GAMES.GG gives no fixed limit and instead warns against anything that skips time: sleeping, repairing your vehicle and ordering cars through the Scooter Bros app (LEAD). The GTA Wiki, HeistAtlas and IntoIndieGames give 24 in-game hours (CONFLICTING on the limit). So avoid sleeping during the chain.
 - If the tower's TV does not change after the breaker and the button, sleep, restart the game and start from scratch. That brought the Malibu logo back for one player. He guesses that dying, or pressing a substation button too early, had broken the chain (LEAD).
 - The graffiti letters spell the old *Vice City* cheat "LIFE IS PASSING ME BY", and the buttons follow that cheat's order.
-- Guides give the power station more than one name: LPL Turtle Head Power Station, or Tortoise Head on the GTA Wiki (CONFLICTING).
+- Guides give the power station more than one name: LPL Turtle Head Power Station, or Tortoise Head on the GTA Wiki. Settled: the game's text names it LPL Tortoise Head Power Station (CONFIRMED). Turtle head is only a joke line in the game.
 - Three switches at the Hamlet power station carry the same kind of messages (press dot, press A, press W). Nobody knows yet if they are part of the chain (LEAD).
 - Nobody knows yet where Kent Paul's later calls lead, and nobody has met him in person.
 

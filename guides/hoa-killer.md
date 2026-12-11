@@ -17,10 +17,10 @@ At night, four neighbours lie dead on one street in Waning Sands, each with a no
 2. Travel to Waning Sands in Leonard County. Head for the street just south-east of the Hot Skidz go-kart track, a couple of hundred metres south of the Evergreen Mall.
 3. Find the killer's house and leave it for last. It is the northernmost point of the trail. Game Rant and PlayDay call it the north-west house of the estate. Its front door is locked; the way in is the side door on the left (IntoIndieGames, LEAD).
 4. Search within about 200 m of that house, to its east and south. The four scenes are there.
-5. First scene: behind a house at the southern end of the estate, by a painted wall or fence (IntoIndieGames, PlayDay). "White Wash" is written there in blood. Find the body and read the note. It complains about the colour of the walls; The Based Otaku says they should have been Chiffon White (LEAD).
+5. First scene: behind a house at the southern end of the estate, by a painted wall or fence (IntoIndieGames, PlayDay). "White Wash" is written there in blood. Find the body and read the note. It complains about the colour of the walls; The Based Otaku says they should have been Chiffon White, and the game's rule 3.3.3 says just that: all walls in the HOA-approved Chiffon White (CONFIRMED in the game's text).
 6. Second scene: further north, at the house at the end of the road. Follow the bloody footprints through the side door into the garage. The note is about a badly kept garden, and the wall reads "Garden Waste". IntoIndieGames and The Based Otaku say the victim was killed with a lawn mower.
-7. Third scene: the house to the south-west with a pool. The body is in or by the backyard pool. The note is about the victim's behaviour in the pool; IntoIndieGames reads it as pools being for swimming only (LEAD). The message there is CONFLICTING: "Filthy Fornicator" by IntoIndieGames, The Based Otaku and VI Creator Lab, "Pool Fornicator" by Game Rant and PlayDay.
-8. Fourth scene: just outside the estate, south-west of the pool house, a container on a building site beside construction machinery (IntoIndieGames, PlayDay). Cut its lock with the Cut-Off Tool. Read the note about noise and quiet hours; the wall reads "Noise Pollution". The Based Otaku says his dirt bike went over 50 decibels (LEAD).
+7. Third scene: the house to the south-west with a pool. The body is in or by the backyard pool. The note is about the victim's behaviour in the pool; IntoIndieGames reads it as pools being for swimming only, as the game's rule 7.2.6 says (CONFIRMED in the game's text). The message there is "Filthy Fornicator", as IntoIndieGames, The Based Otaku and VI Creator Lab have it; the game's news reports those words painted by the body (CONFIRMED), so Game Rant and PlayDay's "Pool Fornicator" is wrong.
+8. Fourth scene: just outside the estate, south-west of the pool house, a container on a building site beside construction machinery (IntoIndieGames, PlayDay). Cut its lock with the Cut-Off Tool. Read the note about noise and quiet hours; the wall reads "Noise Pollution". The Based Otaku says his dirt bike went over 50 decibels: the game's rule 12.2.7 sets a 50-decibel limit on weekdays, motorbikes included, and names Dwayne (CONFIRMED in the game's text).
 9. Check that you have read all four notes. Game Rant and PlayDay say the killer's side door opens only after that.
 10. Go to the killer's house and in through the side door. Game Rant and PlayDay say to turn left.
 11. In the garage, look at the pinboard that maps all four victims, beside a list of neighbourhood rules. The fight starts at the notebook of association rules on a table: when you pick it up (Game Rant), or when you put it down again (IntoIndieGames, Vice City Ventures). The Based Otaku says sitting on the motorbike in her garage also sets her off (LEAD).
@@ -31,17 +31,17 @@ At night, four neighbours lie dead on one street in Waning Sands, each with a no
 
 - No reward in money, weapons or stats, by Game Rant, GTA Scoop, PlayDay and The Based Otaku; The Based Otaku adds that it does not count for 100% completion (LEAD). This is CONFLICTING with the motorbike below. ZoneX's clip has a chapter called Reward that this notebook has not watched.
 - A motorbike in her garage that you can ride away on, by IntoIndieGames, The Based Otaku and VI Creator Lab. VI Creator Lab and Vice City Ventures call it the one-off Maibatsu Memorial Sanchez; Vice City Ventures says it loses the Memorial name if you register it (LEAD). Vice City Ventures also finds $420 in her workbench drawer, and The Based Otaku money in a box (LEAD).
-- The whole chain: four notes, the board of victims beside the list of rules, and the killer players call Karen.
+- The whole chain: four notes, the board of victims beside the list of rules, and the killer players call Karen (the game's news names her Karyn Krazynski).
 - Inside her house, by a door, the game places a notepad, a can of pepper spray and a camera.
 
 ## Good to know
 
 - The scenes are there only at night. By day you will not find them.
-- Guides call the neighbourhood Lake Bonner (LEAD). In the game that name is only in a social-media post; the map says Waning Sands.
-- White Wash, Garden Waste and Noise Pollution are written on the walls at the scenes, by IntoIndieGames, The Based Otaku and PlayDay. Game Rant calls them calling cards. The game's text does not use them as card names.
-- The name Karen comes from players. No line in the game calls her that.
-- Not known: what happens if she wins the fight, and whether the house opens again later.
-- Not known: what the rules on the board say, and what Article 3, Section 9 is. A screenshot of the list is wanted.
+- Guides call the neighbourhood Lake Bonner, and so does the game: its news calls it Lake Bonner Estates, a housing development in Waning Sands (CONFIRMED). The map itself says Waning Sands.
+- White Wash, Garden Waste and Noise Pollution are written on the walls at the scenes, by IntoIndieGames, The Based Otaku and PlayDay. Game Rant calls them calling cards. The game's news reports "white wash", "Filthy Fornicator" and "noise pollution" at the scenes (CONFIRMED); Garden Waste is not in the text.
+- The name Karen comes from players. The game's news names her Karyn Krazynski, 54, once president of the Homeowner's Association (CONFIRMED).
+- What happens after the fight: the game's news has two endings. In one the sheriff finds her open garage and names her as the suspect, whereabouts unknown; in the other she is found dead in her garage (CONFIRMED, the two articles). Which follows which result is our reading: the first if she gets away, the second if you kill her (LEAD). Not known: whether the house opens again later.
+- The rules in the game's text: walls in Chiffon White, gardens kept up at all times, pools for swimming only, and a 50-decibel limit (CONFIRMED). Still not known: what Article 3, Section 9 is. A screenshot of the list is wanted.
 - THEORY: the whole chain is a joke on homeowners' associations and the Karen meme. Each death is the fine for a broken rule.
 
 ## Sources

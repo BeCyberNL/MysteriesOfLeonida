@@ -41,11 +41,11 @@ Watch two ghost keepers fight at the top of St. Lucia Lighthouse, then sail into
 ## Good to know
 
 - When the ghosts appear is CONFLICTING: from 22:00 in most reports, only after midnight in one guide. FinalBoss only says after dark. A clip with the clock on screen would settle it.
-- One telling says Frank pushed Godfrey off in self-defence (LEAD). The same telling calls Frank the keeper and Godfrey his assistant (ViceCityDB, LEAD).
+- One telling says Frank pushed Godfrey off in self-defence, and calls Frank the keeper and Godfrey his assistant (ViceCityDB). Both are in the game's text (CONFIRMED): in Frank's logbook Godfrey "tried to push me" and Frank "had no choice", and the old photo names Godfrey Asher Asst. Keeper and Frank Pudney Principal Keeper.
 - In the logbook story, Godfrey grew obsessed with the chest, and Frank meant to throw it back into the sea.
 - The wreck window is short. If you miss 01:00 to 01:30, or no fog comes, wait for the next night.
 - The ship is very small and stays only a few seconds. Use binoculars or the phone camera's zoom, and look north-east from the top.
-- While you are on the island: PowerPyx lists two cocaine flamingos in small rocky holes by the water, just south of the lighthouse (LEAD). See [The flamingo spill](../mysteries/flamingo-spill.md).
+- While you are on the island: PowerPyx lists two cocaine flamingos in small rocky holes by the water, just south of the lighthouse. The game's files hold two cocaine-flamingo points about 200 m south of it (CONFIRMED). See [The flamingo spill](../mysteries/flamingo-spill.md).
 - The Cursed Knife is not part of the Four Horsemen chain, and it is not the Tallaloko Knife. See [The Four Horsemen](../mysteries/four-horsemen.md).
 
 ## Sources

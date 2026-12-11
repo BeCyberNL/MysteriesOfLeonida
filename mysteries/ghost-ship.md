@@ -1,6 +1,6 @@
 # St. Lucia Lighthouse & The Ghost Ship
 
-> **LA-22-G** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-08 · [Case file on the map](https://theleonidasecrets.com/#file=ghost-ship)
+> **LA-22-G** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-11 · [Case file on the map](https://theleonidasecrets.com/#file=ghost-ship)
 
 On Little Hardin Island, two 1909 lighthouse keepers re-enact a fatal argument after midnight, leading players out into the fog to recover the glowing Cursed Knife and witness a spectral green ghost ship.
 
@@ -36,7 +36,7 @@ A standalone maritime ghost story, distinct from the Tallaloko Knife in [The Fou
 |---|---|---|
 | Ghosts of Godfrey Asher and Frank Pudney appear 22:00–04:00; boating east at 01:00–01:30 yields the Cursed Knife and ghost ship. | CONFIRMED | GameSpot / Vice / Dexerto / YouTube |
 | The keepers' story: after a storm Godfrey Asher found a locked chest on the shore, grew obsessed with it and saw a ship at sea every night at 1:30; Frank meant to throw the chest back into the sea. Frank's blue logbook lies by the fireplace in the ruined house, and the wreck holds his remains with the Cursed Knife. | CONFIRMED (the chest and the 1:30 ship) | [Hold To Reset](https://holdtoreset.com/how-to-get-the-cursed-knife-and-find-the-ghost-ship-in-gta-6/) (updated 2026-11-28); [ViceCityDB](https://vicecitydb.org/secrets/st-lucia-lighthouse-ghost-ship), after Robbin Rams' clip ([clip](https://www.youtube.com/watch?v=62_yh7Ty0C0), 2026-11-21) |
-| Frank pushed Godfrey off in self-defence. | LEAD | ViceCityDB, after Robbin Rams' clip |
+| Frank pushed Godfrey off in self-defence. | CONFIRMED (in the game's text) | ViceCityDB, after Robbin Rams' clip. Frank's logbook, in the game's text: Godfrey, possessed by the ship and the chest, "tried to push me", and Frank "had no choice". The ranks are there too: Godfrey Asher, Asst. Keeper, and Frank Pudney, Principal Keeper, 1909. A later page says Frank must take the chest back into the ocean to avenge Godfrey and end the storm, which fits his remains at the wreck (rechecked by the Leonida Anomalies Archive, 2026-12-11) |
 | The times: the ghosts appear only after midnight (against 22:00 above); the ship shows at about 1:30, north-east from the top of the lighthouse, tiny and gone in seconds, so bring binoculars. It comes back every night, from Chapter 1 on. | CONFLICTING (when the ghosts appear) | [Hold To Reset](https://holdtoreset.com/how-to-get-the-cursed-knife-and-find-the-ghost-ship-in-gta-6/) |
 
 ## Tested and rejected
@@ -55,7 +55,7 @@ Checked by the Leonida Anomalies Archive in the game world itself: what stands w
 | What we checked | Result | Grade |
 |---|---|---|
 | The ghost ship | A ghost-ship object exists that the game places itself | CONFIRMED |
-| Where the ship sails, and its storm | Proven in the game's scripts (checked by the Leonida Anomalies Archive): the ghost ship appears at sea in the Atlantic, far out in open ocean. When it starts, the game turns the weather to a thunderstorm over about 30 seconds and holds the storm for as long as the ghost ship is out | CONFIRMED |
+| Where the ship sails, and its storm | Proven in the game's scripts (checked by the Leonida Anomalies Archive): the ghost ship appears at sea in the Atlantic, over deep water about 870 m north-east of the lighthouse, which fits the guides' advice to take a boat out east of the lighthouse (distance added 2026-12-11). When it starts, the game turns the weather to a thunderstorm over about 30 seconds and holds the storm for as long as the ghost ship is out | CONFIRMED |
 | A reading about the ship | Proven in the game's scripts (checked by the Leonida Anomalies Archive): the psychic has a reading about the ghost ship, remembered separately for Jason and for Lucia, as with every mystery that has a reading. That Rita's line about the old men at the lighthouse is this reading is our matching | CONFIRMED (a reading exists) / THEORY (which line) |
 | The Cursed Knife | Exists as an item | CONFIRMED |
 | St. Lucia Lighthouse | An in-game ad calls it one of the oldest lighthouses in the country, north of Waning Sands | CONFIRMED |

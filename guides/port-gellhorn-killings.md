@@ -50,7 +50,7 @@ Follow three photos to three bodies, report them to a tip line, and face the man
 - Some guides say three weapons lie in the mine: the Island Poacher FF-50, a Mahi Nipper .38 and a Mason & Keen Longshot. This is CONFLICTING: the Poacher is the [Hyde Island](../mysteries/hyde-island.md) reward, and a guide that played both endings found no weapon there.
 - A few days later, back where Alvan died, you may hear him whisper. Look over the edge and his ghost pulls you down (LEAD).
 - A cave in the rocks north of Dawson Dam has a hole in its floor, with green lights leading to it. Players warn that looking in sets off a scare. It may be the same mine (LEAD).
-- Mail in the Spaceship House in Ambrosia is for Zach Fletcher, room 11 at the Starlet Motel ([other claims](../claims/other.md), row 32). In Chapter 2 he spies on his neighbours there. A commenter says you can later find him dead through the missing-persons line (LEAD).
+- Mail in the Spaceship House in Ambrosia is for Zach Fletcher, room 11 at the Starlet Motel ([other claims](../claims/other.md), row 32). In Chapter 2 he spies on his neighbours there. A commenter says you can later find him dead through the missing-persons line, and the game's text bears it out: the tip line's body is Zach's (CONFIRMED).
 - Do not look for the Rusty Anchor bar near the posters. It is in Key Lento, nearly 10 km from Port Gellhorn.
 
 ## Sources

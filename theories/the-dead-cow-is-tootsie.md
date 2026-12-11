@@ -1,6 +1,6 @@
 # The dead cow is Tootsie
 
-> Status: **THEORY** · Strength: **Weak** · Opened 2026-12-09 · Updated 2026-12-09 · Mysteries: [Six hidden secrets](../mysteries/unfound-secrets.md), [They Were Here](../mysteries/they-were-here.md)
+> Status: **THEORY** · Strength: **Weak** · Opened 2026-12-09 · Updated 2026-12-11 · Mysteries: [Six hidden secrets](../mysteries/unfound-secrets.md), [They Were Here](../mysteries/they-were-here.md)
 
 The secret with no scene, whose only piece is a cow lying on the ground, is Tootsie: the dairy cow west of Ambrosia who whispers for help, and who can end her event dead.
 
@@ -12,13 +12,15 @@ The secret with no scene, whose only piece is a cow lying on the ground, is Toot
 | Tootsie runs onto the road west of Ambrosia; she whispers a plea for help, is to be slaughtered after her pageant, and dies if you lead her to the car. The game has a line for when she has been killed | CONFIRMED | [Other claims](../claims/other.md), row 37 |
 | A man who watches for UFOs near Port Gellhorn says aliens trap people inside cows | CONFIRMED (the man and his talk) | [Other claims](../claims/other.md), row 85 |
 | The #RealLeonida account posts about cattle mutilations | CONFIRMED | [The ley lines](../mysteries/ley-lines.md) |
-| Tootsie's two endings: loaded into the farmer's trailer (to be slaughtered after her pageant) or freed, in which case she turns up later with Kyle McKittrick on the Emerald River | CONFIRMED (freed: Kyle and Tootsie) / LEAD (the trailer) | [Other claims](../claims/other.md), rows 30 and 37 |
+| Tootsie's two endings: loaded into the farmer's trailer (to be slaughtered after her pageant) or freed, in which case she turns up later with Kyle McKittrick on the Emerald River | CONFIRMED (freed: Kyle and Tootsie; the trailer step: in the game's files the event has a scene of the player opening the trailer, the objective "Load Tootsie" and the line "Guess this is goodbye, Tootsie.") / LEAD (what happens to her after the trailer) | [Other claims](../claims/other.md), rows 30 and 37; the trailer step rechecked in the game's files by the Leonida Anomalies Archive (2026-12-11) |
 
 ## The reasoning
 
 Tootsie is the only cow in Leonida with a story of her own, and her story can end with her dead. A secret that consists of nothing but a lying cow needs a cow worth noticing, and a talking cow that may hold a trapped person, in a state where a stoner warns that aliens do exactly that, is the best candidate the notebook has. The pose is numbered as the second, which fits a cow seen twice: once alive on the road, once lying down.
 
 Freed, Tootsie lives on with Kyle, so if she is the dead cow, the body belongs to the other ending: the one where Jason or Lucia loads her into the farmer's trailer and she goes to her pageant and then the slaughter.
+
+Checked (2026-12-11): the trailer ending is real in the game's files, but nothing found there shows a dead cow at the farm after it. The cow pose and the cow look made for the secret are used by no script or placement found so far, so whether Tootsie is that cow stays open.
 
 Cut (2026-12-09): a loose thread tied Tootsie to the man taken by the UFO on Mount Kalaga, who in one hearing shouts "Caleb". Caleb turned out to be a farmhand in a separate encounter (Caleb's tractor revenge) who is alive at its end, and the other hearing of the shout is Kaylah.
 

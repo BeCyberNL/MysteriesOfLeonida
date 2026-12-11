@@ -2,7 +2,7 @@
 
 GTA VI reaches out of the game: QR codes in Leonida open real web pages, and Take-Two has registered real domains with in-game names. This file lists every real address found so far, what it shows, how sure we are, and what nobody has tried yet.
 
-Everything here was checked from outside the game, in a browser. Nothing comes from the game's files. Checked 2026-12-09.
+Everything here was checked from outside the game, in a browser, on 2026-12-09. The only things taken from the game itself are the in-game names and addresses that rows mark as found in the game's text (checked 2026-12-11).
 
 ## How to read the grades
 
@@ -118,11 +118,13 @@ In September 2025 the insider Tez2 found eight domains registered on 27 May 2025
 | `what-up.app` | Yes: WhatUp is the messaging app ([phone apps](phone-apps.md)) | Not reached | LEAD (the registration) / NOT CONFIRMED (today) | [RockstarINTEL](https://rockstarintel.com/new-leaked-gta-6-details-reveal-funny-parodies/); [GameSpot](https://www.gamespot.com/articles/gta-6-leak-seems-to-reveal-parodies-of-apps-like-uber-and-whatsapp/1100-6534580/) |
 | `rydeme.app` | Yes: the name is in the notebook ([the Vice City Portal](../../mysteries/vice-city-portal.md)) | Not reached | LEAD / NOT CONFIRMED | The same |
 | `buckme.app` | Yes: BuckMe holds the Tommy Fund ([Do the threads connect?](../../mysteries/threads.md)) | Not reached | LEAD / NOT CONFIRMED | The same |
-| `leonidagov.org` | Not in the notebook | No answer on 2026-12-09 | LEAD / NOT CONFIRMED | The same |
-| `brianandbradley.com` | The name is in [other claims](../../claims/other.md) | Not reached | LEAD / NOT CONFIRMED | The same |
-| `hookers-galore.com` | Not in the notebook | Not reached | LEAD / NOT CONFIRMED | The same |
-| `wipeoutcornskin.com` | Not in the notebook | Not reached | LEAD / NOT CONFIRMED | The same |
-| `myboyhasacreepycorndog.com` | Not in the notebook | Not reached | LEAD / NOT CONFIRMED | The same |
+| `leonidagov.org` | Yes: an appeal for information asks you to e-mail crime@leonidagov.org (game text) | No answer on 2026-12-09 | LEAD / NOT CONFIRMED | The same |
+| `brianandbradley.com` | Yes: Brian & Bradley is a law firm in the game ("I'm Brian Bradley of Brian & Bradley", game text); also in [other claims](../../claims/other.md) | Not reached | LEAD / NOT CONFIRMED | The same |
+| `hookers-galore.com` | Yes: a line warns against ordering escorts from www.hookers-galore.com (game text) | Not reached | LEAD / NOT CONFIRMED | The same |
+| `wipeoutcornskin.com` | Yes: an advert sends you to www.wipeoutcornskin.com/buttgloves (game text) | Not reached | LEAD / NOT CONFIRMED | The same |
+| `myboyhasacreepycorndog.com` | Yes: a line speaks of a site called MyBoyHasACreepyCornDog.com (game text) | Not reached | LEAD / NOT CONFIRMED | The same |
+
+So every one of the eight registered domains is a name used in the game (the game's text checked by the Leonida Anomalies Archive, 2026-12-11).
 
 Also Take-Two's, from GTA V: `lifeinvader.com`, which redirects to the series' page (ANTI/HYPE).
 
@@ -132,8 +134,8 @@ Not websites, but the same kind of thing: details in the game that look as if th
 
 | What | Where in the game | Outside the game | Grade | From |
 |---|---|---|---|---|
-| An e-mail address at `poozle.info`, with the number 305-555-0199 | On the back of a photo in the floorboard stash at Jason's first house, under the cash; the stash is lost at the end of Chapter 1 | The domain is said to be registered, with no website and no mail behind it. Who holds it is not given. A real job-search app shares the name and says it has nothing to do with Rockstar | LEAD | [Poozle](https://www.poozle.io/blog/ccoyoting99-poozle-info-gta-6) (the app's own blog, so it has an interest) |
-| 786-555-0109 | Brian's Boat Works and Marina | A number from the block kept for fiction; a real call fails | LEAD | [GeekRadar](https://geekradar.co/article/gta-vi-fake-phone-numbers-florida-qr-codes), after Kotaku |
+| An e-mail address at `poozle.info`, with the number 305-555-0199 | On the back of a photo in the floorboard stash at Jason's first house, under the cash; the stash is lost at the end of Chapter 1 | The domain is said to be registered, with no website and no mail behind it. Who holds it is not given. A real job-search app shares the name and says it has nothing to do with Rockstar | CONFIRMED (in the game: the game's text has the number and the address at poozle.info, the game's own e-mail provider, which Marcus Fielding's group all use) / LEAD (outside the game) | [Poozle](https://www.poozle.io/blog/ccoyoting99-poozle-info-gta-6) (the app's own blog, so it has an interest) |
+| 786-555-0109 | Brian's Boat Works and Marina. The marina's card in the game's text reads Full Service, Boat Hire and Storage, 786-555-0109, US-1 / Sunbelt Highway, Key Lento, with the web address www.briansmarina.net | A number from the block kept for fiction; a real call fails | CONFIRMED (in the game) / LEAD (outside the game) | [GeekRadar](https://geekradar.co/article/gta-vi-fake-phone-numbers-florida-qr-codes), after Kotaku |
 | A QR code at a booth | Not given | The seized pages | LEAD | Kotaku, as relayed by [GeekRadar](https://geekradar.co/article/gta-vi-fake-phone-numbers-florida-qr-codes) |
 
 ## Not Rockstar
@@ -160,6 +162,7 @@ Each of these takes a phone and a few minutes.
 8. Look up who holds `poozle.info`, and whether it is on Take-Two's name servers.
 9. Use the main site's own test on more names: an address under `/VI/` that opens the site instead of an error is a name the site knows. Try characters and places from late in the story.
 10. Try short links by name as well as by number: `rsg.ms/` followed by an in-game name (a brand, an app, a slogan from a sticker).
+11. Open `briansmarina.net`, the web address on the marina's card in the game, and look up who holds it.
 
 ## Confirmations
 

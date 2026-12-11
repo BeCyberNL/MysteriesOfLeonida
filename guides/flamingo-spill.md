@@ -45,13 +45,13 @@ Find the wrecked freighter Meerwunder and its beach full of pink lawn flamingos,
 
 ## Good to know
 
-- The count of 125 comes from players' guides. The game places the cocaine flamingos itself, so the count cannot be read from the map.
+- The count of 125 comes from players' guides. The game's world data holds 117 collectible points for cocaine flamingos; the gap of eight is open.
 - No one names a special buyer for the cocaine. Any fence takes it, and the game's text says nothing more. This is still open.
-- Two players' guides show the name Meerwunder in the scanning app, but the name is not in the game's text. The Beached Cargo tattoo is.
+- Two players' guides show the name Meerwunder in the scanning app, and the name is in the game's text too: "Wreck of the Meerwunder" (CONFIRMED). So is the Beached Cargo tattoo.
 - Using a cheat turns off trophies and achievements and stops the game from saving, says PowerPyx (LEAD). The cheat list only appears in the Progress menu after the story.
 - Belpoint is also the island of a men's retreat that ended in murder. Our reading is that the burning container is the container of cocaine from that story (THEORY). Who the body by the fire is stays open. See [The drug island of Belpoint](../mysteries/drug-island.md).
 - The Bilgeco containers point to Gallo, whose company is in the news over twenty tons of cocaine (CONFIRMED). That the flamingos were how his cocaine travelled is our reading (THEORY): see [The cocaine flamingos were Giorgio Gallo's cargo](../theories/gallos-flamingos.md).
-- A [spot by Milezero Airbase](https://theleonidasecrets.com/#r=place%3Afl-milezero) in Mariana County is marked for flamingo damage (LEAD). What happened there is not known, and no player has reported it yet.
+- A [spot by Milezero Airbase](https://theleonidasecrets.com/#r=place%3Afl-milezero) in Mariana County is marked for flamingo damage. A cocaine-flamingo point stands 2 m from it, so it is a broken cocaine flamingo's spot (CONFIRMED in the game's files). No player has reported it yet.
 - About 250 metres south of the flock lie pieces of a rocket that exploded after launch. They belong to another case file.
 
 ## Sources

@@ -6,7 +6,7 @@ Scanning Sculptures (23), Landmarks (31) and Curiosities (35) with the **WAiNK**
 2. **The Wonder Whale** — Key Lento (Mariana County)
 3. **Grassrivers Visitor Center Statue** — Shoeless Keys (Mariana County)
 4. **Triangler Sculpture** — Corsair Key (Mariana County)
-5. **Colossus** — Peacock Bay, Gloriana Key (Vice-Dale County)
+5. **Colossus** — Peacock Bay, Vice City (Vice-Dale County)
 6. **Pixel Fountain** — Tequesta, Vice City (Vice-Dale County)
 7. **Leonida Snow** — Downtown, Vice City
 8. **Flam Gummies** — Panos Plaza, Vice City

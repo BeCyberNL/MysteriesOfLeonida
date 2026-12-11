@@ -1,6 +1,6 @@
 # The song on the radio
 
-> **LA-00-R** · Status: **Open** · Opened 2026-12-06 · Updated 2026-12-09 · [Case file on the map](https://theleonidasecrets.com/#file=radio-song)
+> **LA-00-R** · Status: **Open** · Opened 2026-12-06 · Updated 2026-12-11 · [Case file on the map](https://theleonidasecrets.com/#file=radio-song)
 
 Inside Michael Bibi's dance track "Rhythm of the Night" (from the CircoLoco Records album Vice City Dreamin', as Genius credits it) on the CircoLoco Records Radio station, a deep spoken voice gives what sound like directions: beyond the marshes to the edge of the map, past broken signs where the radio dies, to palms on the sea at midnight and a lighthouse that burns far out and vanishes. Players have found the pieces one by one. Whether they make one route is open. The full history of the hunt is in [other claims](../claims/other.md) row 188; this file gathers the places.
 
@@ -8,7 +8,7 @@ Inside Michael Bibi's dance track "Rhythm of the Night" (from the CircoLoco Reco
 
 | Place | Area | Grade | What is there | Map |
 |---|---|---|---|---|
-| Fallen signs at the road works | Hamlet, Vice County, about (-2466, -2854) | CONFIRMED | A road-works yard with 33 knocked-over road signs among cones, drums and junk: the largest heap of fallen signs in the state | [map](https://theleonidasecrets.com/#file=radio-song) |
+| Fallen signs at the road works | Hamlet, Vice County, about (-2466, -2854) | CONFIRMED | A road-works yard with 33 knocked-over road signs among cones, drums and junk: one of the two largest heaps of fallen signs in the state, with the sign trailer north of Grayson (see World checks) | [map](https://theleonidasecrets.com/#file=radio-song) |
 | The sign trailer | North of Grayson, Lummox County, about (-5082, 7055) | CONFIRMED | A trailer among some 130 road signs, close to forty of them knocked over ([row 227](../claims/other.md)) | [map](https://theleonidasecrets.com/#file=radio-song) |
 | Bonanza's lighthouse | Bonanza, Lummox County, about (-3989, 8617) | CONFIRMED | A lighthouse on a stone jetty by the flooded mining town, with a car down a broken path and scuba tanks | [map](https://theleonidasecrets.com/#file=radio-song) |
 | The palms that face the sea | The NoFlusher spot, Grassrivers, about (-4810, -4243) | CONFIRMED | Palms on the marsh's sea edge that look out to a lighthouse 1.4 km south-west | [map](https://theleonidasecrets.com/#file=radio-song) |
@@ -79,7 +79,7 @@ THEORY: a second route runs south instead of west ([BTwomey](https://www.youtube
 | The song | In the game's own audio as a track of the CircoLoco station; a single stereo stream with the voice mixed in | CONFIRMED |
 | Old bridges by Key Lento | An old bridge in broken pieces runs beside the highway for some 3 km toward Abismo Key; other broken bridges stand in the Grassrivers, at Bonanza and inland | CONFIRMED |
 | Lighthouses | Eight lighthouse lamps in the state; none is switched on or off by the game's scripts; the two lighthouses out at sea are different models, so 'the same model elsewhere' cannot be checked by matching them; the lantern glass is not checked yet | CONFIRMED (the lamps) / LEAD (the red pane) |
-| Fallen signs, statewide | Of some 43,000 road signs, 260 lean or lie down; the two biggest heaps are at Hamlet (33) and north of Grayson (30) | CONFIRMED |
+| Fallen signs, statewide | Of some 43,000 road signs, 260 lean or lie down; the two biggest heaps are at Hamlet (33) and north of Grayson (30). The counts depend on how far a sign must lean to count: with signs leaning more than 30 degrees Grayson has 30 and Hamlet 27 to 32; with any clear lean (more than 10 degrees) Grayson has 38 to 39, which is the "close to forty" in Places, and Hamlet still 27 to 32 (rechecked 2026-12-11). So which heap is larger depends on the count | CONFIRMED |
 | Rooms deep under Vice City | Only the heist's bank vault among rooms the map places; four rooms exist that only scripts can place | CONFIRMED (the vault) / LEAD (the rest) |
 | Night-only objects | None that matter: nothing is built to appear around midnight | NOT FOUND |
 | A place that silences the radio | None in the game world | NOT FOUND |

@@ -48,7 +48,7 @@ Talk to a man who says he was framed, open two Cold War bunkers, and break a loo
 - The case file describes the button that opens the chair room in two ways: the red button in the control room, and the other button on the door terminal.
 - Guides disagree on the computer. Most list three choices; one names only two and calls the first by another name.
 - The radio message is the same in every game: it is one fixed recording, so the safe code is always `2975` (proven in the game's scripts, 2026-12-09).
-- The tank's name is CONFLICTING. One clip calls it a Rhino, and the game's readable text has a Rhino Tank and no Ridgway.
+- The tank's name is CONFLICTING. One clip calls it a Rhino. The game's text has both a Hauners Rhino Tank and a Hauners Ridgway, a vehicle of its own, and a cheat unlocked by "Discover the Ridgway" (a black-and-white CRT filter), which fits a one-off vehicle like the bunker's tank (corrected 2026-12-11).
 - A second pistol, the Duke 1922, can be taken from a weapon case in the ruined lab (LEAD).
 - After the program, one guide writer went on (LEAD). He handed the dossier from the black site to Jose, who lies passed out on the couch in his Little Cuba apartment.
 - At night, by the memorial plaque at the Lampedusa's pool, with the character who sat in the chair, the screen blurs and rumba music starts. Watching the assassination clip on the phone there makes the character shoot a man in the pool, and the police come (LEAD).

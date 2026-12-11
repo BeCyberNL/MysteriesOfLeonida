@@ -2,18 +2,18 @@
 
 > A list, not a case file · Compiled 2026-12-01 · Names from gta6.house, checked by the Leonida Anomalies Archive
 
-Every artist, song and station the fan library [gta6.house](https://gta6.house/library/music) lists (273 entries, read 2026-12-01), checked by the Leonida Anomalies Archive against the game's own files. gta6.house writes its library with AI from other outlets, so a name that only it gives stays a LEAD. **CONFIRMED** means the name is in the game's readable text. **LEAD** means we did not find it there: it may be shown only in pictures, spelled another way, or not be in the game at all. The labels are our own; for the details, follow each entry's link.
+Every artist, song and station the fan library [gta6.house](https://gta6.house/library/music) lists (273 entries, read 2026-12-01), checked by the Leonida Anomalies Archive against the game's own files. gta6.house writes its library with AI from other outlets, so a name that only it gives stays a LEAD. **CONFIRMED** means the name is in the game's readable text. **LEAD** means we did not find it there: it may be shown only in pictures, spelled another way, or not be in the game at all. A note in brackets gives the game's own spelling or wording where it differs. The labels are our own; for the details, follow each entry's link.
 
-210 of 273 confirmed in the game's files.
+235 of 273 confirmed in the game's files (rechecked by the Leonida Anomalies Archive, 2026-12-11).
 
 | Name | What | In the game | Source |
 |---|---|---|---|
-| 454 | Artist | LEAD | [gta6.house](https://gta6.house/library/music/454) |
+| 454 | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/454) |
 | 5 Etwal | Artist | LEAD | [gta6.house](https://gta6.house/library/music/5-etwal) |
 | 50 Bands | Song | LEAD | [gta6.house](https://gta6.house/library/music/50-bands) |
 | A Boogie Wit Da Hoodie | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/a-boogie-wit-da-hoodie) |
 | Adrian Sherwood | Radio host | CONFIRMED | [gta6.house](https://gta6.house/library/music/adrian-sherwood) |
-| AfroBank FM | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/afrobank-fm) |
+| AfroBank FM | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/afrobank-fm) |
 | Ahh Yea | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/ahh-yea) |
 | Alex Consani | Radio host | LEAD | [gta6.house](https://gta6.house/library/music/alex-consani) |
 | Alim Qasimov | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/alim-qasimov) |
@@ -26,7 +26,7 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Asake | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/asake) |
 | Axel Rulay | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/axel-rulay) |
 | Azymuth | Band or group | CONFIRMED | [gta6.house](https://gta6.house/library/music/azymuth) |
-| Back Country Radio | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/back-country-radio) |
+| Back Country Radio | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/back-country-radio) |
 | Bad Bunny | Radio host | CONFIRMED | [gta6.house](https://gta6.house/library/music/bad-bunny) |
 | Birdman | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/birdman) |
 | Black Sabbath | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/black-sabbath) |
@@ -38,7 +38,7 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Bright Lights, Big City | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/bright-lights-big-city) |
 | Buddy Guy | Radio host | CONFIRMED | [gta6.house](https://gta6.house/library/music/buddy-guy) |
 | Burn | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/burn) |
-| Burn This Shit Down | Song | LEAD | [gta6.house](https://gta6.house/library/music/burn-this-shit-down) |
+| Burn This Shit Down | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/burn-this-shit-down) |
 | Burna Boy | Radio host | CONFIRMED | [gta6.house](https://gta6.house/library/music/burna-boy) |
 | But I Think It's A Dream | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/but-i-think-its-a-dream) |
 | CA7RIEL & Paco Amoroso | Band or group | CONFIRMED | [gta6.house](https://gta6.house/library/music/ca7riel-paco-amoroso) |
@@ -56,9 +56,9 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Child Support | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/child-support) |
 | Chimbala | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/chimbala) |
 | Chris Stassy | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/chris-stassy) |
-| CircoLoco Records Radio | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/circoloco-records-radio) |
+| CircoLoco Records Radio | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/circoloco-records-radio) |
 | Cliff Richard | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/cliff-richard) |
-| Cocoteo FM | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/cocoteo-fm) |
+| Cocoteo FM | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/cocoteo-fm) |
 | Cookin | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/cookin) |
 | Cooties (Remix) | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/cooties-remix) |
 | Craig Robinson | Radio host | LEAD | [gta6.house](https://gta6.house/library/music/craig-robinson) |
@@ -74,7 +74,7 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Dirty South Classics | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/dirty-south-classics) |
 | DJ Khaled | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/dj-khaled) |
 | DJ Lag | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/dj-lag) |
-| DJ Palms Trax | Radio host | LEAD | [gta6.house](https://gta6.house/library/music/dj-palms-trax) |
+| DJ Palms Trax | Radio host | LEAD (Palms Trax is in the game's text only as a remix credit) | [gta6.house](https://gta6.house/library/music/dj-palms-trax) |
 | Don Da Da | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/don-da-da) |
 | Don Toliver | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/don-toliver) |
 | Don't Chart | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/dont-chart) |
@@ -91,7 +91,7 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Electric Feel | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/electric-feel) |
 | Elkan | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/elkan) |
 | Emilio Estefan | Radio host | LEAD | [gta6.house](https://gta6.house/library/music/emilio-estefan) |
-| Emotion 98.3 | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/emotion-98-3) |
+| Emotion 98.3 | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/emotion-98-3) |
 | EoO | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/eoo) |
 | Etienne de Crécy | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/etienne-de-crecy) |
 | Everybody Have Fun Tonight | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/everybody-have-fun-tonight) |
@@ -108,9 +108,9 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Fuerza Regida | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/fuerza-regida) |
 | Future | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/future) |
 | Gesaffelstein | Artist | LEAD | [gta6.house](https://gta6.house/library/music/gesaffelstein) |
-| Gilles Peterson | Radio host | LEAD | [gta6.house](https://gta6.house/library/music/gilles-peterson) |
+| Gilles Peterson | Radio host | CONFIRMED (as an artist credit, not as a host) | [gta6.house](https://gta6.house/library/music/gilles-peterson) |
 | Gloria Estefan | Radio host | CONFIRMED | [gta6.house](https://gta6.house/library/music/gloria-estefan) |
-| Gloriana Blues Radio | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/gloriana-blues-radio) |
+| Gloriana Blues Radio | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/gloriana-blues-radio) |
 | Go Easy | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/go-easy) |
 | GO SHORTY | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/go-shorty) |
 | Good Ones | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/good-ones) |
@@ -124,10 +124,10 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Hank Williams, Jr. | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/hank-williams-jr) |
 | HEALTH | Band or group | CONFIRMED | [gta6.house](https://gta6.house/library/music/health) |
 | Helado Negro | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/helado-negro) |
-| Honey FM | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/honey-fm) |
+| Honey FM | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/honey-fm) |
 | Honey FM - Liquid City | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/honey-fm-liquid-city) |
 | Hot Together | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/hot-together) |
-| HXG | Artist | LEAD | [gta6.house](https://gta6.house/library/music/hxg) |
+| HXG | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/hxg) |
 | I Just Came To Pop It | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/i-just-came-to-pop-it) |
 | I'm Broken | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/im-broken) |
 | internet $tar | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/internet-tar) |
@@ -146,7 +146,7 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | JT Money | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/jt-money) |
 | Justice | Composer or producer | CONFIRMED | [gta6.house](https://gta6.house/library/music/justice) |
 | Justo Betancourt | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/justo-betancourt) |
-| Kaleidoscope FM | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/kaleidoscope-fm) |
+| Kaleidoscope FM | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/kaleidoscope-fm) |
 | Kali Uchis | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/kali-uchis) |
 | Kamikazi | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/kamikazi) |
 | Kamo Mphela | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/kamo-mphela) |
@@ -159,7 +159,7 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Largate | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/largate) |
 | Last Thing You Need | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/last-thing-you-need) |
 | Latto | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/latto) |
-| Leonida Jazz Radio | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/leonida-jazz) |
+| Leonida Jazz Radio | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/leonida-jazz) |
 | Let's Rock | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/lets-rock) |
 | Like a Pimp | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/like-a-pimp) |
 | Lil' Flip | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/lil-flip) |
@@ -171,7 +171,7 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Meah Pace | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/meah-pace) |
 | Metro Boomin | Composer or producer | CONFIRMED | [gta6.house](https://gta6.house/library/music/metro-boomin) |
 | MGMT | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/mgmt) |
-| Michael Brun | Artist | LEAD | [gta6.house](https://gta6.house/library/music/michael-brun) |
+| Michael Brun | Artist | CONFIRMED (written Michaël Brun) | [gta6.house](https://gta6.house/library/music/michael-brun) |
 | Michael McDonald | Radio host | CONFIRMED | [gta6.house](https://gta6.house/library/music/michael-mcdonald) |
 | Midnight Sun (Girls Trip) | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/midnight-sun-girls-trip) |
 | Mine O' Mine | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/mine-o-mine) |
@@ -198,8 +198,8 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Power Trip | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/power-trip) |
 | Pusher | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/pusher) |
 | Quavo | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/quavo) |
-| Radio La Ola | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/radio-la-ola) |
-| Radio On-U | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/radio-on-u) |
+| Radio La Ola | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/radio-la-ola) |
+| Radio On-U | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/radio-on-u) |
 | RaiNao | Radio host | CONFIRMED | [gta6.house](https://gta6.house/library/music/rainao) |
 | Raining Blood | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/raining-blood) |
 | Rauw Alejandro | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/rauw-alejandro) |
@@ -223,16 +223,16 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Si Es Trucho Es Trucho (Remix) | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/si-es-trucho-es-trucho-remix) |
 | Slayer | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/slayer) |
 | Slayyyter | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/slayyyter) |
-| Solé | Artist | LEAD | [gta6.house](https://gta6.house/library/music/sole) |
+| Solé | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/sole) |
 | Soviet Connection | Song | LEAD | [gta6.house](https://gta6.house/library/music/soviet-connection) |
 | Stanley Clarke | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/stanley-clarke) |
-| Starting From Zero | Song | LEAD | [gta6.house](https://gta6.house/library/music/starting-from-zero) |
-| Stockyard FM | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/stockyard-fm) |
+| Starting From Zero | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/starting-from-zero) |
+| Stockyard FM | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/stockyard-fm) |
 | Stone Cold Krazy Luuv | Song | LEAD | [gta6.house](https://gta6.house/library/music/stone-cold-krazy-luuv) |
 | Suzuki | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/suzuki) |
 | Sweet Like Candy | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/sweet-like-candy) |
-| Symphony FM | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/symphony-fm) |
-| SZA | Song | LEAD | [gta6.house](https://gta6.house/library/music/sza) |
+| Symphony FM | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/symphony-fm) |
+| SZA | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/sza) |
 | T-Boz | Radio host | LEAD | [gta6.house](https://gta6.house/library/music/t-boz) |
 | Tèt Kale Bobis | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/tet-kale-bobis) |
 | Talkin' to Myself Again | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/talkin-to-myself-again) |
@@ -244,14 +244,14 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Territory | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/territory) |
 | TF? | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/tf) |
 | The Alchemist | Radio host | CONFIRMED | [gta6.house](https://gta6.house/library/music/the-alchemist) |
-| The Chamber 106.6 | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/the-chamber-106-6) |
+| The Chamber 106.6 | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/the-chamber-106-6) |
 | The Conversation | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/the-conversation) |
 | The Dare | Radio host | CONFIRMED | [gta6.house](https://gta6.house/library/music/the-dare) |
 | The Pointer Sisters | Band or group | CONFIRMED | [gta6.house](https://gta6.house/library/music/the-pointer-sisters) |
 | The Sniper of La Perle | Radio show or playlist | CONFIRMED | [gta6.house](https://gta6.house/library/music/the-sniper-of-la-perle) |
 | The Vault Radio | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/the-vault-radio) |
 | The Weeknd | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/the-weeknd) |
-| The Wipe | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/the-wipe) |
+| The Wipe | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/the-wipe) |
 | Thunder Island | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/thunder-island) |
 | Tom Araya | Radio host | LEAD | [gta6.house](https://gta6.house/library/music/tom-araya) |
 | Tom Petty | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/tom-petty) |
@@ -262,7 +262,7 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Trick Daddy | Radio host | CONFIRMED | [gta6.house](https://gta6.house/library/music/trick-daddy) |
 | Trina | Radio host | CONFIRMED | [gta6.house](https://gta6.house/library/music/trina) |
 | V-Rock | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/v-rock) |
-| VCRR | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/vcrr) |
+| VCRR | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/vcrr) |
 | Vice City FM | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/vice-city-fm) |
 | Wang Chung | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/wang-chung) |
 | Waylon Jennings | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/waylon-jennings) |
@@ -271,7 +271,7 @@ Every artist, song and station the fan library [gta6.house](https://gta6.house/l
 | Welcome to Leonida | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/welcome-to-leonida) |
 | Who Dat | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/who-dat) |
 | Windsor Drop | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/windsor-drop) |
-| Worldwide FM | Radio station | LEAD | [gta6.house](https://gta6.house/library/music/worldwide-fm) |
+| Worldwide FM | Radio station | CONFIRMED | [gta6.house](https://gta6.house/library/music/worldwide-fm) |
 | You Move Me | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/you-move-me) |
 | Young Nudy | Song | CONFIRMED | [gta6.house](https://gta6.house/library/music/young-nudy) |
 | Young Thug | Artist | CONFIRMED | [gta6.house](https://gta6.house/library/music/young-thug) |
