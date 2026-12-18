@@ -1,6 +1,6 @@
 # President Russo's Bunkers & Project Rumba
 
-> **LA-09-R** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-11 · [Case file on the map](https://theleonidasecrets.com/#file=project-rumba)
+> **LA-09-R** · Status: **Solved** · Opened 2026-11-29 · Updated 2026-12-18 · [Case file on the map](https://theleonidasecrets.com/#file=project-rumba)
 
 A hidden conspiracy chain starting with Jose Bermudez in Downtown Vice City leads through two Cold War bunkers—on Sharktooth Island and in Big Pine—and culminates in an MKUltra-style conditioning sequence called Project Rumba.
 
@@ -69,6 +69,7 @@ THEORY: Project Rumba ties President Russo's 1965 assassination to an MKUltra-st
 | The plaques at the Lampedusa say the IAA covered up the assassination with agents dressed as a rumba band. | CONFIRMED (the pool plaque tells the rumba-band story, in the game's text) / THEORY (that it is the IAA's cover story) | [Hold To Reset](https://holdtoreset.com/gta-6-presidents-bunkers-guide/); the game's text has handlers insisting on Rumba musicians (see World checks). The plaque's own words blame Cuba: Russo was shot in the pool by Cuban assassins disguised as a Rumba band, an act that "stunned" the IAA's Committee for Cuban Containment. Reading it as a cover story rests on the Project Rumba memo from that same committee (rechecked 2026-12-11) |
 | After the program the trail goes on: the dossier to Jose in his apartment, a scene at the Lampedusa's pool at night with rumba music, then a meeting with Jose at the Steel Drop in East Lummox County where both men tap the table. Details under "What one player found after the program" in the write-up. | LEAD (the steps) / CONFIRMED (the meeting: the chain's last scene, two people at a barrel table at a bar on the coast across from Frampton Island, is in the game world) | [Hold To Reset](https://holdtoreset.com/gta-6-brainwashed-guide/) (enricofairme, own run, updated 2026-11-28); the scene's place checked by the Leonida Anomalies Archive (2026-12-05) |
 | A video shows how to set off a "secret Russo killer encounter". Probably a second source for the meeting with Jose, unconfirmed until watched. | LEAD | Robbin Rams ([video](https://www.youtube.com/watch?v=5_a_o3w3BAw), 2026-12-03); title read, video not viewed |
+| At the Steel Drop, three bursts of six knocks sound during the talk with José, each on one of his lines | LEAD | Leche_ on The Leonida Secrets Discord (2026-12-17) |
 | The tank you keep at the end is a Rhino. | CONFLICTING (the name; the Ridgway is a vehicle of its own in the game, which leans against the Rhino, see World checks) | gameranx ([clip](https://www.youtube.com/watch?v=Qcs8zj9NPlA&t=1649), a summary read); the guides call it the Hauners Ridgway (see Places) |
 
 ## Tested and rejected

@@ -1,6 +1,6 @@
 # Tenebrae Lux (JoySystem Minigame)
 
-> **LA-29-T** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-11 · [Case file on the map](https://theleonidasecrets.com/#file=tenebrae-lux)
+> **LA-29-T** · Status: **Partly solved** · Opened 2026-11-29 · Updated 2026-12-18 · [Case file on the map](https://theleonidasecrets.com/#file=tenebrae-lux)
 
 Unlocked during the *Feng Shui* mission on Jason's JoySystem console, *Tenebrae Lux* is a black-and-white walking-simulator puzzle game hiding 11 notes, randomized bunker phone codes, shadow creatures and a fourth-wall-breaking narrator.
 
@@ -44,6 +44,7 @@ THEORY: Some `r/GTA6unmoderated` hunters suspect *Tenebrae Lux*'s calendar/lunar
 | The blank in the note is the hidden eleventh sphere of the Tree of Life, Da'at, which is often drawn empty. The note names the ten spheres and has one more version with a blank ("Those with ----- know; empty is also complete"), which would make eleven, as many as the notes. | THEORY | Our reading of the note's text (World checks, 2026-12-05) |
 | The Gliding Man on Mount Kalaga and Tenebrae Lux are one story: the same eye, a shadow on the lighthouse like the figure in the firehouse notebook, and "three lights must awake" read as the three standing fire towers and three flares. The line is Tenebrae Lux's own (World checks), where it reads as a hint for a lights puzzle in the minigame; the tie to the towers is the theory's own step. | THEORY | mackoz in The Leonida Secrets Discord (2026-12-04); see [The ley lines](ley-lines.md), Community reports |
 | The post hints at secret openings: the main game's own opening can play out in more than one way, and the slogan points at that. | THEORY | u/emergency-defecation and a second commenter ([profile](https://www.reddit.com/user/PM_ME_YOUR_QUEST_PLZ)), on [r/GTAVIMystery](https://www.reddit.com/r/GTAVIMystery/comments/1y7v67f/interesting_snapmatic_ab_endings_and_beginnings/) |
+| The plaque at the game's Morgenstern lighthouse is dated 7 December 1899, the day the real Flannan Isles lighthouse was first lit, where three keepers vanished a year later | THEORY | TritestMetal on The Leonida Secrets Discord (2026-12-17) |
 
 ## Tested and rejected
 

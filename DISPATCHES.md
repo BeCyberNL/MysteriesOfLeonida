@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-18: Ruins under the sea, a second sinkhole and lamps that only break ([file](claims/other.md))
+
+A visitor found the ruins of a giant creature on the sea floor of Leonida Bay, with stairs that end in rubble (row 256). The Smush! juice bar has a collapsed twin in the game's files, like Andrew's sinkhole (row 257). The screaming lamps at the cult cabin scream by the horse monument too: most likely just one lamp model's break sound (row 236). Also: the arcade's third stage takes a butterfly tattoo, Mandy's Leonora Johnson poster is photographed, a cave with a blue glow, and Nancy's cabinet code.
+
 ## 2026-12-12: An escape tunnel, a cult arcade and four more ([file](claims/other.md))
 
 The game's files hold six finds the notebook did not have. An inmate vanished in a collapsed escape tunnel from Leonida State Prison, and the game hides three escaped men north of the prison. Hit the arcade machine in the Electric Fang Tattoo shop and the speaker switches to a hidden cult station that plays CircoLoco's music. Also: a mystery box above the paper mill ruins, a Hollow Earth convention on Oldby Island, a billboards puzzle in Belville and a stalked hiker. Go and find them (rows 250 to 255).

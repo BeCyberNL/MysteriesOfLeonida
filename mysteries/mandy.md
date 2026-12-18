@@ -1,6 +1,6 @@
 # Is Mandy a serial killer?
 
-> **LA-30-M** · Status: **Open** · Opened 2026-11-30 · Updated 2026-11-30
+> **LA-30-M** · Status: **Open** · Opened 2026-11-30 · Updated 2026-12-18
 
 Mandy rents a house on Peach Palm Drive in Key Lento, close to Jason's, from Brian. You meet her early in the story, when Jason fixes her blocked sink and pulls out something that looks like a human finger, which she snatches away. Players who went back found tools for cutting and cleaning in her car, a fresh hole the size of a body behind the house, and a bedroom she keeps locked. Is she a killer, or is the game only teasing?
 
@@ -39,10 +39,10 @@ THEORY: the finger, the tools and the hole make her a killer who disposes of bod
 | One bedroom stays locked; trying the door gets a line asking why you are still there. | CONFIRMED | Fextralife; ViceCityDB |
 | In one of Lucia's flashbacks at a meditation spot she remembers Jason telling her that he and a woman hooked up once, barely, a long time ago, and that she need not worry. He names no one. IGN reads it as Mandy, because the talk comes after Lucia's release, when she lived near Mandy. The line is in the game. | CONFIRMED (the line) / THEORY (that it is Mandy) | IGN found it ([article](https://www.ign.com/articles/it-turns-out-jason-might-have-a-history-with-mandy-in-gta-6-after-all), not readable from here), read through [TheGamer](https://www.thegamer.com/gta-6-mandy-jason-history-theory/) (James Lucas, 2026-11-27) and [Eurogamer](https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue) (2026-11-28) |
 | Mandy gives the police a statement that makes more of her and Jason than there was, and says she wanted to set his house on fire many times but loved him too much to. Jason's house burns down at the end of Chapter 1. A clip shows Lucia finding out about Mandy. | CONFIRMED (the line) / LEAD (that it is her statement) / THEORY (a tie to the fire) | TheGamer and Eurogamer, as above; Lanzino on X ([post](https://x.com/Lanziino/status/2125365296890273815), 2026-11-24, a clip; the post read, the video not viewed). The game has the line about the house |
+| A picture on her wall quotes Leonora Johnson, the murdered woman of the letter-scraps mystery in GTA V. | CONFIRMED (the quote on the wall) / LEAD (any tie to the murders) | One player's report; photographed in Mandy's house on Peach Palm Drive, Key Lento, by kisarab on The Leonida Secrets Discord (PS5, Chapter 1, mission Pipework, 2026-12-08) |
 | First found by Tara Bull on X, 2026-11-19; confirmed by IGN, Fextralife and u/CodeVeronica27. | LEAD | ViceCityDB's credits (the posts themselves not read) |
 | She is sometimes seen mopping at night. | LEAD | One guide |
 | She sends invitations later, and at the end of Chapter 1 Lucia can be brought face to face with her. | LEAD | MrBossFTW ([clip](https://www.youtube.com/watch?v=_C_aI_OSaaY), 2026-11-24, description read); Player7 ([clip](https://www.youtube.com/watch?v=PxfJduZDcLg), 2026-11-23; follow-ups on her invitations: [one](https://www.youtube.com/watch?v=vK47HqMZ9eQ), [two](https://www.youtube.com/watch?v=QL116IBs-zM); titles only) |
-| A picture on her wall quotes Leonora Johnson, the murdered woman of the letter-scraps mystery in GTA V. | LEAD | One player's report |
 | The Vice Files lists "new evidence on Mandy" beside a kill room under a house in Key Lento. | LEAD | The Vice Files ([clip](https://www.youtube.com/watch?v=E813W2btTqQ), 2026-11-24, description read) |
 | An optional side job, "Mandy's Dark Secret", in which Lucia finds her kill room. No outlet or clip backs it, and the other guides find only the locked bedroom; it may be mixed up with the kill-room garage in Key Lento. | LEAD (unbacked) | Beebom |
 | The man suspected in GTA V's Leonora Johnson murder was called Merle; Leonida has a Dr. Merle ([The Frampton Island bunker](frampton-bunker.md)). | THEORY | A reading passed on with the reports above |
@@ -58,7 +58,7 @@ THEORY: the finger, the tools and the hole make her a killer who disposes of bod
 - Is the finger a finger? The game's only human body part of this kind is a thumb, set up by a mission in Key Lento (LEAD). Does the game ever say?
 - Does she hurt anyone on screen, or is the hole ever filled?
 - What happens when Lucia meets her, and where do her invitations lead?
-- Does the picture on her wall quote Leonora Johnson? Wanted: a screenshot.
+- ~~Does the picture on her wall quote Leonora Johnson?~~ Answered (2026-12-18): yes, kisarab photographed it in her house.
 - Is the kill-room garage in western Key Lento hers? Rejected in [Do the threads connect?](threads.md): the two places are 1.2 km apart.
 - Is the woman in Jason's flashback Mandy, and does anything tie her to the fire that burns his house?
 
