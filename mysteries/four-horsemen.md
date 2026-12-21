@@ -1,6 +1,6 @@
 # The Four Horsemen
 
-> **LA-04-H** · Status: **Partly solved** · Opened 2026-11-24 · Updated 2026-12-18 · [Case file on the map](https://theleonidasecrets.com/#file=four-horsemen)
+> **LA-04-H** · Status: **Partly solved** · Opened 2026-11-24 · Updated 2026-12-21 · [Case file on the map](https://theleonidasecrets.com/#file=four-horsemen)
 
 Four horses in four metals stand on a monument above Manifest Canyon. A riddle names their colours. Each line points to a place, each place hides a glyph, and the glyphs open a door at Lake Tallaloko.
 
@@ -283,6 +283,7 @@ Places: The stallion in Gallo's tower ([map](https://theleonidasecrets.com/#r=pl
 | The glyphs outside the Tallaloko cabins are the first letters of each cabin's name (Evergreen: E and G) | THEORY | RinoBambino and MAD on The Leonida Secrets Discord (2026-12-17) |
 | The word on the knife reads CZESNIK rather than CITIZENS | THEORY | RinoBambino on The Leonida Secrets Discord (2026-12-17) |
 | The lower planet of the two planet sculptures on Dalton Island is not Earth: its landmasses, seen under water, match no Earth coastline | THEORY | Dugongwong on The Leonida Secrets Discord (2026-12-15) |
+| The plaque's four qualities may each have a horse of their own elsewhere: yeyo is the horse in Gallo's tower, and the black horse in a garden in Capri (a player marks a house on the north-western tip of the islands) would be corruption, for the town's crooked police. Nobody has found a third or a fourth | THEORY | OG RobinCars and barbara on The Leonida Secrets Discord (2026-12-18 to 2026-12-20) |
 | Creaking Pine also carries a P. | NOT CONFIRMED | The community map; the P was not found in the game world |
 | By the same rule Angler's Retreat carries A and R, and Evergreen an E. | NOT CONFIRMED | Follows from the rule; no carving stands at either cabin in the part of the game world we can read, and nobody has shown one |
 | Giorgio Gallo and Senator Camila Fuentes can be seen at the pool party in the projector film. | NOT CONFIRMED | Community |

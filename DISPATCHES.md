@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-21: The floating van on camera, and a Leviathan that roars ([file](claims/other.md))
+
+The van that hangs in the air is on camera: a player caught it at night at its camp in Mount Kalaga Park, sparks pouring from its windows (row 232). What starts it is still open. A guide says the Leviathan roars once you have found six smaller carcasses, and the game holds exactly six, where the guide says (row 260). Solved: the billboards puzzle (row 254), the stalked hiker (row 255), the mystery box (row 252), the nest on the mast (row 238) and the arcade machine's steps (row 251). Wanted: more dead cows in pastures ([Six hidden secrets](mysteries/unfound-secrets.md)), and a recording of that roar.
+
 ## 2026-12-18: Ruins under the sea, a second sinkhole and lamps that only break ([file](claims/other.md))
 
 A visitor found the ruins of a giant creature on the sea floor of Leonida Bay, with stairs that end in rubble (row 256). The Smush! juice bar has a collapsed twin in the game's files, like Andrew's sinkhole (row 257). The screaming lamps at the cult cabin scream by the horse monument too: most likely just one lamp model's break sound (row 236). Also: the arcade's third stage takes a butterfly tattoo, Mandy's Leonora Johnson poster is photographed, a cave with a blue glow, and Nancy's cabinet code.

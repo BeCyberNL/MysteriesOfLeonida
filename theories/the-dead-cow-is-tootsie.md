@@ -1,6 +1,6 @@
 # The dead cow is Tootsie
 
-> Status: **THEORY** · Strength: **Weak** · Opened 2026-12-09 · Updated 2026-12-11 · Mysteries: [Six hidden secrets](../mysteries/unfound-secrets.md), [They Were Here](../mysteries/they-were-here.md)
+> Status: **THEORY** · Strength: **Weak** · Opened 2026-12-09 · Updated 2026-12-21 · Mysteries: [Six hidden secrets](../mysteries/unfound-secrets.md), [They Were Here](../mysteries/they-were-here.md)
 
 The secret with no scene, whose only piece is a cow lying on the ground, is Tootsie: the dairy cow west of Ambrosia who whispers for help, and who can end her event dead.
 
@@ -42,4 +42,5 @@ Add a row for or against, with your evidence.
 
 | Who | Date | For / against | Evidence (link to your own clip or a source) |
 |---|---|---|---|
+| stonethaw | 2026-12-10 | Against | Dead cows lying in four pastures around the state with no tie to Tootsie ([Six hidden secrets](../mysteries/unfound-secrets.md), Community reports). They may be ordinary scenery, so this weakens the theory without breaking it |
 | | | | |

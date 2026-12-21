@@ -1,6 +1,6 @@
 # The song on the radio
 
-> **LA-00-R** · Status: **Open** · Opened 2026-12-06 · Updated 2026-12-18 · [Case file on the map](https://theleonidasecrets.com/#file=radio-song)
+> **LA-00-R** · Status: **Open** · Opened 2026-12-06 · Updated 2026-12-21 · [Case file on the map](https://theleonidasecrets.com/#file=radio-song)
 
 Inside Michael Bibi's dance track "Rhythm of the Night" (from the CircoLoco Records album Vice City Dreamin', as Genius credits it) on the CircoLoco Records Radio station, a deep spoken voice gives what sound like directions: beyond the marshes to the edge of the map, past broken signs where the radio dies, to palms on the sea at midnight and a lighthouse that burns far out and vanishes. Players have found the pieces one by one. Whether they make one route is open. The full history of the hunt is in [other claims](../claims/other.md) row 188; this file gathers the places.
 
@@ -53,6 +53,7 @@ THEORY: a second route runs south instead of west ([BTwomey](https://www.youtube
 | A fourth hearing of the spoken part, which he places about 1:48 into the song: the same first half; in the second, a fortune under the skyline, a city hidden under grass, a marker that guides the mission, and only those who follow strange letters may stay | LEAD | BTwomey ([video](https://www.youtube.com/watch?v=e4FRZRM2aGQ), seen 2026-12-08) |
 | Walk with CircoLoco Records Radio on: on some stretches the radio goes silent for about 300 m before it comes back; players are mapping a route from those silent stretches | LEAD | barbara on The Leonida Secrets Discord (2026-12-17); a player's [video](https://www.youtube.com/watch?v=HBSIJPQpyJE) |
 | Two more hearings of the spoken part: both hear a city under Vice and a fortune under the skyline; one hears the last line as those who take the route, not those who chase the runes | LEAD | Kate and MAD on The Leonida Secrets Discord (2026-12-15) |
+| A road of broken signs and sandbanks leads past the marshes and out to sea, to a half-sunken area with lights at night and a shipwreck. The finder was following the Kalaga Tower postcard, whose words invite you to dive, and thinks the next clue lies under water at the wreck | LEAD | u/Utnapishtom on Reddit, via [Notebookcheck](https://www.notebookcheck.net/GTA-6-hidden-city-Player-finds-promising-clue-and-calls-on-others-to-join.1472707.0.html) (2026-12-09) |
 | The road, the town and the dying radio as a railway tunnel under a house | THEORY | Kevy (2026-12-06) |
 | Each line points to a different easter egg; or one riddle toward the Hollow Earth | THEORY | WhizL ([video](https://www.youtube.com/watch?v=pTiCaDI0rnI), 2026-12-06), rinobambino (2026-12-07) |
 | A route south: Hamlet's fallen signs, Key Lento, and the old broken bridge toward Abismo Key as the road that should not be | THEORY | BTwomey ([video](https://www.youtube.com/watch?v=e4FRZRM2aGQ), seen 2026-12-08) |
