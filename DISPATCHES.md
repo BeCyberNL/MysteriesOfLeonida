@@ -2,6 +2,10 @@
 
 What changed, newest first. Mirrors the dispatches on the map.
 
+## 2026-12-24: CONSUME, a hidden dwelling for the forest phones, and a glyph that may be wrong ([file](claims/other.md))
+
+Seven sign sculptures in Panos Plaza flicker one letter each at night, spelling CONSUME (row 264). The telephones in the woods on Mount Kalaga have a hidden dwelling under a treehouse (row 265). With the Cataclysm cheat on, the world's lights act strangely (row 266). A visitor reads the bell's second pillar figure as G, C, E, not G, E, D: wanted, a sharp screenshot of it ([The Four Horsemen](mysteries/four-horsemen.md)). Another reads the airport murals as the four emblems' names.
+
 ## 2026-12-21: The floating van on camera, and a Leviathan that roars ([file](claims/other.md))
 
 The van that hangs in the air is on camera: a player caught it at night at its camp in Mount Kalaga Park, sparks pouring from its windows (row 232). What starts it is still open. A guide says the Leviathan roars once you have found six smaller carcasses, and the game holds exactly six, where the guide says (row 260). Solved: the billboards puzzle (row 254), the stalked hiker (row 255), the mystery box (row 252), the nest on the mast (row 238) and the arcade machine's steps (row 251). Wanted: more dead cows in pastures ([Six hidden secrets](mysteries/unfound-secrets.md)), and a recording of that roar.
